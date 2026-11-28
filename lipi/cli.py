@@ -167,27 +167,66 @@ def cmd_suspects(a):
 
 
 def cmd_pages(a):
+    import time
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+
     book = Book(a.book)
     if not shutil.which("pdftoppm"):
         sys.exit("pdftoppm (poppler-utils) is needed")
     m = book.manifest()
     pdf = Path(a.pdf)
+    print(f"checking {pdf.name} against the book's manifest ...", flush=True)
     if m.get("pdf", {}).get("sha256") and m["pdf"]["sha256"] != sha256_file(pdf):
         sys.exit("this PDF is not the one the book was OCR'd from (sha256 differs)")
     book.pages_dir.mkdir(exist_ok=True)
-    pages = parse_pages(a.pages) or [int(k) for k in sorted(m["pages"], key=int)] or None
-    first, last = (min(pages), max(pages)) if pages else (1, m["pdf"]["pages"])
-    tmp = book.pages_dir / "_p"
-    subprocess.run(["pdftoppm", "-f", str(first), "-l", str(last), "-r", str(a.dpi), "-jpeg",
-                    "-jpegopt", "quality=85", str(pdf), str(tmp)], check=True)
-    for f in book.pages_dir.glob("_p-*.jpg"):
-        n = int(f.stem.rsplit("-", 1)[1])
-        f.replace(book.pages_dir / f"{n:04d}.jpg")
     gi = book.root / ".gitignore"
     if not gi.exists() or "pages/" not in gi.read_text():
         with open(gi, "a") as f:
             f.write("pages/\n*.pdf\n")
-    print(f"page images in {book.pages_dir} ({a.dpi} dpi)")
+    pages = parse_pages(a.pages) or sorted(int(k) for k in m["pages"]) or list(range(1, m["pdf"]["pages"] + 1))
+    out = lambda n: book.pages_dir / f"{n:04d}.jpg"
+    todo = [n for n in pages if a.force or not out(n).exists()]
+    skipped = len(pages) - len(todo)
+    print(f"{len(todo)} page(s) to render at {a.dpi} dpi into {book.pages_dir}"
+          + (f" ({skipped} already there; --force redoes them)" if skipped else ""), flush=True)
+    if not todo:
+        return
+
+    def render(n):
+        tmp = book.pages_dir / f"_tmp{n:04d}"
+        subprocess.run(["pdftoppm", "-f", str(n), "-l", str(n), "-r", str(a.dpi), "-jpeg", "-jpegopt", "quality=85",
+                        "-singlefile", str(pdf), str(tmp)], check=True, capture_output=True)
+        Path(str(tmp) + ".jpg").replace(out(n))
+        return n
+
+    t0 = time.time()
+    done, failed = 0, []
+    width = len(str(len(todo)))
+    with ThreadPoolExecutor(max_workers=a.workers) as ex:
+        futs = {ex.submit(render, n): n for n in todo}
+        for f in as_completed(futs):
+            n = futs[f]
+            done += 1
+            try:
+                f.result()
+                status = f"{out(n).name} {out(n).stat().st_size // 1024} KB"
+            except subprocess.CalledProcessError as e:
+                failed.append(n)
+                status = f"page {n} FAILED: {e.stderr.decode(errors='replace').strip()[:120]}"
+            el = time.time() - t0
+            eta = el / done * (len(todo) - done)
+            line = f"[{done:>{width}}/{len(todo)}] {status}  ({el:.0f}s, ~{eta:.0f}s left)"
+            if sys.stdout.isatty() and not failed:
+                print("\r" + line.ljust(78), end="", flush=True)
+            else:
+                print(line, flush=True)
+    if sys.stdout.isatty():
+        print()
+    total = sum(out(n).stat().st_size for n in pages if out(n).exists())
+    print(f"done in {time.time() - t0:.0f}s: {len(pages) - len(failed)} page images, {total / 1e6:.1f} MB"
+          + (f"; FAILED: {_ranges(failed)} (run again to retry)" if failed else ""))
+    if failed:
+        sys.exit(1)
 
 
 def cmd_review(a):
@@ -347,7 +386,9 @@ def main(argv=None):
     p.add_argument("book")
     p.add_argument("--pdf", required=True)
     p.add_argument("--dpi", type=int, default=150)
-    p.add_argument("--pages")
+    p.add_argument("--pages", help="only these pages, e.g. 1-10,15")
+    p.add_argument("--workers", type=int, default=4)
+    p.add_argument("--force", action="store_true", help="re-render pages that already have an image")
     p.set_defaults(fn=cmd_pages)
 
     p = sub.add_parser("review", help="open the review page for a book (decisions save to decisions.json)")
