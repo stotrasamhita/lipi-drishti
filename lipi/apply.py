@@ -110,7 +110,7 @@ def clean_text(ocr, decisions, markers=True, digits=4, doubt_mark="[?]"):
         if markers:
             parts.append(old_format_page(p["n"], t, digits))
         else:
-            parts.append(t)
+            parts.append(t + "\n" if t else "")
     return "".join(parts), valid, problems
 
 

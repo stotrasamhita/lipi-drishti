@@ -86,7 +86,7 @@
     let text = "";
     for (const p of ocr.pages) {
       const t = pageCleanText(p, valid, opts.doubtMark);
-      text += opts.markers === false ? t : oldFormatPage(p.n, t, opts.digits);
+      text += opts.markers === false ? (t ? t + "\n" : "") : oldFormatPage(p.n, t, opts.digits);
     }
     return { text, valid, problems };
   }

@@ -93,6 +93,8 @@ def test_suspects(book):
     heads = [it for it in s["items"] if it["text"] == "॥ स्मृतिकौस्तुभः ॥"]
     assert {it["page"] for it in heads} == {2, 3, 4} and all(it["suggest"] == [""] for it in heads)
     assert t["१२"]["kinds"] == ["layout"]
+    assert t["||"]["kinds"] == ["punct"] and t["||"]["suggest"] == ["॥"]
+    assert t["विनायकत्रतं"]["suggest"] == ["विनायकव्रतं"] and "तत्रतत्र" not in t
     assert "श्रीगणेशाय" not in t and "पूजयेत्" not in t
 
 
@@ -118,10 +120,10 @@ def test_apply(book):
     text, valid, problems = apply.clean_text(ocr, d, markers=False)
     assert problems == []
     pages = text  # plain
-    assert "अथ स्नानं कृत्वा विधिवत् पूजयेत् ॥ १ ॥\n" in pages
+    assert "अथ स्नानं कृत्वा विधिवत् पूजयेत् || १ ॥\n" in pages
     assert "ततो ब्राझे[?] मुहूर्ते तु\n" in pages
     assert "स्मृतिकौस्तुभः ॥\nएवं" not in pages and "॥ स्मृतिकौस्तुभः ॥\nततो" in pages
-    assert "\nएवं कुर्यात् ।\n" in text
+    assert "\nएवं विनायकत्रतं तत्रतत्र कुर्यात् ।\n" in text
     tsv = apply.corrections_tsv(ocr, valid)
     assert tsv.count("\n") == 5  # header + 4 (keep not listed)
 

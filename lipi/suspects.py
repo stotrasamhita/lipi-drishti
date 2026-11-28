@@ -45,9 +45,10 @@ def load_confusions(path=None):
         pat, rep, weight = cols[0], cols[1], float(cols[2])
         note = cols[3] if len(cols) > 3 else ""
         src = cols[4] if len(cols) > 4 else ""
+        kind = cols[5].strip() if len(cols) > 5 and cols[5].strip() else "confusion"
         rules.append({
             "re": re.compile(pat), "pattern": pat, "rep": rep, "weight": weight,
-            "note": note, "source": src, "deva": bool(DEVA.search(pat)),
+            "note": note, "source": src, "kind": kind, "deva": bool(DEVA.search(pat)),
         })
     return rules
 
@@ -102,7 +103,7 @@ def page_is_deva(page):
 
 # ---------------------------------------------------------------- checks
 
-def check_confidence(page, col, word_min=0.80, sym_min=0.60):
+def check_confidence(page, col, word_min=0.60, sym_min=0.40):
     for i, w in enumerate(page["words"]):
         c = w.get("c")
         weak = [(k, s) for k, s in enumerate(w.get("sy") or []) if s[1] is not None and s[1] < sym_min]
@@ -121,8 +122,8 @@ def check_confusions(page, col, rules, deva_page):
                 continue
             if r["re"].search(t):
                 new = r["re"].sub(r["rep"], t)
-                col.add(page, [i], "confusion", r["weight"] * 1.5,
-                        f"known confusion: {r['note'] or r['pattern']}" + (f" ({r['source']})" if r["source"] else ""),
+                col.add(page, [i], r["kind"], r["weight"] * 1.5,
+                        f"{'known confusion' if r['kind'] == 'confusion' else r['kind']}: {r['note'] or r['pattern']}" + (f" ({r['source']})" if r["source"] else ""),
                         [new])
 
 
@@ -231,7 +232,7 @@ def check_rare_repeat(pages, col, top=None):
                         f"occurs once; {near[0]} occurs {counts[near[0]]}x", near[:3])
 
 
-def find(ocr, lang="sa", vedic=False, confusions=None, min_score=0.0, word_min=0.80, sym_min=0.60):
+def find(ocr, lang="sa", vedic=False, confusions=None, min_score=0.0, word_min=0.60, sym_min=0.40):
     rules = load_confusions(confusions)
     col = Collector()
     pages = ocr["pages"]

@@ -6,9 +6,10 @@ goes through suspects in page order, and the score only colours the boxes.
 
 | kind | check | score | suggests | false hits |
 |---|---|---|---|---|
-| `conf` | word confidence < 0.80 (`word_min`) | (0.80 − c)·25 + 1 | – | Vision is often confident and wrong on conjuncts; this catches the unsure cases only |
-| `conf` | some (not all) characters < 0.60 (`sym_min`) | 1 + number of weak characters | – | broken type, faint ink |
+| `conf` | word confidence < 0.60 (`word_min`) | (0.60 − c)·25 + 1 | – | many: see the measurement below |
+| `conf` | some (not all) characters < 0.40 (`sym_min`) | 1 + number of weak characters | – | broken type, faint ink |
 | `confusion` | a row of `data/confusions.tsv` matches the word | weight × 1.5 | the regex replacement | real words that look like the misreading (राशी, ताने): those rows have low weights |
+| `punct` | rows of confusions.tsv with kind `punct`: ASCII `\|`, `1`, `l` for । and `\|\|`, `11` for ॥ | weight × 1.5 | । / ॥ | a real number 1 or 11 (in Latin digits) |
 | `script` | Devanagari mixed with Latin or another Indic script; ASCII digits in a Devanagari word | 4–6 | – | transliterated names in Latin |
 | `script` | characters not used in Sanskrit (`--lang sa`): ॅ ॉ ॆ ॊ ऑ ऍ ऎ ऒ ऱ ऴ nukta | 5 | – | Marathi or Hindi passages: set `--lang hi` |
 | `script` | Vedic accents ॑ ॒ in a text without svaras | 4 | – | none: pass `--vedic` for Vedic texts |
@@ -20,7 +21,7 @@ goes through suspects in page order, and the score only colours the boxes.
 | `rare` | a word seen once in the book that differs by one character from a word seen ≥ 5 times (only for books of 2,000+ words) | 1.5 | the frequent words | real rare forms (vibhakti variants): low score on purpose |
 
 `data/confusions.tsv`: one known misreading per row (regex over one word, replacement, weight 1–5, note,
-source). Rows whose pattern has no Devanagari (ASCII strokes for dandas) only apply to pages that are
+source, optional kind). Rows whose pattern has no Devanagari (ASCII strokes for dandas) only apply to pages that are
 mostly Devanagari. Seeded from `smriti-kaustubha/docs/ocr-errors.md`. Add a row whenever a book shows a
 recurring misreading, then `lipi suspects BOOK` again.
 
@@ -28,3 +29,13 @@ Not here, by design:
 - **Proofreader checks** (gold words, n-grams, metre, consonant splits): run `proof.py` on `clean.txt`.
   Mapping its hits back to word boxes is planned (docs/PLAN.md, step 3).
 - **A proofreading pass** reading the page images: it writes `suggestions/*.json`.
+
+## Measured on the Vrataratnakara (2026-11-28)
+
+The Phase G rows (proofreader findings in the texts made from this OCR; 258 of 363 located in the OCR)
+against Vision's confidences. Word confidence hardly separates them: < 0.80 flags 17% of all words and
+catches 14% of the rows; < 0.60 flags 2% and catches 2%. The lowest character confidence does somewhat
+better: < 0.5 flags 4% of words and catches 11% of the rows. Hence the low thresholds and low scores:
+confidence is a weak signal for this kind of print. The known confusions, the proofreader checks and a
+reading against the page image matter more. Caveat: the rows are mostly word-check flags, not all
+confirmed errors.

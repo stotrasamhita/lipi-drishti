@@ -127,6 +127,8 @@ def normalise_page(n, resp):
                     close_line(bi, para_no)
             close_line(bi, para_no)
             para_no += 1
+    if words and words[-1]["brk"] == "\n":
+        words[-1]["brk"] = ""  # Vision's page text has no line break after its last word
     return out
 
 
