@@ -1,0 +1,390 @@
+"""lipi: the lipi-dṛṣṭi command line. `lipi COMMAND -h` for each command."""
+
+import argparse
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+from . import __version__
+from .book import Book, new_manifest, read_json, sha256_file, write_json
+
+
+def parse_pages(spec):
+    if not spec:
+        return None
+    out = set()
+    for part in spec.split(","):
+        part = part.strip()
+        if "-" in part:
+            a, b = part.split("-", 1)
+            out.update(range(int(a), int(b) + 1))
+        elif part:
+            out.add(int(part))
+    return sorted(out)
+
+
+def slug(s):
+    s = re.sub(r"[^\w\-]+", "-", s, flags=re.UNICODE).strip("-").lower()
+    return s or "book"
+
+
+def _derive(book, lang="sa", vedic=False, confusions=None, quiet=False):
+    """Everything regenerable from raw/: ocr.json.gz, raw/ocr.txt, suspects.json."""
+    from . import normalize, suspects
+
+    ocr = normalize.normalise_book(book)
+    write_json(book.ocr_path, ocr, indent=None)
+    normalize.write_ocr_txt(book)
+    s = suspects.find(ocr, lang=lang, vedic=vedic, confusions=confusions)
+    write_json(book.suspects_path, s)
+    if not quiet:
+        _summary(book, ocr, s)
+    return ocr, s
+
+
+def _summary(book, ocr, s=None):
+    pages = ocr["pages"]
+    words = sum(len(p["words"]) for p in pages)
+    confs = [w["c"] for p in pages for w in p["words"] if w.get("c") is not None]
+    errs = [p["n"] for p in pages if p.get("error")]
+    empty = [p["n"] for p in pages if not p["words"] and not p.get("error")]
+    differs = [p["n"] for p in pages if p.get("text_differs")]
+    print(f"{book.root}: {len(pages)} pages, {words} words"
+          + (f", mean word confidence {sum(confs) / len(confs):.3f}" if confs else ""))
+    if errs:
+        print(f"  pages with errors: {_ranges(errs)}")
+    if empty:
+        print(f"  pages with no text: {_ranges(empty)}")
+    if differs:
+        print(f"  pages where the word layer's text differs from Vision's own text: {_ranges(differs)}")
+    if s:
+        kinds = ", ".join(f"{k} {v}" for k, v in sorted(s["counts"].items(), key=lambda kv: -kv[1]))
+        print(f"  suspects: {len(s['items'])} ({kinds})")
+
+
+def _ranges(ns):
+    ns = sorted(ns)
+    out, i = [], 0
+    while i < len(ns):
+        j = i
+        while j + 1 < len(ns) and ns[j + 1] == ns[j] + 1:
+            j += 1
+        out.append(str(ns[i]) if i == j else f"{ns[i]}-{ns[j]}")
+        i = j + 1
+    return ",".join(out)
+
+
+# ---------------------------------------------------------------- commands
+
+def cmd_ocr(a):
+    from . import vision
+
+    pdf = Path(a.pdf)
+    book = Book(a.out or pdf.with_suffix(""))
+    if book.exists():
+        m = book.manifest()
+        if m.get("pdf") and m["pdf"]["sha256"] != sha256_file(pdf):
+            sys.exit(f"{book.root} was made from a different PDF ({m['pdf']['name']}); use another --out")
+        if book.frozen and not a.pages:
+            sys.exit(f"{book.root} is frozen (raw/SHA256SUMS). Its raw OCR is final; nothing to do.")
+    else:
+        n = vision.pdf_page_count(pdf)
+        engine = {
+            "name": "google-cloud-vision", "feature": vision.FEATURE, "api": "files:annotate",
+            "language_hints": a.lang_hints, "lipi": __version__,
+        }
+        m = new_manifest(a.id or slug(pdf.stem), pdf, pages=n, engine=engine, title=a.title)
+        book.save_manifest(m)
+        print(f"new book {m['id']}: {pdf.name}, {n} pages -> {book.root}")
+    client = vision.Client(project=a.project)
+    status = vision.run(book, pdf, client, language_hints=a.lang_hints, pages=parse_pages(a.pages),
+                        workers=a.workers, max_bytes=int(a.max_mb * 1024 * 1024))
+    bad = {n: s for n, s in status.items() if s != "ok"}
+    m = book.manifest()
+    total = m["pdf"]["pages"]
+    have = book.raw_pages()
+    from .vision import page_error
+
+    errored = [n for n, p in have.items() if page_error(read_json(p))]
+    missing = [n for n in range(1, total + 1) if n not in have]
+    if bad:
+        print(f"{len(bad)} page(s) not done: {_ranges(bad)}. Run the same command again to retry them.")
+    if missing or errored:
+        if errored:
+            print(f"pages with an engine error: {_ranges(errored)} (run again to retry)")
+        if missing:
+            print(f"pages not yet OCR'd: {_ranges(missing)}")
+    elif not a.no_freeze and not book.frozen:
+        book.freeze()
+        print("all pages done: raw output frozen (raw/SHA256SUMS)")
+    _derive(book, lang=a.lang, vedic=a.vedic)
+
+
+def cmd_import(a):
+    from . import importer
+
+    book = Book(a.out)
+    if book.exists():
+        sys.exit(f"{book.root} already exists")
+    pdf = Path(a.pdf) if a.pdf else None
+    pages = None
+    if pdf:
+        from .vision import pdf_page_count
+
+        pages = pdf_page_count(pdf)
+    engine = {"name": "google-cloud-vision", "feature": "DOCUMENT_TEXT_DETECTION", "api": "files:asyncBatchAnnotate",
+              "imported_from": [str(s) for s in a.sources], "lipi": __version__}
+    m = new_manifest(a.id or slug(Path(a.out).name), pdf, pages=pages, engine=engine, title=a.title)
+    n_pages = 0
+    for n, resp, origin in importer.collect(a.sources):
+        write_json(book.raw_page_path(n), {"responses": [resp]}, indent=None)
+        m["pages"][str(n)] = {"via": "import", "from": origin}
+        n_pages += 1
+    if not pdf:
+        m["pdf"] = {"name": None, "sha256": None, "bytes": None, "pages": n_pages}
+    elif pages != n_pages:
+        print(f"warning: the PDF has {pages} pages, the OCR output {n_pages}")
+    book.save_manifest(m)
+    book.freeze()
+    print(f"imported {n_pages} pages into {book.root} (frozen)")
+    _derive(book, lang=a.lang, vedic=a.vedic)
+
+
+def cmd_normalize(a):
+    _derive(Book(a.book), lang=a.lang, vedic=a.vedic, confusions=a.confusions)
+
+
+def cmd_suspects(a):
+    from . import suspects
+
+    book = Book(a.book)
+    ocr = read_json(book.ocr_path)
+    s = suspects.find(ocr, lang=a.lang, vedic=a.vedic, confusions=a.confusions, min_score=a.min_score)
+    write_json(book.suspects_path, s)
+    _summary(book, ocr, s)
+
+
+def cmd_pages(a):
+    book = Book(a.book)
+    if not shutil.which("pdftoppm"):
+        sys.exit("pdftoppm (poppler-utils) is needed")
+    m = book.manifest()
+    pdf = Path(a.pdf)
+    if m.get("pdf", {}).get("sha256") and m["pdf"]["sha256"] != sha256_file(pdf):
+        sys.exit("this PDF is not the one the book was OCR'd from (sha256 differs)")
+    book.pages_dir.mkdir(exist_ok=True)
+    pages = parse_pages(a.pages) or [int(k) for k in sorted(m["pages"], key=int)] or None
+    first, last = (min(pages), max(pages)) if pages else (1, m["pdf"]["pages"])
+    tmp = book.pages_dir / "_p"
+    subprocess.run(["pdftoppm", "-f", str(first), "-l", str(last), "-r", str(a.dpi), "-jpeg",
+                    "-jpegopt", "quality=85", str(pdf), str(tmp)], check=True)
+    for f in book.pages_dir.glob("_p-*.jpg"):
+        n = int(f.stem.rsplit("-", 1)[1])
+        f.replace(book.pages_dir / f"{n:04d}.jpg")
+    gi = book.root / ".gitignore"
+    if not gi.exists() or "pages/" not in gi.read_text():
+        with open(gi, "a") as f:
+            f.write("pages/\n*.pdf\n")
+    print(f"page images in {book.pages_dir} ({a.dpi} dpi)")
+
+
+def cmd_review(a):
+    from .server import serve
+
+    book = Book(a.book)
+    if not book.ocr_path.exists():
+        sys.exit(f"{book.ocr_path} missing: run `lipi normalize {a.book}`")
+    serve(book, pdf=Path(a.pdf) if a.pdf else None, port=a.port, open_browser=not a.no_browser)
+
+
+def cmd_apply(a):
+    from . import apply
+
+    book = Book(a.book)
+    ocr = read_json(book.ocr_path)
+    dpath = Path(a.decisions) if a.decisions else book.decisions_path
+    decisions = read_json(dpath) if dpath.exists() else apply.empty_decisions(ocr)
+    text, valid, problems = apply.clean_text(ocr, decisions, markers=not a.plain, doubt_mark=a.doubt_mark)
+    out = Path(a.out) if a.out else book.root / "clean.txt"
+    out.write_text(text, encoding="utf-8")
+    (book.root / "corrections.tsv").write_text(apply.corrections_tsv(ocr, valid), encoding="utf-8")
+    st = {}
+    for d in valid.values():
+        st[d["status"]] = st.get(d["status"], 0) + 1
+    print(f"wrote {out}: {len(valid)} decisions applied ({', '.join(f'{k} {v}' for k, v in sorted(st.items())) or 'none'})")
+    for key, msg in problems:
+        print(f"  NOT applied {key}: {msg}")
+    if problems:
+        sys.exit(1)
+
+
+def cmd_info(a):
+    book = Book(a.book)
+    m = book.manifest()
+    print(f"{m['id']}: {m.get('title')}")
+    if m.get("pdf"):
+        print(f"  pdf {m['pdf'].get('name')} sha256 {str(m['pdf'].get('sha256'))[:12]}… {m['pdf'].get('pages')} pages")
+    print(f"  engine {m.get('engine', {}).get('name')} hints {m.get('engine', {}).get('language_hints')}")
+    print(f"  frozen {m.get('frozen') or 'no'}")
+    if book.ocr_path.exists():
+        ocr = read_json(book.ocr_path)
+        s = read_json(book.suspects_path) if book.suspects_path.exists() else None
+        _summary(book, ocr, s)
+    if book.decisions_path.exists():
+        d = read_json(book.decisions_path)
+        st = {}
+        for it in d["items"].values():
+            st[it["status"]] = st.get(it["status"], 0) + 1
+        print(f"  decisions: {len(d['items'])} ({', '.join(f'{k} {v}' for k, v in sorted(st.items()))})")
+
+
+def cmd_verify(a):
+    probs = Book(a.book).verify()
+    for p in probs:
+        print(p)
+    if probs:
+        sys.exit(1)
+    print("raw output intact")
+
+
+def cmd_page(a):
+    """Print one page: text with word ids (for a proofreading pass) or as plain text."""
+    book = Book(a.book)
+    ocr = read_json(book.ocr_path)
+    page = next((p for p in ocr["pages"] if p["n"] == a.n), None)
+    if page is None:
+        sys.exit(f"no page {a.n}")
+    if a.plain:
+        from .normalize import words_text
+
+        print(words_text(page), end="")
+        return
+    for li, line in enumerate(page["lines"], 1):
+        x, y = line["w"]
+        ws = page["words"][x:y + 1]
+        print(f"L{li:<3} " + " ".join(f"{w['t']}<{w['id'].split('.')[1]}{'' if w['c'] is None or w['c'] >= 0.8 else ' %.2f' % w['c']}>" for w in ws))
+
+
+def cmd_doctor(a):
+    ok = True
+    for tool in ("pdftoppm", "pdfinfo"):
+        print(f"{tool}: {'ok' if shutil.which(tool) else 'missing (poppler-utils)'}")
+    for mod in ("pypdf", "requests", "google.auth"):
+        try:
+            __import__(mod)
+            print(f"python {mod}: ok")
+        except ImportError:
+            ok = False
+            print(f"python {mod}: missing (pip install -e .)")
+    import os
+
+    if os.environ.get("LIPI_VISION_API_KEY"):
+        print("credentials: LIPI_VISION_API_KEY is set")
+    else:
+        try:
+            import google.auth
+            from google.auth.transport.requests import Request
+
+            creds, proj = google.auth.default(scopes=["https://www.googleapis.com/auth/cloud-platform"])
+            creds.refresh(Request())
+            print(f"credentials: Application Default Credentials ok (project {proj or 'not set'})")
+        except Exception as e:
+            ok = False
+            print(f"credentials: none usable ({type(e).__name__}). Set LIPI_VISION_API_KEY, or run "
+                  "`gcloud auth application-default login`, or set GOOGLE_APPLICATION_CREDENTIALS.")
+    sys.exit(0 if ok else 1)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(prog="lipi", description=__doc__)
+    ap.add_argument("--version", action="version", version=__version__)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    def lang_opts(p):
+        p.add_argument("--lang", default="sa", help="main language for the script checks (default sa)")
+        p.add_argument("--vedic", action="store_true", help="the text has Vedic svaras (don't flag ॑ ॒)")
+
+    p = sub.add_parser("ocr", help="OCR a PDF with Google Cloud Vision (resumable)")
+    p.add_argument("pdf")
+    p.add_argument("--out", help="book directory (default: the PDF's name without .pdf)")
+    p.add_argument("--id", help="book id (default: from the file name)")
+    p.add_argument("--title")
+    p.add_argument("--hints", dest="lang_hints", default="sa,hi",
+                   type=lambda s: [x for x in s.split(",") if x], help="Vision language hints (default sa,hi; '' for none)")
+    p.add_argument("--project", help="Google Cloud project for billing/quota")
+    p.add_argument("--pages", help="only these pages, e.g. 1-10,15")
+    p.add_argument("--workers", type=int, default=4)
+    p.add_argument("--max-mb", type=float, default=7.0, help="largest PDF chunk sent inline (MB)")
+    p.add_argument("--no-freeze", action="store_true", help="don't freeze even when all pages are done")
+    lang_opts(p)
+    p.set_defaults(fn=cmd_ocr)
+
+    p = sub.add_parser("import", help="import Vision JSON from an earlier run (GCS output files)")
+    p.add_argument("sources", nargs="+", help="directories/files of output JSON, in page order if the PDF was split")
+    p.add_argument("--out", required=True)
+    p.add_argument("--pdf")
+    p.add_argument("--id")
+    p.add_argument("--title")
+    lang_opts(p)
+    p.set_defaults(fn=cmd_import)
+
+    p = sub.add_parser("normalize", help="rebuild ocr.json.gz, raw/ocr.txt and suspects.json from raw/")
+    p.add_argument("book")
+    p.add_argument("--confusions")
+    lang_opts(p)
+    p.set_defaults(fn=cmd_normalize)
+
+    p = sub.add_parser("suspects", help="re-run the suspect checks")
+    p.add_argument("book")
+    p.add_argument("--confusions", help="a confusions.tsv to use instead of data/confusions.tsv")
+    p.add_argument("--min-score", type=float, default=0.0)
+    lang_opts(p)
+    p.set_defaults(fn=cmd_suspects)
+
+    p = sub.add_parser("pages", help="render page images into BOOK/pages/ (faster review than the PDF)")
+    p.add_argument("book")
+    p.add_argument("--pdf", required=True)
+    p.add_argument("--dpi", type=int, default=150)
+    p.add_argument("--pages")
+    p.set_defaults(fn=cmd_pages)
+
+    p = sub.add_parser("review", help="open the review page for a book (decisions save to decisions.json)")
+    p.add_argument("book")
+    p.add_argument("--pdf")
+    p.add_argument("--port", type=int, default=8765)
+    p.add_argument("--no-browser", action="store_true")
+    p.set_defaults(fn=cmd_review)
+
+    p = sub.add_parser("apply", help="write clean.txt (+ corrections.tsv) from the raw OCR and decisions")
+    p.add_argument("book")
+    p.add_argument("--decisions", help="a decisions JSON (default BOOK/decisions.json), e.g. one exported from the browser")
+    p.add_argument("--out")
+    p.add_argument("--plain", action="store_true", help="no ### page markers")
+    p.add_argument("--doubt-mark", default="[?]")
+    p.set_defaults(fn=cmd_apply)
+
+    p = sub.add_parser("info", help="summary of a book")
+    p.add_argument("book")
+    p.set_defaults(fn=cmd_info)
+
+    p = sub.add_parser("verify", help="check the frozen raw files against raw/SHA256SUMS")
+    p.add_argument("book")
+    p.set_defaults(fn=cmd_verify)
+
+    p = sub.add_parser("page", help="print one page with word ids (for a proofreading pass)")
+    p.add_argument("book")
+    p.add_argument("n", type=int)
+    p.add_argument("--plain", action="store_true")
+    p.set_defaults(fn=cmd_page)
+
+    p = sub.add_parser("doctor", help="check tools and credentials")
+    p.set_defaults(fn=cmd_doctor)
+
+    a = ap.parse_args(argv)
+    a.fn(a)
+
+
+if __name__ == "__main__":
+    main()

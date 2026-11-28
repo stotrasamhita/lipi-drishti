@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lipi-drishti"
+version = "0.1.0"
+description = "OCR a PDF with Google Cloud Vision, freeze the raw output, flag suspects, review against the page image, write clean text"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["pypdf>=4", "requests>=2.28", "google-auth>=2.20"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+lipi = "lipi.cli:main"
+
+[tool.setuptools]
+packages = ["lipi"]

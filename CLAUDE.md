@@ -1,0 +1,32 @@
+# lipi-dṛṣṭi: notes for Claude
+
+OCR pipeline for StotraSamhita (editor: Karthik Raman). Read README.md, docs/FORMATS.md, docs/SUSPECTS.md
+and docs/PLAN.md before changing anything.
+
+## Rules
+
+- **`raw/` is frozen** once `raw/SHA256SUMS` exists. Never edit, regenerate or "fix" a raw file. Corrections
+  are decisions, applied on top of it. `lipi verify BOOK` must stay clean.
+- `ocr.json.gz`, `raw/ocr.txt` and `suspects.json` are derived. Changing how they are derived (normalise,
+  checks) is fine; word ids must not change for existing raw files, since decisions refer to them.
+- `decisions.json` is the editor's work: never regenerate or bulk-rewrite it without asking.
+- Never apply an OCR substitution blindly: checks and passes *suggest*; only a decision changes the text.
+- A new suspect check gets an entry in docs/SUSPECTS.md in the same change, and a test.
+- `lipi/apply.py` and `review/lipi-core.js` implement the same clean-text rules: change both, and keep
+  `tests/test_pipeline.py::test_js_core_matches_python` passing.
+- Credentials (API keys, service-account JSON) never go in the repo, a commit, or a log. Never send the
+  editor's email address anywhere.
+- Commit and push only with the editor's OK. Identity: `git -c user.name="Karthik Raman"
+  -c user.email=karthikraman@users.noreply.github.com`.
+
+## Proofreading pass (Claude in a session)
+
+For each page: look at `pages/NNNN.jpg` and at `lipi page BOOK N` (text with word ids, low confidences
+shown). Write proposals to `suggestions/claude.json` in the suspects format, with `"kinds": ["claude"]`,
+a reason for each item and the suggested reading. Never edit decisions.json. House conventions for
+Sanskrit (avagraha, consonant-final words, ṇatva) are in the proofreader repo's CLAUDE.md.
+
+## Tests
+
+`python3 -m pytest -q` (needs pypdf, requests, google-auth; node for the JS parity test). The Vision API
+is faked; no credentials are needed.

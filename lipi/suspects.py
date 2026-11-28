@@ -1,0 +1,256 @@
+"""Flag OCR suspects in ocr.json. Every check is catalogued in docs/SUSPECTS.md.
+
+An item is a span of consecutive words on one page, with the reasons it was flagged,
+a score (higher = look first) and suggested replacements (possibly none). Items from
+different checks on the same span are merged. Nothing here changes the text.
+"""
+
+import re
+import unicodedata
+from collections import Counter, defaultdict
+from pathlib import Path
+
+from . import SUSPECTS_SCHEMA
+
+DATA = Path(__file__).resolve().parent.parent / "data"
+
+DEVA = re.compile(r"[ऀ-ॿ꣠-ꣿ]")
+LATIN = re.compile(r"[A-Za-z]")
+DEVA_DIGIT = re.compile(r"[०-९]")
+ASCII_DIGIT = re.compile(r"[0-9]")
+OTHER_INDIC = re.compile(r"[ঀ-෿]")  # Bengali .. Sinhala
+
+VIRAMA = "्"
+NUKTA = "़"
+VOWEL_SIGNS = set(chr(c) for c in range(0x093E, 0x094D)) | {"ॢ", "ॣ", "ॕ", "ॖ", "ॗ"}
+MODIFIERS = {"ँ", "ं", "ः"}  # candrabindu, anusvara, visarga
+NOT_SANSKRIT = {
+    "ॅ": "candra e (ॅ)", "ॉ": "candra o (ॉ)", "ॆ": "short e (ॆ)", "ॊ": "short o (ॊ)",
+    "ऑ": "candra O (ऑ)", "ऍ": "candra E (ऍ)", "ऎ": "short E (ऎ)", "ऒ": "short O (ऒ)",
+    "ऱ": "ऱ", "ऴ": "ऴ", NUKTA: "nukta (़)",
+}
+VEDIC_ACCENTS = {"॑": "udātta (॑)", "॒": "anudātta (॒)", "᳚": "double svarita"}
+INVISIBLE = {"​", "‌", "‍", "﻿", "­"}
+
+
+def load_confusions(path=None):
+    path = Path(path) if path else DATA / "confusions.tsv"
+    rules = []
+    for ln, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip() or line.startswith("#"):
+            continue
+        cols = line.split("\t")
+        if len(cols) < 3:
+            raise ValueError(f"{path}:{ln}: need pattern, replacement, weight")
+        pat, rep, weight = cols[0], cols[1], float(cols[2])
+        note = cols[3] if len(cols) > 3 else ""
+        src = cols[4] if len(cols) > 4 else ""
+        rules.append({
+            "re": re.compile(pat), "pattern": pat, "rep": rep, "weight": weight,
+            "note": note, "source": src, "deva": bool(DEVA.search(pat)),
+        })
+    return rules
+
+
+class Collector:
+    def __init__(self):
+        self.items = {}
+
+    def add(self, page, words, kind, score, reason, suggest=None, text=None):
+        key = (page["n"], tuple(words))
+        it = self.items.get(key)
+        if it is None:
+            it = self.items[key] = {
+                "page": page["n"],
+                "words": [page["words"][i]["id"] for i in words],
+                "text": text if text is not None else span_text(page, words),
+                "kinds": [],
+                "score": 0.0,
+                "reasons": [],
+                "suggest": [],
+            }
+        if kind not in it["kinds"]:
+            it["kinds"].append(kind)
+        it["score"] = round(it["score"] + score, 2)
+        it["reasons"].append(reason)
+        for s in suggest or []:
+            if s not in it["suggest"] and s != it["text"]:
+                it["suggest"].append(s)
+
+    def result(self):
+        out = sorted(self.items.values(), key=lambda it: (it["page"], _wnum(it["words"][0])))
+        for it in out:
+            it["id"] = it["words"][0] if len(it["words"]) == 1 else f"{it['words'][0]}-{_wnum(it['words'][-1])}"
+        return out
+
+
+def _wnum(wid):
+    return int(wid.rsplit(".w", 1)[1])
+
+
+def span_text(page, idx):
+    ws = [page["words"][i] for i in idx]
+    return "".join(w["t"] + w["brk"] for w in ws[:-1]) + ws[-1]["t"]
+
+
+def page_is_deva(page):
+    letters = "".join(w["t"] for w in page["words"])
+    d = len(DEVA.findall(letters))
+    l = len(LATIN.findall(letters))
+    return d > 0 and d >= l
+
+
+# ---------------------------------------------------------------- checks
+
+def check_confidence(page, col, word_min=0.80, sym_min=0.60):
+    for i, w in enumerate(page["words"]):
+        c = w.get("c")
+        weak = [(k, s) for k, s in enumerate(w.get("sy") or []) if s[1] is not None and s[1] < sym_min]
+        if c is not None and c < word_min:
+            col.add(page, [i], "conf", round((word_min - c) * 25 + 1, 2), f"word confidence {c:.2f}")
+        if weak and len(weak) < len(w.get("sy") or []):  # all weak = just the word confidence again
+            chars = ", ".join(f"{s[0]!r} {s[1]:.2f}" for _, s in weak[:4])
+            col.add(page, [i], "conf", 1 + len(weak), f"weak character(s): {chars}")
+
+
+def check_confusions(page, col, rules, deva_page):
+    for i, w in enumerate(page["words"]):
+        t = w["t"]
+        for r in rules:
+            if not r["deva"] and not deva_page:
+                continue
+            if r["re"].search(t):
+                new = r["re"].sub(r["rep"], t)
+                col.add(page, [i], "confusion", r["weight"] * 1.5,
+                        f"known confusion: {r['note'] or r['pattern']}" + (f" ({r['source']})" if r["source"] else ""),
+                        [new])
+
+
+def _script_issues(t, lang, vedic):
+    issues = []
+    if DEVA.search(t) and LATIN.search(t):
+        issues.append(("mixed Devanagari and Latin letters", 6))
+    if DEVA.search(t) and OTHER_INDIC.search(t):
+        issues.append(("mixed Devanagari and another Indic script", 6))
+    if DEVA.search(t) and ASCII_DIGIT.search(t):
+        issues.append(("ASCII digit inside a Devanagari word", 4))
+    if DEVA_DIGIT.search(t) and re.search(r"[अ-ह]", t):
+        issues.append(("Devanagari digit inside a word", 4))
+    if any(ch in INVISIBLE for ch in t):
+        issues.append(("invisible character (ZWJ/ZWNJ/soft hyphen)", 3))
+    if lang in ("sa", "san", None):
+        for ch, name in NOT_SANSKRIT.items():
+            if ch in t:
+                issues.append((f"{name}: not used in Sanskrit", 5))
+    if not vedic:
+        for ch, name in VEDIC_ACCENTS.items():
+            if ch in t:
+                issues.append((f"stray Vedic accent {name}", 4))
+    chars = list(t)
+    if chars and (chars[0] in VOWEL_SIGNS or chars[0] in MODIFIERS or chars[0] == VIRAMA):
+        issues.append(("word starts with a vowel sign / mark", 5))
+    for a, b in zip(chars, chars[1:]):
+        if a in VOWEL_SIGNS and b in VOWEL_SIGNS:
+            issues.append(("two vowel signs in a row", 5))
+            break
+        if a == VIRAMA and (b in VOWEL_SIGNS or b in MODIFIERS or b == VIRAMA):
+            issues.append(("virama followed by a vowel sign or mark", 5))
+            break
+        if a in MODIFIERS and (b in VOWEL_SIGNS or b == VIRAMA):
+            issues.append(("anusvara/visarga before a vowel sign", 4))
+            break
+    if re.search(r"(.)\1\1", t) and DEVA.search(t):
+        issues.append(("same character three times", 3))
+    return issues
+
+
+def check_script(page, col, lang="sa", vedic=False):
+    for i, w in enumerate(page["words"]):
+        t = unicodedata.normalize("NFC", w["t"])
+        for reason, score in _script_issues(t, lang, vedic):
+            col.add(page, [i], "script", score, reason)
+
+
+def check_hyphen(page, col):
+    ws = page["words"]
+    for i, w in enumerate(ws[:-1]):
+        if w["brk"] == "-\n":
+            joined = w["t"] + ws[i + 1]["t"]
+            col.add(page, [i, i + 1], "hyphen", 1.5, "word broken across lines with a hyphen", [joined])
+
+
+def _norm_line(page, line):
+    a, b = line["w"]
+    t = " ".join(page["words"][k]["t"] for k in range(a, b + 1))
+    return re.sub(r"[\d०-९]+", "#", t).strip()
+
+
+def check_layout(pages, col, min_repeat=3, edge_lines=2):
+    """Running heads/feet (a line that recurs at the top or bottom of several pages) and
+    bare page numbers. Suggests deleting the line; the editor decides."""
+    seen = defaultdict(set)
+    edge = []
+    for p in pages:
+        ls = p["lines"]
+        cand = list(range(min(edge_lines, len(ls)))) + list(range(max(edge_lines, len(ls) - edge_lines), len(ls)))
+        for li in sorted(set(cand)):
+            key = _norm_line(p, ls[li])
+            edge.append((p, li, key))
+            if key:
+                seen[key].add(p["n"])
+    for p, li, key in edge:
+        line = p["lines"][li]
+        a, b = line["w"]
+        idx = list(range(a, b + 1))
+        text = span_text(p, idx)
+        if re.fullmatch(r"[\s\d०-९()\[\]\-–—.|।॥]*", text) and re.search(r"[\d०-९]", text):
+            col.add(p, idx, "layout", 2, "page number line", [""])
+        elif len(seen.get(key, ())) >= min_repeat and len(key) <= 80:
+            col.add(p, idx, "layout", 2, f"running head/foot (on {len(seen[key])} pages)", [""])
+
+
+def check_rare_repeat(pages, col, top=None):
+    """Words that occur once in the book but differ from a frequent word by one character."""
+    # Kept cheap: only for books with enough text to make frequency meaningful.
+    counts = Counter(w["t"] for p in pages for w in p["words"] if DEVA.search(w["t"]))
+    if sum(counts.values()) < 2000:
+        return
+    frequent = {t for t, c in counts.items() if c >= 5 and len(t) >= 4}
+    by_len = defaultdict(list)
+    for t in frequent:
+        by_len[len(t)].append(t)
+    for p in pages:
+        for i, w in enumerate(p["words"]):
+            t = w["t"]
+            if counts.get(t) != 1 or len(t) < 4:
+                continue
+            near = [f for f in by_len.get(len(t), ()) if sum(a != b for a, b in zip(f, t)) == 1]
+            if near:
+                near.sort(key=lambda f: -counts[f])
+                col.add(p, [i], "rare", 1.5,
+                        f"occurs once; {near[0]} occurs {counts[near[0]]}x", near[:3])
+
+
+def find(ocr, lang="sa", vedic=False, confusions=None, min_score=0.0, word_min=0.80, sym_min=0.60):
+    rules = load_confusions(confusions)
+    col = Collector()
+    pages = ocr["pages"]
+    for p in pages:
+        if not p["words"]:
+            continue
+        deva = page_is_deva(p)
+        check_confidence(p, col, word_min, sym_min)
+        check_confusions(p, col, rules, deva)
+        if deva:
+            check_script(p, col, lang, vedic)
+        check_hyphen(p, col)
+    check_layout([p for p in pages if p["words"]], col)
+    check_rare_repeat(pages, col)
+    items = [it for it in col.result() if it["score"] >= min_score]
+    return {
+        "schema": SUSPECTS_SCHEMA,
+        "book": ocr.get("book"),
+        "settings": {"lang": lang, "vedic": vedic, "word_min": word_min, "sym_min": sym_min},
+        "counts": dict(Counter(k for it in items for k in it["kinds"])),
+        "items": items,
+    }

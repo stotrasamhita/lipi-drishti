@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+*.pdf
+pages/
+work/
+auth/
+*.key.json
+books/*/incoming/*
+!books/*/incoming/.gitkeep

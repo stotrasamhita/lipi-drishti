@@ -1,0 +1,102 @@
+# lipi-dṛṣṭi (लिपिदृष्टि)
+
+OCR for StotraSamhita: turn a scanned PDF into a clean text you can trust.
+
+1. **OCR** the PDF with Google Cloud Vision (`DOCUMENT_TEXT_DETECTION`). The run can be resumed, and no bucket is needed.
+2. **Freeze** the engine's response for each page exactly as returned. It keeps every word's box,
+   confidence and per-character confidences, which the old scripts threw away.
+3. **Flag suspects**: low confidence, known OCR confusions, impossible Devanagari, broken
+   words, running heads and page numbers, words seen once that look like a frequent word.
+4. **Review** each suspect on a page that shows the line from the scan above the OCR text. Keyboard
+   driven: fix, keep or mark as doubtful, then go on to the next one.
+5. **Apply**: clean text = frozen OCR + decisions, with a list of every change.
+
+Then run the [proofreader](https://github.com/stotrasamhita/proofreader) checks (gold words, n-grams,
+metre, consonant splits) on the clean text, as for any other text.
+
+## Install
+
+```bash
+git clone https://github.com/stotrasamhita/lipi-drishti && cd lipi-drishti
+```
+
+```bash
+pip install -e .
+```
+
+Also needs `pdftoppm` (poppler-utils: `apt install poppler-utils`, `brew install poppler`).
+`lipi doctor` checks tools and credentials.
+
+## Credentials (never committed)
+
+Use one of these:
+
+- an **API key** restricted to the Cloud Vision API: `export LIPI_VISION_API_KEY=...`
+- **Application Default Credentials**: `gcloud auth application-default login`, or
+  `export GOOGLE_APPLICATION_CREDENTIALS=/path/to/service-account.json`
+
+For billing/quota: `--project ID` or `export LIPI_GCP_PROJECT=ID`. The Vision API must be
+enabled on that project. Price: about $1.50 per 1,000 pages after the first 1,000 each month.
+
+## Use
+
+```bash
+lipi ocr book.pdf --out books/mybook --title "My book"
+```
+
+This OCRs the book, freezes `raw/`, and writes `ocr.json.gz`, `raw/ocr.txt` and `suspects.json`.
+If it is interrupted or some pages fail, run the same command again: only the missing pages are sent.
+
+```bash
+lipi pages books/mybook --pdf book.pdf
+```
+
+```bash
+lipi review books/mybook --pdf book.pdf
+```
+
+`lipi review` opens http://127.0.0.1:8765/, and decisions save to `books/mybook/decisions.json` as you go.
+
+```bash
+lipi apply books/mybook
+```
+
+This writes `clean.txt` (in the `### 0001.json` page format the proofreader's `--ocr` reads) and `corrections.tsv`.
+
+Other commands:
+
+| command | what it does |
+|---|---|
+| `lipi import DIR... --out BOOK [--pdf X]` | bring in Vision JSON from an earlier run (`completed/<name>/json/`); several DIRs = one PDF split into parts, numbered on |
+| `lipi info BOOK` | pages, words, confidence, suspects, decisions |
+| `lipi verify BOOK` | check the frozen raw files against `raw/SHA256SUMS` |
+| `lipi suspects BOOK [--vedic] [--confusions F]` | re-run the checks (e.g. after adding rows to `data/confusions.tsv`) |
+| `lipi normalize BOOK` | rebuild everything derived from `raw/` |
+| `lipi page BOOK N` | one page with word ids (for a proofreading pass) |
+
+Language hints go to Vision (`--hints sa,hi`, the default). `--lang`/`--vedic` set the script checks:
+with `--vedic`, ॑ ॒ are not flagged.
+
+## The review page without the command line
+
+https://stotrasamhita.github.io/lipi-drishti/ is the same page as a static site. Drop in
+`ocr.json.gz`, `suspects.json`, the PDF (or page images) and, to continue, a `decisions.json`. Nothing
+is uploaded: the files stay in your browser, and decisions are kept there until you **Export** them.
+`lipi apply BOOK --decisions exported.json` turns an export into clean text, or **Clean text** on the
+page downloads it directly.
+`?src=URL` loads a book folder from the web, for example a raw.githubusercontent.com link to `books/NAME/`.
+
+Keys: `j`/`k` next/previous suspect, `Enter` save the edit box, `1`–`9` take a suggestion, `x` keep,
+`d` doubt (`[?]` in the clean text), `u` undo, `h`/`l` move by word (`L` extends), `[`/`]` page, `?` help.
+After a fix, the page offers to fix every other occurrence of the same misreading.
+
+## Layout
+
+```
+lipi/           the package (cli, vision engine, normalise, suspects, apply, import, local server)
+review/         the review page (index.html + lipi-core.js, the clean-text rules shared with lipi/apply.py)
+data/           confusions.tsv: known misreadings, grown book by book
+books/<id>/     one folder per book (see docs/FORMATS.md)
+docs/           FORMATS.md (files and schemas), SUSPECTS.md (every check), PLAN.md
+tests/          pytest; a fake Vision API; checks against the old concat_OCR_json_output.py
+```

@@ -1,0 +1,44 @@
+# Known OCR confusions: a regex over ONE word, its replacement (Python re syntax, \1 groups),
+# a weight 1-5 (how often the match really is the error), a note, and where it was found.
+# These only flag and suggest; nothing is ever applied without a decision.
+# Seeded from smriti-kaustubha/docs/ocr-errors.md (Google Vision on the NSP 1931 Smriti-kaustubha).
+# Add a row whenever a book shows a recurring misreading.
+#
+# pattern	replacement	weight	note	source
+ऱ्या	र्घ्य	5	r-gha-ya read as ऱ्या (arghya)	smriti-kaustubha
+ऱ	र	4	ऱ is not Sanskrit	general
+^सान(ं|म्|े|ेन|स्य)?$	स्नान\1	4	स्न read as स	smriti-kaustubha
+^(सा|ना)त्वा$	स्नात्वा	5	स्न read as स/न	smriti-kaustubha
+^(सा|ना)पयेत्$	स्नापयेत्	5	स्न read as स/न	smriti-kaustubha
+^नाप्य$	स्नाप्य	4	स्न read as न	smriti-kaustubha
+विद्व(ै|ा)व	विद्ध\1व	4	द्ध read as द्व	smriti-kaustubha
+विद्धव	विद्धैव	3	ै dropped	smriti-kaustubha
+^चतुझं$	चतुर्थ्यां	5	र्थ्यां garbled	smriti-kaustubha
+^पाझे$	पाद्मे	4	द्म read as झ	smriti-kaustubha
+^ब्राझे$	ब्राह्मे	5	ह्म read as झ	smriti-kaustubha
+^(बढच|बह्मच)	बह्वृच	5	ह्वृ garbled	smriti-kaustubha
+^दयात्?$	दद्यात्	4	द्द read as द	smriti-kaustubha
+^दना$	दध्ना	3	ध्न dropped	smriti-kaustubha
+^(भ|श)(क्|च्)या$	\1क्त्या	4	क्त्य read as क्य/च्य	smriti-kaustubha
+^(भ|श)स्या$	\1क्त्या	3	क्त्य read as स्य	smriti-kaustubha
+^जत्वा$	जप्त्वा	4	प्त्व read as त्व	smriti-kaustubha
+^तुत्वा$	हुत्वा	4	हु read as तु	smriti-kaustubha
+^राश(ी|ा)$	राज्ञ\1	2	ज्ञ read as श (but राशि/राशी: zodiac)	smriti-kaustubha
+^ता(ने|नं|नम्)$	ताम्र\1	2	म्र read as न (copper)	smriti-kaustubha
+^मुयात्$	आप्नुयात्	3	प्नु read as मु	smriti-kaustubha
+^मामुयात्$	प्राप्नुयात्	4	प्नु read as मु	smriti-kaustubha
+^मॅ	मे	4	candra ॅ is not Sanskrit	smriti-kaustubha
+^वत(ं|म्|स्य|ेन|े|ानि)?$	व्रत\1	3	व्र read as व	smriti-kaustubha
+^मत्र(ं|म्|ः|ेण|ान्|ाणि)?$	मन्त्र\1	3	न्त्र read as त्र	smriti-kaustubha
+षष्ट(ी|ि|्यां|्याम्)	षष्ठ\1	3	ष्ठ read as ष्ट	smriti-kaustubha
+^पट्या(ं|म्)$	षष्ठ्या\1	3	ष्ठ read as ट	smriti-kaustubha
+ध्याह(े|ः|ं|म्)$	ध्याह्न\1	4	ह्न read as ह (madhyāhna)	smriti-kaustubha
+^तहि(ने|नं|नम्)$	तद्दि\1	4	द्द read as ह	smriti-kaustubha
+^तहान	तद्दान	4	द्द read as ह	smriti-kaustubha
+^कमं$	कर्म	3	र्म read as म	smriti-kaustubha
+^गृहामि$	गृह्णामि	4	ह्ण read as ह	smriti-kaustubha
+ड्(क|ख|ग|घ)	ङ्\1	4	ङ read as ड before a velar	general
+ञ्(क|ख|ग|घ)	ङ्\1	2	ञ before a velar (should be ङ)	general
+ङ्(च|छ|ज|झ)	ञ्\1	3	ङ before a palatal (should be ञ)	general
+^[|lI1]$	।	4	ASCII stroke for danda	general
+^(\|\||[lI1]{2}|।।)$	॥	4	two strokes for double danda	general
