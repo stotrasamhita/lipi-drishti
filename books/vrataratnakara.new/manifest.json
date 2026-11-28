@@ -1,0 +1,1016 @@
+{
+ "schema": "lipi-drishti/book@1",
+ "id": "vrataratnakara",
+ "title": "Vrataratnakara",
+ "created": "2026-11-28T16:14:49+00:00",
+ "pdf": {
+  "name": "Vrataratnakara.pdf",
+  "sha256": "f5d481b1a41d96924517e559cf992bac540211e0a66c41b20b3e8efcaff20c77",
+  "bytes": 17109087,
+  "pages": 248
+ },
+ "engine": {
+  "name": "google-cloud-vision",
+  "feature": "DOCUMENT_TEXT_DETECTION",
+  "api": "files:asyncBatchAnnotate",
+  "imported_from": [
+   "books/vrataratnakara/incoming"
+  ],
+  "lipi": "0.1.0"
+ },
+ "pages": {
+  "1": {
+   "via": "import",
+   "from": "incoming/0001.json"
+  },
+  "2": {
+   "via": "import",
+   "from": "incoming/0002.json"
+  },
+  "3": {
+   "via": "import",
+   "from": "incoming/0003.json"
+  },
+  "4": {
+   "via": "import",
+   "from": "incoming/0004.json"
+  },
+  "5": {
+   "via": "import",
+   "from": "incoming/0005.json"
+  },
+  "6": {
+   "via": "import",
+   "from": "incoming/0006.json"
+  },
+  "7": {
+   "via": "import",
+   "from": "incoming/0007.json"
+  },
+  "8": {
+   "via": "import",
+   "from": "incoming/0008.json"
+  },
+  "9": {
+   "via": "import",
+   "from": "incoming/0009.json"
+  },
+  "10": {
+   "via": "import",
+   "from": "incoming/0010.json"
+  },
+  "11": {
+   "via": "import",
+   "from": "incoming/0011.json"
+  },
+  "12": {
+   "via": "import",
+   "from": "incoming/0012.json"
+  },
+  "13": {
+   "via": "import",
+   "from": "incoming/0013.json"
+  },
+  "14": {
+   "via": "import",
+   "from": "incoming/0014.json"
+  },
+  "15": {
+   "via": "import",
+   "from": "incoming/0015.json"
+  },
+  "16": {
+   "via": "import",
+   "from": "incoming/0016.json"
+  },
+  "17": {
+   "via": "import",
+   "from": "incoming/0017.json"
+  },
+  "18": {
+   "via": "import",
+   "from": "incoming/0018.json"
+  },
+  "19": {
+   "via": "import",
+   "from": "incoming/0019.json"
+  },
+  "20": {
+   "via": "import",
+   "from": "incoming/0020.json"
+  },
+  "21": {
+   "via": "import",
+   "from": "incoming/0021.json"
+  },
+  "22": {
+   "via": "import",
+   "from": "incoming/0022.json"
+  },
+  "23": {
+   "via": "import",
+   "from": "incoming/0023.json"
+  },
+  "24": {
+   "via": "import",
+   "from": "incoming/0024.json"
+  },
+  "25": {
+   "via": "import",
+   "from": "incoming/0025.json"
+  },
+  "26": {
+   "via": "import",
+   "from": "incoming/0026.json"
+  },
+  "27": {
+   "via": "import",
+   "from": "incoming/0027.json"
+  },
+  "28": {
+   "via": "import",
+   "from": "incoming/0028.json"
+  },
+  "29": {
+   "via": "import",
+   "from": "incoming/0029.json"
+  },
+  "30": {
+   "via": "import",
+   "from": "incoming/0030.json"
+  },
+  "31": {
+   "via": "import",
+   "from": "incoming/0031.json"
+  },
+  "32": {
+   "via": "import",
+   "from": "incoming/0032.json"
+  },
+  "33": {
+   "via": "import",
+   "from": "incoming/0033.json"
+  },
+  "34": {
+   "via": "import",
+   "from": "incoming/0034.json"
+  },
+  "35": {
+   "via": "import",
+   "from": "incoming/0035.json"
+  },
+  "36": {
+   "via": "import",
+   "from": "incoming/0036.json"
+  },
+  "37": {
+   "via": "import",
+   "from": "incoming/0037.json"
+  },
+  "38": {
+   "via": "import",
+   "from": "incoming/0038.json"
+  },
+  "39": {
+   "via": "import",
+   "from": "incoming/0039.json"
+  },
+  "40": {
+   "via": "import",
+   "from": "incoming/0040.json"
+  },
+  "41": {
+   "via": "import",
+   "from": "incoming/0041.json"
+  },
+  "42": {
+   "via": "import",
+   "from": "incoming/0042.json"
+  },
+  "43": {
+   "via": "import",
+   "from": "incoming/0043.json"
+  },
+  "44": {
+   "via": "import",
+   "from": "incoming/0044.json"
+  },
+  "45": {
+   "via": "import",
+   "from": "incoming/0045.json"
+  },
+  "46": {
+   "via": "import",
+   "from": "incoming/0046.json"
+  },
+  "47": {
+   "via": "import",
+   "from": "incoming/0047.json"
+  },
+  "48": {
+   "via": "import",
+   "from": "incoming/0048.json"
+  },
+  "49": {
+   "via": "import",
+   "from": "incoming/0049.json"
+  },
+  "50": {
+   "via": "import",
+   "from": "incoming/0050.json"
+  },
+  "51": {
+   "via": "import",
+   "from": "incoming/0051.json"
+  },
+  "52": {
+   "via": "import",
+   "from": "incoming/0052.json"
+  },
+  "53": {
+   "via": "import",
+   "from": "incoming/0053.json"
+  },
+  "54": {
+   "via": "import",
+   "from": "incoming/0054.json"
+  },
+  "55": {
+   "via": "import",
+   "from": "incoming/0055.json"
+  },
+  "56": {
+   "via": "import",
+   "from": "incoming/0056.json"
+  },
+  "57": {
+   "via": "import",
+   "from": "incoming/0057.json"
+  },
+  "58": {
+   "via": "import",
+   "from": "incoming/0058.json"
+  },
+  "59": {
+   "via": "import",
+   "from": "incoming/0059.json"
+  },
+  "60": {
+   "via": "import",
+   "from": "incoming/0060.json"
+  },
+  "61": {
+   "via": "import",
+   "from": "incoming/0061.json"
+  },
+  "62": {
+   "via": "import",
+   "from": "incoming/0062.json"
+  },
+  "63": {
+   "via": "import",
+   "from": "incoming/0063.json"
+  },
+  "64": {
+   "via": "import",
+   "from": "incoming/0064.json"
+  },
+  "65": {
+   "via": "import",
+   "from": "incoming/0065.json"
+  },
+  "66": {
+   "via": "import",
+   "from": "incoming/0066.json"
+  },
+  "67": {
+   "via": "import",
+   "from": "incoming/0067.json"
+  },
+  "68": {
+   "via": "import",
+   "from": "incoming/0068.json"
+  },
+  "69": {
+   "via": "import",
+   "from": "incoming/0069.json"
+  },
+  "70": {
+   "via": "import",
+   "from": "incoming/0070.json"
+  },
+  "71": {
+   "via": "import",
+   "from": "incoming/0071.json"
+  },
+  "72": {
+   "via": "import",
+   "from": "incoming/0072.json"
+  },
+  "73": {
+   "via": "import",
+   "from": "incoming/0073.json"
+  },
+  "74": {
+   "via": "import",
+   "from": "incoming/0074.json"
+  },
+  "75": {
+   "via": "import",
+   "from": "incoming/0075.json"
+  },
+  "76": {
+   "via": "import",
+   "from": "incoming/0076.json"
+  },
+  "77": {
+   "via": "import",
+   "from": "incoming/0077.json"
+  },
+  "78": {
+   "via": "import",
+   "from": "incoming/0078.json"
+  },
+  "79": {
+   "via": "import",
+   "from": "incoming/0079.json"
+  },
+  "80": {
+   "via": "import",
+   "from": "incoming/0080.json"
+  },
+  "81": {
+   "via": "import",
+   "from": "incoming/0081.json"
+  },
+  "82": {
+   "via": "import",
+   "from": "incoming/0082.json"
+  },
+  "83": {
+   "via": "import",
+   "from": "incoming/0083.json"
+  },
+  "84": {
+   "via": "import",
+   "from": "incoming/0084.json"
+  },
+  "85": {
+   "via": "import",
+   "from": "incoming/0085.json"
+  },
+  "86": {
+   "via": "import",
+   "from": "incoming/0086.json"
+  },
+  "87": {
+   "via": "import",
+   "from": "incoming/0087.json"
+  },
+  "88": {
+   "via": "import",
+   "from": "incoming/0088.json"
+  },
+  "89": {
+   "via": "import",
+   "from": "incoming/0089.json"
+  },
+  "90": {
+   "via": "import",
+   "from": "incoming/0090.json"
+  },
+  "91": {
+   "via": "import",
+   "from": "incoming/0091.json"
+  },
+  "92": {
+   "via": "import",
+   "from": "incoming/0092.json"
+  },
+  "93": {
+   "via": "import",
+   "from": "incoming/0093.json"
+  },
+  "94": {
+   "via": "import",
+   "from": "incoming/0094.json"
+  },
+  "95": {
+   "via": "import",
+   "from": "incoming/0095.json"
+  },
+  "96": {
+   "via": "import",
+   "from": "incoming/0096.json"
+  },
+  "97": {
+   "via": "import",
+   "from": "incoming/0097.json"
+  },
+  "98": {
+   "via": "import",
+   "from": "incoming/0098.json"
+  },
+  "99": {
+   "via": "import",
+   "from": "incoming/0099.json"
+  },
+  "100": {
+   "via": "import",
+   "from": "incoming/0100.json"
+  },
+  "101": {
+   "via": "import",
+   "from": "incoming/0101.json"
+  },
+  "102": {
+   "via": "import",
+   "from": "incoming/0102.json"
+  },
+  "103": {
+   "via": "import",
+   "from": "incoming/0103.json"
+  },
+  "104": {
+   "via": "import",
+   "from": "incoming/0104.json"
+  },
+  "105": {
+   "via": "import",
+   "from": "incoming/0105.json"
+  },
+  "106": {
+   "via": "import",
+   "from": "incoming/0106.json"
+  },
+  "107": {
+   "via": "import",
+   "from": "incoming/0107.json"
+  },
+  "108": {
+   "via": "import",
+   "from": "incoming/0108.json"
+  },
+  "109": {
+   "via": "import",
+   "from": "incoming/0109.json"
+  },
+  "110": {
+   "via": "import",
+   "from": "incoming/0110.json"
+  },
+  "111": {
+   "via": "import",
+   "from": "incoming/0111.json"
+  },
+  "112": {
+   "via": "import",
+   "from": "incoming/0112.json"
+  },
+  "113": {
+   "via": "import",
+   "from": "incoming/0113.json"
+  },
+  "114": {
+   "via": "import",
+   "from": "incoming/0114.json"
+  },
+  "115": {
+   "via": "import",
+   "from": "incoming/0115.json"
+  },
+  "116": {
+   "via": "import",
+   "from": "incoming/0116.json"
+  },
+  "117": {
+   "via": "import",
+   "from": "incoming/0117.json"
+  },
+  "118": {
+   "via": "import",
+   "from": "incoming/0118.json"
+  },
+  "119": {
+   "via": "import",
+   "from": "incoming/0119.json"
+  },
+  "120": {
+   "via": "import",
+   "from": "incoming/0120.json"
+  },
+  "121": {
+   "via": "import",
+   "from": "incoming/0121.json"
+  },
+  "122": {
+   "via": "import",
+   "from": "incoming/0122.json"
+  },
+  "123": {
+   "via": "import",
+   "from": "incoming/0123.json"
+  },
+  "124": {
+   "via": "import",
+   "from": "incoming/0124.json"
+  },
+  "125": {
+   "via": "import",
+   "from": "incoming/0125.json"
+  },
+  "126": {
+   "via": "import",
+   "from": "incoming/0126.json"
+  },
+  "127": {
+   "via": "import",
+   "from": "incoming/0127.json"
+  },
+  "128": {
+   "via": "import",
+   "from": "incoming/0128.json"
+  },
+  "129": {
+   "via": "import",
+   "from": "incoming/0129.json"
+  },
+  "130": {
+   "via": "import",
+   "from": "incoming/0130.json"
+  },
+  "131": {
+   "via": "import",
+   "from": "incoming/0131.json"
+  },
+  "132": {
+   "via": "import",
+   "from": "incoming/0132.json"
+  },
+  "133": {
+   "via": "import",
+   "from": "incoming/0133.json"
+  },
+  "134": {
+   "via": "import",
+   "from": "incoming/0134.json"
+  },
+  "135": {
+   "via": "import",
+   "from": "incoming/0135.json"
+  },
+  "136": {
+   "via": "import",
+   "from": "incoming/0136.json"
+  },
+  "137": {
+   "via": "import",
+   "from": "incoming/0137.json"
+  },
+  "138": {
+   "via": "import",
+   "from": "incoming/0138.json"
+  },
+  "139": {
+   "via": "import",
+   "from": "incoming/0139.json"
+  },
+  "140": {
+   "via": "import",
+   "from": "incoming/0140.json"
+  },
+  "141": {
+   "via": "import",
+   "from": "incoming/0141.json"
+  },
+  "142": {
+   "via": "import",
+   "from": "incoming/0142.json"
+  },
+  "143": {
+   "via": "import",
+   "from": "incoming/0143.json"
+  },
+  "144": {
+   "via": "import",
+   "from": "incoming/0144.json"
+  },
+  "145": {
+   "via": "import",
+   "from": "incoming/0145.json"
+  },
+  "146": {
+   "via": "import",
+   "from": "incoming/0146.json"
+  },
+  "147": {
+   "via": "import",
+   "from": "incoming/0147.json"
+  },
+  "148": {
+   "via": "import",
+   "from": "incoming/0148.json"
+  },
+  "149": {
+   "via": "import",
+   "from": "incoming/0149.json"
+  },
+  "150": {
+   "via": "import",
+   "from": "incoming/0150.json"
+  },
+  "151": {
+   "via": "import",
+   "from": "incoming/0151.json"
+  },
+  "152": {
+   "via": "import",
+   "from": "incoming/0152.json"
+  },
+  "153": {
+   "via": "import",
+   "from": "incoming/0153.json"
+  },
+  "154": {
+   "via": "import",
+   "from": "incoming/0154.json"
+  },
+  "155": {
+   "via": "import",
+   "from": "incoming/0155.json"
+  },
+  "156": {
+   "via": "import",
+   "from": "incoming/0156.json"
+  },
+  "157": {
+   "via": "import",
+   "from": "incoming/0157.json"
+  },
+  "158": {
+   "via": "import",
+   "from": "incoming/0158.json"
+  },
+  "159": {
+   "via": "import",
+   "from": "incoming/0159.json"
+  },
+  "160": {
+   "via": "import",
+   "from": "incoming/0160.json"
+  },
+  "161": {
+   "via": "import",
+   "from": "incoming/0161.json"
+  },
+  "162": {
+   "via": "import",
+   "from": "incoming/0162.json"
+  },
+  "163": {
+   "via": "import",
+   "from": "incoming/0163.json"
+  },
+  "164": {
+   "via": "import",
+   "from": "incoming/0164.json"
+  },
+  "165": {
+   "via": "import",
+   "from": "incoming/0165.json"
+  },
+  "166": {
+   "via": "import",
+   "from": "incoming/0166.json"
+  },
+  "167": {
+   "via": "import",
+   "from": "incoming/0167.json"
+  },
+  "168": {
+   "via": "import",
+   "from": "incoming/0168.json"
+  },
+  "169": {
+   "via": "import",
+   "from": "incoming/0169.json"
+  },
+  "170": {
+   "via": "import",
+   "from": "incoming/0170.json"
+  },
+  "171": {
+   "via": "import",
+   "from": "incoming/0171.json"
+  },
+  "172": {
+   "via": "import",
+   "from": "incoming/0172.json"
+  },
+  "173": {
+   "via": "import",
+   "from": "incoming/0173.json"
+  },
+  "174": {
+   "via": "import",
+   "from": "incoming/0174.json"
+  },
+  "175": {
+   "via": "import",
+   "from": "incoming/0175.json"
+  },
+  "176": {
+   "via": "import",
+   "from": "incoming/0176.json"
+  },
+  "177": {
+   "via": "import",
+   "from": "incoming/0177.json"
+  },
+  "178": {
+   "via": "import",
+   "from": "incoming/0178.json"
+  },
+  "179": {
+   "via": "import",
+   "from": "incoming/0179.json"
+  },
+  "180": {
+   "via": "import",
+   "from": "incoming/0180.json"
+  },
+  "181": {
+   "via": "import",
+   "from": "incoming/0181.json"
+  },
+  "182": {
+   "via": "import",
+   "from": "incoming/0182.json"
+  },
+  "183": {
+   "via": "import",
+   "from": "incoming/0183.json"
+  },
+  "184": {
+   "via": "import",
+   "from": "incoming/0184.json"
+  },
+  "185": {
+   "via": "import",
+   "from": "incoming/0185.json"
+  },
+  "186": {
+   "via": "import",
+   "from": "incoming/0186.json"
+  },
+  "187": {
+   "via": "import",
+   "from": "incoming/0187.json"
+  },
+  "188": {
+   "via": "import",
+   "from": "incoming/0188.json"
+  },
+  "189": {
+   "via": "import",
+   "from": "incoming/0189.json"
+  },
+  "190": {
+   "via": "import",
+   "from": "incoming/0190.json"
+  },
+  "191": {
+   "via": "import",
+   "from": "incoming/0191.json"
+  },
+  "192": {
+   "via": "import",
+   "from": "incoming/0192.json"
+  },
+  "193": {
+   "via": "import",
+   "from": "incoming/0193.json"
+  },
+  "194": {
+   "via": "import",
+   "from": "incoming/0194.json"
+  },
+  "195": {
+   "via": "import",
+   "from": "incoming/0195.json"
+  },
+  "196": {
+   "via": "import",
+   "from": "incoming/0196.json"
+  },
+  "197": {
+   "via": "import",
+   "from": "incoming/0197.json"
+  },
+  "198": {
+   "via": "import",
+   "from": "incoming/0198.json"
+  },
+  "199": {
+   "via": "import",
+   "from": "incoming/0199.json"
+  },
+  "200": {
+   "via": "import",
+   "from": "incoming/0200.json"
+  },
+  "201": {
+   "via": "import",
+   "from": "incoming/0201.json"
+  },
+  "202": {
+   "via": "import",
+   "from": "incoming/0202.json"
+  },
+  "203": {
+   "via": "import",
+   "from": "incoming/0203.json"
+  },
+  "204": {
+   "via": "import",
+   "from": "incoming/0204.json"
+  },
+  "205": {
+   "via": "import",
+   "from": "incoming/0205.json"
+  },
+  "206": {
+   "via": "import",
+   "from": "incoming/0206.json"
+  },
+  "207": {
+   "via": "import",
+   "from": "incoming/0207.json"
+  },
+  "208": {
+   "via": "import",
+   "from": "incoming/0208.json"
+  },
+  "209": {
+   "via": "import",
+   "from": "incoming/0209.json"
+  },
+  "210": {
+   "via": "import",
+   "from": "incoming/0210.json"
+  },
+  "211": {
+   "via": "import",
+   "from": "incoming/0211.json"
+  },
+  "212": {
+   "via": "import",
+   "from": "incoming/0212.json"
+  },
+  "213": {
+   "via": "import",
+   "from": "incoming/0213.json"
+  },
+  "214": {
+   "via": "import",
+   "from": "incoming/0214.json"
+  },
+  "215": {
+   "via": "import",
+   "from": "incoming/0215.json"
+  },
+  "216": {
+   "via": "import",
+   "from": "incoming/0216.json"
+  },
+  "217": {
+   "via": "import",
+   "from": "incoming/0217.json"
+  },
+  "218": {
+   "via": "import",
+   "from": "incoming/0218.json"
+  },
+  "219": {
+   "via": "import",
+   "from": "incoming/0219.json"
+  },
+  "220": {
+   "via": "import",
+   "from": "incoming/0220.json"
+  },
+  "221": {
+   "via": "import",
+   "from": "incoming/0221.json"
+  },
+  "222": {
+   "via": "import",
+   "from": "incoming/0222.json"
+  },
+  "223": {
+   "via": "import",
+   "from": "incoming/0223.json"
+  },
+  "224": {
+   "via": "import",
+   "from": "incoming/0224.json"
+  },
+  "225": {
+   "via": "import",
+   "from": "incoming/0225.json"
+  },
+  "226": {
+   "via": "import",
+   "from": "incoming/0226.json"
+  },
+  "227": {
+   "via": "import",
+   "from": "incoming/0227.json"
+  },
+  "228": {
+   "via": "import",
+   "from": "incoming/0228.json"
+  },
+  "229": {
+   "via": "import",
+   "from": "incoming/0229.json"
+  },
+  "230": {
+   "via": "import",
+   "from": "incoming/0230.json"
+  },
+  "231": {
+   "via": "import",
+   "from": "incoming/0231.json"
+  },
+  "232": {
+   "via": "import",
+   "from": "incoming/0232.json"
+  },
+  "233": {
+   "via": "import",
+   "from": "incoming/0233.json"
+  },
+  "234": {
+   "via": "import",
+   "from": "incoming/0234.json"
+  },
+  "235": {
+   "via": "import",
+   "from": "incoming/0235.json"
+  },
+  "236": {
+   "via": "import",
+   "from": "incoming/0236.json"
+  },
+  "237": {
+   "via": "import",
+   "from": "incoming/0237.json"
+  },
+  "238": {
+   "via": "import",
+   "from": "incoming/0238.json"
+  },
+  "239": {
+   "via": "import",
+   "from": "incoming/0239.json"
+  },
+  "240": {
+   "via": "import",
+   "from": "incoming/0240.json"
+  },
+  "241": {
+   "via": "import",
+   "from": "incoming/0241.json"
+  },
+  "242": {
+   "via": "import",
+   "from": "incoming/0242.json"
+  },
+  "243": {
+   "via": "import",
+   "from": "incoming/0243.json"
+  },
+  "244": {
+   "via": "import",
+   "from": "incoming/0244.json"
+  },
+  "245": {
+   "via": "import",
+   "from": "incoming/0245.json"
+  },
+  "246": {
+   "via": "import",
+   "from": "incoming/0246.json"
+  },
+  "247": {
+   "via": "import",
+   "from": "incoming/0247.json"
+  },
+  "248": {
+   "via": "import",
+   "from": "incoming/0248.json"
+  }
+ },
+ "frozen": "2026-11-28T16:14:51+00:00"
+}
