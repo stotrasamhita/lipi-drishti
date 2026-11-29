@@ -52,7 +52,7 @@
   }
 
   function pageCleanText(page, valid, doubtMark) {
-    doubtMark = doubtMark == null ? "[?]" : doubtMark;
+    doubtMark = doubtMark == null ? " [?]" : doubtMark;
     const ws = page.words;
     let out = "";
     for (let k = 0; k < ws.length;) {
@@ -61,6 +61,8 @@
         const n = d.words.length, last = ws[k + n - 1];
         if (d.status === "fix") {
           if (d.new !== "") out += d.new + last.brk;
+        } else if (d.new != null) {
+          out += d.new + doubtMark + last.brk;
         } else {
           for (let j = k; j < k + n - 1; j++) out += ws[j].t + ws[j].brk;
           out += last.t + doubtMark + last.brk;

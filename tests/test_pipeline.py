@@ -115,17 +115,19 @@ def test_apply(book):
         {"words": ["p1.w7", "p1.w8"], "old": "विधि-\nवत्", "new": "विधिवत्", "status": "fix"},
         {"words": ["p2.w5"], "old": "ब्राझे", "status": "doubt"},
         {"words": ["p2.w8"], "old": "गृहामि", "status": "keep"},
+        {"words": ["p2.w9"], "old": "काeर्य", "new": "कार्यं", "status": "doubt"},
         {"words": ["p3.w1", "p3.w2", "p3.w3"], "old": "॥ स्मृतिकौस्तुभः ॥", "new": "", "status": "fix"},
     ])
     text, valid, problems = apply.clean_text(ocr, d, markers=False)
     assert problems == []
     pages = text  # plain
     assert "अथ स्नानं कृत्वा विधिवत् पूजयेत् || १ ॥\n" in pages
-    assert "ततो ब्राझे[?] मुहूर्ते तु\n" in pages
+    assert "ततो ब्राझे [?] मुहूर्ते तु\n" in pages
     assert "स्मृतिकौस्तुभः ॥\nएवं" not in pages and "॥ स्मृतिकौस्तुभः ॥\nततो" in pages
     assert "\nएवं विनायकत्रतं तत्रतत्र कुर्यात् ।\n" in text
     tsv = apply.corrections_tsv(ocr, valid)
-    assert tsv.count("\n") == 5  # header + 4 (keep not listed)
+    assert "कार्यं [?] च" in pages
+    assert tsv.count("\n") == 6  # header + 5 (keep not listed)
 
 
 def test_apply_rejects_stale_and_overlap(book):
@@ -236,6 +238,7 @@ def test_js_core_matches_python(book, tmp_path):
         {"words": ["p1.w5"], "old": "सानं", "new": "स्नानं", "status": "fix"},
         {"words": ["p1.w7", "p1.w8"], "old": "विधि-\nवत्", "new": "विधिवत्", "status": "fix"},
         {"words": ["p2.w5"], "old": "ब्राझे", "status": "doubt"},
+        {"words": ["p2.w9"], "old": "काeर्य", "new": "कार्यं", "status": "doubt"},
         {"words": ["p3.w1", "p3.w2", "p3.w3"], "old": "॥ स्मृतिकौस्तुभः ॥", "new": "", "status": "fix"},
         {"words": ["p4.w2"], "old": "WRONG", "new": "z", "status": "fix"},
     ])

@@ -403,7 +403,7 @@ def main(argv=None):
     p.add_argument("--decisions", help="a decisions JSON (default BOOK/decisions.json), e.g. one exported from the browser")
     p.add_argument("--out")
     p.add_argument("--plain", action="store_true", help="no ### page markers")
-    p.add_argument("--doubt-mark", default="[?]")
+    p.add_argument("--doubt-mark", default=" [?]", help="appended to an unsure reading (default ' [?]')")
     p.set_defaults(fn=cmd_apply)
 
     p = sub.add_parser("info", help="summary of a book")

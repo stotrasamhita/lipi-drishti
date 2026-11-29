@@ -86,9 +86,14 @@ is uploaded: the files stay in your browser, and decisions are kept there until 
 page downloads it directly.
 `?src=URL` loads a book folder from the web, for example a raw.githubusercontent.com link to `books/NAME/`.
 
-Keys: `j`/`k` next/previous suspect, `Enter` save the edit box, `1`–`9` take a suggestion, `x` keep,
-`d` doubt (`[?]` in the clean text), `u` undo, `h`/`l` move by word (`L` extends), `[`/`]` page, `?` help.
-After a fix, the page offers to fix every other occurrence of the same misreading.
+Each suspect shows the **print** (cut from the scan) above the **OCR** line, and four choices, each saying
+exactly what will be saved: `x` **OCR is right** · `1`–`9` **use a suggestion** · `e` **type the reading** (the box
+starts as the OCR text; Enter saves; empty deletes the span) · `d` **unsure** (` [?]`, with the typed reading as a
+tentative one, as in the Smṛti-kaustubha edition). A decided suspect shows its decision, when it was saved and Undo.
+`k`/`j` (‹ Prev / Next ›) go through every suspect, decided or not; `Space` (Next to do ») goes to the next undecided one;
+`b` goes back. The **auto-advance** checkbox moves on after each decision. The progress button at the top opens the
+decisions drawer: counts, progress by kind, every decision (click to go there, undo), problems, export, clean text.
+After a correction, the page offers to make the same correction wherever else the same OCR word occurs.
 
 ## Layout
 

@@ -10,107 +10,151 @@
 :root {
   --bg: #f6f5f1; --panel: #ffffff; --ink: #1d1c1a; --muted: #6b6860; --line: #dedbd2;
   --accent: #2d5fb4; --accent-ink: #fff; --sus1: #e0a100; --sus2: #e06a00; --sus3: #d1242f;
-  --fix: #1a8f4c; --keep: #8a8a8a; --doubt: #8b4bc2; --cur: #2d5fb4; --hl: rgba(45,95,180,.18);
+  --fix: #1a8f4c; --keep: #6f6f6f; --doubt: #8b4bc2; --cur: #2d5fb4; --hl: rgba(45,95,180,.18);
   --chip: #efede6; --warn-bg: #fff5d6; --warn-ink: #5c4700;
+  --fix-bg: #e3f4ea; --keep-bg: #ececec; --doubt-bg: #f1e8f9; --shadow: 0 8px 30px rgba(0,0,0,.18);
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #161614; --panel: #201f1c; --ink: #ecebe6; --muted: #a29f95; --line: #393731;
     --accent: #7aa7ff; --accent-ink: #0b1630; --chip: #2c2a26; --hl: rgba(122,167,255,.22);
-    --warn-bg: #3a3218; --warn-ink: #f1e2a8;
+    --warn-bg: #3a3218; --warn-ink: #f1e2a8; --fix: #4cc47f; --keep: #a8a8a8; --doubt: #b98ae6;
+    --fix-bg: #183424; --keep-bg: #2c2c2c; --doubt-bg: #2e2238; --shadow: 0 8px 30px rgba(0,0,0,.6);
   }
 }
 :root[data-theme="dark"] {
   --bg: #161614; --panel: #201f1c; --ink: #ecebe6; --muted: #a29f95; --line: #393731;
   --accent: #7aa7ff; --accent-ink: #0b1630; --chip: #2c2a26; --hl: rgba(122,167,255,.22);
-  --warn-bg: #3a3218; --warn-ink: #f1e2a8;
+  --warn-bg: #3a3218; --warn-ink: #f1e2a8; --fix: #4cc47f; --keep: #a8a8a8; --doubt: #b98ae6;
+  --fix-bg: #183424; --keep-bg: #2c2c2c; --doubt-bg: #2e2238; --shadow: 0 8px 30px rgba(0,0,0,.6);
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; }
-body { display: flex; flex-direction: column; }
-body { background: var(--bg); color: var(--ink); font: 14px/1.45 "Noto Sans", "Noto Sans Devanagari", system-ui, sans-serif; }
-.deva, input.edit, .linetext, .sugg button, .wordlist { font-family: "Noto Sans Devanagari", "Noto Sans", sans-serif; }
+body { display: flex; flex-direction: column; background: var(--bg); color: var(--ink); font: 14px/1.45 "Noto Sans", "Noto Sans Devanagari", system-ui, sans-serif; }
+.deva, input.edit, .linetext, .opt .txt, .list .t, .find input, .drawer .t { font-family: "Noto Sans Devanagari", "Noto Sans", sans-serif; }
 button, select, input { font: inherit; color: inherit; }
 button { background: var(--chip); border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; cursor: pointer; }
 button:hover { border-color: var(--muted); }
 button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
-kbd { font: 12px ui-monospace, monospace; background: var(--chip); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 4px; }
+button.link { background: none; border: 0; padding: 0; color: var(--accent); text-decoration: underline; cursor: pointer; }
+kbd { font: 12px ui-monospace, monospace; background: var(--chip); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; color: var(--ink); }
+.muted { color: var(--muted); }
 
-header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 8px 14px; background: var(--panel); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5; }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 8px 14px; background: var(--panel); border-bottom: 1px solid var(--line); }
 header h1 { font-size: 15px; margin: 0; font-weight: 600; }
 header .grow { flex: 1; }
-.progress { color: var(--muted); white-space: nowrap; }
 .pagenav { display: flex; align-items: center; gap: 4px; }
-.pagenav input { width: 64px; padding: 3px 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); }
+.pagenav input { width: 60px; padding: 3px 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); }
+#progressbtn { display: flex; align-items: center; gap: 8px; background: var(--chip); }
+.bar { width: 90px; height: 7px; border-radius: 4px; background: var(--line); overflow: hidden; }
+.bar > i { display: block; height: 100%; background: var(--fix); }
 .chips { display: flex; flex-wrap: wrap; gap: 4px; }
 .chip { border-radius: 999px; padding: 2px 10px; font-size: 13px; }
 .chip.off { opacity: .45; text-decoration: line-through; }
 .store { font-size: 12px; color: var(--muted); }
+.store.bad { color: var(--sus3); font-weight: 600; }
+label.toggle { display: flex; align-items: center; gap: 5px; white-space: nowrap; }
 
-main { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(320px, 1fr); flex: 1; min-height: 0; }
+main { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(340px, 1fr); flex: 1; min-height: 0; }
 #viewer { overflow: auto; border-right: 1px solid var(--line); position: relative; }
 #viewer .tools { position: sticky; top: 0; z-index: 2; display: flex; gap: 4px; padding: 6px; background: linear-gradient(var(--bg), transparent); }
 #stage { position: relative; margin: 0 auto 40px; background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.2); }
 #stage canvas, #stage img { display: block; width: 100%; height: auto; }
 #stage svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 #stage svg rect { fill: transparent; stroke: none; cursor: pointer; vector-effect: non-scaling-stroke; }
-#stage svg rect:hover { stroke: var(--muted); stroke-width: 1; }
+#stage svg rect:hover { stroke: #888; stroke-width: 1; }
 #stage svg rect.s1 { stroke: var(--sus1); stroke-width: 1.5; }
 #stage svg rect.s2 { stroke: var(--sus2); stroke-width: 2; }
 #stage svg rect.s3 { stroke: var(--sus3); stroke-width: 2.5; }
-#stage svg rect.fix { fill: rgba(26,143,76,.18); stroke: var(--fix); stroke-width: 1.5; }
-#stage svg rect.keep { stroke: var(--keep); stroke-width: 1; stroke-dasharray: 3 2; }
-#stage svg rect.doubt { fill: rgba(139,75,194,.15); stroke: var(--doubt); stroke-width: 1.5; }
-#stage svg rect.cur { fill: var(--hl); stroke: var(--cur); stroke-width: 3; }
+#stage svg rect.fix { fill: rgba(26,143,76,.18); stroke: #1a8f4c; stroke-width: 1.5; }
+#stage svg rect.keep { stroke: #777; stroke-width: 1; stroke-dasharray: 3 2; }
+#stage svg rect.doubt { fill: rgba(139,75,194,.15); stroke: #8b4bc2; stroke-width: 1.5; }
+#stage svg rect.cur { fill: rgba(45,95,180,.18); stroke: #2d5fb4; stroke-width: 3; }
 #stage svg text { font-family: "Noto Sans Devanagari", sans-serif; fill: #222; pointer-events: none; }
 .noimage { position: absolute; top: 6px; right: 8px; font-size: 12px; color: #555; background: #fffbe8; border: 1px solid #e5d9a6; padding: 2px 8px; border-radius: 4px; }
 
-#panel { overflow: auto; padding: 12px 14px 40px; }
-.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; margin-bottom: 12px; }
-.card h2 { font-size: 13px; margin: 0 0 8px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
-.badges { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 6px; }
-.badge { font-size: 12px; border-radius: 4px; padding: 1px 7px; background: var(--chip); border: 1px solid var(--line); }
-.badge.conf { border-color: var(--sus2); } .badge.confusion { border-color: var(--sus3); }
-.badge.claude { border-color: var(--doubt); } .badge.layout { border-color: var(--keep); }
-.badge.state-fix { background: var(--fix); color: #fff; border-color: var(--fix); }
-.badge.state-keep { background: var(--keep); color: #fff; border-color: var(--keep); }
-.badge.state-doubt { background: var(--doubt); color: #fff; border-color: var(--doubt); }
-.reasons { margin: 0 0 8px; padding-left: 18px; color: var(--muted); font-size: 13px; }
-#strip { width: 100%; display: block; border-radius: 6px; background: #fff; border: 1px solid var(--line); margin-bottom: 8px; }
-.linetext { font-size: 20px; line-height: 1.6; margin-bottom: 10px; word-break: break-word; }
+#panel { overflow: auto; padding: 12px 14px 60px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; }
+.card h2 { font-size: 12px; margin: 0 0 8px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .05em; }
+.navrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 10px; }
+.navrow .where { font-weight: 600; margin-right: auto; }
+.flag { margin: 0 0 10px; font-size: 13px; }
+.flag .badge { font-size: 12px; border-radius: 4px; padding: 0 6px; background: var(--chip); border: 1px solid var(--line); margin-right: 4px; }
+.flag ul { margin: 4px 0 0; padding-left: 18px; color: var(--muted); }
+.lbl { font-size: 11px; font-weight: 600; letter-spacing: .06em; color: var(--muted); text-transform: uppercase; margin: 8px 0 3px; }
+#strip { width: 100%; display: block; border-radius: 6px; background: #fff; border: 1px solid var(--line); }
+.linetext { font-size: 20px; line-height: 1.6; word-break: break-word; padding: 4px 8px; border-radius: 6px; background: var(--bg); border: 1px solid var(--line); }
 .linetext span { cursor: pointer; border-radius: 3px; padding: 0 1px; }
 .linetext span:hover { background: var(--chip); }
 .linetext span.sel { background: var(--hl); outline: 2px solid var(--cur); }
 .linetext span.dfix { color: var(--fix); } .linetext span.ddoubt { color: var(--doubt); }
-.row { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
-input.edit { flex: 1; min-width: 160px; font-size: 22px; padding: 4px 8px; border: 2px solid var(--line); border-radius: 8px; background: var(--bg); }
+
+.decided { margin-top: 12px; border-radius: 8px; padding: 8px 10px; font-size: 14px; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.decided.fix { background: var(--fix-bg); border: 1px solid var(--fix); }
+.decided.keep { background: var(--keep-bg); border: 1px solid var(--keep); }
+.decided.doubt { background: var(--doubt-bg); border: 1px solid var(--doubt); }
+.decided.none { background: var(--warn-bg); color: var(--warn-ink); border: 1px dashed var(--sus1); }
+.decided b .deva { font-size: 17px; }
+
+.opts { margin-top: 12px; display: grid; gap: 6px; }
+.opt { display: grid; grid-template-columns: 30px 170px 1fr; align-items: center; gap: 8px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); cursor: pointer; text-align: left; width: 100%; }
+.opt:hover { border-color: var(--accent); }
+.opt.chosen { border: 2px solid var(--accent); background: var(--hl); }
+.opt .k { justify-self: center; }
+.opt .what { font-weight: 600; }
+.opt .txt { font-size: 19px; overflow-wrap: anywhere; }
+.opt.typed { cursor: default; }
+.opt.typed .field { display: flex; gap: 6px; }
+input.edit { flex: 1; min-width: 0; font-size: 19px; padding: 3px 8px; border: 2px solid var(--line); border-radius: 6px; background: var(--panel); }
 input.edit:focus { outline: none; border-color: var(--accent); }
-.sugg { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
-.sugg button { font-size: 18px; }
-.sugg button small { font: 11px ui-monospace, monospace; color: var(--muted); margin-right: 4px; }
-.banner { background: var(--warn-bg); color: var(--warn-ink); border-radius: 8px; padding: 8px 10px; margin-top: 10px; font-size: 13px; }
-.banner .row { margin-top: 6px; }
+.opt .sub { grid-column: 3; font-size: 12px; color: var(--muted); margin-top: -2px; }
+
 .list { list-style: none; margin: 0; padding: 0; }
 .list li { display: flex; gap: 8px; align-items: baseline; padding: 3px 6px; border-radius: 6px; cursor: pointer; }
 .list li:hover { background: var(--chip); }
 .list li.cur { background: var(--hl); }
-.list .t { font-family: "Noto Sans Devanagari", sans-serif; font-size: 16px; }
+.list .t { font-size: 16px; }
 .list .k { color: var(--muted); font-size: 12px; margin-left: auto; white-space: nowrap; }
-.list .st { width: 14px; text-align: center; }
-.muted { color: var(--muted); }
-.find input { width: 100%; padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); font-family: "Noto Sans Devanagari", sans-serif; font-size: 16px; }
+.st { font-size: 11px; border-radius: 4px; padding: 0 5px; white-space: nowrap; }
+.st.fix { background: var(--fix-bg); color: var(--fix); } .st.keep { background: var(--keep-bg); color: var(--keep); } .st.doubt { background: var(--doubt-bg); color: var(--doubt); }
+.find input { width: 100%; padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); font-size: 16px; }
 
-#loader { position: fixed; inset: 0; background: var(--bg); z-index: 10; display: flex; align-items: center; justify-content: center; padding: 16px; }
+#toast { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 8px 14px; border-radius: 8px; box-shadow: var(--shadow); z-index: 20; display: none; max-width: calc(100% - 32px); }
+#toast button { margin-left: 10px; background: transparent; color: inherit; border-color: currentColor; }
+
+#drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(520px, 100%); background: var(--panel); border-left: 1px solid var(--line); box-shadow: var(--shadow); z-index: 15; transform: translateX(105%); transition: transform .18s ease; display: flex; flex-direction: column; }
+#drawer.open { transform: none; }
+#drawer .dh { display: flex; align-items: center; gap: 8px; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+#drawer .dh h2 { margin: 0; font-size: 16px; flex: 1; }
+#drawer .db { overflow: auto; padding: 12px 14px 40px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px; }
+.stat { border-radius: 8px; padding: 8px; text-align: center; border: 1px solid var(--line); cursor: pointer; background: var(--bg); }
+.stat.on { outline: 2px solid var(--accent); }
+.stat b { display: block; font-size: 20px; }
+.stat.fix b { color: var(--fix); } .stat.keep b { color: var(--keep); } .stat.doubt b { color: var(--doubt); }
+table.kinds { width: 100%; border-collapse: collapse; font-size: 13px; margin-bottom: 14px; }
+table.kinds td { padding: 3px 4px; border-bottom: 1px solid var(--line); }
+table.kinds td:last-child { width: 45%; }
+.drows { width: 100%; border-collapse: collapse; }
+.drows td { padding: 4px 4px; border-bottom: 1px solid var(--line); vertical-align: baseline; }
+.drows tr:hover td { background: var(--chip); cursor: pointer; }
+.drows .t { font-size: 16px; }
+.problems { background: var(--warn-bg); color: var(--warn-ink); border-radius: 8px; padding: 8px 10px; margin-bottom: 12px; font-size: 13px; }
+.dbtns { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 14px; }
+
+#loader { position: fixed; inset: 0; background: var(--bg); z-index: 30; display: none; align-items: center; justify-content: center; padding: 16px; }
 #loader .box { max-width: 640px; width: 100%; }
 #drop { border: 2px dashed var(--line); border-radius: 14px; padding: 36px 20px; text-align: center; background: var(--panel); }
 #drop.over { border-color: var(--accent); }
 #loaded { margin: 12px 0; padding-left: 18px; }
-dialog { border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--ink); max-width: 560px; }
-dialog table td { padding: 2px 10px 2px 0; vertical-align: top; }
+dialog { border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--ink); max-width: 600px; }
+dialog table td { padding: 3px 10px 3px 0; vertical-align: top; }
 @media (max-width: 860px) {
   body { display: block; }
   main { grid-template-columns: 1fr; }
-  #viewer { border-right: 0; border-bottom: 1px solid var(--line); max-height: 60vh; }
+  #viewer { border-right: 0; border-bottom: 1px solid var(--line); max-height: 55vh; }
+  .opt { grid-template-columns: 26px 1fr; }
+  .opt .txt, .opt .field, .opt .sub { grid-column: 2; }
 }
 </style>
 </head>
@@ -124,7 +168,7 @@ dialog table td { padding: 2px 10px 2px 0; vertical-align: top; }
       <p class="muted" style="margin:0;font-size:13px"><code>ocr.json.gz</code> (required) · <code>suspects.json</code> · <code>suggestions/*.json</code> · <code>decisions.json</code> to continue · the <b>PDF</b> or page images <code>0001.jpg…</code></p>
     </div>
     <ul id="loaded" class="muted"></ul>
-    <div class="row"><button id="start" class="primary" disabled>Start reviewing</button><span id="loadmsg" class="muted"></span></div>
+    <div style="display:flex;gap:8px;align-items:center"><button id="start" class="primary" disabled>Start reviewing</button><span id="loadmsg" class="muted"></span></div>
   </div>
 </div>
 
@@ -136,15 +180,11 @@ dialog table td { padding: 2px 10px 2px 0; vertical-align: top; }
     <span id="pagecount" class="muted"></span>
     <button id="nextpage" title="next page (])">›</button>
   </div>
-  <span class="progress" id="progress"></span>
-  <div class="chips" id="kinds"></div>
-  <label class="muted"><input type="checkbox" id="showdecided"> decided</label>
+  <button id="progressbtn" title="all decisions: summary, list, export"><span class="bar"><i id="barfill"></i></span><span id="progress"></span></button>
+  <div class="chips" id="kinds" title="which kinds of suspect to go through"></div>
+  <label class="toggle" title="after a decision, go to the next suspect still to decide"><input type="checkbox" id="auto"> auto-advance</label>
   <span class="grow"></span>
   <span class="store" id="store"></span>
-  <button id="bulk" title="decide every suspect shown">Bulk…</button>
-  <button id="import">Import</button>
-  <button id="export">Export decisions</button>
-  <button id="exportclean" class="primary">Clean text</button>
   <button id="help" title="keys (?)">?</button>
 </header>
 
@@ -155,27 +195,37 @@ dialog table td { padding: 2px 10px 2px 0; vertical-align: top; }
   </section>
   <section id="panel">
     <div class="card" id="card"></div>
-    <div class="card find"><h2>Find in book</h2><input id="find" placeholder="a word or part of one; a number jumps to that page"><ul class="list wordlist" id="findres"></ul></div>
     <div class="card"><h2 id="pagelisthead">This page</h2><ul class="list" id="pagelist"></ul></div>
+    <div class="card find"><h2>Find in book</h2><input id="find" placeholder="a word or part of one; a number jumps to that page"><ul class="list" id="findres"></ul></div>
   </section>
 </main>
 
+<aside id="drawer" aria-label="decisions">
+  <div class="dh"><h2>Decisions</h2><button id="closedrawer" title="Esc">Close</button></div>
+  <div class="db" id="drawerbody"></div>
+</aside>
+
+<div id="toast"></div>
+
 <dialog id="helpdlg">
-  <h3 style="margin-top:0">Keys</h3>
+  <h3 style="margin-top:0">How to review</h3>
+  <p>Each suspect shows the <b>print</b> (from the scan) above the <b>OCR</b> text. Choose what the clean text should say.
+  Nothing changes until you choose, and every choice is saved at once.</p>
   <table>
-    <tr><td><kbd>j</kbd> <kbd>↓</kbd></td><td>next suspect still to decide (with the filters)</td></tr>
-    <tr><td><kbd>k</kbd> <kbd>↑</kbd></td><td>previous suspect</td></tr>
-    <tr><td><kbd>Enter</kbd></td><td>save the edit box as the reading (unchanged = keep)</td></tr>
-    <tr><td><kbd>1</kbd>…<kbd>9</kbd></td><td>put suggestion <i>n</i> in the edit box</td></tr>
-    <tr><td><kbd>x</kbd></td><td>keep: the OCR is right</td></tr>
-    <tr><td><kbd>d</kbd></td><td>doubt: keep, marked [?] for a check against the print</td></tr>
-    <tr><td><kbd>e</kbd> <kbd>/</kbd></td><td>edit box · <kbd>Esc</kbd> leaves it</td></tr>
+    <tr><td><kbd>x</kbd></td><td><b>OCR is right</b>: keep the OCR text</td></tr>
+    <tr><td><kbd>1</kbd>…<kbd>9</kbd></td><td><b>Use suggestion</b> <i>n</i></td></tr>
+    <tr><td><kbd>e</kbd></td><td><b>Type the reading</b>: the box starts with the OCR text; <kbd>Enter</kbd> saves it, <kbd>Esc</kbd> leaves the box. An empty box deletes the span (running heads, page numbers).</td></tr>
+    <tr><td><kbd>d</kbd></td><td><b>Unsure</b>: marks it <code>[?]</code> for a check against the print. If you typed a reading, it goes in as a tentative reading: <code>कार्यं [?]</code></td></tr>
     <tr><td><kbd>u</kbd></td><td>undo the decision here</td></tr>
-    <tr><td><kbd>h</kbd> <kbd>l</kbd></td><td>select previous / next word (<kbd>L</kbd> extends the span)</td></tr>
+    <tr><td><kbd>k</kbd> / <kbd>j</kbd></td><td>‹ Prev / Next ›: every suspect in order, decided ones included</td></tr>
+    <tr><td><kbd>Space</kbd></td><td>Next to do »: the next suspect not yet decided</td></tr>
+    <tr><td><kbd>b</kbd></td><td>Back to where you were before the last jump</td></tr>
+    <tr><td><kbd>h</kbd> <kbd>l</kbd></td><td>select the previous / next word (<kbd>L</kbd> extends the span)</td></tr>
     <tr><td><kbd>[</kbd> <kbd>]</kbd></td><td>previous / next page</td></tr>
-    <tr><td>click</td><td>any word, on the image or in the line; shift-click extends the span</td></tr>
+    <tr><td>click</td><td>any word, on the scan or in the OCR line, to decide it even if not flagged; shift-click extends the span</td></tr>
   </table>
-  <p class="muted">An empty edit deletes the span (for running heads and page numbers). Decisions refer to word ids of the frozen OCR, so they survive re-running the checks.</p>
+  <p class="muted">With <b>auto-advance</b> on, a decision takes you to the next suspect still to decide; <kbd>b</kbd> brings you back.
+  The progress button at the top opens the list of all decisions, with export and the clean text.</p>
   <form method="dialog"><button class="primary">OK</button></form>
 </dialog>
 <input id="importfile" type="file" accept=".json,.gz" hidden>
@@ -186,18 +236,21 @@ dialog table td { padding: 2px 10px 2px 0; vertical-align: top; }
 const $ = s => document.querySelector(s);
 const core = window.LipiCore;
 const PDFJS = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/";
+const LABEL = { fix: "Corrected", keep: "OCR is right", doubt: "Unsure [?]" };
 
 const S = {
   ocr: null, idx: null, pagesByN: new Map(), items: [], itemByFirst: new Map(),
-  dec: null, cover: new Map(), page: 1, sel: [], curItem: null,
-  kindsOff: new Set(), showDecided: false, zoom: 1,
+  dec: null, cover: new Map(), page: 1, sel: [], curItem: null, history: [],
+  kindsOff: new Set(), zoom: 1, auto: false,
   pdf: null, pdfUrl: null, pdfFile: null, images: new Map(), imageBase: null, imgCache: new Map(),
-  store: null, banner: null, findQ: "",
+  store: null, drawerFilter: null, drawerLimit: 300,
 };
+try { S.auto = localStorage.getItem("lipi-drishti:auto") === "1"; } catch (e) {}
+$("#auto").checked = S.auto;
+$("#auto").onchange = e => { e.target.blur(); S.auto = e.target.checked; try { localStorage.setItem("lipi-drishti:auto", S.auto ? "1" : "0"); } catch (err) {} };
 
 // ---------------------------------------------------------------- loading
 const pending = { ocr: null, suspects: [], decisions: null, pdf: null, images: new Map() };
-
 function noteLoaded(msg) { const li = document.createElement("li"); li.textContent = msg; $("#loaded").appendChild(li); }
 
 async function addFiles(files) {
@@ -229,7 +282,6 @@ async function fetchJSON(url) {
 }
 
 async function boot() {
-  // 1. local server (`lipi review BOOK`)
   try {
     const r = await fetch("api/book", { cache: "no-store" });
     if (r.ok) {
@@ -245,7 +297,6 @@ async function boot() {
       return start(ocr, sus, dec);
     }
   } catch (e) { /* not served by lipi */ }
-  // 2. ?src=URL of a book folder (read from the web, decisions kept in this browser)
   const src = new URLSearchParams(location.search).get("src");
   if (src) {
     const base = src.endsWith("/") ? src : src + "/";
@@ -258,7 +309,6 @@ async function boot() {
       return start(ocr, sus, null);
     } catch (e) { $("#loadmsg").textContent = `could not load ${src}: ${e.message}`; }
   }
-  // 3. files dropped by hand
   $("#loader").style.display = "flex";
 }
 
@@ -266,7 +316,6 @@ function start(ocr, suspectDocs, decisions) {
   S.ocr = ocr;
   S.idx = core.indexWords(ocr);
   ocr.pages.forEach(p => S.pagesByN.set(p.n, p));
-  // merge suspects + suggestions by span
   const by = new Map();
   for (const doc of suspectDocs) for (const it of doc.items) {
     const key = it.words.join(",");
@@ -279,11 +328,11 @@ function start(ocr, suspectDocs, decisions) {
   }
   S.items = [...by.values()].filter(it => it.words.every(w => S.idx.has(w)));
   S.items.sort((a, b) => a.page - b.page || S.idx.get(a.words[0])[1] - S.idx.get(b.words[0])[1]);
-  S.items.forEach(it => S.itemByFirst.set(it.words[0], it));
+  S.items.forEach((it, i) => { it.no = i + 1; S.itemByFirst.set(it.words[0], it); });
   const saved = S.store.load();
   S.dec = decisions || saved || { schema: "lipi-drishti/decisions@1", book: ocr.book, pdf_sha256: (ocr.pdf || {}).sha256 || null, items: {} };
   if (decisions && saved && S.store.kind === "local" && (saved.updated || "") > (decisions.updated || "")) {
-    if (confirm("This browser has newer unsaved decisions than decisions.json. Use the browser's copy?")) S.dec = saved;
+    if (confirm("This browser has newer decisions than decisions.json (perhaps they did not reach the server). Use the browser's copy?")) S.dec = saved;
   }
   rebuildCover();
   $("#title").textContent = ocr.title || ocr.book || "lipi-dṛṣṭi";
@@ -291,18 +340,17 @@ function start(ocr, suspectDocs, decisions) {
   $("#pagecount").textContent = `/ ${ocr.pages.length ? ocr.pages[ocr.pages.length - 1].n : 0}`;
   buildKindChips();
   $("#loader").style.display = "none";
-  const first = visibleItems()[0];
-  if (first) selectItem(first); else goPage(ocr.pages[0] ? ocr.pages[0].n : 1);
+  const first = navItems().find(it => !decisionFor(it.words)) || navItems()[0];
+  if (first) selectItem(first, false); else goPage(ocr.pages[0] ? ocr.pages[0].n : 1);
   showStore();
 }
 
-$("#loader").style.display = "none";
 $("#files").addEventListener("change", e => addFiles(e.target.files));
 const drop = $("#drop");
 drop.addEventListener("dragover", e => { e.preventDefault(); drop.classList.add("over"); });
 drop.addEventListener("dragleave", () => drop.classList.remove("over"));
 drop.addEventListener("drop", e => { e.preventDefault(); drop.classList.remove("over"); addFiles(e.dataTransfer.files); });
-$("#start").addEventListener("click", async () => {
+$("#start").addEventListener("click", () => {
   S.store = browserStore();
   S.images = new Map([...pending.images].map(([n, f]) => [n, URL.createObjectURL(f)]));
   if (pending.pdf) { S.pdfFile = pending.pdf; checkPdfHash(pending.pdf, pending.ocr); }
@@ -314,7 +362,7 @@ async function checkPdfHash(file, ocr) {
   if (!want || !crypto.subtle) return;
   try {
     const got = [...new Uint8Array(await crypto.subtle.digest("SHA-256", await file.arrayBuffer()))].map(b => b.toString(16).padStart(2, "0")).join("");
-    if (got !== want) alert(`This PDF is not the one the OCR was made from (sha256 differs). The boxes may not line up.`);
+    if (got !== want) alert("This PDF is not the one the OCR was made from (sha256 differs). The boxes may not line up.");
   } catch (e) {}
 }
 
@@ -324,30 +372,33 @@ function lsGet() { try { const v = localStorage.getItem(storageKey()); return v 
 function lsSet(doc) { try { localStorage.setItem(storageKey(), JSON.stringify(doc)); return true; } catch (e) { return false; } }
 
 function browserStore() {
-  return { kind: "browser", load: lsGet, save(doc) { S.storeOk = lsSet(doc); showStore(); } };
+  return { kind: "browser", load: lsGet, save(doc) { S.storeOk = lsSet(doc); S.savedAt = new Date(); showStore(); } };
 }
 function localStore() {
   let timer = null;
   return {
     kind: "local", load: lsGet,
-    save(doc, now) {
+    save(doc) {
       lsSet(doc);
       clearTimeout(timer);
-      const send = async () => {
+      timer = setTimeout(async () => {
         try {
           const r = await fetch("api/decisions", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(doc) });
           S.storeOk = r.ok;
         } catch (e) { S.storeOk = false; }
+        if (S.storeOk) S.savedAt = new Date();
         showStore();
-      };
-      if (now) send(); else timer = setTimeout(send, 400);
+      }, 300);
     },
   };
 }
+function hhmm(d) { return d ? d.toTimeString().slice(0, 5) : ""; }
 function showStore() {
-  const n = Object.keys(S.dec.items).length;
-  const where = S.store.kind === "local" ? "decisions.json" : "this browser (Export to keep them)";
-  $("#store").textContent = S.storeOk === false ? `⚠ not saved (${where})` : `${n} decisions · saved to ${where}`;
+  const el = $("#store");
+  const where = S.store.kind === "local" ? "decisions.json" : "this browser only: Export to keep them";
+  if (S.storeOk === false) { el.className = "store bad"; el.textContent = `⚠ NOT saved to ${where}`; return; }
+  el.className = "store";
+  el.textContent = S.savedAt ? `saved to ${where} at ${hhmm(S.savedAt)}` : `saving to ${where}`;
 }
 function persist() { S.dec.updated = new Date().toISOString(); S.store.save(S.dec); }
 
@@ -363,9 +414,9 @@ function decide(ids, status, newText, opts = {}) {
   for (const w of ids) if (S.cover.has(w)) delete S.dec.items[S.cover.get(w)];
   const it = S.itemByFirst.get(ids[0]);
   const d = { words: [...ids], old: spanOld(ids), status, at: new Date().toISOString() };
-  if (status === "fix") d.new = newText;
+  if (newText != null && (status === "fix" || (status === "doubt" && newText !== d.old))) d.new = newText;
+  if (status === "fix" && d.new === d.old) { d.status = "keep"; delete d.new; }
   if (it && it.words.length === ids.length) d.src = it.kinds;
-  if (status === "fix" && d.new === d.old) d.status = "keep", delete d.new;
   S.dec.items[ids[0]] = d;
   rebuildCover();
   if (!opts.quiet) persist();
@@ -374,14 +425,17 @@ function decide(ids, status, newText, opts = {}) {
 function undo(ids) {
   let any = false;
   for (const w of ids) if (S.cover.has(w)) { delete S.dec.items[S.cover.get(w)]; any = true; }
-  if (any) { rebuildCover(); persist(); render(); }
+  if (any) { rebuildCover(); persist(); toast("Decision undone"); render(); }
+}
+function describe(d) {
+  if (!d) return "";
+  if (d.status === "keep") return `OCR is right: ${show(d.old)}`;
+  if (d.status === "fix") return `corrected ${show(d.old)} → ${show(d.new)}`;
+  return d.new != null ? `unsure: ${show(d.new)} [?] (OCR ${show(d.old)})` : `unsure: ${show(d.old)} [?]`;
 }
 
-// ---------------------------------------------------------------- filters / navigation
-function kindsOf(it) { return it.kinds; }
-function visibleItems() {
-  return S.items.filter(it => kindsOf(it).some(k => !S.kindsOff.has(k)) && (S.showDecided || !decisionFor(it.words)));
-}
+// ---------------------------------------------------------------- navigation
+function navItems() { return S.items.filter(it => it.kinds.some(k => !S.kindsOff.has(k))); }
 function buildKindChips() {
   const counts = {};
   S.items.forEach(it => it.kinds.forEach(k => counts[k] = (counts[k] || 0) + 1));
@@ -390,43 +444,54 @@ function buildKindChips() {
     const b = document.createElement("button");
     b.className = "chip" + (S.kindsOff.has(k) ? " off" : "");
     b.textContent = `${k} ${n}`;
-    b.title = "show/hide this kind of suspect";
+    b.title = S.kindsOff.has(k) ? `show ${k} suspects` : `skip ${k} suspects`;
     b.onclick = () => { S.kindsOff.has(k) ? S.kindsOff.delete(k) : S.kindsOff.add(k); buildKindChips(); render(); };
     box.appendChild(b);
   }
 }
-function cmpPos(aId, bId) {
-  const a = S.idx.get(aId), b = S.idx.get(bId);
-  return a[0].n - b[0].n || a[1] - b[1];
+function cmpPos(aId, bId) { const a = S.idx.get(aId), b = S.idx.get(bId); return a[0].n - b[0].n || a[1] - b[1]; }
+function anchorId() {
+  if (S.sel.length) return S.sel[0];
+  const p = S.pagesByN.get(S.page);
+  return p && p.words[0] ? p.words[0].id : null;
 }
-function step(dir) {
-  const vis = visibleItems();
-  if (!vis.length) return;
-  const anchor = S.sel[0] || (S.pagesByN.get(S.page) && S.pagesByN.get(S.page).words[0] && S.pagesByN.get(S.page).words[0].id);
-  let target;
-  if (!anchor) target = dir > 0 ? vis[0] : vis[vis.length - 1];
-  else if (dir > 0) target = vis.find(it => cmpPos(it.words[0], anchor) > 0) || vis[0];
-  else target = [...vis].reverse().find(it => cmpPos(it.words[0], anchor) < 0) || vis[vis.length - 1];
-  selectItem(target);
+function stepAll(dir) {
+  const list = navItems(); if (!list.length) return;
+  const a = anchorId();
+  let t;
+  if (!a) t = list[0];
+  else if (dir > 0) t = list.find(it => cmpPos(it.words[0], a) > 0) || list[0];
+  else t = [...list].reverse().find(it => cmpPos(it.words[0], a) < 0) || list[list.length - 1];
+  selectItem(t, true);
 }
-function selectItem(it) { S.curItem = it; S.sel = [...it.words]; S.banner = null; goPage(it.page, true); }
-function selectWords(ids) {
+function nextToDo() {
+  const list = navItems().filter(it => !decisionFor(it.words));
+  if (!list.length) { toast("Every suspect shown is decided 🎉"); return false; }
+  const a = anchorId();
+  const t = (a && list.find(it => cmpPos(it.words[0], a) > 0)) || list[0];
+  selectItem(t, true);
+  return true;
+}
+function remember() { if (S.sel.length) { S.history.push([...S.sel]); if (S.history.length > 200) S.history.shift(); } }
+function back() {
+  const ids = S.history.pop();
+  if (!ids) { toast("Nothing to go back to"); return; }
+  selectWords(ids, false);
+}
+function selectItem(it, push) { if (push) remember(); S.curItem = it; S.sel = [...it.words]; goPage(it.page, true); }
+function selectWords(ids, push) {
+  if (push) remember();
   S.sel = ids;
   S.curItem = S.items.find(it => it.words.join() === ids.join()) || null;
-  S.banner = null;
   goPage(S.idx.get(ids[0])[0].n, true);
 }
 function goPage(n, keepSel) {
   const pages = S.ocr.pages;
-  if (!S.pagesByN.has(n)) {
-    const near = pages.find(p => p.n >= n) || pages[pages.length - 1];
-    if (!near) return;
-    n = near.n;
-  }
-  if (!keepSel) { S.sel = []; S.curItem = null; S.banner = null; }
+  if (!S.pagesByN.has(n)) { const near = pages.find(p => p.n >= n) || pages[pages.length - 1]; if (!near) return; n = near.n; }
+  if (!keepSel) { remember(); S.sel = []; S.curItem = null; }
   const changed = S.page !== n || !$("#stage").childElementCount;
   S.page = n;
-  if (changed) drawPage(); else updateOverlay();
+  if (changed) drawPage();
   render();
 }
 
@@ -441,7 +506,6 @@ async function loadPdf() {
   S.pdf = await pdfjsLib.getDocument(src).promise;
   return S.pdf;
 }
-
 function pageImage(n) {
   if (S.imgCache.has(n)) return S.imgCache.get(n);
   const prom = (async () => {
@@ -470,25 +534,18 @@ async function drawPage() {
   const token = ++drawToken;
   const p = S.pagesByN.get(S.page);
   const stage = $("#stage");
-  stage.innerHTML = "";
   const im = await pageImage(S.page);
   if (token !== drawToken) return;
   stage.innerHTML = "";
   let aspect = p && p.width && p.height ? p.height / p.width : 1.414;
   if (im) {
-    const node = im instanceof HTMLCanvasElement ? cloneCanvas(im) : im.cloneNode();
-    stage.appendChild(node);
+    stage.appendChild(im instanceof HTMLCanvasElement ? cloneCanvas(im) : im.cloneNode());
     aspect = (im.naturalHeight || im.height) / (im.naturalWidth || im.width);
   } else {
-    const ph = document.createElement("div");
-    ph.style.paddingTop = (aspect * 100) + "%";
-    stage.appendChild(ph);
-    const note = document.createElement("div");
-    note.className = "noimage";
-    note.textContent = "no page image: load the PDF or page images to see the print";
-    stage.appendChild(note);
+    const ph = document.createElement("div"); ph.style.paddingTop = (aspect * 100) + "%"; stage.appendChild(ph);
+    const note = document.createElement("div"); note.className = "noimage";
+    note.textContent = "no page image: give the PDF (lipi review --pdf) or run lipi pages"; stage.appendChild(note);
   }
-  S.aspect = aspect;
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   svg.setAttribute("viewBox", `0 0 1000 ${Math.round(1000 * aspect)}`);
   svg.setAttribute("preserveAspectRatio", "none");
@@ -500,7 +557,7 @@ async function drawPage() {
     r.setAttribute("width", Math.max(1, (x1 - x0) * 1000)); r.setAttribute("height", Math.max(1, (y1 - y0) * 1000 * aspect));
     r.dataset.id = w.id;
     r.addEventListener("click", ev => clickWord(w.id, ev.shiftKey));
-    const t = document.createElementNS(svg.namespaceURI, "title"); t.textContent = w.t + (w.c != null ? `  (${w.c})` : ""); r.appendChild(t);
+    const t = document.createElementNS(svg.namespaceURI, "title"); t.textContent = `OCR: ${w.t}` + (w.c != null ? `  (confidence ${w.c})` : ""); r.appendChild(t);
     svg.appendChild(r);
     if (!im) {
       const tx = document.createElementNS(svg.namespaceURI, "text");
@@ -511,20 +568,19 @@ async function drawPage() {
   });
   stage.appendChild(svg);
   applyZoom();
-  updateOverlay();
+  updateOverlay(true);
   renderCard();
   pageImage(S.page + 1);
 }
 function cloneCanvas(c) { const d = document.createElement("canvas"); d.width = c.width; d.height = c.height; d.getContext("2d").drawImage(c, 0, 0); return d; }
-
 function applyZoom() { const v = $("#viewer"); $("#stage").style.width = Math.round((v.clientWidth - 24) * S.zoom) + "px"; }
-
 function scoreClass(s) { return s >= 8 ? "s3" : s >= 4 ? "s2" : "s1"; }
-function updateOverlay() {
+
+function updateOverlay(scroll) {
   const p = S.pagesByN.get(S.page);
   if (!p) return;
   const susp = new Map();
-  for (const it of S.items) if (it.page === S.page && kindsOf(it).some(k => !S.kindsOff.has(k))) it.words.forEach(w => susp.set(w, Math.max(susp.get(w) || 0, it.score)));
+  for (const it of S.items) if (it.page === S.page && it.kinds.some(k => !S.kindsOff.has(k))) it.words.forEach(w => susp.set(w, Math.max(susp.get(w) || 0, it.score)));
   const sel = new Set(S.sel);
   let first = null;
   document.querySelectorAll("#stage svg rect").forEach(r => {
@@ -534,79 +590,105 @@ function updateOverlay() {
     if (sel.has(id)) { cls = "cur"; first = first || r; }
     r.setAttribute("class", cls);
   });
-  if (first) {
+  if (first && scroll !== false) {
     const v = $("#viewer"), rb = first.getBoundingClientRect(), vb = v.getBoundingClientRect();
     if (rb.top < vb.top + 40 || rb.bottom > vb.bottom - 20) v.scrollTop += rb.top - vb.top - vb.height / 3;
   }
 }
-
 function clickWord(id, extend) {
   if (extend && S.sel.length) {
     const [p, k] = S.idx.get(id), [p0, k0] = S.idx.get(S.sel[0]), kl = S.idx.get(S.sel[S.sel.length - 1])[1];
-    if (p === p0) {
-      const a = Math.min(k, k0), b = Math.max(k, kl);
-      return selectWords(p.words.slice(a, b + 1).map(w => w.id));
-    }
+    if (p === p0) { const a = Math.min(k, k0), b = Math.max(k, kl); return selectWords(p.words.slice(a, b + 1).map(w => w.id), false); }
   }
-  selectWords([id]);
+  selectWords([id], true);
 }
 
 // ---------------------------------------------------------------- right panel
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function show(s) { return s === "" ? "∅ (delete)" : String(s).replace(/\n/g, "⏎"); }
+function deva(s) { return `<span class="deva">${esc(show(s))}</span>`; }
+
 function render() {
   $("#pageno").value = S.page;
   const total = S.items.length, done = S.items.filter(it => decisionFor(it.words)).length;
-  $("#progress").textContent = `${done} / ${total} suspects decided · ${visibleItems().length} to go`;
+  const n = Object.keys(S.dec.items).length;
+  $("#progress").textContent = `${done} / ${total} suspects decided · ${n} decisions`;
+  $("#barfill").style.width = (total ? 100 * done / total : 0) + "%";
   updateOverlay();
   renderCard();
   renderPageList();
+  if ($("#drawer").classList.contains("open")) renderDrawer();
   showStore();
 }
 
-function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
-function show(s) { return s === "" ? "∅ (delete)" : s.replace(/\n/g, "⏎"); }
-
 async function renderCard() {
   const card = $("#card");
+  const list = navItems();
   if (!S.sel.length) {
-    card.innerHTML = `<h2>Page ${S.page}</h2><p class="muted">Press <kbd>j</kbd> for the next suspect, or click any word on the page.</p>`;
-    return;
+    card.innerHTML = `<div class="navrow"><span class="where">Page ${S.page}</span>
+      <button id="n-prev">‹ Prev</button><button id="n-next">Next ›</button><button class="primary" id="n-todo">Next to do »</button></div>
+      <p class="muted">No word selected. Press <kbd>Space</kbd> for the next suspect to decide, or click any word on the scan.</p>`;
+    wireNav(); return;
   }
   const ids = S.sel, [p, k0] = S.idx.get(ids[0]);
   const it = S.curItem, d = decisionFor(ids);
+  const exact = d && d.words.join() === ids.join();
   const old = spanOld(ids);
   const li = p.words[k0].line || 0;
-  const line = p.lines[li];
+  const pos = it ? list.indexOf(it) : -1;
   const sugg = it ? it.suggest : [];
-  const initial = d && d.status === "fix" ? d.new : (sugg.length ? sugg[0] : old);
-  let html = `<h2>Page ${p.n} · line ${li + 1}${it ? ` · score ${it.score}` : ""}</h2>`;
-  html += `<div class="badges">${(it ? it.kinds : ["manual"]).map(k => `<span class="badge ${k}">${k}</span>`).join("")}${d ? `<span class="badge state-${d.status}">${d.status}${d.status === "fix" ? ": " + esc(show(d.new)) : ""}</span>` : ""}</div>`;
-  if (it) html += `<ul class="reasons">${it.reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul>`;
-  html += `<canvas id="strip" height="10"></canvas>`;
-  html += `<div class="linetext">${lineHTML(p, li)}</div>`;
-  html += `<div class="row"><input class="edit" id="edit" value="${esc(initial)}" spellcheck="false" autocomplete="off" placeholder="empty = delete this span"></div>`;
-  if (sugg.length) html += `<div class="sugg">${sugg.map((s, i) => `<button data-s="${i}"><small>${i + 1}</small>${esc(show(s))}</button>`).join("")}</div>`;
-  html += `<div class="row" style="margin-top:8px">
-    <button class="primary" id="b-fix" title="Enter">Save reading</button>
-    <button id="b-keep" title="x">Keep OCR</button>
-    <button id="b-doubt" title="d">Doubt [?]</button>
-    ${d ? `<button id="b-undo" title="u">Undo</button>` : ""}
-    <span class="grow"></span><button id="b-next" title="j">Next ›</button></div>`;
-  if (S.banner) html += S.banner;
-  card.innerHTML = html;
+  let h = `<div class="navrow"><span class="where">${pos >= 0 ? `Suspect ${pos + 1} of ${list.length}` : it ? "Suspect (kind hidden)" : "Word chosen by hand"} · page ${p.n}, line ${li + 1}</span>
+    <button id="n-prev" title="k">‹ Prev</button><button id="n-next" title="j">Next ›</button><button class="primary" id="n-todo" title="Space">Next to do »</button></div>`;
+  if (it) h += `<div class="flag"><b>Flagged</b> ${it.kinds.map(k => `<span class="badge">${k}</span>`).join("")}<ul>${it.reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul></div>`;
+  h += `<div class="lbl">Print (scan)</div><canvas id="strip" height="10"></canvas>`;
+  h += `<div class="lbl">OCR</div><div class="linetext">${lineHTML(p, li)}</div>`;
+  // the decision as it stands
+  if (d) {
+    const when = d.at ? new Date(d.at) : null;
+    const detail = d.status === "keep" ? deva(d.old) : d.status === "fix" ? `${deva(d.old)} → <b>${deva(d.new)}</b>` : `<b>${deva(d.new != null ? d.new : d.old)} [?]</b>` + (d.new != null ? ` <span class="muted">(OCR ${esc(show(d.old))})</span>` : "");
+    h += `<div class="decided ${d.status}"><b>✓ ${LABEL[d.status]}:</b><span>${detail}</span>
+      ${!exact ? `<span class="muted">(decided as part of a longer span)</span>` : ""}
+      <span class="muted">· saved ${when ? when.toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : ""}</span><button class="link" id="b-undo">Undo (u)</button></div>`;
+  } else {
+    h += `<div class="decided none">Not decided yet: choose below.</div>`;
+  }
+  // the options
+  const typedVal = d && d.new != null ? d.new : old;
+  const chosen = (kind, val) => d && exact && ((kind === "keep" && d.status === "keep") || (kind === "sugg" && d.status === "fix" && d.new === val) || (kind === "doubt" && d.status === "doubt"));
+  h += `<div class="opts">`;
+  h += `<button class="opt ${chosen("keep") ? "chosen" : ""}" id="o-keep"><kbd class="k">x</kbd><span class="what">OCR is right</span><span class="txt">${esc(show(old))}</span></button>`;
+  sugg.slice(0, 9).forEach((s, i) => {
+    h += `<button class="opt ${chosen("sugg", s) ? "chosen" : ""}" data-s="${i}"><kbd class="k">${i + 1}</kbd><span class="what">Use suggestion</span><span class="txt">${esc(show(s))}</span></button>`;
+  });
+  const typedChosen = d && exact && d.status === "fix" && !sugg.includes(d.new);
+  h += `<div class="opt typed ${typedChosen ? "chosen" : ""}"><kbd class="k">e</kbd><span class="what">Type the reading</span>
+      <span class="field"><input class="edit" id="edit" value="${esc(typedVal)}" spellcheck="false" autocomplete="off" placeholder="empty = delete this span"><button class="primary" id="o-save" title="Enter">Save</button></span>
+      <span class="sub">starts as the OCR text · Enter saves · empty deletes (running heads, page numbers)</span></div>`;
+  h += `<button class="opt ${chosen("doubt") ? "chosen" : ""}" id="o-doubt"><kbd class="k">d</kbd><span class="what">Unsure, mark [?]</span><span class="txt" id="doubtpreview"></span>
+      <span class="sub">to check against the print later; a reading typed in the box above goes in as a tentative reading</span></button>`;
+  h += `</div>`;
+  card.innerHTML = h;
+  wireNav();
   const edit = $("#edit");
+  const updDoubt = () => { const v = edit.value.normalize("NFC"); $("#doubtpreview").textContent = (v === old ? show(old) : show(v)) + " [?]"; };
+  updDoubt();
+  edit.addEventListener("input", updDoubt);
   edit.addEventListener("keydown", e => {
-    if (e.key === "Enter") { e.preventDefault(); act("fix"); }
+    if (e.key === "Enter") { e.preventDefault(); act("fix", edit.value.normalize("NFC")); }
     else if (e.key === "Escape") { e.preventDefault(); edit.blur(); }
   });
-  card.querySelectorAll(".sugg button").forEach(b => b.onclick = () => { edit.value = sugg[+b.dataset.s]; edit.focus(); });
+  $("#o-keep").onclick = () => act("keep");
+  $("#o-save").onclick = () => act("fix", edit.value.normalize("NFC"));
+  $("#o-doubt").onclick = () => act("doubt", edit.value.normalize("NFC"));
+  card.querySelectorAll(".opt[data-s]").forEach(b => b.onclick = () => act("fix", sugg[+b.dataset.s]));
   card.querySelectorAll(".linetext span").forEach(s => s.onclick = ev => clickWord(s.dataset.id, ev.shiftKey));
-  $("#b-fix").onclick = () => act("fix");
-  $("#b-keep").onclick = () => act("keep");
-  $("#b-doubt").onclick = () => act("doubt");
-  $("#b-next").onclick = () => step(1);
   if ($("#b-undo")) $("#b-undo").onclick = () => undo(ids);
-  card.querySelectorAll("[data-bulk]").forEach(b => b.onclick = () => bannerAction(b.dataset.bulk));
   drawStrip(p, li, ids);
+}
+function wireNav() {
+  $("#n-prev").onclick = () => stepAll(-1);
+  $("#n-next").onclick = () => stepAll(1);
+  $("#n-todo").onclick = () => nextToDo();
 }
 
 function lineHTML(p, li) {
@@ -618,7 +700,7 @@ function lineHTML(p, li) {
     const w = p.words[k];
     const d = S.cover.has(w.id) ? S.dec.items[S.cover.get(w.id)] : null;
     const cls = (sel.has(w.id) ? "sel " : "") + (d ? "d" + d.status : "");
-    h += `<span class="${cls}" data-id="${w.id}">${esc(w.t)}</span>` + (w.brk.startsWith("-") ? "-" : w.brk === " " ? " " : "");
+    h += `<span class="${cls}" data-id="${w.id}" title="${d ? esc(describe(d)) : ""}">${esc(w.t)}</span>` + (w.brk.startsWith("-") ? "-" : w.brk === " " ? " " : "");
   }
   return h;
 }
@@ -626,18 +708,17 @@ function lineHTML(p, li) {
 async function drawStrip(p, li, ids) {
   const canvas = $("#strip");
   const im = await pageImage(p.n);
-  if (!canvas.isConnected) return;
-  if (!im) { canvas.style.display = "none"; return; }
+  if (!canvas || !canvas.isConnected) return;
+  if (!im) { canvas.replaceWith(Object.assign(document.createElement("div"), { className: "muted", textContent: "no page image" })); return; }
   const lines = [p.lines[li - 1], p.lines[li], p.lines[li + 1]].filter(l => l && l.box);
-  if (!lines.length) { canvas.style.display = "none"; return; }
+  if (!lines.length) return;
   const W = im.naturalWidth || im.width, H = im.naturalHeight || im.height;
   const cur = p.lines[li].box || lines[0].box;
   const lh = (cur[3] - cur[1]) || 0.02;
   const x0 = Math.max(0, Math.min(...lines.map(l => l.box[0])) - 0.02), x1 = Math.min(1, Math.max(...lines.map(l => l.box[2])) + 0.02);
   const y0 = Math.max(0, Math.min(...lines.map(l => l.box[1])) - lh * 0.3), y1 = Math.min(1, Math.max(...lines.map(l => l.box[3])) + lh * 0.3);
   const sw = (x1 - x0) * W, sh = (y1 - y0) * H;
-  const cw = canvas.clientWidth || 400;
-  const dpr = window.devicePixelRatio || 1;
+  const cw = canvas.clientWidth || 400, dpr = window.devicePixelRatio || 1;
   canvas.width = Math.round(cw * dpr); canvas.height = Math.round(cw * dpr * sh / sw);
   canvas.style.height = (cw * sh / sw) + "px";
   const g = canvas.getContext("2d");
@@ -652,34 +733,38 @@ async function drawStrip(p, li, ids) {
   }
 }
 
-function act(status) {
+function act(status, value) {
   if (!S.sel.length) return;
   const ids = [...S.sel];
-  const val = $("#edit") ? $("#edit").value.normalize("NFC") : null;
-  const d = decide(ids, status, status === "fix" ? val : undefined);
-  // the same misreading elsewhere?
-  S.banner = null;
+  const d = decide(ids, status, value);
+  let extra = null;
   if (d.status === "fix" && ids.length === 1) {
-    const t = d.old;
     const others = [];
-    for (const p of S.ocr.pages) for (const w of p.words) if (w.t === t && w.id !== ids[0] && !S.cover.has(w.id)) others.push(w.id);
-    if (others.length) {
-      S.lastFix = { t, new: d.new, others };
-      S.pendingBanner = `<div class="banner"><b>${esc(t)}</b> occurs ${others.length} more time${others.length > 1 ? "s" : ""} not yet decided.
-        <div class="row"><button data-bulk="all">Fix all ${others.length} as ${esc(show(d.new))}</button><button data-bulk="list">List them</button></div></div>`;
-    }
+    for (const p of S.ocr.pages) for (const w of p.words) if (w.t === d.old && w.id !== ids[0] && !S.cover.has(w.id)) others.push(w.id);
+    if (others.length) extra = { t: d.old, new: d.new, others };
   }
-  step(1);
-  if (S.pendingBanner) { S.banner = S.pendingBanner; S.pendingBanner = null; renderCard(); }
+  const msg = `Saved: ${describe(d)}`;
+  if (S.auto && nextToDo()) {
+    toast(msg, [["Back (b)", back], ...(extra ? [[`Same fix for ${extra.others.length} more`, () => fixAll(extra)]] : [])]);
+  } else {
+    render();
+    toast(msg, extra ? [[`Same fix for ${extra.others.length} more ${extra.t}`, () => fixAll(extra)]] : []);
+  }
 }
-function bannerAction(kind) {
-  const lf = S.lastFix;
-  if (!lf) return;
-  if (kind === "all") {
-    if (!confirm(`Replace ${lf.others.length} more occurrences of ${lf.t} by ${lf.new}? Each can still be undone one by one.`)) return;
-    lf.others.forEach(id => decide([id], "fix", lf.new, { quiet: true }));
-    persist(); S.banner = null; render();
-  } else { $("#find").value = lf.t; doFind(true); }
+function fixAll(x) {
+  if (!confirm(`Correct ${x.others.length} more occurrences of ${x.t} to ${show(x.new)}?\nEach is listed in the decisions drawer and can be undone there.`)) return;
+  x.others.forEach(id => decide([id], "fix", x.new, { quiet: true }));
+  persist(); render(); toast(`Corrected ${x.others.length} more`);
+}
+
+let toastTimer = null;
+function toast(msg, actions = []) {
+  const t = $("#toast");
+  t.innerHTML = `<span>${esc(msg)}</span>`;
+  actions.forEach(([label, fn]) => { const b = document.createElement("button"); b.textContent = label; b.onclick = () => { t.style.display = "none"; fn(); }; t.appendChild(b); });
+  t.style.display = "block";
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.style.display = "none", actions.length ? 7000 : 3000);
 }
 
 function renderPageList() {
@@ -691,13 +776,15 @@ function renderPageList() {
     const d = decisionFor(it.words);
     const li = document.createElement("li");
     if (S.sel.join() === it.words.join()) li.className = "cur";
-    li.innerHTML = `<span class="st">${d ? { fix: "✓", keep: "·", doubt: "?" }[d.status] : ""}</span><span class="t">${esc(show(it.text))}</span>${it.suggest.length ? `<span class="muted">→ ${esc(show(it.suggest[0]))}</span>` : ""}<span class="k">${it.kinds.join(" ")} ${it.score}</span>`;
-    li.onclick = () => selectItem(it);
+    li.innerHTML = `<span class="t">${esc(show(it.text))}</span>` +
+      (d ? `<span class="st ${d.status}">${LABEL[d.status]}${d.new != null ? ": " + esc(show(d.new)) : ""}</span>` : it.suggest.length ? `<span class="muted">suggest ${esc(show(it.suggest[0]))}</span>` : "") +
+      `<span class="k">${it.kinds.join(" ")}</span>`;
+    li.onclick = () => selectItem(it, true);
     ul.appendChild(li);
   }
 }
 
-function doFind(focusFirst) {
+function doFind() {
   const q = $("#find").value.trim().normalize("NFC");
   const ul = $("#findres"); ul.innerHTML = "";
   if (!q) return;
@@ -706,29 +793,69 @@ function doFind(focusFirst) {
   outer: for (const p of S.ocr.pages) for (const w of p.words) if (w.t.includes(q)) {
     const d = S.cover.has(w.id) ? S.dec.items[S.cover.get(w.id)] : null;
     const li = document.createElement("li");
-    li.innerHTML = `<span class="st">${d ? { fix: "✓", keep: "·", doubt: "?" }[d.status] : ""}</span><span class="t">${esc(w.t)}</span><span class="k">p.${p.n}</span>`;
-    li.onclick = () => selectWords([w.id]);
+    li.innerHTML = `<span class="t">${esc(w.t)}</span>${d ? `<span class="st ${d.status}">${LABEL[d.status]}</span>` : ""}<span class="k">page ${p.n}</span>`;
+    li.onclick = () => selectWords([w.id], true);
     ul.appendChild(li);
     if (++n >= 200) { const more = document.createElement("li"); more.className = "muted"; more.textContent = "… first 200 shown"; ul.appendChild(more); break outer; }
   }
   if (!n) ul.innerHTML = `<li class="muted">not found</li>`;
 }
-$("#find").addEventListener("input", () => doFind());
+$("#find").addEventListener("input", doFind);
 
-// ---------------------------------------------------------------- header actions
+// ---------------------------------------------------------------- decisions drawer
+function openDrawer() { $("#drawer").classList.add("open"); renderDrawer(); }
+function closeDrawer() { $("#drawer").classList.remove("open"); }
+function renderDrawer() {
+  const body = $("#drawerbody");
+  const all = Object.entries(S.dec.items);
+  const cnt = { fix: 0, keep: 0, doubt: 0 };
+  all.forEach(([, d]) => cnt[d.status] = (cnt[d.status] || 0) + 1);
+  const { problems } = core.check(S.ocr, S.dec, S.idx);
+  // by kind
+  const kinds = {};
+  for (const it of S.items) for (const k of it.kinds) { kinds[k] = kinds[k] || [0, 0]; kinds[k][1]++; if (decisionFor(it.words)) kinds[k][0]++; }
+  const total = S.items.length, done = S.items.filter(it => decisionFor(it.words)).length;
+  let h = `<p style="margin-top:0"><b>${done}</b> of ${total} suspects decided (${total ? Math.round(100 * done / total) : 0}%), plus ${Math.max(0, all.length - done)} decided by hand · ${S.store.kind === "local" ? "saved in decisions.json" : "kept in this browser"}</p>`;
+  h += `<div class="stats">${["fix", "keep", "doubt"].map(s => `<div class="stat ${s} ${S.drawerFilter === s ? "on" : ""}" data-f="${s}"><b>${cnt[s] || 0}</b>${LABEL[s]}</div>`).join("")}</div>`;
+  h += `<table class="kinds">${Object.entries(kinds).sort((a, b) => b[1][1] - a[1][1]).map(([k, [a, b]]) => `<tr><td>${k}</td><td>${a} / ${b}</td><td><span class="bar" style="width:100%;display:block"><i style="width:${100 * a / b}%"></i></span></td></tr>`).join("")}</table>`;
+  if (problems.length) h += `<div class="problems"><b>${problems.length} decision(s) cannot be applied</b><ul>${problems.slice(0, 20).map(p => `<li>${esc(p[0])}: ${esc(p[1])}</li>`).join("")}</ul></div>`;
+  h += `<div class="dbtns"><button class="primary" id="d-clean">Download clean text</button><button id="d-export">Export decisions</button><button id="d-import">Import decisions</button><button id="d-bulk">Bulk-decide shown suspects…</button></div>`;
+  let rows = all.filter(([, d]) => !S.drawerFilter || d.status === S.drawerFilter);
+  rows.sort((a, b) => S.idx.has(a[0]) && S.idx.has(b[0]) ? cmpPos(a[0], b[0]) : 0);
+  h += `<h3 style="font-size:14px;margin:6px 0">${S.drawerFilter ? LABEL[S.drawerFilter] : "All decisions"} (${rows.length})${S.drawerFilter ? ` <button class="link" data-f="">show all</button>` : ""}</h3>`;
+  h += `<table class="drows">${rows.slice(0, S.drawerLimit).map(([k, d]) => {
+    const pg = S.idx.has(k) ? S.idx.get(k)[0].n : "?";
+    return `<tr data-k="${esc(k)}"><td class="muted">p.${pg}</td><td class="t">${esc(show(d.old || ""))}</td><td><span class="st ${d.status}">${LABEL[d.status]}</span> ${d.new != null ? `<span class="t">${esc(show(d.new))}</span>` : ""}</td><td class="muted">${d.at ? new Date(d.at).toLocaleDateString() : ""}</td><td><button class="link" data-undo="${esc(k)}" title="undo">undo</button></td></tr>`;
+  }).join("")}</table>`;
+  if (rows.length > S.drawerLimit) h += `<p><button id="d-more">Show more (${rows.length - S.drawerLimit} left)</button></p>`;
+  body.innerHTML = h;
+  body.querySelectorAll("[data-f]").forEach(el => el.onclick = () => { const f = el.dataset.f; S.drawerFilter = f && S.drawerFilter !== f ? f : null; renderDrawer(); });
+  body.querySelectorAll("tr[data-k]").forEach(tr => tr.onclick = e => {
+    if (e.target.dataset.undo) return;
+    const d = S.dec.items[tr.dataset.k]; if (d && S.idx.has(d.words[0])) selectWords(d.words, true);
+    if (window.innerWidth < 860) closeDrawer();
+  });
+  body.querySelectorAll("[data-undo]").forEach(b => b.onclick = e => { e.stopPropagation(); const d = S.dec.items[b.dataset.undo]; if (d) undo(d.words); });
+  $("#d-clean").onclick = downloadClean;
+  $("#d-export").onclick = () => download(`${S.ocr.book}.decisions.json`, JSON.stringify(S.dec, null, 1) + "\n", "application/json");
+  $("#d-import").onclick = () => $("#importfile").click();
+  $("#d-bulk").onclick = bulk;
+  if ($("#d-more")) $("#d-more").onclick = () => { S.drawerLimit += 500; renderDrawer(); };
+}
+$("#progressbtn").onclick = () => $("#drawer").classList.contains("open") ? closeDrawer() : openDrawer();
+$("#closedrawer").onclick = closeDrawer;
+
 function download(name, text, type) {
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([text], { type }));
   a.download = name; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
-$("#export").onclick = () => download(`${S.ocr.book}.decisions.json`, JSON.stringify(S.dec, null, 1) + "\n", "application/json");
-$("#exportclean").onclick = () => {
+function downloadClean() {
   const r = core.cleanText(S.ocr, S.dec, { markers: true });
-  if (r.problems.length) alert(`${r.problems.length} decision(s) could not be applied:\n` + r.problems.slice(0, 10).map(p => `${p[0]}: ${p[1]}`).join("\n"));
+  if (r.problems.length) alert(`${r.problems.length} decision(s) could not be applied (listed in the drawer).`);
   download(`${S.ocr.book}.clean.txt`, r.text, "text/plain;charset=utf-8");
-};
-$("#import").onclick = () => $("#importfile").click();
+}
 $("#importfile").onchange = async e => {
   const f = e.target.files[0]; if (!f) return;
   try {
@@ -736,27 +863,28 @@ $("#importfile").onchange = async e => {
     if (!(doc.schema || "").startsWith("lipi-drishti/decisions@")) throw new Error("not a decisions file");
     if (doc.book && doc.book !== S.ocr.book && !confirm(`These decisions are for ${doc.book}, not ${S.ocr.book}. Import anyway?`)) return;
     const n = Object.keys(doc.items).length;
-    const replace = confirm(`${n} decisions. OK = merge them in (theirs win where both decided). Cancel = do nothing.`);
-    if (!replace) return;
+    if (!confirm(`Merge ${n} decisions into yours? Where both decided the same words, the imported one wins.`)) return;
     for (const [k, d] of Object.entries(doc.items)) {
       (d.words || [k]).forEach(w => { if (S.cover.has(w)) delete S.dec.items[S.cover.get(w)]; });
       S.dec.items[k] = d; rebuildCover();
     }
-    persist(); render();
+    persist(); render(); toast(`Imported ${n} decisions`);
   } catch (err) { alert(`Could not import: ${err.message}`); }
   e.target.value = "";
 };
-$("#bulk").onclick = () => {
-  const vis = visibleItems();
-  if (!vis.length) return alert("Nothing shown to decide.");
+function bulk() {
+  const vis = navItems().filter(it => !decisionFor(it.words));
+  if (!vis.length) return alert("No undecided suspects among the kinds shown. Use the kind chips at the top to choose which.");
   const withS = vis.filter(it => it.suggest.length);
-  const what = prompt(`${vis.length} suspects are shown (use the kind chips to narrow them).\nType  keep  to keep all ${vis.length} as printed,\nor  accept  to take the first suggestion for the ${withS.length} that have one.`);
-  if (what === "keep") { vis.forEach(it => decide(it.words, "keep", undefined, { quiet: true })); }
-  else if (what === "accept") { withS.forEach(it => decide(it.words, "fix", it.suggest[0], { quiet: true })); }
+  const kinds = [...new Set(vis.flatMap(it => it.kinds))].join(", ");
+  const what = prompt(`${vis.length} undecided suspects of the kinds shown (${kinds}).\n\nType  keep    to mark all ${vis.length} "OCR is right",\nor    accept  to use the first suggestion for the ${withS.length} that have one.\n\nEach stays listed here and can be undone.`);
+  if (what === "keep") vis.forEach(it => decide(it.words, "keep", undefined, { quiet: true }));
+  else if (what === "accept") withS.forEach(it => decide(it.words, "fix", it.suggest[0], { quiet: true }));
   else return;
-  persist(); render();
-};
-$("#showdecided").onchange = e => { S.showDecided = e.target.checked; render(); };
+  persist(); render(); toast(`Bulk decision saved for ${what === "keep" ? vis.length : withS.length}`);
+}
+
+// ---------------------------------------------------------------- header + keys
 $("#prevpage").onclick = () => prevNextPage(-1);
 $("#nextpage").onclick = () => prevNextPage(1);
 $("#pageno").addEventListener("change", e => goPage(parseInt(e.target.value, 10) || 1));
@@ -768,36 +896,35 @@ window.addEventListener("resize", () => { applyZoom(); if (S.sel.length) renderC
 
 function prevNextPage(dir) {
   const ns = S.ocr.pages.map(p => p.n), i = ns.indexOf(S.page);
-  const j = Math.max(0, Math.min(ns.length - 1, i + dir));
-  goPage(ns[j]);
+  goPage(ns[Math.max(0, Math.min(ns.length - 1, i + dir))]);
 }
 function moveWord(dir, extend) {
   const p = S.pagesByN.get(S.page);
   if (!p || !p.words.length) return;
-  if (!S.sel.length) return selectWords([p.words[0].id]);
+  if (!S.sel.length) return selectWords([p.words[0].id], false);
   const a = S.idx.get(S.sel[0])[1], b = S.idx.get(S.sel[S.sel.length - 1])[1];
-  if (extend) {
-    const nb = Math.max(a, Math.min(p.words.length - 1, b + dir));
-    return selectWords(p.words.slice(a, nb + 1).map(w => w.id));
-  }
+  if (extend) { const nb = Math.max(a, Math.min(p.words.length - 1, b + dir)); return selectWords(p.words.slice(a, nb + 1).map(w => w.id), false); }
   const k = Math.max(0, Math.min(p.words.length - 1, (dir > 0 ? b : a) + dir));
-  selectWords([p.words[k].id]);
+  selectWords([p.words[k].id], false);
 }
 
 document.addEventListener("keydown", e => {
-  if (!S.ocr || e.target.matches("input, textarea") || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (!S.ocr || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === "Escape" && $("#drawer").classList.contains("open")) { closeDrawer(); return; }
+  if (e.target.matches("input:not([type=checkbox]):not([type=file]), textarea, select")) return;
   const k = e.key;
+  if (/^[1-9]$/.test(k)) {
+    if (S.curItem && S.curItem.suggest[+k - 1] != null) { e.preventDefault(); act("fix", S.curItem.suggest[+k - 1]); }
+    return;
+  }
   const map = {
-    j: () => step(1), ArrowDown: () => step(1), k: () => step(-1), ArrowUp: () => step(-1),
-    Enter: () => act("fix"), x: () => act("keep"), d: () => act("doubt"), u: () => undo(S.sel),
-    e: () => $("#edit") && $("#edit").focus(), "/": () => $("#edit") && $("#edit").focus(),
+    j: () => stepAll(1), k: () => stepAll(-1), " ": () => nextToDo(), b: () => back(),
+    x: () => act("keep"), d: () => act("doubt", $("#edit") ? $("#edit").value.normalize("NFC") : undefined), u: () => undo(S.sel),
+    e: () => { const ed = $("#edit"); if (ed) { ed.focus(); ed.setSelectionRange(ed.value.length, ed.value.length); } },
     "[": () => prevNextPage(-1), "]": () => prevNextPage(1),
     h: () => moveWord(-1), l: () => moveWord(1), L: () => moveWord(1, true),
     "?": () => $("#helpdlg").showModal(),
   };
-  if (/^[1-9]$/.test(k) && S.curItem && S.curItem.suggest[+k - 1] != null) {
-    e.preventDefault(); $("#edit").value = S.curItem.suggest[+k - 1]; $("#edit").focus(); return;
-  }
   if (map[k]) { e.preventDefault(); map[k](); }
 });
 

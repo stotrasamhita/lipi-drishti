@@ -8,7 +8,8 @@ decisions.json:
 A span is consecutive words on one page. `old` is the span's OCR text (words joined by
 their breaks, without the last break) and must still match, else the decision is stale.
 `fix` replaces the span by `new` (an empty `new` deletes the span and its last break);
-`doubt` keeps the OCR text and appends the doubt mark ([?]); `keep` changes nothing.
+`doubt` writes `new` if given (a tentative reading), else the OCR text, followed by the doubt mark
+(" [?]", as in the Smriti-kaustubha edition); `keep` changes nothing.
 review/lipi-core.js implements the same rules for the browser; tests check they agree.
 """
 
@@ -78,7 +79,7 @@ def _order(idx, wid):
     return (10**9, 0)
 
 
-def page_clean_text(page, valid, doubt_mark="[?]"):
+def page_clean_text(page, valid, doubt_mark=" [?]"):
     ws = page["words"]
     out = []
     k = 0
@@ -91,6 +92,8 @@ def page_clean_text(page, valid, doubt_mark="[?]"):
             if d["status"] == "fix":
                 if d["new"] != "":
                     out.append(d["new"] + last["brk"])
+            elif d.get("new") is not None:
+                out.append(d["new"] + doubt_mark + last["brk"])
             else:
                 out.append("".join(x["t"] + x["brk"] for x in ws[k:k + n - 1]) + last["t"] + doubt_mark + last["brk"])
             k += n
@@ -100,7 +103,7 @@ def page_clean_text(page, valid, doubt_mark="[?]"):
     return "".join(out)
 
 
-def clean_text(ocr, decisions, markers=True, digits=4, doubt_mark="[?]"):
+def clean_text(ocr, decisions, markers=True, digits=4, doubt_mark=" [?]"):
     from .normalize import old_format_page
 
     valid, problems = check(ocr, decisions)
@@ -125,6 +128,6 @@ def corrections_tsv(ocr, valid):
         esc = lambda s: (s or "").replace("\\", "\\\\").replace("\n", "\\n").replace("\t", "\\t")
         rows.append("\t".join([
             str(page["n"]), str(line), ",".join(d["words"]), d["status"],
-            esc(d.get("old")), esc(d.get("new") if d["status"] == "fix" else ""), ",".join(d.get("src") or []),
+            esc(d.get("old")), esc(d.get("new") or ""), ",".join(d.get("src") or []),
         ]))
     return "\n".join(rows) + "\n"

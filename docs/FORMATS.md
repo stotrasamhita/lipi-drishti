@@ -71,7 +71,8 @@ format, with its own kind (e.g. `"kinds": ["claude"]`). The review page merges i
 - `old` is the span's OCR text (words joined by their breaks, without the last). If it no longer
   matches, the decision is reported as stale and not applied.
 - `fix` replaces the span by `new`, keeping the last word's break. An empty `new` deletes the span and
-  its break (running heads, page numbers). `keep` means the OCR is right. `doubt` keeps the text and adds `[?]`.
+  its break (running heads, page numbers). `keep` means the OCR is right. `doubt` writes `new` (a tentative reading) if given, else the OCR text,
+  followed by ` [?]`, as in the Smṛti-kaustubha edition.
 - `lipi/apply.py` and `review/lipi-core.js` implement the same rules; a test checks they agree.
 
 ## clean.txt
