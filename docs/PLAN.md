@@ -16,12 +16,12 @@ Decisions taken with the editor:
    `raw/ocr.txt` (old format, identical to concat_OCR_json_output.py).
 2. **Done.** Suspects (confidence, confusions, script, hyphen, layout, rare), the review page (local
    server or static site), `lipi apply` → `clean.txt` + `corrections.tsv`.
-3. Proofreader hookup: run `proof.py` (word, n-gram, metre, splits) on the clean text and map its hits
-   back onto word ids as a `suggestions/proofreader.json`, so they show on the page image.
-   proof.py stays the only owner of gold and metre.
+3. **Done (2026-11-29).** `lipi proof`: proofreader word + metre checks (verses found from the dandas) mapped
+   onto word ids as `suggestions/proofreader.json`; gold lexicon drops `rare`/confidence noise. `lipi auto`:
+   dandas, page numbers (with the printed-page map), running heads, decided by position, un-resolvable.
+   Still open: the consonant-split checks on OCR text.
 4. Claude proofreading pass: per page, the page image + `lipi page BOOK N` → `suggestions/claude.json`.
 5. Later: a second engine (Tesseract or a vision LLM) for disagreement; a GitHub Action for OCR; a
    decisions store in the proofreader's round format (artifact DB, `proof.py submit` pull requests).
 
-Still to check on a real book: that the word layer reproduces Vision's own text on every page
-(`text_differs` in `lipi info`). Only synthetic responses have been tested so far.
+Checked on the Vrataratnakara (248 pages): the word layer reproduces Vision's own text on every page.

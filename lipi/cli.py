@@ -259,6 +259,56 @@ def cmd_apply(a):
         sys.exit(1)
 
 
+def cmd_auto(a):
+    from . import apply, auto
+
+    book = Book(a.book)
+    ocr = read_json(book.ocr_path)
+    dec = read_json(book.decisions_path) if book.decisions_path.exists() else apply.empty_decisions(ocr)
+    if a.undo:
+        gone = [k for k, d in dec["items"].items() if d.get("by") == "auto"]
+        for k in gone:
+            del dec["items"][k]
+        write_json(book.decisions_path, dec)
+        print(f"removed {len(gone)} auto decisions (your own decisions untouched)")
+        return
+    before = len(dec["items"])
+    added, printed, off = auto.resolve(ocr, dec)
+    write_json(book.decisions_path, dec)
+    if printed:
+        write_json(book.root / "pages.json", {"schema": "lipi-drishti/pages@1", "offset": off,
+                                               "printed": {str(k): v for k, v in sorted(printed.items())}})
+    print(f"{sum(added.values())} auto decisions added to {book.decisions_path} ({before} decisions were there)")
+    for rule, n in sorted(added.items(), key=lambda kv: -kv[1]):
+        print(f"  {n:5}  {rule}")
+    if printed:
+        print(f"  printed page numbers: {len(printed)} pages, PDF page − {off} (pages.json)")
+    declined = len(dec.get("auto_declined", []))
+    if declined:
+        print(f"  {declined} auto decision(s) you undid were not re-applied")
+    print("Undo one in the review page; all of them: lipi auto BOOK --undo")
+
+
+def cmd_proof(a):
+    from . import apply, proofbridge
+
+    book = Book(a.book)
+    ocr = read_json(book.ocr_path)
+    dec = read_json(book.decisions_path) if book.decisions_path.exists() else apply.empty_decisions(ocr)
+    res, session = proofbridge.run(ocr, dec, proofreader=a.proofreader, threshold=a.threshold, meter=not a.no_meter)
+    out = book.suggestions_dir / "proofreader.json"
+    write_json(out, res)
+    st = res["settings"]
+    print(f"wrote {out}: {len(res['items'])} items ({', '.join(f'{k} {v}' for k, v in res['counts'].items()) or 'none'}); "
+          f"{st['verses']} verses found" + (f"; {st['unmapped']} findings could not be placed" if st["unmapped"] else ""))
+    if book.suspects_path.exists():
+        sus = read_json(book.suspects_path)
+        if sus.get("settings", {}).get("gold_known_dropped") is None:
+            n = proofbridge.prune_suspects(sus, proofbridge.known(session))
+            write_json(book.suspects_path, sus)
+            print(f"suspects.json: {n} rare/confidence-only suspects dropped (words gold knows); {len(sus['items'])} left")
+
+
 def cmd_info(a):
     book = Book(a.book)
     m = book.manifest()
@@ -405,6 +455,18 @@ def main(argv=None):
     p.add_argument("--plain", action="store_true", help="no ### page markers")
     p.add_argument("--doubt-mark", default=" [?]", help="appended to an unsure reading (default ' [?]')")
     p.set_defaults(fn=cmd_apply)
+
+    p = sub.add_parser("auto", help="auto-resolve the mechanical suspects (ASCII dandas, page numbers, running heads)")
+    p.add_argument("book")
+    p.add_argument("--undo", action="store_true", help="remove every auto decision")
+    p.set_defaults(fn=cmd_auto)
+
+    p = sub.add_parser("proof", help="proofreader word + metre checks, mapped onto the page (suggestions/proofreader.json)")
+    p.add_argument("book")
+    p.add_argument("--proofreader", help="path to a proofreader checkout (default $LIPI_PROOFREADER or ../proofreader)")
+    p.add_argument("--threshold", type=float, help="the proofreader's word-score threshold (default its own)")
+    p.add_argument("--no-meter", action="store_true")
+    p.set_defaults(fn=cmd_proof)
 
     p = sub.add_parser("info", help="summary of a book")
     p.add_argument("book")

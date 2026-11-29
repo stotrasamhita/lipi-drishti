@@ -10,7 +10,8 @@ A book is a folder, normally `books/<id>/`:
 | `raw/ocr.txt` | `normalize` | yes | derived; Vision's own page text in the old format |
 | `ocr.json.gz` | `normalize` | yes | derived from `raw/` (same input → same output) |
 | `suspects.json` | `suspects` | yes | regenerable at any time |
-| `suggestions/*.json` | a proofreading pass | yes | added per pass |
+| `suggestions/*.json` | `lipi proof` (proofreader.json), a proofreading pass | yes | regenerable / added per pass |
+| `pages.json` | `lipi auto` | yes | printed page numbers: `{"offset": 8, "printed": {"150": 142, ...}}` |
 | `decisions.json` | the review page | yes | **the work** |
 | `clean.txt`, `corrections.tsv` | `apply` | yes | derived from the files above |
 | `pages/*.jpg`, the PDF | `pages` | no | |
@@ -73,6 +74,11 @@ format, with its own kind (e.g. `"kinds": ["claude"]`). The review page merges i
 - `fix` replaces the span by `new`, keeping the last word's break. An empty `new` deletes the span and
   its break (running heads, page numbers). `keep` means the OCR is right. `doubt` writes `new` (a tentative reading) if given, else the OCR text,
   followed by ` [?]`, as in the Smṛti-kaustubha edition.
+- `"by": "auto"` and `"rule"`: made by `lipi auto`. Undoing one adds its key to the top-level
+  `"auto_declined": [...]`, so `lipi auto` never re-applies it.
+- `"absorbed": [{"key", "d"}]`: decisions that lay wholly inside this span when it was decided (a verse kept or
+  retyped after a danda in it was fixed). The span's `new` already contains their effect; the review page
+  restores them if this decision is undone. `lipi apply` ignores the field.
 - `lipi/apply.py` and `review/lipi-core.js` implement the same rules; a test checks they agree.
 
 ## clean.txt

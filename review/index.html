@@ -105,8 +105,8 @@ main { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(340px, 1fr)
 .opt .txt { font-size: 19px; overflow-wrap: anywhere; }
 .opt.typed { cursor: default; }
 .opt.typed .field { display: flex; gap: 6px; }
-input.edit { flex: 1; min-width: 0; font-size: 19px; padding: 3px 8px; border: 2px solid var(--line); border-radius: 6px; background: var(--panel); }
-input.edit:focus { outline: none; border-color: var(--accent); }
+.edit { flex: 1; min-width: 0; font: 19px/1.5 "Noto Sans Devanagari", "Noto Sans", sans-serif; padding: 3px 8px; border: 2px solid var(--line); border-radius: 6px; background: var(--panel); resize: vertical; }
+.edit:focus { outline: none; border-color: var(--accent); }
 .opt .sub { grid-column: 3; font-size: 12px; color: var(--muted); margin-top: -2px; }
 
 .list { list-style: none; margin: 0; padding: 0; }
@@ -243,7 +243,7 @@ const S = {
   dec: null, cover: new Map(), page: 1, sel: [], curItem: null, history: [],
   kindsOff: new Set(), zoom: 1, auto: false,
   pdf: null, pdfUrl: null, pdfFile: null, images: new Map(), imageBase: null, imgCache: new Map(),
-  store: null, drawerFilter: null, drawerLimit: 300,
+  store: null, drawerFilter: null, drawerLimit: 300, printed: {},
 };
 try { S.auto = localStorage.getItem("lipi-drishti:auto") === "1"; } catch (e) {}
 $("#auto").checked = S.auto;
@@ -266,6 +266,7 @@ async function addFiles(files) {
         if (sch.startsWith("lipi-drishti/ocr@")) { pending.ocr = obj; noteLoaded(`OCR: ${obj.book} (${obj.pages.length} pages)`); }
         else if (sch.startsWith("lipi-drishti/suspects@")) { pending.suspects.push(obj); noteLoaded(`suspects: ${f.name} (${obj.items.length})`); }
         else if (sch.startsWith("lipi-drishti/decisions@")) { pending.decisions = obj; noteLoaded(`decisions: ${Object.keys(obj.items).length}`); }
+        else if (sch.startsWith("lipi-drishti/pages@")) { pending.printed = obj.printed || {}; noteLoaded(`printed page numbers: ${Object.keys(pending.printed).length}`); }
         else noteLoaded(`skipped ${f.name}: not a lipi-drishti file`);
       }
     } catch (e) { noteLoaded(`could not read ${f.name}: ${e.message}`); }
@@ -292,6 +293,7 @@ async function boot() {
       for (const u of info.suggestions || []) sus.push(await fetchJSON(u));
       const dec = info.files["decisions.json"] ? await fetchJSON(info.files["decisions.json"]) : null;
       S.pdfUrl = info.pdf;
+      if (info.files["pages.json"]) { try { S.printed = (await fetchJSON(info.files["pages.json"])).printed || {}; } catch (e) {} }
       (info.images || []).forEach(n => S.images.set(parseInt(n, 10), `book/pages/${n}`));
       S.store = localStore();
       return start(ocr, sus, dec);
@@ -340,7 +342,7 @@ function start(ocr, suspectDocs, decisions) {
   $("#pagecount").textContent = `/ ${ocr.pages.length ? ocr.pages[ocr.pages.length - 1].n : 0}`;
   buildKindChips();
   $("#loader").style.display = "none";
-  const first = navItems().find(it => !decisionFor(it.words)) || navItems()[0];
+  const first = navItems().find(it => !spanDecision(it.words)) || navItems()[0];
   if (first) selectItem(first, false); else goPage(ocr.pages[0] ? ocr.pages[0].n : 1);
   showStore();
 }
@@ -354,6 +356,7 @@ $("#start").addEventListener("click", () => {
   S.store = browserStore();
   S.images = new Map([...pending.images].map(([n, f]) => [n, URL.createObjectURL(f)]));
   if (pending.pdf) { S.pdfFile = pending.pdf; checkPdfHash(pending.pdf, pending.ocr); }
+  if (pending.printed) S.printed = pending.printed;
   start(pending.ocr, pending.suspects, pending.decisions);
 });
 
@@ -392,6 +395,7 @@ function localStore() {
     },
   };
 }
+function pageLabel(n) { const v = S.printed[String(n)]; return v != null ? `page ${n} (printed p.${v})` : `page ${n}`; }
 function hhmm(d) { return d ? d.toTimeString().slice(0, 5) : ""; }
 function showStore() {
   const el = $("#store");
@@ -408,12 +412,54 @@ function rebuildCover() {
   for (const [key, d] of Object.entries(S.dec.items)) (d.words || [key]).forEach(w => S.cover.set(w, key));
 }
 function decisionFor(ids) { for (const w of ids) if (S.cover.has(w)) return S.dec.items[S.cover.get(w)]; return null; }
+// the decision that covers this whole span (a suspect is decided only when its whole span is)
+function spanDecision(ids) {
+  const k = S.cover.get(ids[0]);
+  if (!k) return null;
+  const d = S.dec.items[k], set = new Set(d.words || [k]);
+  return ids.every(i => set.has(i)) ? d : null;
+}
+// decisions lying wholly inside the span (but not the span itself)
+function innerKeys(ids) {
+  const inside = new Set(ids), keys = new Set();
+  for (const w of ids) {
+    const k = S.cover.get(w); if (!k) continue;
+    const ws = S.dec.items[k].words || [k];
+    if (ws.every(x => inside.has(x)) && ws.join() !== ids.join()) keys.add(k);
+  }
+  return [...keys];
+}
+// the span's text as it reads now: OCR words with the decisions inside the span applied
+function spanCurrent(ids) {
+  const [p, k0] = S.idx.get(ids[0]), inside = new Set(ids), inner = new Set(innerKeys(ids));
+  let out = "";
+  for (let k = k0; k < k0 + ids.length;) {
+    const w = p.words[k], key = S.cover.get(w.id);
+    if (key && inner.has(key) && key === w.id) {
+      const d = S.dec.items[key], n = d.words.length, last = p.words[k + n - 1];
+      const t = d.status === "fix" ? d.new : d.new != null ? d.new : core.spanOld(p, d.words.map(i => S.idx.get(i)[1]));
+      if (t !== "") out += t + last.brk;
+      k += n; continue;
+    }
+    out += w.t + w.brk; k++;
+  }
+  const lastBrk = p.words[k0 + ids.length - 1].brk;
+  return lastBrk && out.endsWith(lastBrk) ? out.slice(0, out.length - lastBrk.length) : out;
+}
 function spanOld(ids) { const [p] = S.idx.get(ids[0]); return core.spanOld(p, ids.map(i => S.idx.get(i)[1])); }
 
 function decide(ids, status, newText, opts = {}) {
-  for (const w of ids) if (S.cover.has(w)) delete S.dec.items[S.cover.get(w)];
+  // decisions wholly inside the span are absorbed into the new one (and come back on Undo)
+  const inner = innerKeys(ids);
+  const current = inner.length ? spanCurrent(ids) : null;
+  const absorbed = inner.map(k => ({ key: k, d: S.dec.items[k] }));
+  inner.forEach(k => delete S.dec.items[k]);
+  for (const w of ids) if (S.cover.has(w) && S.dec.items[S.cover.get(w)]) dropDecision(S.cover.get(w));
+  if (current != null && status === "keep") { status = "fix"; newText = current; }
+  if (current != null && status === "doubt" && newText == null) newText = current;
   const it = S.itemByFirst.get(ids[0]);
   const d = { words: [...ids], old: spanOld(ids), status, at: new Date().toISOString() };
+  if (absorbed.length) d.absorbed = absorbed;
   if (newText != null && (status === "fix" || (status === "doubt" && newText !== d.old))) d.new = newText;
   if (status === "fix" && d.new === d.old) { d.status = "keep"; delete d.new; }
   if (it && it.words.length === ids.length) d.src = it.kinds;
@@ -422,9 +468,24 @@ function decide(ids, status, newText, opts = {}) {
   if (!opts.quiet) persist();
   return d;
 }
+function dropDecision(key) {
+  const d = S.dec.items[key];
+  if (d && d.by === "auto") {
+    S.dec.auto_declined = S.dec.auto_declined || [];
+    if (!S.dec.auto_declined.includes(key)) S.dec.auto_declined.push(key);
+  }
+  delete S.dec.items[key];
+}
 function undo(ids) {
-  let any = false;
-  for (const w of ids) if (S.cover.has(w)) { delete S.dec.items[S.cover.get(w)]; any = true; }
+  const keys = [...new Set(ids.filter(w => S.cover.has(w)).map(w => S.cover.get(w)))].filter(k => S.dec.items[k]);
+  const any = keys.length > 0;
+  for (const key of keys) {
+    const d = S.dec.items[key];
+    dropDecision(key);
+    rebuildCover();
+    (d.absorbed || []).forEach(a => { if (!(a.d.words || [a.key]).some(x => S.cover.has(x))) S.dec.items[a.key] = a.d; });
+    rebuildCover();
+  }
   if (any) { rebuildCover(); persist(); toast("Decision undone"); render(); }
 }
 function describe(d) {
@@ -465,7 +526,7 @@ function stepAll(dir) {
   selectItem(t, true);
 }
 function nextToDo() {
-  const list = navItems().filter(it => !decisionFor(it.words));
+  const list = navItems().filter(it => !spanDecision(it.words));
   if (!list.length) { toast("Every suspect shown is decided 🎉"); return false; }
   const a = anchorId();
   const t = (a && list.find(it => cmpPos(it.words[0], a) > 0)) || list[0];
@@ -610,7 +671,7 @@ function deva(s) { return `<span class="deva">${esc(show(s))}</span>`; }
 
 function render() {
   $("#pageno").value = S.page;
-  const total = S.items.length, done = S.items.filter(it => decisionFor(it.words)).length;
+  const total = S.items.length, done = S.items.filter(it => spanDecision(it.words)).length;
   const n = Object.keys(S.dec.items).length;
   $("#progress").textContent = `${done} / ${total} suspects decided · ${n} decisions`;
   $("#barfill").style.width = (total ? 100 * done / total : 0) + "%";
@@ -631,50 +692,54 @@ async function renderCard() {
     wireNav(); return;
   }
   const ids = S.sel, [p, k0] = S.idx.get(ids[0]);
-  const it = S.curItem, d = decisionFor(ids);
+  const it = S.curItem, d = spanDecision(ids);
+  const inner = d ? [] : innerKeys(ids);
+  const cur = inner.length ? spanCurrent(ids) : null;
   const exact = d && d.words.join() === ids.join();
   const old = spanOld(ids);
   const li = p.words[k0].line || 0;
+  const liLast = p.words[S.idx.get(ids[ids.length - 1])[1]].line || li;
   const pos = it ? list.indexOf(it) : -1;
   const sugg = it ? it.suggest : [];
-  let h = `<div class="navrow"><span class="where">${pos >= 0 ? `Suspect ${pos + 1} of ${list.length}` : it ? "Suspect (kind hidden)" : "Word chosen by hand"} · page ${p.n}, line ${li + 1}</span>
+  let h = `<div class="navrow"><span class="where">${pos >= 0 ? `Suspect ${pos + 1} of ${list.length}` : it ? "Suspect (kind hidden)" : "Word chosen by hand"} · ${pageLabel(p.n)}, line ${li + 1}${liLast > li ? `–${liLast + 1}` : ""}</span>
     <button id="n-prev" title="k">‹ Prev</button><button id="n-next" title="j">Next ›</button><button class="primary" id="n-todo" title="Space">Next to do »</button></div>`;
   if (it) h += `<div class="flag"><b>Flagged</b> ${it.kinds.map(k => `<span class="badge">${k}</span>`).join("")}<ul>${it.reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul></div>`;
   h += `<div class="lbl">Print (scan)</div><canvas id="strip" height="10"></canvas>`;
-  h += `<div class="lbl">OCR</div><div class="linetext">${lineHTML(p, li)}</div>`;
+  h += `<div class="lbl">OCR</div><div class="linetext">${range(li, liLast).map(l => lineHTML(p, l)).join("<br>")}</div>`;
   // the decision as it stands
   if (d) {
     const when = d.at ? new Date(d.at) : null;
     const detail = d.status === "keep" ? deva(d.old) : d.status === "fix" ? `${deva(d.old)} → <b>${deva(d.new)}</b>` : `<b>${deva(d.new != null ? d.new : d.old)} [?]</b>` + (d.new != null ? ` <span class="muted">(OCR ${esc(show(d.old))})</span>` : "");
-    h += `<div class="decided ${d.status}"><b>✓ ${LABEL[d.status]}:</b><span>${detail}</span>
+    h += `<div class="decided ${d.status}"><b>✓ ${d.by === "auto" ? "Auto-resolved" : LABEL[d.status]}:</b><span>${detail}</span>${d.by === "auto" ? `<span class="muted">${esc(d.rule || "")}</span>` : ""}
       ${!exact ? `<span class="muted">(decided as part of a longer span)</span>` : ""}
-      <span class="muted">· saved ${when ? when.toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : ""}</span><button class="link" id="b-undo">Undo (u)</button></div>`;
+      <span class="muted">· saved ${when ? when.toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : ""}</span><button class="link" id="b-undo">${d.by === "auto" ? "Un-resolve (u)" : "Undo (u)"}</button></div>`;
   } else {
     h += `<div class="decided none">Not decided yet: choose below.</div>`;
   }
   // the options
-  const typedVal = d && d.new != null ? d.new : old;
+  const typedVal = d && d.new != null ? d.new : cur != null ? cur : old;
   const chosen = (kind, val) => d && exact && ((kind === "keep" && d.status === "keep") || (kind === "sugg" && d.status === "fix" && d.new === val) || (kind === "doubt" && d.status === "doubt"));
   h += `<div class="opts">`;
-  h += `<button class="opt ${chosen("keep") ? "chosen" : ""}" id="o-keep"><kbd class="k">x</kbd><span class="what">OCR is right</span><span class="txt">${esc(show(old))}</span></button>`;
+  if (cur != null) h += `<div class="decided none" style="margin-top:8px">${inner.length} word(s) here are already decided (${inner.map(k => esc(show(S.dec.items[k].old)) + " → " + esc(show(S.dec.items[k].new ?? S.dec.items[k].old))).slice(0, 4).join(", ")}${inner.length > 4 ? ", …" : ""}). The choices below start from the text as it reads now; those decisions are kept inside this one.</div>`;
+  h += `<button class="opt ${chosen("keep") ? "chosen" : ""}" id="o-keep"><kbd class="k">x</kbd><span class="what">${cur != null ? "Text is right (as it reads now)" : "OCR is right"}</span><span class="txt">${esc(show(cur != null ? cur : old))}</span></button>`;
   sugg.slice(0, 9).forEach((s, i) => {
     h += `<button class="opt ${chosen("sugg", s) ? "chosen" : ""}" data-s="${i}"><kbd class="k">${i + 1}</kbd><span class="what">Use suggestion</span><span class="txt">${esc(show(s))}</span></button>`;
   });
   const typedChosen = d && exact && d.status === "fix" && !sugg.includes(d.new);
   h += `<div class="opt typed ${typedChosen ? "chosen" : ""}"><kbd class="k">e</kbd><span class="what">Type the reading</span>
-      <span class="field"><input class="edit" id="edit" value="${esc(typedVal)}" spellcheck="false" autocomplete="off" placeholder="empty = delete this span"><button class="primary" id="o-save" title="Enter">Save</button></span>
-      <span class="sub">starts as the OCR text · Enter saves · empty deletes (running heads, page numbers)</span></div>`;
+      <span class="field"><textarea class="edit" id="edit" rows="${Math.min(6, typedVal.split("\n").length)}" spellcheck="false" autocomplete="off" placeholder="empty = delete this span">${esc(typedVal)}</textarea><button class="primary" id="o-save" title="Enter">Save</button></span>
+      <span class="sub">starts as the OCR text · Enter saves · Shift+Enter new line · empty deletes (running heads, page numbers)</span></div>`;
   h += `<button class="opt ${chosen("doubt") ? "chosen" : ""}" id="o-doubt"><kbd class="k">d</kbd><span class="what">Unsure, mark [?]</span><span class="txt" id="doubtpreview"></span>
       <span class="sub">to check against the print later; a reading typed in the box above goes in as a tentative reading</span></button>`;
   h += `</div>`;
   card.innerHTML = h;
   wireNav();
   const edit = $("#edit");
-  const updDoubt = () => { const v = edit.value.normalize("NFC"); $("#doubtpreview").textContent = (v === old ? show(old) : show(v)) + " [?]"; };
+  const updDoubt = () => { const v = edit.value.normalize("NFC"); $("#doubtpreview").textContent = show(v) + " [?]"; };
   updDoubt();
   edit.addEventListener("input", updDoubt);
   edit.addEventListener("keydown", e => {
-    if (e.key === "Enter") { e.preventDefault(); act("fix", edit.value.normalize("NFC")); }
+    if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); act("fix", edit.value.normalize("NFC")); }
     else if (e.key === "Escape") { e.preventDefault(); edit.blur(); }
   });
   $("#o-keep").onclick = () => act("keep");
@@ -683,7 +748,7 @@ async function renderCard() {
   card.querySelectorAll(".opt[data-s]").forEach(b => b.onclick = () => act("fix", sugg[+b.dataset.s]));
   card.querySelectorAll(".linetext span").forEach(s => s.onclick = ev => clickWord(s.dataset.id, ev.shiftKey));
   if ($("#b-undo")) $("#b-undo").onclick = () => undo(ids);
-  drawStrip(p, li, ids);
+  drawStrip(p, li, liLast, ids);
 }
 function wireNav() {
   $("#n-prev").onclick = () => stepAll(-1);
@@ -705,12 +770,13 @@ function lineHTML(p, li) {
   return h;
 }
 
-async function drawStrip(p, li, ids) {
+function range(a, b) { const r = []; for (let i = a; i <= b; i++) r.push(i); return r; }
+async function drawStrip(p, li, liLast, ids) {
   const canvas = $("#strip");
   const im = await pageImage(p.n);
   if (!canvas || !canvas.isConnected) return;
   if (!im) { canvas.replaceWith(Object.assign(document.createElement("div"), { className: "muted", textContent: "no page image" })); return; }
-  const lines = [p.lines[li - 1], p.lines[li], p.lines[li + 1]].filter(l => l && l.box);
+  const lines = range(li - 1, liLast + 1).map(i => p.lines[i]).filter(l => l && l.box);
   if (!lines.length) return;
   const W = im.naturalWidth || im.width, H = im.naturalHeight || im.height;
   const cur = p.lines[li].box || lines[0].box;
@@ -770,14 +836,14 @@ function toast(msg, actions = []) {
 function renderPageList() {
   const ul = $("#pagelist");
   const its = S.items.filter(it => it.page === S.page);
-  $("#pagelisthead").textContent = `Page ${S.page}: ${its.length} suspect${its.length === 1 ? "" : "s"}`;
+  $("#pagelisthead").textContent = `${pageLabel(S.page)}: ${its.length} suspect${its.length === 1 ? "" : "s"}`;
   ul.innerHTML = "";
   for (const it of its) {
-    const d = decisionFor(it.words);
+    const d = spanDecision(it.words);
     const li = document.createElement("li");
     if (S.sel.join() === it.words.join()) li.className = "cur";
     li.innerHTML = `<span class="t">${esc(show(it.text))}</span>` +
-      (d ? `<span class="st ${d.status}">${LABEL[d.status]}${d.new != null ? ": " + esc(show(d.new)) : ""}</span>` : it.suggest.length ? `<span class="muted">suggest ${esc(show(it.suggest[0]))}</span>` : "") +
+      (d ? `<span class="st ${d.status}">${d.by === "auto" ? "auto" : LABEL[d.status]}${d.new != null ? ": " + esc(show(d.new)) : ""}</span>` : it.suggest.length ? `<span class="muted">suggest ${esc(show(it.suggest[0]))}</span>` : "") +
       `<span class="k">${it.kinds.join(" ")}</span>`;
     li.onclick = () => selectItem(it, true);
     ul.appendChild(li);
@@ -813,19 +879,25 @@ function renderDrawer() {
   const { problems } = core.check(S.ocr, S.dec, S.idx);
   // by kind
   const kinds = {};
-  for (const it of S.items) for (const k of it.kinds) { kinds[k] = kinds[k] || [0, 0]; kinds[k][1]++; if (decisionFor(it.words)) kinds[k][0]++; }
-  const total = S.items.length, done = S.items.filter(it => decisionFor(it.words)).length;
+  for (const it of S.items) for (const k of it.kinds) { kinds[k] = kinds[k] || [0, 0]; kinds[k][1]++; if (spanDecision(it.words)) kinds[k][0]++; }
+  const total = S.items.length, done = S.items.filter(it => spanDecision(it.words)).length;
   let h = `<p style="margin-top:0"><b>${done}</b> of ${total} suspects decided (${total ? Math.round(100 * done / total) : 0}%), plus ${Math.max(0, all.length - done)} decided by hand · ${S.store.kind === "local" ? "saved in decisions.json" : "kept in this browser"}</p>`;
-  h += `<div class="stats">${["fix", "keep", "doubt"].map(s => `<div class="stat ${s} ${S.drawerFilter === s ? "on" : ""}" data-f="${s}"><b>${cnt[s] || 0}</b>${LABEL[s]}</div>`).join("")}</div>`;
+  const autoN = all.filter(([, d]) => d.by === "auto").length;
+  h += `<div class="stats" style="grid-template-columns:repeat(4,1fr)">${["fix", "keep", "doubt"].map(s => `<div class="stat ${s} ${S.drawerFilter === s ? "on" : ""}" data-f="${s}"><b>${all.filter(([, d]) => d.status === s && d.by !== "auto").length}</b>${LABEL[s]}</div>`).join("")}<div class="stat ${S.drawerFilter === "auto" ? "on" : ""}" data-f="auto"><b>${autoN}</b>Auto-resolved</div></div>`;
+  if (autoN) {
+    const rules = {};
+    all.forEach(([, d]) => { if (d.by === "auto") { const r = (d.rule || "auto").split(" (")[0].replace(/page number \d+/, "page number"); rules[r] = (rules[r] || 0) + 1; } });
+    h += `<details style="margin-bottom:12px"><summary>Auto-resolved by rule (un-resolve a whole rule)</summary><table class="kinds">${Object.entries(rules).sort((a, b) => b[1] - a[1]).map(([r, n]) => `<tr><td>${esc(r)}</td><td>${n}</td><td><button class="link" data-unrule="${esc(r)}">un-resolve all ${n}</button></td></tr>`).join("")}</table></details>`;
+  }
   h += `<table class="kinds">${Object.entries(kinds).sort((a, b) => b[1][1] - a[1][1]).map(([k, [a, b]]) => `<tr><td>${k}</td><td>${a} / ${b}</td><td><span class="bar" style="width:100%;display:block"><i style="width:${100 * a / b}%"></i></span></td></tr>`).join("")}</table>`;
   if (problems.length) h += `<div class="problems"><b>${problems.length} decision(s) cannot be applied</b><ul>${problems.slice(0, 20).map(p => `<li>${esc(p[0])}: ${esc(p[1])}</li>`).join("")}</ul></div>`;
   h += `<div class="dbtns"><button class="primary" id="d-clean">Download clean text</button><button id="d-export">Export decisions</button><button id="d-import">Import decisions</button><button id="d-bulk">Bulk-decide shown suspects…</button></div>`;
-  let rows = all.filter(([, d]) => !S.drawerFilter || d.status === S.drawerFilter);
+  let rows = all.filter(([, d]) => !S.drawerFilter || (S.drawerFilter === "auto" ? d.by === "auto" : d.status === S.drawerFilter && d.by !== "auto"));
   rows.sort((a, b) => S.idx.has(a[0]) && S.idx.has(b[0]) ? cmpPos(a[0], b[0]) : 0);
-  h += `<h3 style="font-size:14px;margin:6px 0">${S.drawerFilter ? LABEL[S.drawerFilter] : "All decisions"} (${rows.length})${S.drawerFilter ? ` <button class="link" data-f="">show all</button>` : ""}</h3>`;
+  h += `<h3 style="font-size:14px;margin:6px 0">${S.drawerFilter === "auto" ? "Auto-resolved" : S.drawerFilter ? LABEL[S.drawerFilter] : "All decisions"} (${rows.length})${S.drawerFilter ? ` <button class="link" data-f="">show all</button>` : ""}</h3>`;
   h += `<table class="drows">${rows.slice(0, S.drawerLimit).map(([k, d]) => {
     const pg = S.idx.has(k) ? S.idx.get(k)[0].n : "?";
-    return `<tr data-k="${esc(k)}"><td class="muted">p.${pg}</td><td class="t">${esc(show(d.old || ""))}</td><td><span class="st ${d.status}">${LABEL[d.status]}</span> ${d.new != null ? `<span class="t">${esc(show(d.new))}</span>` : ""}</td><td class="muted">${d.at ? new Date(d.at).toLocaleDateString() : ""}</td><td><button class="link" data-undo="${esc(k)}" title="undo">undo</button></td></tr>`;
+    return `<tr data-k="${esc(k)}"><td class="muted">p.${pg}</td><td class="t">${esc(show(d.old || ""))}</td><td><span class="st ${d.status}">${d.by === "auto" ? "auto" : LABEL[d.status]}</span> ${d.new != null ? `<span class="t">${esc(show(d.new))}</span>` : ""}</td><td class="muted">${d.at ? new Date(d.at).toLocaleDateString() : ""}</td><td><button class="link" data-undo="${esc(k)}" title="undo">undo</button></td></tr>`;
   }).join("")}</table>`;
   if (rows.length > S.drawerLimit) h += `<p><button id="d-more">Show more (${rows.length - S.drawerLimit} left)</button></p>`;
   body.innerHTML = h;
@@ -834,6 +906,12 @@ function renderDrawer() {
     if (e.target.dataset.undo) return;
     const d = S.dec.items[tr.dataset.k]; if (d && S.idx.has(d.words[0])) selectWords(d.words, true);
     if (window.innerWidth < 860) closeDrawer();
+  });
+  body.querySelectorAll("[data-unrule]").forEach(b => b.onclick = () => {
+    const r = b.dataset.unrule;
+    const keys = Object.entries(S.dec.items).filter(([, d]) => d.by === "auto" && (d.rule || "auto").split(" (")[0].replace(/page number \d+/, "page number") === r).map(([k]) => k);
+    if (!confirm(`Un-resolve all ${keys.length} "${r}"? They become open suspects again, and lipi auto will not re-apply them.`)) return;
+    keys.forEach(dropDecision); rebuildCover(); persist(); render(); toast(`Un-resolved ${keys.length}`);
   });
   body.querySelectorAll("[data-undo]").forEach(b => b.onclick = e => { e.stopPropagation(); const d = S.dec.items[b.dataset.undo]; if (d) undo(d.words); });
   $("#d-clean").onclick = downloadClean;
@@ -866,6 +944,7 @@ $("#importfile").onchange = async e => {
     if (!confirm(`Merge ${n} decisions into yours? Where both decided the same words, the imported one wins.`)) return;
     for (const [k, d] of Object.entries(doc.items)) {
       (d.words || [k]).forEach(w => { if (S.cover.has(w)) delete S.dec.items[S.cover.get(w)]; });
+      rebuildCover();
       S.dec.items[k] = d; rebuildCover();
     }
     persist(); render(); toast(`Imported ${n} decisions`);
@@ -873,7 +952,7 @@ $("#importfile").onchange = async e => {
   e.target.value = "";
 };
 function bulk() {
-  const vis = navItems().filter(it => !decisionFor(it.words));
+  const vis = navItems().filter(it => !spanDecision(it.words));
   if (!vis.length) return alert("No undecided suspects among the kinds shown. Use the kind chips at the top to choose which.");
   const withS = vis.filter(it => it.suggest.length);
   const kinds = [...new Set(vis.flatMap(it => it.kinds))].join(", ");

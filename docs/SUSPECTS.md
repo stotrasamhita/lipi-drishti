@@ -25,9 +25,38 @@ source, optional kind). Rows whose pattern has no Devanagari (ASCII strokes for 
 mostly Devanagari. Seeded from `smriti-kaustubha/docs/ocr-errors.md`. Add a row whenever a book shows a
 recurring misreading, then `lipi suspects BOOK` again.
 
+## Proofreader checks (`lipi proof`, suggestions/proofreader.json)
+
+| kind | check | suggests | notes |
+|---|---|---|---|
+| `word` | the proofreader's word score against gold (unknown word, unseen character trigram, a likelier near-spelling, one edit from a gold word) | the proofreader's suggestion | same threshold as `proof.py check` |
+| `metre` | a verse that does not scan (`\twolineshloka` built from the OCR: text closed by ॥ that splits at one । into two halves of 13–48 syllables, ratio ≤ 4:3) | – | the reasons mark the offending syllables («») and give the pattern; the span is the whole verse |
+
+The input is the OCR with the current decisions applied (run `lipi auto` first, so ASCII dandas and running
+heads are gone) and hyphenated line breaks joined. `lipi proof` also drops `rare` and confidence-only suspects
+on words gold knows (the proofreader's key), e.g. स्थानं, which the `rare` check alone took for a misreading
+of स्नानं. Not run here: the consonant-split checks (`freeword.py`, `tjoin.py`) and the corpus checks; they
+read the .tex texts.
+
+## Auto-resolved (`lipi auto`)
+
+Mechanical suspects decided without asking, as decisions with `"by": "auto"` and the `rule`; each can be
+un-resolved on the review page (one, or a whole rule in the decisions drawer), and an un-resolved one is never
+re-applied (`auto_declined`). `lipi auto BOOK --undo` removes them all. Never touches a span the editor decided.
+
+| rule | when | becomes |
+|---|---|---|
+| `punct: \| → ।`, `punct: \|\| → ॥`, `punct: ।। → ॥` | the whole word, on a mostly-Devanagari page | । / ॥ |
+| `punct: 1 → ।`, `punct: 11 → ॥` (also l, I) | between Devanagari words or at a line end, not alone on its line, no Latin letter or digit next to it, box at least 1.2× as tall as wide | । / ॥ |
+| `layout: page number` | a digits-only line (spaces and stray . : * " allowed) in the top band (ends above 7.5% of the page height) or bottom band (starts below 93%), whose value = PDF page − the book's offset (the offset most such lines agree on, ≥ 3 of them) | deleted; the number goes to pages.json |
+| `layout: running head` / `running foot / signature mark` | a line in the top (bottom) band whose text, digits and punctuation removed, recurs in that band on ≥ 3 pages, or is within 2 character edits of such a line (an OCR-garbled head) | deleted |
+
+Position matters: ॥ श्रीरस्तु ॥ at the head of a chapter recurs on 15 pages of the Vrataratnakara but sits
+below the head band, so it stays. Left for review: page numbers that do not fit the offset (a misread
+number), heads seen on fewer than 3 pages, stamps.
+
 Not here, by design:
-- **Proofreader checks** (gold words, n-grams, metre, consonant splits): run `proof.py` on `clean.txt`.
-  Mapping its hits back to word boxes is planned (docs/PLAN.md, step 3).
+- **The consonant-split and corpus checks**: run on the texts made from `clean.txt`, as for any text.
 - **A proofreading pass** reading the page images: it writes `suggestions/*.json`.
 
 ## Measured on the Vrataratnakara (2026-11-28)

@@ -57,6 +57,22 @@ lipi review books/mybook --pdf book.pdf
 
 `lipi review` opens http://127.0.0.1:8765/, and decisions save to `books/mybook/decisions.json` as you go.
 
+Before reviewing, let the machine take what it can:
+
+```bash
+lipi auto books/mybook
+```
+
+```bash
+lipi proof books/mybook
+```
+
+`lipi auto` resolves the mechanical suspects (ASCII strokes read for dandas, page numbers, running heads,
+decided by page position) as decisions you can un-resolve on the page. `lipi proof` runs the proofreader's
+word and metre checks against gold and puts the hits on the page (`suggestions/proofreader.json`); it needs
+a [proofreader](https://github.com/stotrasamhita/proofreader) checkout next to this one (or `--proofreader PATH`)
+with `./proof.py setup` done once.
+
 ```bash
 lipi apply books/mybook
 ```
@@ -68,6 +84,8 @@ Other commands:
 | command | what it does |
 |---|---|
 | `lipi import DIR... --out BOOK [--pdf X]` | bring in Vision JSON from an earlier run (`completed/<name>/json/`); several DIRs = one PDF split into parts, numbered on |
+| `lipi auto BOOK [--undo]` | auto-resolve dandas, page numbers, running heads (docs/SUSPECTS.md) |
+| `lipi proof BOOK [--proofreader P]` | proofreader word + metre checks onto the page |
 | `lipi info BOOK` | pages, words, confidence, suspects, decisions |
 | `lipi verify BOOK` | check the frozen raw files against `raw/SHA256SUMS` |
 | `lipi suspects BOOK [--vedic] [--confusions F]` | re-run the checks (e.g. after adding rows to `data/confusions.tsv`) |

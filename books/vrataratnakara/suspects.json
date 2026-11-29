@@ -5,14 +5,15 @@
   "lang": "sa",
   "vedic": false,
   "word_min": 0.6,
-  "sym_min": 0.4
+  "sym_min": 0.4,
+  "gold_known_dropped": 238
  },
  "counts": {
   "layout": 423,
-  "conf": 871,
+  "conf": 744,
   "punct": 892,
   "confusion": 90,
-  "rare": 189,
+  "rare": 77,
   "script": 17
  },
  "items": [
@@ -663,23 +664,6 @@
   {
    "page": 9,
    "words": [
-    "p9.w25"
-   ],
-   "text": "मुहूर्तः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 5.17,
-   "reasons": [
-    "word confidence 0.51",
-    "weak character(s): 'र्तः' 0.23"
-   ],
-   "suggest": [],
-   "id": "p9.w25"
-  },
-  {
-   "page": 9,
-   "words": [
     "p9.w26"
    ],
    "text": "सुमुहूर्तोऽस्त्विति",
@@ -921,24 +905,6 @@
   {
    "page": 10,
    "words": [
-    "p10.w57"
-   ],
-   "text": "येषां",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; तेषां occurs 14x"
-   ],
-   "suggest": [
-    "तेषां"
-   ],
-   "id": "p10.w57"
-  },
-  {
-   "page": 10,
-   "words": [
     "p10.w62"
    ],
    "text": "||",
@@ -1078,24 +1044,6 @@
    ],
    "suggest": [],
    "id": "p11.w3"
-  },
-  {
-   "page": 11,
-   "words": [
-    "p11.w13"
-   ],
-   "text": "दैवी",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; देवी occurs 5x"
-   ],
-   "suggest": [
-    "देवी"
-   ],
-   "id": "p11.w13"
   },
   {
    "page": 11,
@@ -1260,43 +1208,6 @@
     ""
    ],
    "id": "p12.w1"
-  },
-  {
-   "page": 12,
-   "words": [
-    "p12.w3"
-   ],
-   "text": "मुखे",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; मुखं occurs 12x"
-   ],
-   "suggest": [
-    "मुखं",
-    "मुने"
-   ],
-   "id": "p12.w3"
-  },
-  {
-   "page": 12,
-   "words": [
-    "p12.w5"
-   ],
-   "text": "कण्ठे",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; कण्ठं occurs 15x"
-   ],
-   "suggest": [
-    "कण्ठं"
-   ],
-   "id": "p12.w5"
   },
   {
    "page": 12,
@@ -1469,40 +1380,6 @@
     "॥"
    ],
    "id": "p12.w94"
-  },
-  {
-   "page": 12,
-   "words": [
-    "p12.w99"
-   ],
-   "text": "कविं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; कटिं occurs 13x"
-   ],
-   "suggest": [
-    "कटिं"
-   ],
-   "id": "p12.w99"
-  },
-  {
-   "page": 12,
-   "words": [
-    "p12.w116"
-   ],
-   "text": "अर्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.32"
-   ],
-   "suggest": [],
-   "id": "p12.w116"
   },
   {
    "page": 12,
@@ -1736,44 +1613,6 @@
   {
    "page": 14,
    "words": [
-    "p14.w67"
-   ],
-   "text": "अस्य",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; तस्य occurs 49x"
-   ],
-   "suggest": [
-    "तस्य",
-    "अद्य",
-    "यस्य"
-   ],
-   "id": "p14.w67"
-  },
-  {
-   "page": 14,
-   "words": [
-    "p14.w75"
-   ],
-   "text": "ऋषयः",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; ऋषिः occurs 7x"
-   ],
-   "suggest": [
-    "ऋषिः"
-   ],
-   "id": "p14.w75"
-  },
-  {
-   "page": 14,
-   "words": [
     "p14.w95"
    ],
    "text": "सिद्धयर्थे",
@@ -1811,54 +1650,6 @@
   {
    "page": 14,
    "words": [
-    "p14.w104"
-   ],
-   "text": "ह्रां",
-   "kinds": [
-    "conf"
-   ],
-   "score": 11.32,
-   "reasons": [
-    "word confidence 0.19"
-   ],
-   "suggest": [],
-   "id": "p14.w104"
-  },
-  {
-   "page": 14,
-   "words": [
-    "p14.w107"
-   ],
-   "text": "ह्रीं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 10.75,
-   "reasons": [
-    "word confidence 0.21"
-   ],
-   "suggest": [],
-   "id": "p14.w107"
-  },
-  {
-   "page": 14,
-   "words": [
-    "p14.w116"
-   ],
-   "text": "ह्रौं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 10.97,
-   "reasons": [
-    "word confidence 0.20"
-   ],
-   "suggest": [],
-   "id": "p14.w116"
-  },
-  {
-   "page": 14,
-   "words": [
     "p14.w119"
    ],
    "text": "हः",
@@ -1871,54 +1662,6 @@
    ],
    "suggest": [],
    "id": "p14.w119"
-  },
-  {
-   "page": 14,
-   "words": [
-    "p14.w122"
-   ],
-   "text": "ह्रीं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 11.22,
-   "reasons": [
-    "word confidence 0.19"
-   ],
-   "suggest": [],
-   "id": "p14.w122"
-  },
-  {
-   "page": 14,
-   "words": [
-    "p14.w125"
-   ],
-   "text": "हूं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 8.18,
-   "reasons": [
-    "word confidence 0.31"
-   ],
-   "suggest": [],
-   "id": "p14.w125"
-  },
-  {
-   "page": 14,
-   "words": [
-    "p14.w130"
-   ],
-   "text": "ह्रौं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 11.42,
-   "reasons": [
-    "word confidence 0.18"
-   ],
-   "suggest": [],
-   "id": "p14.w130"
   },
   {
    "page": 14,
@@ -2008,56 +1751,6 @@
   {
    "page": 15,
    "words": [
-    "p15.w27"
-   ],
-   "text": "ह्रां",
-   "kinds": [
-    "conf"
-   ],
-   "score": 8.47,
-   "reasons": [
-    "word confidence 0.30"
-   ],
-   "suggest": [],
-   "id": "p15.w27"
-  },
-  {
-   "page": 15,
-   "words": [
-    "p15.w29"
-   ],
-   "text": "क्रों",
-   "kinds": [
-    "conf"
-   ],
-   "score": 3.82,
-   "reasons": [
-    "word confidence 0.49"
-   ],
-   "suggest": [],
-   "id": "p15.w29"
-  },
-  {
-   "page": 15,
-   "words": [
-    "p15.w43"
-   ],
-   "text": "प्राणः",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; प्रातः occurs 9x"
-   ],
-   "suggest": [
-    "प्रातः"
-   ],
-   "id": "p15.w43"
-  },
-  {
-   "page": 15,
-   "words": [
     "p15.w56"
    ],
    "text": "श्रोत्रजिह्वाघ्राणैः",
@@ -2105,24 +1798,6 @@
     "॥"
    ],
    "id": "p15.w73"
-  },
-  {
-   "page": 15,
-   "words": [
-    "p15.w82"
-   ],
-   "text": "धेहि",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; देहि occurs 19x"
-   ],
-   "suggest": [
-    "देहि"
-   ],
-   "id": "p15.w82"
   },
   {
    "page": 15,
@@ -2391,23 +2066,6 @@
     "।"
    ],
    "id": "p16.w82"
-  },
-  {
-   "page": 16,
-   "words": [
-    "p16.w89"
-   ],
-   "text": "अर्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 3.02,
-   "reasons": [
-    "word confidence 0.60",
-    "weak character(s): 'र्घ्यं' 0.31"
-   ],
-   "suggest": [],
-   "id": "p16.w89"
   },
   {
    "page": 16,
@@ -2736,24 +2394,6 @@
   {
    "page": 17,
    "words": [
-    "p17.w110"
-   ],
-   "text": "घृतम्",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; कृतम् occurs 5x"
-   ],
-   "suggest": [
-    "कृतम्"
-   ],
-   "id": "p17.w110"
-  },
-  {
-   "page": 17,
-   "words": [
     "p17.w117",
     "p17.w118"
    ],
@@ -2879,22 +2519,6 @@
   {
    "page": 18,
    "words": [
-    "p18.w60"
-   ],
-   "text": "याः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 6.0,
-   "reasons": [
-    "word confidence 0.40"
-   ],
-   "suggest": [],
-   "id": "p18.w60"
-  },
-  {
-   "page": 18,
-   "words": [
     "p18.w69"
    ],
    "text": "मुञ्चन्त्वगृहसः",
@@ -2923,25 +2547,6 @@
    ],
    "suggest": [],
    "id": "p18.w77"
-  },
-  {
-   "page": 18,
-   "words": [
-    "p18.w113"
-   ],
-   "text": "तस्मा",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; तस्या occurs 6x"
-   ],
-   "suggest": [
-    "तस्या",
-    "तस्मै"
-   ],
-   "id": "p18.w113"
   },
   {
    "page": 18,
@@ -4348,22 +3953,6 @@
   {
    "page": 26,
    "words": [
-    "p26.w113"
-   ],
-   "text": "विश्वोद्गतेः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'द्ग' 0.24"
-   ],
-   "suggest": [],
-   "id": "p26.w113"
-  },
-  {
-   "page": 26,
-   "words": [
     "p26.w119"
    ],
    "text": "||",
@@ -4729,11 +4318,11 @@
    ],
    "score": 1.5,
    "reasons": [
-    "occurs once; नात्र occurs 8x"
+    "occurs once; परत्र occurs 8x"
    ],
    "suggest": [
-    "नात्र",
-    "परत्र"
+    "परत्र",
+    "नात्र"
    ],
    "id": "p28.w41"
   },
@@ -4945,22 +4534,6 @@
    ],
    "suggest": [],
    "id": "p29.w59"
-  },
-  {
-   "page": 29,
-   "words": [
-    "p29.w83"
-   ],
-   "text": "त्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.07,
-   "reasons": [
-    "word confidence 0.56"
-   ],
-   "suggest": [],
-   "id": "p29.w83"
   },
   {
    "page": 29,
@@ -5325,23 +4898,6 @@
   {
    "page": 31,
    "words": [
-    "p31.w65"
-   ],
-   "text": "दृष्ट्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 5.2,
-   "reasons": [
-    "word confidence 0.51",
-    "weak character(s): 'ष्ट्वा' 0.27"
-   ],
-   "suggest": [],
-   "id": "p31.w65"
-  },
-  {
-   "page": 31,
-   "words": [
     "p31.w77"
    ],
    "text": ".",
@@ -5430,23 +4986,6 @@
   {
    "page": 32,
    "words": [
-    "p32.w3"
-   ],
-   "text": "शृणुध्वं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 5.77,
-   "reasons": [
-    "word confidence 0.49",
-    "weak character(s): 'शृ' 0.29"
-   ],
-   "suggest": [],
-   "id": "p32.w3"
-  },
-  {
-   "page": 32,
-   "words": [
     "p32.w17"
    ],
    "text": "||",
@@ -5465,23 +5004,6 @@
   {
    "page": 32,
    "words": [
-    "p32.w44"
-   ],
-   "text": "लब्ध्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 4.35,
-   "reasons": [
-    "word confidence 0.55",
-    "weak character(s): 'ब्ध्वा' 0.24"
-   ],
-   "suggest": [],
-   "id": "p32.w44"
-  },
-  {
-   "page": 32,
-   "words": [
     "p32.w47"
    ],
    "text": "||",
@@ -5496,24 +5018,6 @@
     "॥"
    ],
    "id": "p32.w47"
-  },
-  {
-   "page": 32,
-   "words": [
-    "p32.w58"
-   ],
-   "text": "चात्र",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; नात्र occurs 8x"
-   ],
-   "suggest": [
-    "नात्र"
-   ],
-   "id": "p32.w58"
   },
   {
    "page": 32,
@@ -5650,22 +5154,6 @@
    ],
    "suggest": [],
    "id": "p33.w5"
-  },
-  {
-   "page": 33,
-   "words": [
-    "p33.w8"
-   ],
-   "text": "के",
-   "kinds": [
-    "conf"
-   ],
-   "score": 4.67,
-   "reasons": [
-    "word confidence 0.45"
-   ],
-   "suggest": [],
-   "id": "p33.w8"
   },
   {
    "page": 33,
@@ -5934,26 +5422,6 @@
   {
    "page": 34,
    "words": [
-    "p34.w85"
-   ],
-   "text": "ब्राह्मणः",
-   "kinds": [
-    "conf",
-    "rare"
-   ],
-   "score": 3.5,
-   "reasons": [
-    "weak character(s): 'ब्रा' 0.35",
-    "occurs once; ब्राह्मणं occurs 8x"
-   ],
-   "suggest": [
-    "ब्राह्मणं"
-   ],
-   "id": "p34.w85"
-  },
-  {
-   "page": 34,
-   "words": [
     "p34.w92"
    ],
    "text": "अर्भकञ्चापि",
@@ -6070,23 +5538,6 @@
    ],
    "suggest": [],
    "id": "p35.w107"
-  },
-  {
-   "page": 35,
-   "words": [
-    "p35.w131"
-   ],
-   "text": "शुक्ले",
-   "kinds": [
-    "conf"
-   ],
-   "score": 7.38,
-   "reasons": [
-    "word confidence 0.42",
-    "weak character(s): 'क्ले' 0.34"
-   ],
-   "suggest": [],
-   "id": "p35.w131"
   },
   {
    "page": 35,
@@ -6799,41 +6250,6 @@
   {
    "page": 38,
    "words": [
-    "p38.w134"
-   ],
-   "text": "मणिं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 5.95,
-   "reasons": [
-    "word confidence 0.48",
-    "weak character(s): 'णिं' 0.38"
-   ],
-   "suggest": [],
-   "id": "p38.w134"
-  },
-  {
-   "page": 38,
-   "words": [
-    "p38.w156"
-   ],
-   "text": "धार्यं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; कार्यं occurs 6x"
-   ],
-   "suggest": [
-    "कार्यं"
-   ],
-   "id": "p38.w156"
-  },
-  {
-   "page": 38,
-   "words": [
     "p38.w158"
    ],
    "text": "।।",
@@ -6848,56 +6264,6 @@
     "॥"
    ],
    "id": "p38.w158"
-  },
-  {
-   "page": 38,
-   "words": [
-    "p38.w169"
-   ],
-   "text": "पुरी",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; पुरा occurs 19x"
-   ],
-   "suggest": [
-    "पुरा"
-   ],
-   "id": "p38.w169"
-  },
-  {
-   "page": 38,
-   "words": [
-    "p38.w183"
-   ],
-   "text": "ऽयं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'ऽ' 0.36"
-   ],
-   "suggest": [],
-   "id": "p38.w183"
-  },
-  {
-   "page": 38,
-   "words": [
-    "p38.w195"
-   ],
-   "text": "दृष्ट्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 1.3,
-   "reasons": [
-    "word confidence 0.59"
-   ],
-   "suggest": [],
-   "id": "p38.w195"
   },
   {
    "page": 38,
@@ -6998,56 +6364,6 @@
   {
    "page": 39,
    "words": [
-    "p39.w13"
-   ],
-   "text": "ददौ",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.7,
-   "reasons": [
-    "word confidence 0.53"
-   ],
-   "suggest": [],
-   "id": "p39.w13"
-  },
-  {
-   "page": 39,
-   "words": [
-    "p39.w49"
-   ],
-   "text": "पुरीं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'रीं' 0.40"
-   ],
-   "suggest": [],
-   "id": "p39.w49"
-  },
-  {
-   "page": 39,
-   "words": [
-    "p39.w55"
-   ],
-   "text": "नायाति",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; नायामि occurs 24x"
-   ],
-   "suggest": [
-    "नायामि"
-   ],
-   "id": "p39.w55"
-  },
-  {
-   "page": 39,
-   "words": [
     "p39.w84"
    ],
    "text": "वाहनमुतं",
@@ -7081,23 +6397,6 @@
   {
    "page": 39,
    "words": [
-    "p39.w89"
-   ],
-   "text": "दृष्ट्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 5.1,
-   "reasons": [
-    "word confidence 0.52",
-    "weak character(s): 'ष्ट्वा' 0.30"
-   ],
-   "suggest": [],
-   "id": "p39.w89"
-  },
-  {
-   "page": 39,
-   "words": [
     "p39.w132"
    ],
    "text": "।।",
@@ -7114,23 +6413,6 @@
     "॥"
    ],
    "id": "p39.w132"
-  },
-  {
-   "page": 39,
-   "words": [
-    "p39.w173"
-   ],
-   "text": "शङ्खं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 3.85,
-   "reasons": [
-    "word confidence 0.57",
-    "weak character(s): 'ङ्खं' 0.35"
-   ],
-   "suggest": [],
-   "id": "p39.w173"
   },
   {
    "page": 39,
@@ -7242,24 +6524,6 @@
   {
    "page": 40,
    "words": [
-    "p40.w93"
-   ],
-   "text": "चक्रू",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; चक्रे occurs 9x"
-   ],
-   "suggest": [
-    "चक्रे"
-   ],
-   "id": "p40.w93"
-  },
-  {
-   "page": 40,
-   "words": [
     "p40.w96"
    ],
    "text": "।।",
@@ -7310,24 +6574,6 @@
     "॥"
    ],
    "id": "p40.w175"
-  },
-  {
-   "page": 40,
-   "words": [
-    "p40.w198"
-   ],
-   "text": "पापी",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; पापं occurs 18x"
-   ],
-   "suggest": [
-    "पापं"
-   ],
-   "id": "p40.w198"
   },
   {
    "page": 41,
@@ -7402,22 +6648,6 @@
    ],
    "suggest": [],
    "id": "p41.w25"
-  },
-  {
-   "page": 41,
-   "words": [
-    "p41.w26"
-   ],
-   "text": "तच्छ्रुत्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'च्छ्रु' 0.33"
-   ],
-   "suggest": [],
-   "id": "p41.w26"
   },
   {
    "page": 41,
@@ -7639,58 +6869,6 @@
    ],
    "suggest": [],
    "id": "p42.w65"
-  },
-  {
-   "page": 42,
-   "words": [
-    "p42.w103"
-   ],
-   "text": "सोमो",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; सोमा occurs 12x"
-   ],
-   "suggest": [
-    "सोमा"
-   ],
-   "id": "p42.w103"
-  },
-  {
-   "page": 42,
-   "words": [
-    "p42.w107"
-   ],
-   "text": "दृष्ट्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 1.58,
-   "reasons": [
-    "word confidence 0.58"
-   ],
-   "suggest": [],
-   "id": "p42.w107"
-  },
-  {
-   "page": 42,
-   "words": [
-    "p42.w200"
-   ],
-   "text": "तमेव",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; तदेव occurs 5x"
-   ],
-   "suggest": [
-    "तदेव"
-   ],
-   "id": "p42.w200"
   },
   {
    "page": 42,
@@ -8007,24 +7185,6 @@
   {
    "page": 44,
    "words": [
-    "p44.w77"
-   ],
-   "text": "रूपं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; धूपं occurs 18x"
-   ],
-   "suggest": [
-    "धूपं"
-   ],
-   "id": "p44.w77"
-  },
-  {
-   "page": 44,
-   "words": [
     "p44.w94"
    ],
    "text": "येति",
@@ -8190,22 +7350,6 @@
   {
    "page": 46,
    "words": [
-    "p46.w12"
-   ],
-   "text": "शुक्लाम्बरधरं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'क्ला' 0.23"
-   ],
-   "suggest": [],
-   "id": "p46.w12"
-  },
-  {
-   "page": 46,
-   "words": [
     "p46.w19"
    ],
    "text": "||",
@@ -8236,40 +7380,6 @@
    ],
    "suggest": [],
    "id": "p46.w32"
-  },
-  {
-   "page": 46,
-   "words": [
-    "p46.w34"
-   ],
-   "text": "सिद्ध्यर्थं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 3.4,
-   "reasons": [
-    "word confidence 0.58",
-    "weak character(s): 'द्ध्य' 0.26"
-   ],
-   "suggest": [],
-   "id": "p46.w34"
-  },
-  {
-   "page": 46,
-   "words": [
-    "p46.w72"
-   ],
-   "text": "ग्राह्या",
-   "kinds": [
-    "conf"
-   ],
-   "score": 6.8,
-   "reasons": [
-    "word confidence 0.45",
-    "weak character(s): 'ग्रा' 0.38"
-   ],
-   "suggest": [],
-   "id": "p46.w72"
   },
   {
    "page": 46,
@@ -8377,24 +7487,6 @@
    ],
    "suggest": [],
    "id": "p47.w94"
-  },
-  {
-   "page": 47,
-   "words": [
-    "p47.w110"
-   ],
-   "text": "जानते",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; जायते occurs 11x"
-   ],
-   "suggest": [
-    "जायते"
-   ],
-   "id": "p47.w110"
   },
   {
    "page": 47,
@@ -8519,22 +7611,6 @@
     "॥"
    ],
    "id": "p48.w26"
-  },
-  {
-   "page": 48,
-   "words": [
-    "p48.w35"
-   ],
-   "text": "गृहाणार्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.37"
-   ],
-   "suggest": [],
-   "id": "p48.w35"
   },
   {
    "page": 48,
@@ -8912,23 +7988,6 @@
   {
    "page": 50,
    "words": [
-    "p50.w23"
-   ],
-   "text": "शुभैः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 7.75,
-   "reasons": [
-    "word confidence 0.41",
-    "weak character(s): 'भैः' 0.38"
-   ],
-   "suggest": [],
-   "id": "p50.w23"
-  },
-  {
-   "page": 50,
-   "words": [
     "p50.w36"
    ],
    "text": "||",
@@ -9032,40 +8091,6 @@
     "॥"
    ],
    "id": "p51.w4"
-  },
-  {
-   "page": 51,
-   "words": [
-    "p51.w13"
-   ],
-   "text": "ॐ",
-   "kinds": [
-    "conf"
-   ],
-   "score": 1.9,
-   "reasons": [
-    "word confidence 0.56"
-   ],
-   "suggest": [],
-   "id": "p51.w13"
-  },
-  {
-   "page": 51,
-   "words": [
-    "p51.w36"
-   ],
-   "text": "जटिला",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; जटिलं occurs 9x"
-   ],
-   "suggest": [
-    "जटिलं"
-   ],
-   "id": "p51.w36"
   },
   {
    "page": 51,
@@ -9483,24 +8508,6 @@
   {
    "page": 54,
    "words": [
-    "p54.w43"
-   ],
-   "text": "वक्रे",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; चक्रे occurs 9x"
-   ],
-   "suggest": [
-    "चक्रे"
-   ],
-   "id": "p54.w43"
-  },
-  {
-   "page": 54,
-   "words": [
     "p54.w48"
    ],
    "text": "||",
@@ -9515,22 +8522,6 @@
     "॥"
    ],
    "id": "p54.w48"
-  },
-  {
-   "page": 54,
-   "words": [
-    "p54.w58"
-   ],
-   "text": "मह्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'ह्यं' 0.39"
-   ],
-   "suggest": [],
-   "id": "p54.w58"
   },
   {
    "page": 54,
@@ -9640,23 +8631,6 @@
   {
    "page": 55,
    "words": [
-    "p55.w52"
-   ],
-   "text": "शृणुध्वं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 6.6,
-   "reasons": [
-    "word confidence 0.46",
-    "weak character(s): 'शृ' 0.38"
-   ],
-   "suggest": [],
-   "id": "p55.w52"
-  },
-  {
-   "page": 55,
-   "words": [
     "p55.w83"
    ],
    "text": "एतद्वतं",
@@ -9710,24 +8684,6 @@
   {
    "page": 56,
    "words": [
-    "p56.w50"
-   ],
-   "text": "सोऽपि",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; साऽपि occurs 5x"
-   ],
-   "suggest": [
-    "साऽपि"
-   ],
-   "id": "p56.w50"
-  },
-  {
-   "page": 56,
-   "words": [
     "p56.w61"
    ],
    "text": "।।",
@@ -9742,24 +8698,6 @@
     "॥"
    ],
    "id": "p56.w61"
-  },
-  {
-   "page": 56,
-   "words": [
-    "p56.w70"
-   ],
-   "text": "युद्धं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; शुद्धं occurs 5x"
-   ],
-   "suggest": [
-    "शुद्धं"
-   ],
-   "id": "p56.w70"
   },
   {
    "page": 56,
@@ -9794,41 +8732,6 @@
     "॥"
    ],
    "id": "p56.w111"
-  },
-  {
-   "page": 56,
-   "words": [
-    "p56.w129"
-   ],
-   "text": "दृष्ट्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 7.65,
-   "reasons": [
-    "word confidence 0.41",
-    "weak character(s): 'ष्ट्वा' 0.28"
-   ],
-   "suggest": [],
-   "id": "p56.w129"
-  },
-  {
-   "page": 57,
-   "words": [
-    "p57.w16"
-   ],
-   "text": "यातौ",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; याति occurs 7x"
-   ],
-   "suggest": [
-    "याति"
-   ],
-   "id": "p57.w16"
   },
   {
    "page": 57,
@@ -9951,24 +8854,6 @@
     "॥"
    ],
    "id": "p57.w95"
-  },
-  {
-   "page": 57,
-   "words": [
-    "p57.w101"
-   ],
-   "text": "मतिम्",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; गतिम् occurs 7x"
-   ],
-   "suggest": [
-    "गतिम्"
-   ],
-   "id": "p57.w101"
   },
   {
    "page": 57,
@@ -10136,24 +9021,6 @@
   {
    "page": 60,
    "words": [
-    "p60.w21"
-   ],
-   "text": "पिधाय",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; निधाय occurs 7x"
-   ],
-   "suggest": [
-    "निधाय"
-   ],
-   "id": "p60.w21"
-  },
-  {
-   "page": 60,
-   "words": [
     "p60.w45"
    ],
    "text": "||",
@@ -10188,24 +9055,6 @@
   {
    "page": 60,
    "words": [
-    "p60.w79"
-   ],
-   "text": "पूजा-",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; पूजां occurs 29x"
-   ],
-   "suggest": [
-    "पूजां"
-   ],
-   "id": "p60.w79"
-  },
-  {
-   "page": 60,
-   "words": [
     "p60.w90"
    ],
    "text": "॥",
@@ -10234,22 +9083,6 @@
    ],
    "suggest": [],
    "id": "p60.w106"
-  },
-  {
-   "page": 60,
-   "words": [
-    "p60.w118"
-   ],
-   "text": "चक्रुः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 3.07,
-   "reasons": [
-    "word confidence 0.52"
-   ],
-   "suggest": [],
-   "id": "p60.w118"
   },
   {
    "page": 61,
@@ -10305,24 +9138,6 @@
   {
    "page": 61,
    "words": [
-    "p61.w71"
-   ],
-   "text": "गेहे",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; गृहे occurs 10x"
-   ],
-   "suggest": [
-    "गृहे"
-   ],
-   "id": "p61.w71"
-  },
-  {
-   "page": 61,
-   "words": [
     "p61.w101"
    ],
    "text": "||",
@@ -10373,22 +9188,6 @@
     ""
    ],
    "id": "p62.w2"
-  },
-  {
-   "page": 62,
-   "words": [
-    "p62.w34"
-   ],
-   "text": "गृहाणार्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.40"
-   ],
-   "suggest": [],
-   "id": "p62.w34"
   },
   {
    "page": 62,
@@ -10607,22 +9406,6 @@
     ""
    ],
    "id": "p64.w2"
-  },
-  {
-   "page": 64,
-   "words": [
-    "p64.w90"
-   ],
-   "text": "जगद्धात्र्यै",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'त्र्यै' 0.38"
-   ],
-   "suggest": [],
-   "id": "p64.w90"
   },
   {
    "page": 64,
@@ -10889,22 +9672,6 @@
   {
    "page": 67,
    "words": [
-    "p67.w3"
-   ],
-   "text": "ओं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 5.2,
-   "reasons": [
-    "word confidence 0.43"
-   ],
-   "suggest": [],
-   "id": "p67.w3"
-  },
-  {
-   "page": 67,
-   "words": [
     "p67.w5"
    ],
    "text": ":",
@@ -11021,24 +9788,6 @@
     "॥"
    ],
    "id": "p67.w83"
-  },
-  {
-   "page": 67,
-   "words": [
-    "p67.w89"
-   ],
-   "text": "यच्छ",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; गच्छ occurs 6x"
-   ],
-   "suggest": [
-    "गच्छ"
-   ],
-   "id": "p67.w89"
   },
   {
    "page": 67,
@@ -11337,22 +10086,6 @@
   {
    "page": 69,
    "words": [
-    "p69.w11"
-   ],
-   "text": "गृहाणार्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.36"
-   ],
-   "suggest": [],
-   "id": "p69.w11"
-  },
-  {
-   "page": 69,
-   "words": [
     "p69.w24"
    ],
    "text": "||",
@@ -11419,24 +10152,6 @@
     "॥"
    ],
    "id": "p69.w52"
-  },
-  {
-   "page": 69,
-   "words": [
-    "p69.w55"
-   ],
-   "text": "कृतया",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; कृपया occurs 8x"
-   ],
-   "suggest": [
-    "कृपया"
-   ],
-   "id": "p69.w55"
   },
   {
    "page": 69,
@@ -11846,22 +10561,6 @@
   {
    "page": 73,
    "words": [
-    "p73.w30"
-   ],
-   "text": "अर्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.33"
-   ],
-   "suggest": [],
-   "id": "p73.w30"
-  },
-  {
-   "page": 73,
-   "words": [
     "p73.w46"
    ],
    "text": "||",
@@ -11910,22 +10609,6 @@
     "।"
    ],
    "id": "p73.w60"
-  },
-  {
-   "page": 73,
-   "words": [
-    "p73.w80"
-   ],
-   "text": "वस्त्रयुग्मं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'स्त्र' 0.37"
-   ],
-   "suggest": [],
-   "id": "p73.w80"
   },
   {
    "page": 74,
@@ -12414,24 +11097,6 @@
     ""
    ],
    "id": "p77.w1-2"
-  },
-  {
-   "page": 77,
-   "words": [
-    "p77.w21"
-   ],
-   "text": "ब्राह्मणा-",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; ब्राह्मणाय occurs 6x"
-   ],
-   "suggest": [
-    "ब्राह्मणाय"
-   ],
-   "id": "p77.w21"
   },
   {
    "page": 77,
@@ -12944,42 +11609,6 @@
   {
    "page": 80,
    "words": [
-    "p80.w33"
-   ],
-   "text": "गिरः",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; शिरः occurs 16x"
-   ],
-   "suggest": [
-    "शिरः"
-   ],
-   "id": "p80.w33"
-  },
-  {
-   "page": 80,
-   "words": [
-    "p80.w35"
-   ],
-   "text": "सोमं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; सोमा occurs 12x"
-   ],
-   "suggest": [
-    "सोमा"
-   ],
-   "id": "p80.w35"
-  },
-  {
-   "page": 80,
-   "words": [
     "p80.w42"
    ],
    "text": "।",
@@ -13030,22 +11659,6 @@
   {
    "page": 80,
    "words": [
-    "p80.w61"
-   ],
-   "text": "अर्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.39"
-   ],
-   "suggest": [],
-   "id": "p80.w61"
-  },
-  {
-   "page": 80,
-   "words": [
     "p80.w62"
    ],
    "text": "॥",
@@ -13076,22 +11689,6 @@
     "।"
    ],
    "id": "p80.w69"
-  },
-  {
-   "page": 80,
-   "words": [
-    "p80.w71"
-   ],
-   "text": "भर्त्रे",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्त्रे' 0.35"
-   ],
-   "suggest": [],
-   "id": "p80.w71"
   },
   {
    "page": 80,
@@ -13655,22 +12252,6 @@
   {
    "page": 83,
    "words": [
-    "p83.w95"
-   ],
-   "text": "अर्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.35"
-   ],
-   "suggest": [],
-   "id": "p83.w95"
-  },
-  {
-   "page": 83,
-   "words": [
     "p83.w97"
    ],
    "text": "||",
@@ -13976,25 +12557,6 @@
    "id": "p86.w157"
   },
   {
-   "page": 86,
-   "words": [
-    "p86.w172"
-   ],
-   "text": "वरदं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; वरदो occurs 6x"
-   ],
-   "suggest": [
-    "वरदो",
-    "वरदा"
-   ],
-   "id": "p86.w172"
-  },
-  {
    "page": 87,
    "words": [
     "p87.w1",
@@ -14280,24 +12842,6 @@
   {
    "page": 88,
    "words": [
-    "p88.w37"
-   ],
-   "text": "अगस्त्यो",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; अगस्त्यः occurs 5x"
-   ],
-   "suggest": [
-    "अगस्त्यः"
-   ],
-   "id": "p88.w37"
-  },
-  {
-   "page": 88,
-   "words": [
     "p88.w39"
    ],
    "text": "||",
@@ -14477,24 +13021,6 @@
   {
    "page": 89,
    "words": [
-    "p89.w31"
-   ],
-   "text": "मन्त्र-",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; मन्त्रः occurs 14x"
-   ],
-   "suggest": [
-    "मन्त्रः"
-   ],
-   "id": "p89.w31"
-  },
-  {
-   "page": 89,
-   "words": [
     "p89.w33"
    ],
    "text": "||",
@@ -14651,24 +13177,6 @@
     "॥"
    ],
    "id": "p89.w138"
-  },
-  {
-   "page": 89,
-   "words": [
-    "p89.w142"
-   ],
-   "text": "जनम्",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; जलम् occurs 7x"
-   ],
-   "suggest": [
-    "जलम्"
-   ],
-   "id": "p89.w142"
   },
   {
    "page": 90,
@@ -14904,22 +13412,6 @@
   {
    "page": 91,
    "words": [
-    "p91.w98"
-   ],
-   "text": "गृह्णन्तु",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'ह्ण' 0.40"
-   ],
-   "suggest": [],
-   "id": "p91.w98"
-  },
-  {
-   "page": 91,
-   "words": [
     "p91.w107"
    ],
    "text": "|",
@@ -15114,24 +13606,6 @@
     "।"
    ],
    "id": "p93.w64"
-  },
-  {
-   "page": 94,
-   "words": [
-    "p94.w9"
-   ],
-   "text": "मुनि",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; मुने occurs 6x"
-   ],
-   "suggest": [
-    "मुने"
-   ],
-   "id": "p94.w9"
   },
   {
    "page": 94,
@@ -15598,22 +14072,6 @@
   {
    "page": 96,
    "words": [
-    "p96.w89"
-   ],
-   "text": "त्रिः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.95,
-   "reasons": [
-    "word confidence 0.52"
-   ],
-   "suggest": [],
-   "id": "p96.w89"
-  },
-  {
-   "page": 96,
-   "words": [
     "p96.w102"
    ],
    "text": "॥",
@@ -15626,38 +14084,6 @@
    ],
    "suggest": [],
    "id": "p96.w102"
-  },
-  {
-   "page": 96,
-   "words": [
-    "p96.w103"
-   ],
-   "text": "त्रिः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 5.55,
-   "reasons": [
-    "word confidence 0.42"
-   ],
-   "suggest": [],
-   "id": "p96.w103"
-  },
-  {
-   "page": 96,
-   "words": [
-    "p96.w115"
-   ],
-   "text": "त्रिः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 1.15,
-   "reasons": [
-    "word confidence 0.59"
-   ],
-   "suggest": [],
-   "id": "p96.w115"
   },
   {
    "page": 97,
@@ -15697,22 +14123,6 @@
     ""
    ],
    "id": "p97.w3-5"
-  },
-  {
-   "page": 97,
-   "words": [
-    "p97.w76"
-   ],
-   "text": "परेद्युः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'द्युः' 0.18"
-   ],
-   "suggest": [],
-   "id": "p97.w76"
   },
   {
    "page": 97,
@@ -16018,24 +14428,6 @@
    ],
    "suggest": [],
    "id": "p100.w62"
-  },
-  {
-   "page": 100,
-   "words": [
-    "p100.w97"
-   ],
-   "text": "निर्मले",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; निर्मलं occurs 5x"
-   ],
-   "suggest": [
-    "निर्मलं"
-   ],
-   "id": "p100.w97"
   },
   {
    "page": 100,
@@ -16661,24 +15053,6 @@
   {
    "page": 105,
    "words": [
-    "p105.w74"
-   ],
-   "text": "संप्राप्तौ",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; संप्राप्ते occurs 5x"
-   ],
-   "suggest": [
-    "संप्राप्ते"
-   ],
-   "id": "p105.w74"
-  },
-  {
-   "page": 105,
-   "words": [
     "p105.w83"
    ],
    "text": "सुमतेर्दुः",
@@ -16838,22 +15212,6 @@
   {
    "page": 106,
    "words": [
-    "p106.w64"
-   ],
-   "text": "ब्रह्म",
-   "kinds": [
-    "conf"
-   ],
-   "score": 3.05,
-   "reasons": [
-    "word confidence 0.52"
-   ],
-   "suggest": [],
-   "id": "p106.w64"
-  },
-  {
-   "page": 106,
-   "words": [
     "p106.w71"
    ],
    "text": "।।",
@@ -16973,23 +15331,6 @@
     "उवाच-"
    ],
    "id": "p107.w33"
-  },
-  {
-   "page": 107,
-   "words": [
-    "p107.w34"
-   ],
-   "text": "तच्छ्रुत्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 7.45,
-   "reasons": [
-    "word confidence 0.46",
-    "weak character(s): 'च्छ्रु' 0.24, 'त्वा' 0.36"
-   ],
-   "suggest": [],
-   "id": "p107.w34"
   },
   {
    "page": 107,
@@ -17138,24 +15479,6 @@
   {
    "page": 109,
    "words": [
-    "p109.w49"
-   ],
-   "text": "जयम्",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; जलम् occurs 7x"
-   ],
-   "suggest": [
-    "जलम्"
-   ],
-   "id": "p109.w49"
-  },
-  {
-   "page": 109,
-   "words": [
     "p109.w53"
    ],
    "text": "वन्ध्यात्रयहरशुक्कुषष्ठीव्रतविधिः",
@@ -17288,24 +15611,6 @@
   {
    "page": 110,
    "words": [
-    "p110.w72"
-   ],
-   "text": "सर्प",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; सर्व occurs 11x"
-   ],
-   "suggest": [
-    "सर्व"
-   ],
-   "id": "p110.w72"
-  },
-  {
-   "page": 110,
-   "words": [
     "p110.w93"
    ],
    "text": "||",
@@ -17320,22 +15625,6 @@
     "॥"
    ],
    "id": "p110.w93"
-  },
-  {
-   "page": 110,
-   "words": [
-    "p110.w119"
-   ],
-   "text": "अर्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.39"
-   ],
-   "suggest": [],
-   "id": "p110.w119"
   },
   {
    "page": 110,
@@ -17436,25 +15725,6 @@
   {
    "page": 111,
    "words": [
-    "p111.w18"
-   ],
-   "text": "परमो",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; परम् occurs 11x"
-   ],
-   "suggest": [
-    "परम्",
-    "परमं"
-   ],
-   "id": "p111.w18"
-  },
-  {
-   "page": 111,
-   "words": [
     "p111.w26"
    ],
    "text": "||",
@@ -17503,22 +15773,6 @@
    ],
    "suggest": [],
    "id": "p111.w33"
-  },
-  {
-   "page": 111,
-   "words": [
-    "p111.w34"
-   ],
-   "text": "गृह्यतां",
-   "kinds": [
-    "conf"
-   ],
-   "score": 1.1,
-   "reasons": [
-    "word confidence 0.60"
-   ],
-   "suggest": [],
-   "id": "p111.w34"
   },
   {
    "page": 111,
@@ -17702,24 +15956,6 @@
   {
    "page": 112,
    "words": [
-    "p112.w91"
-   ],
-   "text": "दीपः",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; दीपं occurs 32x"
-   ],
-   "suggest": [
-    "दीपं"
-   ],
-   "id": "p112.w91"
-  },
-  {
-   "page": 112,
-   "words": [
     "p112.w95"
    ],
    "text": "रसैष्षभिस्समन्वितम्",
@@ -17786,22 +16022,6 @@
     "।"
    ],
    "id": "p113.w41"
-  },
-  {
-   "page": 113,
-   "words": [
-    "p113.w58"
-   ],
-   "text": "त्रिः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.65,
-   "reasons": [
-    "word confidence 0.53"
-   ],
-   "suggest": [],
-   "id": "p113.w58"
   },
   {
    "page": 113,
@@ -18224,22 +16444,6 @@
    "id": "p116.w132"
   },
   {
-   "page": 116,
-   "words": [
-    "p116.w133"
-   ],
-   "text": "विधिः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.8,
-   "reasons": [
-    "word confidence 0.53"
-   ],
-   "suggest": [],
-   "id": "p116.w133"
-  },
-  {
    "page": 117,
    "words": [
     "p117.w1",
@@ -18472,24 +16676,6 @@
   {
    "page": 118,
    "words": [
-    "p118.w20"
-   ],
-   "text": "ब्राह्मणा",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; ब्राह्मणं occurs 8x"
-   ],
-   "suggest": [
-    "ब्राह्मणं"
-   ],
-   "id": "p118.w20"
-  },
-  {
-   "page": 118,
-   "words": [
     "p118.w33"
    ],
    "text": "॥",
@@ -18574,22 +16760,6 @@
     "॥"
    ],
    "id": "p118.w78"
-  },
-  {
-   "page": 118,
-   "words": [
-    "p118.w83"
-   ],
-   "text": "अर्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.39"
-   ],
-   "suggest": [],
-   "id": "p118.w83"
   },
   {
    "page": 119,
@@ -18794,22 +16964,6 @@
    "id": "p120.w2-3"
   },
   {
-   "page": 120,
-   "words": [
-    "p120.w4"
-   ],
-   "text": "ॐ",
-   "kinds": [
-    "conf"
-   ],
-   "score": 4.55,
-   "reasons": [
-    "word confidence 0.46"
-   ],
-   "suggest": [],
-   "id": "p120.w4"
-  },
-  {
    "page": 121,
    "words": [
     "p121.w1",
@@ -18879,24 +17033,6 @@
    ],
    "suggest": [],
    "id": "p121.w22"
-  },
-  {
-   "page": 121,
-   "words": [
-    "p121.w45"
-   ],
-   "text": "लोकः",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; लोके occurs 6x"
-   ],
-   "suggest": [
-    "लोके"
-   ],
-   "id": "p121.w45"
   },
   {
    "page": 121,
@@ -19668,39 +17804,6 @@
   {
    "page": 124,
    "words": [
-    "p124.w184"
-   ],
-   "text": "ददौ",
-   "kinds": [
-    "conf"
-   ],
-   "score": 4.47,
-   "reasons": [
-    "word confidence 0.46"
-   ],
-   "suggest": [],
-   "id": "p124.w184"
-  },
-  {
-   "page": 124,
-   "words": [
-    "p124.w185"
-   ],
-   "text": "विप्रः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 6.72,
-   "reasons": [
-    "word confidence 0.45",
-    "weak character(s): 'प्रः' 0.37"
-   ],
-   "suggest": [],
-   "id": "p124.w185"
-  },
-  {
-   "page": 124,
-   "words": [
     "p124.w191"
    ],
    "text": "॥",
@@ -19892,24 +17995,6 @@
     "॥"
    ],
    "id": "p125.w154"
-  },
-  {
-   "page": 125,
-   "words": [
-    "p125.w172"
-   ],
-   "text": "यस्या",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; तस्या occurs 6x"
-   ],
-   "suggest": [
-    "तस्या"
-   ],
-   "id": "p125.w172"
   },
   {
    "page": 125,
@@ -20156,24 +18241,6 @@
   {
    "page": 126,
    "words": [
-    "p126.w109"
-   ],
-   "text": "तर्तुं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; कर्तुं occurs 19x"
-   ],
-   "suggest": [
-    "कर्तुं"
-   ],
-   "id": "p126.w109"
-  },
-  {
-   "page": 126,
-   "words": [
     "p126.w138"
    ],
    "text": "गृद्घो",
@@ -20258,23 +18325,6 @@
     "॥"
    ],
    "id": "p126.w199"
-  },
-  {
-   "page": 126,
-   "words": [
-    "p126.w200"
-   ],
-   "text": "गृध्रः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 3.97,
-   "reasons": [
-    "word confidence 0.56",
-    "weak character(s): 'ध्रः' 0.32"
-   ],
-   "suggest": [],
-   "id": "p126.w200"
   },
   {
    "page": 126,
@@ -20445,24 +18495,6 @@
    ],
    "suggest": [],
    "id": "p127.w15"
-  },
-  {
-   "page": 127,
-   "words": [
-    "p127.w35"
-   ],
-   "text": "स्थितौ",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; स्थितः occurs 5x"
-   ],
-   "suggest": [
-    "स्थितः"
-   ],
-   "id": "p127.w35"
   },
   {
    "page": 127,
@@ -20675,22 +18707,6 @@
   {
    "page": 127,
    "words": [
-    "p127.w127"
-   ],
-   "text": "कौ",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.37,
-   "reasons": [
-    "word confidence 0.55"
-   ],
-   "suggest": [],
-   "id": "p127.w127"
-  },
-  {
-   "page": 127,
-   "words": [
     "p127.w136"
    ],
    "text": "॥",
@@ -20703,24 +18719,6 @@
    ],
    "suggest": [],
    "id": "p127.w136"
-  },
-  {
-   "page": 127,
-   "words": [
-    "p127.w145"
-   ],
-   "text": "ब्राह्मणो",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; ब्राह्मणं occurs 8x"
-   ],
-   "suggest": [
-    "ब्राह्मणं"
-   ],
-   "id": "p127.w145"
   },
   {
    "page": 127,
@@ -20755,41 +18753,6 @@
     "॥"
    ],
    "id": "p127.w163"
-  },
-  {
-   "page": 127,
-   "words": [
-    "p127.w164"
-   ],
-   "text": "अस्याः",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; तस्याः occurs 7x"
-   ],
-   "suggest": [
-    "तस्याः",
-    "अस्यां"
-   ],
-   "id": "p127.w164"
-  },
-  {
-   "page": 127,
-   "words": [
-    "p127.w236"
-   ],
-   "text": "को",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.07,
-   "reasons": [
-    "word confidence 0.56"
-   ],
-   "suggest": [],
-   "id": "p127.w236"
   },
   {
    "page": 127,
@@ -20905,23 +18868,6 @@
     "॥"
    ],
    "id": "p128.w11"
-  },
-  {
-   "page": 128,
-   "words": [
-    "p128.w13"
-   ],
-   "text": "दृष्ट्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 5.2,
-   "reasons": [
-    "word confidence 0.51",
-    "weak character(s): 'ष्ट्वा' 0.30"
-   ],
-   "suggest": [],
-   "id": "p128.w13"
   },
   {
    "page": 128,
@@ -21083,42 +19029,6 @@
   {
    "page": 128,
    "words": [
-    "p128.w139"
-   ],
-   "text": "मृतं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; कृतं occurs 10x"
-   ],
-   "suggest": [
-    "कृतं",
-    "घृतं"
-   ],
-   "id": "p128.w139"
-  },
-  {
-   "page": 128,
-   "words": [
-    "p128.w183"
-   ],
-   "text": "स्त्रियं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 3.38,
-   "reasons": [
-    "word confidence 0.58",
-    "weak character(s): 'स्त्रि' 0.40"
-   ],
-   "suggest": [],
-   "id": "p128.w183"
-  },
-  {
-   "page": 128,
-   "words": [
     "p128.w190"
    ],
    "text": "||",
@@ -21149,26 +19059,6 @@
    ],
    "suggest": [],
    "id": "p128.w194"
-  },
-  {
-   "page": 128,
-   "words": [
-    "p128.w221"
-   ],
-   "text": "कृतः",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; कृतं occurs 10x"
-   ],
-   "suggest": [
-    "कृतं",
-    "कृता",
-    "कृते"
-   ],
-   "id": "p128.w221"
   },
   {
    "page": 128,
@@ -21227,22 +19117,6 @@
     "जङ्के"
    ],
    "id": "p129.w21"
-  },
-  {
-   "page": 129,
-   "words": [
-    "p129.w56"
-   ],
-   "text": "भीष्मः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 1.38,
-   "reasons": [
-    "word confidence 0.58"
-   ],
-   "suggest": [],
-   "id": "p129.w56"
   },
   {
    "page": 129,
@@ -21466,25 +19340,6 @@
    ],
    "suggest": [],
    "id": "p130.w5"
-  },
-  {
-   "page": 130,
-   "words": [
-    "p130.w14"
-   ],
-   "text": "कार्ये",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; कार्यं occurs 6x"
-   ],
-   "suggest": [
-    "कार्यं",
-    "कार्या"
-   ],
-   "id": "p130.w14"
   },
   {
    "page": 130,
@@ -21967,24 +19822,6 @@
    "id": "p131.w193"
   },
   {
-   "page": 131,
-   "words": [
-    "p131.w198"
-   ],
-   "text": "द्वयं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; स्वयं occurs 13x"
-   ],
-   "suggest": [
-    "स्वयं"
-   ],
-   "id": "p131.w198"
-  },
-  {
    "page": 132,
    "words": [
     "p132.w1"
@@ -22037,22 +19874,6 @@
     "॥"
    ],
    "id": "p132.w7"
-  },
-  {
-   "page": 132,
-   "words": [
-    "p132.w9"
-   ],
-   "text": "दण्डवद्भूमौ",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'मौ' 0.32"
-   ],
-   "suggest": [],
-   "id": "p132.w9"
   },
   {
    "page": 132,
@@ -22172,22 +19993,6 @@
    ],
    "suggest": [],
    "id": "p133.w104"
-  },
-  {
-   "page": 133,
-   "words": [
-    "p133.w132"
-   ],
-   "text": "स्पृष्ट्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 4.17,
-   "reasons": [
-    "word confidence 0.47"
-   ],
-   "suggest": [],
-   "id": "p133.w132"
   },
   {
    "page": 133,
@@ -22433,24 +20238,6 @@
     "॥"
    ],
    "id": "p135.w116"
-  },
-  {
-   "page": 135,
-   "words": [
-    "p135.w118"
-   ],
-   "text": "कटकं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; कटिं occurs 13x"
-   ],
-   "suggest": [
-    "कटिं"
-   ],
-   "id": "p135.w118"
   },
   {
    "page": 135,
@@ -22891,24 +20678,6 @@
   {
    "page": 140,
    "words": [
-    "p140.w15"
-   ],
-   "text": "महेश्वरः",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; महेश्वरि occurs 10x"
-   ],
-   "suggest": [
-    "महेश्वरि"
-   ],
-   "id": "p140.w15"
-  },
-  {
-   "page": 140,
-   "words": [
     "p140.w48"
    ],
    "text": "||",
@@ -23033,22 +20802,6 @@
    "id": "p140.w111"
   },
   {
-   "page": 140,
-   "words": [
-    "p140.w116"
-   ],
-   "text": "त्रिः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 1.3,
-   "reasons": [
-    "word confidence 0.59"
-   ],
-   "suggest": [],
-   "id": "p140.w116"
-  },
-  {
    "page": 141,
    "words": [
     "p141.w1",
@@ -23082,22 +20835,6 @@
    ],
    "suggest": [],
    "id": "p141.w10"
-  },
-  {
-   "page": 141,
-   "words": [
-    "p141.w23"
-   ],
-   "text": "गृहाणार्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.39"
-   ],
-   "suggest": [],
-   "id": "p141.w23"
   },
   {
    "page": 141,
@@ -23531,23 +21268,6 @@
   {
    "page": 143,
    "words": [
-    "p143.w27"
-   ],
-   "text": "शुभे",
-   "kinds": [
-    "conf"
-   ],
-   "score": 8.55,
-   "reasons": [
-    "word confidence 0.38",
-    "weak character(s): 'शु' 0.35"
-   ],
-   "suggest": [],
-   "id": "p143.w27"
-  },
-  {
-   "page": 143,
-   "words": [
     "p143.w28"
    ],
    "text": "सूपविष्टश्शुभासने",
@@ -23582,22 +21302,6 @@
   {
    "page": 143,
    "words": [
-    "p143.w66"
-   ],
-   "text": "शुभं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 1.28,
-   "reasons": [
-    "word confidence 0.59"
-   ],
-   "suggest": [],
-   "id": "p143.w66"
-  },
-  {
-   "page": 143,
-   "words": [
     "p143.w78"
    ],
    "text": "अधर्मादीननन्तादीन्",
@@ -23610,24 +21314,6 @@
    ],
    "suggest": [],
    "id": "p143.w78"
-  },
-  {
-   "page": 143,
-   "words": [
-    "p143.w88"
-   ],
-   "text": "हृदये",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; हृदयं occurs 11x"
-   ],
-   "suggest": [
-    "हृदयं"
-   ],
-   "id": "p143.w88"
   },
   {
    "page": 143,
@@ -23840,24 +21526,6 @@
   {
    "page": 144,
    "words": [
-    "p144.w132"
-   ],
-   "text": "गुहं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; गृहं occurs 5x"
-   ],
-   "suggest": [
-    "गृहं"
-   ],
-   "id": "p144.w132"
-  },
-  {
-   "page": 144,
-   "words": [
     "p144.w162"
    ],
    "text": "||",
@@ -23965,24 +21633,6 @@
    ],
    "suggest": [],
    "id": "p145.w44"
-  },
-  {
-   "page": 145,
-   "words": [
-    "p145.w46"
-   ],
-   "text": "त्रि-",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; त्रिः occurs 21x"
-   ],
-   "suggest": [
-    "त्रिः"
-   ],
-   "id": "p145.w46"
   },
   {
    "page": 145,
@@ -24097,25 +21747,6 @@
    ],
    "suggest": [],
    "id": "p145.w116"
-  },
-  {
-   "page": 145,
-   "words": [
-    "p145.w144"
-   ],
-   "text": "वसनं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; आसनं occurs 22x"
-   ],
-   "suggest": [
-    "आसनं",
-    "वचनं"
-   ],
-   "id": "p145.w144"
   },
   {
    "page": 145,
@@ -24503,25 +22134,6 @@
   {
    "page": 147,
    "words": [
-    "p147.w159"
-   ],
-   "text": "तस्याथ",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; तस्याः occurs 7x"
-   ],
-   "suggest": [
-    "तस्याः",
-    "तस्यां"
-   ],
-   "id": "p147.w159"
-  },
-  {
-   "page": 147,
-   "words": [
     "p147.w165"
    ],
    "text": "।।",
@@ -24573,41 +22185,6 @@
     ""
    ],
    "id": "p148.w2-3"
-  },
-  {
-   "page": 148,
-   "words": [
-    "p148.w40"
-   ],
-   "text": "चचार",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; चकार occurs 9x"
-   ],
-   "suggest": [
-    "चकार"
-   ],
-   "id": "p148.w40"
-  },
-  {
-   "page": 148,
-   "words": [
-    "p148.w57"
-   ],
-   "text": "दृष्ट्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 4.82,
-   "reasons": [
-    "word confidence 0.53",
-    "weak character(s): 'ष्ट्वा' 0.35"
-   ],
-   "suggest": [],
-   "id": "p148.w57"
   },
   {
    "page": 148,
@@ -24731,24 +22308,6 @@
     "॥"
    ],
    "id": "p148.w168"
-  },
-  {
-   "page": 148,
-   "words": [
-    "p148.w176"
-   ],
-   "text": "कन्याः",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; कन्यां occurs 5x"
-   ],
-   "suggest": [
-    "कन्यां"
-   ],
-   "id": "p148.w176"
   },
   {
    "page": 148,
@@ -25121,24 +22680,6 @@
   {
    "page": 150,
    "words": [
-    "p150.w203"
-   ],
-   "text": "स्थानं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; स्नानं occurs 21x"
-   ],
-   "suggest": [
-    "स्नानं"
-   ],
-   "id": "p150.w203"
-  },
-  {
-   "page": 150,
-   "words": [
     "p150.w210"
    ],
    "text": "॥",
@@ -25238,23 +22779,6 @@
    ],
    "suggest": [],
    "id": "p151.w32"
-  },
-  {
-   "page": 151,
-   "words": [
-    "p151.w38"
-   ],
-   "text": "भ्रष्टराज्यो",
-   "kinds": [
-    "conf"
-   ],
-   "score": 3.12,
-   "reasons": [
-    "word confidence 0.59",
-    "weak character(s): 'ष्ट' 0.21"
-   ],
-   "suggest": [],
-   "id": "p151.w38"
   },
   {
    "page": 151,
@@ -25360,24 +22884,6 @@
    ],
    "suggest": [],
    "id": "p152.w31"
-  },
-  {
-   "page": 152,
-   "words": [
-    "p152.w32"
-   ],
-   "text": "महो-",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; महा- occurs 6x"
-   ],
-   "suggest": [
-    "महा-"
-   ],
-   "id": "p152.w32"
   },
   {
    "page": 152,
@@ -25496,22 +23002,6 @@
    ],
    "suggest": [],
    "id": "p152.w103"
-  },
-  {
-   "page": 152,
-   "words": [
-    "p152.w119"
-   ],
-   "text": "दारिद्र्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'द्र्यं' 0.22"
-   ],
-   "suggest": [],
-   "id": "p152.w119"
   },
   {
    "page": 152,
@@ -25919,24 +23409,6 @@
   {
    "page": 154,
    "words": [
-    "p154.w49"
-   ],
-   "text": "महादेवो",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; महादेवि occurs 10x"
-   ],
-   "suggest": [
-    "महादेवि"
-   ],
-   "id": "p154.w49"
-  },
-  {
-   "page": 154,
-   "words": [
     "p154.w54"
    ],
    "text": "||",
@@ -25983,22 +23455,6 @@
    ],
    "suggest": [],
    "id": "p154.w86"
-  },
-  {
-   "page": 154,
-   "words": [
-    "p154.w107"
-   ],
-   "text": "स्पृष्ट्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.02,
-   "reasons": [
-    "word confidence 0.56"
-   ],
-   "suggest": [],
-   "id": "p154.w107"
   },
   {
    "page": 154,
@@ -26088,38 +23544,6 @@
    ],
    "suggest": [],
    "id": "p155.w72"
-  },
-  {
-   "page": 155,
-   "words": [
-    "p155.w89"
-   ],
-   "text": "अर्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.39"
-   ],
-   "suggest": [],
-   "id": "p155.w89"
-  },
-  {
-   "page": 155,
-   "words": [
-    "p155.w99"
-   ],
-   "text": "अर्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.40"
-   ],
-   "suggest": [],
-   "id": "p155.w99"
   },
   {
    "page": 156,
@@ -26227,39 +23651,6 @@
     "॥"
    ],
    "id": "p156.w37"
-  },
-  {
-   "page": 156,
-   "words": [
-    "p156.w52"
-   ],
-   "text": "स्नानम्",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'स्ना' 0.40"
-   ],
-   "suggest": [],
-   "id": "p156.w52"
-  },
-  {
-   "page": 156,
-   "words": [
-    "p156.w57"
-   ],
-   "text": "वस्त्रं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 3.5,
-   "reasons": [
-    "word confidence 0.58",
-    "weak character(s): 'स्त्रं' 0.38"
-   ],
-   "suggest": [],
-   "id": "p156.w57"
   },
   {
    "page": 156,
@@ -26781,23 +24172,6 @@
   {
    "page": 159,
    "words": [
-    "p159.w45"
-   ],
-   "text": "करिष्ये",
-   "kinds": [
-    "conf"
-   ],
-   "score": 4.6,
-   "reasons": [
-    "word confidence 0.54",
-    "weak character(s): 'ष्ये' 0.29"
-   ],
-   "suggest": [],
-   "id": "p159.w45"
-  },
-  {
-   "page": 159,
-   "words": [
     "p159.w46"
    ],
    "text": "||",
@@ -26970,22 +24344,6 @@
     "॥"
    ],
    "id": "p159.w82"
-  },
-  {
-   "page": 159,
-   "words": [
-    "p159.w98"
-   ],
-   "text": "इदमर्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.39"
-   ],
-   "suggest": [],
-   "id": "p159.w98"
   },
   {
    "page": 159,
@@ -27285,23 +24643,6 @@
   {
    "page": 161,
    "words": [
-    "p161.w55"
-   ],
-   "text": "दृष्ट्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 11.82,
-   "reasons": [
-    "word confidence 0.25",
-    "weak character(s): 'ष्ट्वा' 0.08"
-   ],
-   "suggest": [],
-   "id": "p161.w55"
-  },
-  {
-   "page": 161,
-   "words": [
     "p161.w64"
    ],
    "text": "|",
@@ -27550,40 +24891,6 @@
   {
    "page": 162,
    "words": [
-    "p162.w76"
-   ],
-   "text": "देवा-",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; देवाय occurs 6x"
-   ],
-   "suggest": [
-    "देवाय"
-   ],
-   "id": "p162.w76"
-  },
-  {
-   "page": 162,
-   "words": [
-    "p162.w77"
-   ],
-   "text": "पारे",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'पा' 0.39"
-   ],
-   "suggest": [],
-   "id": "p162.w77"
-  },
-  {
-   "page": 162,
-   "words": [
     "p162.w93"
    ],
    "text": "।",
@@ -27596,24 +24903,6 @@
    ],
    "suggest": [],
    "id": "p162.w93"
-  },
-  {
-   "page": 162,
-   "words": [
-    "p162.w96"
-   ],
-   "text": "मुक्तः",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; मुक्ता occurs 6x"
-   ],
-   "suggest": [
-    "मुक्ता"
-   ],
-   "id": "p162.w96"
   },
   {
    "page": 162,
@@ -27632,22 +24921,6 @@
     "॥"
    ],
    "id": "p162.w104"
-  },
-  {
-   "page": 162,
-   "words": [
-    "p162.w122"
-   ],
-   "text": "पञ्च",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'ञ्च' 0.39"
-   ],
-   "suggest": [],
-   "id": "p162.w122"
   },
   {
    "page": 162,
@@ -27698,41 +24971,6 @@
    ],
    "suggest": [],
    "id": "p162.w163"
-  },
-  {
-   "page": 162,
-   "words": [
-    "p162.w175"
-   ],
-   "text": "मध्ये",
-   "kinds": [
-    "conf"
-   ],
-   "score": 4.3,
-   "reasons": [
-    "word confidence 0.55",
-    "weak character(s): 'ध्ये' 0.35"
-   ],
-   "suggest": [],
-   "id": "p162.w175"
-  },
-  {
-   "page": 162,
-   "words": [
-    "p162.w183"
-   ],
-   "text": "दिव्यो",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; दिव्यं occurs 10x"
-   ],
-   "suggest": [
-    "दिव्यं"
-   ],
-   "id": "p162.w183"
   },
   {
    "page": 162,
@@ -27896,22 +25134,6 @@
   {
    "page": 163,
    "words": [
-    "p163.w111"
-   ],
-   "text": "शङ्करः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'रः' 0.40"
-   ],
-   "suggest": [],
-   "id": "p163.w111"
-  },
-  {
-   "page": 163,
-   "words": [
     "p163.w112"
    ],
    "text": "–",
@@ -27978,43 +25200,6 @@
    "id": "p163.w137"
   },
   {
-   "page": 163,
-   "words": [
-    "p163.w152"
-   ],
-   "text": "कस्मिन्",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; अस्मिन् occurs 13x"
-   ],
-   "suggest": [
-    "अस्मिन्",
-    "तस्मिन्"
-   ],
-   "id": "p163.w152"
-  },
-  {
-   "page": 163,
-   "words": [
-    "p163.w214"
-   ],
-   "text": "नृत्यं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; नित्यं occurs 12x"
-   ],
-   "suggest": [
-    "नित्यं"
-   ],
-   "id": "p163.w214"
-  },
-  {
    "page": 164,
    "words": [
     "p164.w1"
@@ -28049,24 +25234,6 @@
     ""
    ],
    "id": "p164.w2"
-  },
-  {
-   "page": 164,
-   "words": [
-    "p164.w30"
-   ],
-   "text": "शापं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; पापं occurs 18x"
-   ],
-   "suggest": [
-    "पापं"
-   ],
-   "id": "p164.w30"
   },
   {
    "page": 164,
@@ -28153,24 +25320,6 @@
     "॥"
    ],
    "id": "p164.w109"
-  },
-  {
-   "page": 164,
-   "words": [
-    "p164.w117"
-   ],
-   "text": "संप्राप्तः",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; संप्राप्ते occurs 5x"
-   ],
-   "suggest": [
-    "संप्राप्ते"
-   ],
-   "id": "p164.w117"
   },
   {
    "page": 164,
@@ -28354,25 +25503,6 @@
   {
    "page": 165,
    "words": [
-    "p165.w136"
-   ],
-   "text": "पादं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; पापं occurs 18x"
-   ],
-   "suggest": [
-    "पापं",
-    "पादौ"
-   ],
-   "id": "p165.w136"
-  },
-  {
-   "page": 165,
-   "words": [
     "p165.w225"
    ],
    "text": "॥",
@@ -28519,24 +25649,6 @@
   {
    "page": 166,
    "words": [
-    "p166.w152"
-   ],
-   "text": "मध्य-",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; मध्ये occurs 21x"
-   ],
-   "suggest": [
-    "मध्ये"
-   ],
-   "id": "p166.w152"
-  },
-  {
-   "page": 166,
-   "words": [
     "p166.w153"
    ],
    "text": "रात्रे",
@@ -28551,24 +25663,6 @@
     "रात्रौ"
    ],
    "id": "p166.w153"
-  },
-  {
-   "page": 166,
-   "words": [
-    "p166.w192"
-   ],
-   "text": "बाणो",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; बाणं occurs 6x"
-   ],
-   "suggest": [
-    "बाणं"
-   ],
-   "id": "p166.w192"
   },
   {
    "page": 166,
@@ -28661,22 +25755,6 @@
     "॥"
    ],
    "id": "p167.w28"
-  },
-  {
-   "page": 167,
-   "words": [
-    "p167.w41"
-   ],
-   "text": "तच्छ्रुत्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'च्छ्रु' 0.36"
-   ],
-   "suggest": [],
-   "id": "p167.w41"
   },
   {
    "page": 167,
@@ -28803,22 +25881,6 @@
    "id": "p167.w194"
   },
   {
-   "page": 167,
-   "words": [
-    "p167.w211"
-   ],
-   "text": "एतच्छ्रुत्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'च्छ्रु' 0.29"
-   ],
-   "suggest": [],
-   "id": "p167.w211"
-  },
-  {
    "page": 168,
    "words": [
     "p168.w1"
@@ -28891,24 +25953,6 @@
     "॥"
    ],
    "id": "p168.w38"
-  },
-  {
-   "page": 168,
-   "words": [
-    "p168.w44"
-   ],
-   "text": "बाण-",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; बाणं occurs 6x"
-   ],
-   "suggest": [
-    "बाणं"
-   ],
-   "id": "p168.w44"
   },
   {
    "page": 168,
@@ -29311,26 +26355,6 @@
   {
    "page": 170,
    "words": [
-    "p170.w185"
-   ],
-   "text": "कापि",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; कानि occurs 9x"
-   ],
-   "suggest": [
-    "कानि",
-    "चापि",
-    "वापि"
-   ],
-   "id": "p170.w185"
-  },
-  {
-   "page": 170,
-   "words": [
     "p170.w227"
    ],
    "text": "1",
@@ -29498,24 +26522,6 @@
   {
    "page": 171,
    "words": [
-    "p171.w114"
-   ],
-   "text": "गेहं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; गृहं occurs 5x"
-   ],
-   "suggest": [
-    "गृहं"
-   ],
-   "id": "p171.w114"
-  },
-  {
-   "page": 171,
-   "words": [
     "p171.w134"
    ],
    "text": "।",
@@ -29528,24 +26534,6 @@
    ],
    "suggest": [],
    "id": "p171.w134"
-  },
-  {
-   "page": 171,
-   "words": [
-    "p171.w138"
-   ],
-   "text": "हरिणः",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; हरिणी occurs 6x"
-   ],
-   "suggest": [
-    "हरिणी"
-   ],
-   "id": "p171.w138"
   },
   {
    "page": 171,
@@ -29582,24 +26570,6 @@
   {
    "page": 171,
    "words": [
-    "p171.w168"
-   ],
-   "text": "यातो",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; याति occurs 7x"
-   ],
-   "suggest": [
-    "याति"
-   ],
-   "id": "p171.w168"
-  },
-  {
-   "page": 171,
-   "words": [
     "p171.w179"
    ],
    "text": "||",
@@ -29614,24 +26584,6 @@
     "॥"
    ],
    "id": "p171.w179"
-  },
-  {
-   "page": 171,
-   "words": [
-    "p171.w233"
-   ],
-   "text": "वृता",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; कृता occurs 5x"
-   ],
-   "suggest": [
-    "कृता"
-   ],
-   "id": "p171.w233"
   },
   {
    "page": 171,
@@ -29736,24 +26688,6 @@
   {
    "page": 172,
    "words": [
-    "p172.w13"
-   ],
-   "text": "मुक्त्वा",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; भुक्त्वा occurs 8x"
-   ],
-   "suggest": [
-    "भुक्त्वा"
-   ],
-   "id": "p172.w13"
-  },
-  {
-   "page": 172,
-   "words": [
     "p172.w35"
    ],
    "text": "नायानि",
@@ -29840,22 +26774,6 @@
    "id": "p172.w146"
   },
   {
-   "page": 172,
-   "words": [
-    "p172.w180"
-   ],
-   "text": "भुक्त्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 1.25,
-   "reasons": [
-    "word confidence 0.59"
-   ],
-   "suggest": [],
-   "id": "p172.w180"
-  },
-  {
    "page": 173,
    "words": [
     "p173.w1",
@@ -29891,23 +26809,6 @@
     ""
    ],
    "id": "p173.w3"
-  },
-  {
-   "page": 173,
-   "words": [
-    "p173.w30"
-   ],
-   "text": "एतच्छ्रुत्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 4.73,
-   "reasons": [
-    "word confidence 0.57",
-    "weak character(s): 'च्छ्रु' 0.30, 'त्वा' 0.24"
-   ],
-   "suggest": [],
-   "id": "p173.w30"
   },
   {
    "page": 173,
@@ -30014,23 +26915,6 @@
   {
    "page": 173,
    "words": [
-    "p173.w119"
-   ],
-   "text": "भ्रमते",
-   "kinds": [
-    "conf"
-   ],
-   "score": 7.95,
-   "reasons": [
-    "word confidence 0.44",
-    "weak character(s): 'भ्र' 0.40, 'म' 0.29"
-   ],
-   "suggest": [],
-   "id": "p173.w119"
-  },
-  {
-   "page": 173,
-   "words": [
     "p173.w130"
    ],
    "text": "भर्तृसमस्सुहृत्",
@@ -30079,24 +26963,6 @@
     "॥"
    ],
    "id": "p173.w163"
-  },
-  {
-   "page": 173,
-   "words": [
-    "p173.w224"
-   ],
-   "text": "पानं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; पापं occurs 18x"
-   ],
-   "suggest": [
-    "पापं"
-   ],
-   "id": "p173.w224"
   },
   {
    "page": 174,
@@ -30187,24 +27053,6 @@
   {
    "page": 174,
    "words": [
-    "p174.w68"
-   ],
-   "text": "मृगा",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; मृगी occurs 10x"
-   ],
-   "suggest": [
-    "मृगी"
-   ],
-   "id": "p174.w68"
-  },
-  {
-   "page": 174,
-   "words": [
     "p174.w69"
    ],
    "text": "भक्ष्या",
@@ -30237,22 +27085,6 @@
     "॥"
    ],
    "id": "p174.w80"
-  },
-  {
-   "page": 174,
-   "words": [
-    "p174.w86"
-   ],
-   "text": "एतच्छ्रुत्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'च्छ्रु' 0.39"
-   ],
-   "suggest": [],
-   "id": "p174.w86"
   },
   {
    "page": 174,
@@ -30341,42 +27173,6 @@
     "॥"
    ],
    "id": "p174.w157"
-  },
-  {
-   "page": 174,
-   "words": [
-    "p174.w190"
-   ],
-   "text": "बलम्",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; जलम् occurs 7x"
-   ],
-   "suggest": [
-    "जलम्"
-   ],
-   "id": "p174.w190"
-  },
-  {
-   "page": 174,
-   "words": [
-    "p174.w214"
-   ],
-   "text": "मृगं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; मृगी occurs 10x"
-   ],
-   "suggest": [
-    "मृगी"
-   ],
-   "id": "p174.w214"
   },
   {
    "page": 175,
@@ -30496,22 +27292,6 @@
   {
    "page": 175,
    "words": [
-    "p175.w82"
-   ],
-   "text": "एतच्छ्रुत्वा",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'च्छ्रु' 0.34"
-   ],
-   "suggest": [],
-   "id": "p175.w82"
-  },
-  {
-   "page": 175,
-   "words": [
     "p175.w93"
    ],
    "text": "||",
@@ -30596,24 +27376,6 @@
     "गन्धं"
    ],
    "id": "p175.w155"
-  },
-  {
-   "page": 175,
-   "words": [
-    "p175.w179"
-   ],
-   "text": "परमेश्वरः",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; परमेश्वरि occurs 6x"
-   ],
-   "suggest": [
-    "परमेश्वरि"
-   ],
-   "id": "p175.w179"
   },
   {
    "page": 175,
@@ -31083,24 +27845,6 @@
     "॥"
    ],
    "id": "p178.w88"
-  },
-  {
-   "page": 178,
-   "words": [
-    "p178.w92"
-   ],
-   "text": "यमुना",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; यमुने occurs 5x"
-   ],
-   "suggest": [
-    "यमुने"
-   ],
-   "id": "p178.w92"
   },
   {
    "page": 178,
@@ -31610,22 +28354,6 @@
   {
    "page": 183,
    "words": [
-    "p183.w34"
-   ],
-   "text": "गृहाणार्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.37"
-   ],
-   "suggest": [],
-   "id": "p183.w34"
-  },
-  {
-   "page": 183,
-   "words": [
     "p183.w43"
    ],
    "text": "||",
@@ -31796,42 +28524,6 @@
    ],
    "suggest": [],
    "id": "p184.w4"
-  },
-  {
-   "page": 184,
-   "words": [
-    "p184.w51"
-   ],
-   "text": "विष्णु-",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; विष्णुं occurs 6x"
-   ],
-   "suggest": [
-    "विष्णुं"
-   ],
-   "id": "p184.w51"
-  },
-  {
-   "page": 184,
-   "words": [
-    "p184.w58"
-   ],
-   "text": "पारणं",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; कारणं occurs 6x"
-   ],
-   "suggest": [
-    "कारणं"
-   ],
-   "id": "p184.w58"
   },
   {
    "page": 184,
@@ -32194,25 +28886,6 @@
     "॥"
    ],
    "id": "p187.w8"
-  },
-  {
-   "page": 187,
-   "words": [
-    "p187.w18"
-   ],
-   "text": "पुरः",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; पुनः occurs 35x"
-   ],
-   "suggest": [
-    "पुनः",
-    "पुरा"
-   ],
-   "id": "p187.w18"
   },
   {
    "page": 187,
@@ -32696,24 +29369,6 @@
   {
    "page": 191,
    "words": [
-    "p191.w79"
-   ],
-   "text": "मनसो",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; मनसा occurs 6x"
-   ],
-   "suggest": [
-    "मनसा"
-   ],
-   "id": "p191.w79"
-  },
-  {
-   "page": 191,
-   "words": [
     "p191.w103"
    ],
    "text": "||",
@@ -32835,40 +29490,6 @@
     "॥"
    ],
    "id": "p192.w41"
-  },
-  {
-   "page": 192,
-   "words": [
-    "p192.w51"
-   ],
-   "text": "स",
-   "kinds": [
-    "conf"
-   ],
-   "score": 3.92,
-   "reasons": [
-    "word confidence 0.48"
-   ],
-   "suggest": [],
-   "id": "p192.w51"
-  },
-  {
-   "page": 192,
-   "words": [
-    "p192.w60"
-   ],
-   "text": "ददातु",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; ददाति occurs 6x"
-   ],
-   "suggest": [
-    "ददाति"
-   ],
-   "id": "p192.w60"
   },
   {
    "page": 192,
@@ -33085,22 +29706,6 @@
   {
    "page": 194,
    "words": [
-    "p194.w72"
-   ],
-   "text": "शुक्लपक्षे",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'क्ल' 0.33"
-   ],
-   "suggest": [],
-   "id": "p194.w72"
-  },
-  {
-   "page": 194,
-   "words": [
     "p194.w85"
    ],
    "text": "हृदे",
@@ -33152,24 +29757,6 @@
     ""
    ],
    "id": "p195.w1-2"
-  },
-  {
-   "page": 195,
-   "words": [
-    "p195.w15"
-   ],
-   "text": "स्नापयित्वा",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; स्थापयित्वा occurs 5x"
-   ],
-   "suggest": [
-    "स्थापयित्वा"
-   ],
-   "id": "p195.w15"
   },
   {
    "page": 195,
@@ -33325,24 +29912,6 @@
    ],
    "suggest": [],
    "id": "p196.w69"
-  },
-  {
-   "page": 196,
-   "words": [
-    "p196.w75"
-   ],
-   "text": "राजते",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; राजतं occurs 5x"
-   ],
-   "suggest": [
-    "राजतं"
-   ],
-   "id": "p196.w75"
   },
   {
    "page": 196,
@@ -33671,40 +30240,6 @@
   {
    "page": 199,
    "words": [
-    "p199.w23"
-   ],
-   "text": "सुतीक्ष्णः-",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'क्ष्णः' 0.35"
-   ],
-   "suggest": [],
-   "id": "p199.w23"
-  },
-  {
-   "page": 199,
-   "words": [
-    "p199.w29"
-   ],
-   "text": "कृपणा",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; कृपया occurs 8x"
-   ],
-   "suggest": [
-    "कृपया"
-   ],
-   "id": "p199.w29"
-  },
-  {
-   "page": 199,
-   "words": [
     "p199.w35"
    ],
    "text": "श्रीरामनवमीत्रतम्",
@@ -33757,24 +30292,6 @@
   {
    "page": 199,
    "words": [
-    "p199.w60"
-   ],
-   "text": "हरते",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; हरये occurs 5x"
-   ],
-   "suggest": [
-    "हरये"
-   ],
-   "id": "p199.w60"
-  },
-  {
-   "page": 199,
-   "words": [
     "p199.w84"
    ],
    "text": "यत्किञ्चिद्राममुद्दिश्य",
@@ -33787,38 +30304,6 @@
    ],
    "suggest": [],
    "id": "p199.w84"
-  },
-  {
-   "page": 199,
-   "words": [
-    "p199.w89"
-   ],
-   "text": "रौरवे",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.52,
-   "reasons": [
-    "word confidence 0.54"
-   ],
-   "suggest": [],
-   "id": "p199.w89"
-  },
-  {
-   "page": 199,
-   "words": [
-    "p199.w97"
-   ],
-   "text": "सुतीक्ष्णः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'क्ष्णः' 0.35"
-   ],
-   "suggest": [],
-   "id": "p199.w97"
   },
   {
    "page": 199,
@@ -34020,24 +30505,6 @@
   {
    "page": 200,
    "words": [
-    "p200.w14"
-   ],
-   "text": "हरम्",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; परम् occurs 11x"
-   ],
-   "suggest": [
-    "परम्"
-   ],
-   "id": "p200.w14"
-  },
-  {
-   "page": 200,
-   "words": [
     "p200.w30"
    ],
    "text": "||",
@@ -34052,24 +30519,6 @@
     "॥"
    ],
    "id": "p200.w30"
-  },
-  {
-   "page": 200,
-   "words": [
-    "p200.w47"
-   ],
-   "text": "जन्म-",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; जन्मा occurs 5x"
-   ],
-   "suggest": [
-    "जन्मा"
-   ],
-   "id": "p200.w47"
   },
   {
    "page": 200,
@@ -34357,24 +30806,6 @@
   {
    "page": 201,
    "words": [
-    "p201.w89"
-   ],
-   "text": "संस्नाप्य",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; संस्थाप्य occurs 5x"
-   ],
-   "suggest": [
-    "संस्थाप्य"
-   ],
-   "id": "p201.w89"
-  },
-  {
-   "page": 201,
-   "words": [
     "p201.w95"
    ],
    "text": "||",
@@ -34389,23 +30820,6 @@
     "॥"
    ],
    "id": "p201.w95"
-  },
-  {
-   "page": 201,
-   "words": [
-    "p201.w106"
-   ],
-   "text": "व्रतं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 3.12,
-   "reasons": [
-    "word confidence 0.59",
-    "weak character(s): 'व्र' 0.35"
-   ],
-   "suggest": [],
-   "id": "p201.w106"
   },
   {
    "page": 201,
@@ -34570,25 +30984,6 @@
     "॥"
    ],
    "id": "p202.w85"
-  },
-  {
-   "page": 202,
-   "words": [
-    "p202.w87"
-   ],
-   "text": "व्रते",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; व्रतं occurs 26x"
-   ],
-   "suggest": [
-    "व्रतं",
-    "व्रती"
-   ],
-   "id": "p202.w87"
   },
   {
    "page": 202,
@@ -34986,22 +31381,6 @@
     "।"
    ],
    "id": "p204.w91"
-  },
-  {
-   "page": 204,
-   "words": [
-    "p204.w93"
-   ],
-   "text": "अर्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.37"
-   ],
-   "suggest": [],
-   "id": "p204.w93"
   },
   {
    "page": 204,
@@ -35625,22 +32004,6 @@
   {
    "page": 208,
    "words": [
-    "p208.w7"
-   ],
-   "text": "अर्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.38"
-   ],
-   "suggest": [],
-   "id": "p208.w7"
-  },
-  {
-   "page": 208,
-   "words": [
     "p208.w15"
    ],
    "text": "इदमध्ये",
@@ -35671,22 +32034,6 @@
     "।"
    ],
    "id": "p208.w16"
-  },
-  {
-   "page": 208,
-   "words": [
-    "p208.w17"
-   ],
-   "text": "त्रिः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.47,
-   "reasons": [
-    "word confidence 0.54"
-   ],
-   "suggest": [],
-   "id": "p208.w17"
   },
   {
    "page": 208,
@@ -35761,22 +32108,6 @@
   {
    "page": 208,
    "words": [
-    "p208.w32"
-   ],
-   "text": "त्रिः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 4.47,
-   "reasons": [
-    "word confidence 0.46"
-   ],
-   "suggest": [],
-   "id": "p208.w32"
-  },
-  {
-   "page": 208,
-   "words": [
     "p208.w33"
    ],
    "text": "||",
@@ -35809,23 +32140,6 @@
     "॥"
    ],
    "id": "p208.w34"
-  },
-  {
-   "page": 208,
-   "words": [
-    "p208.w36"
-   ],
-   "text": "कर्त्रे",
-   "kinds": [
-    "conf"
-   ],
-   "score": 3.2,
-   "reasons": [
-    "word confidence 0.59",
-    "weak character(s): 'र्त्रे' 0.36"
-   ],
-   "suggest": [],
-   "id": "p208.w36"
   },
   {
    "page": 208,
@@ -36111,22 +32425,6 @@
   {
    "page": 210,
    "words": [
-    "p210.w54"
-   ],
-   "text": "अर्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.34"
-   ],
-   "suggest": [],
-   "id": "p210.w54"
-  },
-  {
-   "page": 210,
-   "words": [
     "p210.w61"
    ],
    "text": "||",
@@ -36141,22 +32439,6 @@
     "॥"
    ],
    "id": "p210.w61"
-  },
-  {
-   "page": 210,
-   "words": [
-    "p210.w66"
-   ],
-   "text": "अर्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.37"
-   ],
-   "suggest": [],
-   "id": "p210.w66"
   },
   {
    "page": 210,
@@ -36486,22 +32768,6 @@
   {
    "page": 213,
    "words": [
-    "p213.w55"
-   ],
-   "text": "त्वां",
-   "kinds": [
-    "conf"
-   ],
-   "score": 3.5,
-   "reasons": [
-    "word confidence 0.50"
-   ],
-   "suggest": [],
-   "id": "p213.w55"
-  },
-  {
-   "page": 213,
-   "words": [
     "p213.w83"
    ],
    "text": "नतशोकहर्त्रे",
@@ -36625,22 +32891,6 @@
     "॥"
    ],
    "id": "p214.w8"
-  },
-  {
-   "page": 214,
-   "words": [
-    "p214.w18"
-   ],
-   "text": "इदमर्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.35"
-   ],
-   "suggest": [],
-   "id": "p214.w18"
   },
   {
    "page": 214,
@@ -36769,22 +33019,6 @@
     ""
    ],
    "id": "p215.w1-2"
-  },
-  {
-   "page": 215,
-   "words": [
-    "p215.w34"
-   ],
-   "text": "ताम्रं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'म्रं' 0.40"
-   ],
-   "suggest": [],
-   "id": "p215.w34"
   },
   {
    "page": 215,
@@ -36954,22 +33188,6 @@
   {
    "page": 215,
    "words": [
-    "p215.w128"
-   ],
-   "text": "त्वां",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.2,
-   "reasons": [
-    "word confidence 0.55"
-   ],
-   "suggest": [],
-   "id": "p215.w128"
-  },
-  {
-   "page": 215,
-   "words": [
     "p215.w140"
    ],
    "text": "मण्टपद्ध्यर्थं",
@@ -37052,22 +33270,6 @@
     "व्रतिन-"
    ],
    "id": "p216.w36"
-  },
-  {
-   "page": 216,
-   "words": [
-    "p216.w49"
-   ],
-   "text": "परेद्युः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'द्युः' 0.38"
-   ],
-   "suggest": [],
-   "id": "p216.w49"
   },
   {
    "page": 216,
@@ -37368,22 +33570,6 @@
     "॥"
    ],
    "id": "p218.w80"
-  },
-  {
-   "page": 218,
-   "words": [
-    "p218.w86"
-   ],
-   "text": "वस्त्रयुग्मं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 1.15,
-   "reasons": [
-    "word confidence 0.59"
-   ],
-   "suggest": [],
-   "id": "p218.w86"
   },
   {
    "page": 218,
@@ -38165,23 +34351,6 @@
   {
    "page": 224,
    "words": [
-    "p224.w21"
-   ],
-   "text": "शृण्वन्तु",
-   "kinds": [
-    "conf"
-   ],
-   "score": 4.72,
-   "reasons": [
-    "word confidence 0.53",
-    "weak character(s): 'शृ' 0.39"
-   ],
-   "suggest": [],
-   "id": "p224.w21"
-  },
-  {
-   "page": 224,
-   "words": [
     "p224.w33"
    ],
    "text": "||",
@@ -38450,22 +34619,6 @@
   {
    "page": 226,
    "words": [
-    "p226.w11"
-   ],
-   "text": "अर्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.37"
-   ],
-   "suggest": [],
-   "id": "p226.w11"
-  },
-  {
-   "page": 226,
-   "words": [
     "p226.w21"
    ],
    "text": "||",
@@ -38552,39 +34705,6 @@
     "॥"
    ],
    "id": "p226.w51"
-  },
-  {
-   "page": 226,
-   "words": [
-    "p226.w70"
-   ],
-   "text": "गृह्यतां",
-   "kinds": [
-    "conf"
-   ],
-   "score": 3.4,
-   "reasons": [
-    "word confidence 0.50"
-   ],
-   "suggest": [],
-   "id": "p226.w70"
-  },
-  {
-   "page": 226,
-   "words": [
-    "p226.w78"
-   ],
-   "text": "वस्त्रयुग्मं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 3.33,
-   "reasons": [
-    "word confidence 0.59",
-    "weak character(s): 'स्त्र' 0.40"
-   ],
-   "suggest": [],
-   "id": "p226.w78"
   },
   {
    "page": 226,
@@ -39175,22 +35295,6 @@
   {
    "page": 231,
    "words": [
-    "p231.w50"
-   ],
-   "text": "तां",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.35,
-   "reasons": [
-    "word confidence 0.55"
-   ],
-   "suggest": [],
-   "id": "p231.w50"
-  },
-  {
-   "page": 231,
-   "words": [
     "p231.w58"
    ],
    "text": "ह्यासुषो",
@@ -39622,24 +35726,6 @@
   {
    "page": 233,
    "words": [
-    "p233.w78"
-   ],
-   "text": "मुक्ति",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; मुक्ता occurs 6x"
-   ],
-   "suggest": [
-    "मुक्ता"
-   ],
-   "id": "p233.w78"
-  },
-  {
-   "page": 233,
-   "words": [
     "p233.w81"
    ],
    "text": "11",
@@ -39657,24 +35743,6 @@
     "॥"
    ],
    "id": "p233.w81"
-  },
-  {
-   "page": 233,
-   "words": [
-    "p233.w84"
-   ],
-   "text": "नित्ये",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; नित्यं occurs 12x"
-   ],
-   "suggest": [
-    "नित्यं"
-   ],
-   "id": "p233.w84"
   },
   {
    "page": 233,
@@ -39710,22 +35778,6 @@
     "॥"
    ],
    "id": "p233.w98"
-  },
-  {
-   "page": 233,
-   "words": [
-    "p233.w104"
-   ],
-   "text": "वस्त्राणि",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'स्त्रा' 0.39"
-   ],
-   "suggest": [],
-   "id": "p233.w104"
   },
   {
    "page": 234,
@@ -39836,24 +35888,6 @@
   {
    "page": 234,
    "words": [
-    "p234.w46"
-   ],
-   "text": "मङ्गले",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; मङ्गलं occurs 6x"
-   ],
-   "suggest": [
-    "मङ्गलं"
-   ],
-   "id": "p234.w46"
-  },
-  {
-   "page": 234,
-   "words": [
     "p234.w48"
    ],
    "text": "||",
@@ -39938,25 +35972,6 @@
     "॥"
    ],
    "id": "p234.w90"
-  },
-  {
-   "page": 234,
-   "words": [
-    "p234.w91"
-   ],
-   "text": "यस्यां",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; तस्यां occurs 6x"
-   ],
-   "suggest": [
-    "तस्यां",
-    "अस्यां"
-   ],
-   "id": "p234.w91"
   },
   {
    "page": 234,
@@ -40434,25 +36449,6 @@
   {
    "page": 239,
    "words": [
-    "p239.w51"
-   ],
-   "text": "ददासि",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; ददामि occurs 12x"
-   ],
-   "suggest": [
-    "ददामि",
-    "ददाति"
-   ],
-   "id": "p239.w51"
-  },
-  {
-   "page": 239,
-   "words": [
     "p239.w61"
    ],
    "text": "||",
@@ -40803,22 +36799,6 @@
   {
    "page": 240,
    "words": [
-    "p240.w92"
-   ],
-   "text": "मरुद्वृधे",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'द्वृ' 0.36"
-   ],
-   "suggest": [],
-   "id": "p240.w92"
-  },
-  {
-   "page": 240,
-   "words": [
     "p240.w93"
    ],
    "text": "||",
@@ -40927,23 +36907,6 @@
     "॥"
    ],
    "id": "p241.w4"
-  },
-  {
-   "page": 241,
-   "words": [
-    "p241.w12"
-   ],
-   "text": "रवौ",
-   "kinds": [
-    "conf"
-   ],
-   "score": 3.02,
-   "reasons": [
-    "word confidence 0.60",
-    "weak character(s): 'वौ' 0.38"
-   ],
-   "suggest": [],
-   "id": "p241.w12"
   },
   {
    "page": 241,
@@ -41094,22 +37057,6 @@
   {
    "page": 242,
    "words": [
-    "p242.w68"
-   ],
-   "text": "गृहाणार्घ्यं",
-   "kinds": [
-    "conf"
-   ],
-   "score": 2.0,
-   "reasons": [
-    "weak character(s): 'र्घ्यं' 0.37"
-   ],
-   "suggest": [],
-   "id": "p242.w68"
-  },
-  {
-   "page": 242,
-   "words": [
     "p242.w70"
    ],
    "text": "||",
@@ -41142,40 +37089,6 @@
     "॥"
    ],
    "id": "p242.w82"
-  },
-  {
-   "page": 242,
-   "words": [
-    "p242.w97"
-   ],
-   "text": "त्रिः",
-   "kinds": [
-    "conf"
-   ],
-   "score": 1.28,
-   "reasons": [
-    "word confidence 0.59"
-   ],
-   "suggest": [],
-   "id": "p242.w97"
-  },
-  {
-   "page": 243,
-   "words": [
-    "p243.w5"
-   ],
-   "text": "दद्मि",
-   "kinds": [
-    "rare"
-   ],
-   "score": 1.5,
-   "reasons": [
-    "occurs once; ददामि occurs 12x"
-   ],
-   "suggest": [
-    "ददामि"
-   ],
-   "id": "p243.w5"
   },
   {
    "page": 243,

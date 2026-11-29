@@ -56,7 +56,7 @@ def make_handler(book, pdf=None):
                 return self._file(REVIEW / "index.html")
             if p == "/api/book":
                 files = {}
-                for name in ("ocr.json.gz", "suspects.json", "decisions.json"):
+                for name in ("ocr.json.gz", "suspects.json", "decisions.json", "pages.json"):
                     if (root / name).exists():
                         files[name] = f"/book/{name}"
                 sugg = sorted(str(x.relative_to(root)) for x in (root / "suggestions").glob("*.json")) if (root / "suggestions").exists() else []
