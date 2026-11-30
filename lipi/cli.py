@@ -309,6 +309,29 @@ def cmd_proof(a):
             print(f"suspects.json: {n} rare/confidence-only suspects dropped (words gold knows); {len(sus['items'])} left")
 
 
+def cmd_publish(a):
+    from . import shared
+
+    book = Book(a.book)
+    c = shared.Client()
+    bid = shared.publish(book, c, images=not a.no_images, decisions=not a.no_decisions, force_images=a.force_images)
+    print(f"published {bid}: open the review page with ?book={bid}")
+
+
+def cmd_pull(a):
+    from . import shared
+
+    shared.pull(Book(a.book), shared.Client(need_service=False))
+
+
+def cmd_reviewers(a):
+    from . import shared
+
+    rows = shared.reviewers(shared.Client(), a.action, a.names, "editor" if a.editor else "reviewer")
+    for r in rows:
+        print(f"@{r['github']:24} {r['role']}")
+
+
 def cmd_info(a):
     book = Book(a.book)
     m = book.manifest()
@@ -467,6 +490,23 @@ def main(argv=None):
     p.add_argument("--threshold", type=float, help="the proofreader's word-score threshold (default its own)")
     p.add_argument("--no-meter", action="store_true")
     p.set_defaults(fn=cmd_proof)
+
+    p = sub.add_parser("publish", help="put a book on the shared review site (files, page images, decisions)")
+    p.add_argument("book")
+    p.add_argument("--no-images", action="store_true")
+    p.add_argument("--no-decisions", action="store_true", help="don't share local decisions (e.g. lipi auto's)")
+    p.add_argument("--force-images", action="store_true", help="upload page images even if already there")
+    p.set_defaults(fn=cmd_publish)
+
+    p = sub.add_parser("pull", help="bring the shared decisions into decisions.json")
+    p.add_argument("book")
+    p.set_defaults(fn=cmd_pull)
+
+    p = sub.add_parser("reviewers", help="who may decide on the shared site (GitHub usernames)")
+    p.add_argument("action", choices=("list", "add", "remove"))
+    p.add_argument("names", nargs="*")
+    p.add_argument("--editor", action="store_true", help="add as editor (same rights today; shown on the page)")
+    p.set_defaults(fn=cmd_reviewers)
 
     p = sub.add_parser("info", help="summary of a book")
     p.add_argument("book")

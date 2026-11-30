@@ -14,8 +14,11 @@ and docs/PLAN.md before changing anything.
 - A new suspect check gets an entry in docs/SUSPECTS.md in the same change, and a test.
 - `lipi/apply.py` and `review/lipi-core.js` implement the same clean-text rules: change both, and keep
   `tests/test_pipeline.py::test_js_core_matches_python` passing.
-- Credentials (API keys, service-account JSON) never go in the repo, a commit, or a log. Never send the
-  editor's email address anywhere.
+- Credentials (API keys, service-account JSON, the Supabase service_role key) never go in the repo, a
+  commit, or a log. `review/config.js` holds only the Supabase URL and anon key, which are public by design.
+- The shared store (docs/COLLABORATE.md) is the reviewers' work: `lipi pull` before changing decisions.json
+  for a published book; never bulk-write the shared table without the editor's OK.
+- Never send the editor's email address anywhere.
 - Commit and push only with the editor's OK. Identity: `git -c user.name="Karthik Raman"
   -c user.email=karthikraman@users.noreply.github.com`.
 

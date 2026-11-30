@@ -86,6 +86,8 @@ Other commands:
 | `lipi import DIR... --out BOOK [--pdf X]` | bring in Vision JSON from an earlier run (`completed/<name>/json/`); several DIRs = one PDF split into parts, numbered on |
 | `lipi auto BOOK [--undo]` | auto-resolve dandas, page numbers, running heads (docs/SUSPECTS.md) |
 | `lipi proof BOOK [--proofreader P]` | proofreader word + metre checks onto the page |
+| `lipi publish BOOK` / `lipi pull BOOK` | share a book for reviewing together / bring the decisions home |
+| `lipi reviewers add\|remove\|list NAMES` | who may decide on the shared site |
 | `lipi info BOOK` | pages, words, confidence, suspects, decisions |
 | `lipi verify BOOK` | check the frozen raw files against `raw/SHA256SUMS` |
 | `lipi suspects BOOK [--vedic] [--confusions F]` | re-run the checks (e.g. after adding rows to `data/confusions.tsv`) |
@@ -94,6 +96,13 @@ Other commands:
 
 Language hints go to Vision (`--hints sa,hi`, the default). `--lang`/`--vedic` set the script checks:
 with `--vedic`, ॑ ॒ are not flagged.
+
+## Reviewing together
+
+The review page can use a shared database (Supabase, free plan): reviewers sign in with GitHub and
+decide on https://stotrasamhita.github.io/lipi-drishti/?book=ID, live, each decision stamped with who made it.
+`lipi publish BOOK` puts a book there, `lipi pull BOOK` brings the decisions back into `decisions.json`,
+`lipi reviewers add NAME` lets someone decide. Setup: [docs/COLLABORATE.md](docs/COLLABORATE.md).
 
 ## The review page without the command line
 

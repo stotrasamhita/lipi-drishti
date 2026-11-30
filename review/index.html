@@ -167,6 +167,7 @@ dialog table td { padding: 3px 10px 3px 0; vertical-align: top; }
       <p style="margin:0 0 10px"><b>Drop a book's files here</b>, or <label style="color:var(--accent);cursor:pointer;text-decoration:underline">choose them<input id="files" type="file" multiple hidden></label>.</p>
       <p class="muted" style="margin:0;font-size:13px"><code>ocr.json.gz</code> (required) · <code>suspects.json</code> · <code>suggestions/*.json</code> · <code>decisions.json</code> to continue · the <b>PDF</b> or page images <code>0001.jpg…</code></p>
     </div>
+    <div id="booklist"></div>
     <ul id="loaded" class="muted"></ul>
     <div style="display:flex;gap:8px;align-items:center"><button id="start" class="primary" disabled>Start reviewing</button><span id="loadmsg" class="muted"></span></div>
   </div>
@@ -185,6 +186,7 @@ dialog table td { padding: 3px 10px 3px 0; vertical-align: top; }
   <label class="toggle" title="after a decision, go to the next suspect still to decide"><input type="checkbox" id="auto"> auto-advance</label>
   <span class="grow"></span>
   <span class="store" id="store"></span>
+  <span id="who" class="store"></span>
   <button id="help" title="keys (?)">?</button>
 </header>
 
@@ -230,7 +232,9 @@ dialog table td { padding: 3px 10px 3px 0; vertical-align: top; }
 </dialog>
 <input id="importfile" type="file" accept=".json,.gz" hidden>
 
+<script src="config.js"></script>
 <script src="lipi-core.js"></script>
+<script src="lipi-shared.js"></script>
 <script>
 "use strict";
 const $ = s => document.querySelector(s);
@@ -299,6 +303,37 @@ async function boot() {
       return start(ocr, sus, dec);
     }
   } catch (e) { /* not served by lipi */ }
+  const cfg = window.LIPI_CONFIG || {};
+  const bookId = new URLSearchParams(location.search).get("book");
+  if (cfg.supabaseUrl && cfg.supabaseAnonKey) {
+    try {
+      const api = await LipiShared.create(cfg);
+      S.shared = api;
+      S.user = await api.user();
+      api.onAuth(async () => { S.user = await api.user(); showWho(); });
+      showWho();
+      if (bookId) {
+        $("#loader").style.display = "none";
+        const base = api.bookBase(bookId);
+        const ocr = await fetchJSON(base + "ocr.json.gz");
+        const sus = [];
+        try { sus.push(await fetchJSON(base + "suspects.json")); } catch (e) {}
+        try {
+          const names = (await fetchJSON(base + "suggestions/index.json")).files || [];
+          for (const n of names) { try { sus.push(await fetchJSON(base + "suggestions/" + n)); } catch (e) {} }
+        } catch (e) {}
+        try { S.printed = (await fetchJSON(base + "pages.json")).printed || {}; } catch (e) {}
+        S.imageBase = base + "pages/";
+        S.store = sharedStore(api, bookId);
+        const dec = await S.store.fetch(ocr);
+        return start(ocr, sus, dec);
+      }
+      const books = await api.books();
+      $("#booklist").innerHTML = books.length ? `<h2 style="font-size:15px">Books to review together</h2><ul>${books.map(b => `<li><a href="?book=${encodeURIComponent(b.id)}">${esc(b.title || b.id)}</a></li>`).join("")}</ul><p class="muted">Or open a book's files from your computer:</p>` : "";
+    } catch (e) {
+      $("#loadmsg").textContent = `shared review unavailable: ${e.message}`;
+    }
+  }
   const src = new URLSearchParams(location.search).get("src");
   if (src) {
     const base = src.endsWith("/") ? src : src + "/";
@@ -397,12 +432,95 @@ function localStore() {
 }
 function pageLabel(n) { const v = S.printed[String(n)]; return v != null ? `page ${n} (printed p.${v})` : `page ${n}`; }
 function hhmm(d) { return d ? d.toTimeString().slice(0, 5) : ""; }
+function stripLocal(d) { const { who, whoAt, ...rest } = d; return rest; }
+function sharedStore(api, book) {
+  let synced = new Map(), declinedSynced = new Set(), timer = null, flushing = Promise.resolve();
+  const st = {
+    kind: "shared", load: () => null,
+    async fetch(ocr) {
+      const { rows, declined } = await api.load(book);
+      const items = {};
+      for (const r of rows) if (!r.deleted) { items[r.key] = { ...r.doc, who: r.updated_by, whoAt: r.updated_at }; synced.set(r.key, JSON.stringify(stripLocal(items[r.key]))); }
+      declinedSynced = new Set(declined);
+      api.subscribe(book, onRow);
+      return { schema: "lipi-drishti/decisions@1", book: ocr.book, pdf_sha256: (ocr.pdf || {}).sha256 || null, items, auto_declined: declined };
+    },
+    save() {
+      lsSet(S.dec);
+      clearTimeout(timer);
+      timer = setTimeout(() => { flushing = flushing.then(flush); }, 300);
+    },
+  };
+  async function flush() {
+    const changed = {}, removed = [];
+    for (const [k, d] of Object.entries(S.dec.items)) {
+      const j = JSON.stringify(stripLocal(d));
+      if (synced.get(k) !== j) changed[k] = stripLocal(d);
+    }
+    for (const k of synced.keys()) if (!(k in S.dec.items)) removed.push(k);
+    const decl = (S.dec.auto_declined || []).filter(k => !declinedSynced.has(k));
+    try {
+      if (Object.keys(changed).length) await api.upsert(book, changed);
+      if (removed.length) await api.remove(book, removed);
+      if (decl.length) await api.decline(book, decl);
+      for (const [k, d] of Object.entries(changed)) synced.set(k, JSON.stringify(d));
+      removed.forEach(k => synced.delete(k));
+      decl.forEach(k => declinedSynced.add(k));
+      S.storeOk = true; S.storeErr = null; S.savedAt = new Date();
+    } catch (e) { S.storeOk = false; S.storeErr = e.message; }
+    showStore();
+  }
+  function onRow(row) {
+    const mine = S.user && row.updated_by && row.updated_by.toLowerCase() === S.user.name.toLowerCase();
+    if (mine) {                                   // our own write coming back: only note who/when
+      const d = S.dec.items[row.key];
+      if (d && !row.deleted) { d.who = row.updated_by; d.whoAt = row.updated_at; }
+      return;
+    }
+    if (row.deleted) {
+      if (!(row.key in S.dec.items)) return;
+      delete S.dec.items[row.key]; synced.delete(row.key);
+    } else {
+      const d = { ...row.doc, who: row.updated_by, whoAt: row.updated_at };
+      // a decision by someone else replaces ours on any of the same words
+      for (const w of d.words || [row.key]) { const k = S.cover.get(w); if (k && k !== row.key) { delete S.dec.items[k]; synced.delete(k); } }
+      S.dec.items[row.key] = d; synced.set(row.key, JSON.stringify(stripLocal(d)));
+    }
+    rebuildCover(); render();
+    toast(`@${row.updated_by || "someone"}: ${row.deleted ? "undid a decision" : describe(S.dec.items[row.key])}`);
+  }
+  return st;
+}
+function canEdit() {
+  if (!S.store || S.store.kind !== "shared") return true;
+  if (S.user && S.user.role) return true;
+  toast(S.user ? `@${S.user.name} is not on the reviewers list: ask the editor to add you` : "Sign in with GitHub to make decisions", S.user ? [] : [["Sign in", () => S.shared.signIn()]]);
+  return false;
+}
+function showWho() {
+  const el = $("#who");
+  if (!S.shared) { el.innerHTML = ""; return; }
+  el.innerHTML = "";
+  if (S.user) {
+    const span = document.createElement("span");
+    span.textContent = S.user.role ? `@${S.user.name} (${S.user.role}) ` : `@${S.user.name}: read-only, not a reviewer `;
+    if (!S.user.role) span.className = "bad";
+    const b = document.createElement("button"); b.className = "link"; b.textContent = "sign out";
+    b.onclick = async () => { await S.shared.signOut(); S.user = null; showWho(); };
+    el.append(span, b);
+  } else {
+    const b = document.createElement("button"); b.className = "primary"; b.textContent = "Sign in with GitHub";
+    b.onclick = () => S.shared.signIn();
+    el.append(b);
+  }
+}
 function showStore() {
   const el = $("#store");
-  const where = S.store.kind === "local" ? "decisions.json" : "this browser only: Export to keep them";
+  const where = S.store.kind === "local" ? "decisions.json" : S.store.kind === "shared" ? "the shared database" : "this browser only: Export to keep them";
+  if (S.store.kind === "shared" && S.storeOk === false) { el.className = "store bad"; el.textContent = `⚠ NOT saved: ${S.storeErr || "no connection"}`; return; }
   if (S.storeOk === false) { el.className = "store bad"; el.textContent = `⚠ NOT saved to ${where}`; return; }
   el.className = "store";
-  el.textContent = S.savedAt ? `saved to ${where} at ${hhmm(S.savedAt)}` : `saving to ${where}`;
+  el.textContent = S.savedAt ? `saved to ${where} at ${hhmm(S.savedAt)}` : S.store.kind === "shared" ? "live · shared database" : `saving to ${where}`;
 }
 function persist() { S.dec.updated = new Date().toISOString(); S.store.save(S.dec); }
 
@@ -459,7 +577,8 @@ function decide(ids, status, newText, opts = {}) {
   if (current != null && status === "doubt" && newText == null) newText = current;
   const it = S.itemByFirst.get(ids[0]);
   const d = { words: [...ids], old: spanOld(ids), status, at: new Date().toISOString() };
-  if (absorbed.length) d.absorbed = absorbed;
+  if (absorbed.length) d.absorbed = absorbed.map(a => ({ key: a.key, d: stripLocal(a.d) }));
+  if (S.user) d.who = S.user.name;
   if (newText != null && (status === "fix" || (status === "doubt" && newText !== d.old))) d.new = newText;
   if (status === "fix" && d.new === d.old) { d.status = "keep"; delete d.new; }
   if (it && it.words.length === ids.length) d.src = it.kinds;
@@ -477,6 +596,7 @@ function dropDecision(key) {
   delete S.dec.items[key];
 }
 function undo(ids) {
+  if (!canEdit()) return;
   const keys = [...new Set(ids.filter(w => S.cover.has(w)).map(w => S.cover.get(w)))].filter(k => S.dec.items[k]);
   const any = keys.length > 0;
   for (const key of keys) {
@@ -712,7 +832,7 @@ async function renderCard() {
     const detail = d.status === "keep" ? deva(d.old) : d.status === "fix" ? `${deva(d.old)} → <b>${deva(d.new)}</b>` : `<b>${deva(d.new != null ? d.new : d.old)} [?]</b>` + (d.new != null ? ` <span class="muted">(OCR ${esc(show(d.old))})</span>` : "");
     h += `<div class="decided ${d.status}"><b>✓ ${d.by === "auto" ? "Auto-resolved" : LABEL[d.status]}:</b><span>${detail}</span>${d.by === "auto" ? `<span class="muted">${esc(d.rule || "")}</span>` : ""}
       ${!exact ? `<span class="muted">(decided as part of a longer span)</span>` : ""}
-      <span class="muted">· saved ${when ? when.toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : ""}</span><button class="link" id="b-undo">${d.by === "auto" ? "Un-resolve (u)" : "Undo (u)"}</button></div>`;
+      <span class="muted">· ${d.who ? `by @${esc(d.who)}, ` : ""}${when ? when.toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : ""}</span><button class="link" id="b-undo">${d.by === "auto" ? "Un-resolve (u)" : "Undo (u)"}</button></div>`;
   } else {
     h += `<div class="decided none">Not decided yet: choose below.</div>`;
   }
@@ -800,7 +920,7 @@ async function drawStrip(p, li, liLast, ids) {
 }
 
 function act(status, value) {
-  if (!S.sel.length) return;
+  if (!S.sel.length || !canEdit()) return;
   const ids = [...S.sel];
   const d = decide(ids, status, value);
   let extra = null;
@@ -818,6 +938,7 @@ function act(status, value) {
   }
 }
 function fixAll(x) {
+  if (!canEdit()) return;
   if (!confirm(`Correct ${x.others.length} more occurrences of ${x.t} to ${show(x.new)}?\nEach is listed in the decisions drawer and can be undone there.`)) return;
   x.others.forEach(id => decide([id], "fix", x.new, { quiet: true }));
   persist(); render(); toast(`Corrected ${x.others.length} more`);
@@ -897,7 +1018,7 @@ function renderDrawer() {
   h += `<h3 style="font-size:14px;margin:6px 0">${S.drawerFilter === "auto" ? "Auto-resolved" : S.drawerFilter ? LABEL[S.drawerFilter] : "All decisions"} (${rows.length})${S.drawerFilter ? ` <button class="link" data-f="">show all</button>` : ""}</h3>`;
   h += `<table class="drows">${rows.slice(0, S.drawerLimit).map(([k, d]) => {
     const pg = S.idx.has(k) ? S.idx.get(k)[0].n : "?";
-    return `<tr data-k="${esc(k)}"><td class="muted">p.${pg}</td><td class="t">${esc(show(d.old || ""))}</td><td><span class="st ${d.status}">${d.by === "auto" ? "auto" : LABEL[d.status]}</span> ${d.new != null ? `<span class="t">${esc(show(d.new))}</span>` : ""}</td><td class="muted">${d.at ? new Date(d.at).toLocaleDateString() : ""}</td><td><button class="link" data-undo="${esc(k)}" title="undo">undo</button></td></tr>`;
+    return `<tr data-k="${esc(k)}"><td class="muted">p.${pg}</td><td class="t">${esc(show(d.old || ""))}</td><td><span class="st ${d.status}">${d.by === "auto" ? "auto" : LABEL[d.status]}</span> ${d.new != null ? `<span class="t">${esc(show(d.new))}</span>` : ""}</td><td class="muted">${d.who ? "@" + esc(d.who) + " " : ""}${d.at ? new Date(d.at).toLocaleDateString() : ""}</td><td><button class="link" data-undo="${esc(k)}" title="undo">undo</button></td></tr>`;
   }).join("")}</table>`;
   if (rows.length > S.drawerLimit) h += `<p><button id="d-more">Show more (${rows.length - S.drawerLimit} left)</button></p>`;
   body.innerHTML = h;
@@ -910,6 +1031,7 @@ function renderDrawer() {
   body.querySelectorAll("[data-unrule]").forEach(b => b.onclick = () => {
     const r = b.dataset.unrule;
     const keys = Object.entries(S.dec.items).filter(([, d]) => d.by === "auto" && (d.rule || "auto").split(" (")[0].replace(/page number \d+/, "page number") === r).map(([k]) => k);
+    if (!canEdit()) return;
     if (!confirm(`Un-resolve all ${keys.length} "${r}"? They become open suspects again, and lipi auto will not re-apply them.`)) return;
     keys.forEach(dropDecision); rebuildCover(); persist(); render(); toast(`Un-resolved ${keys.length}`);
   });
@@ -935,7 +1057,7 @@ function downloadClean() {
   download(`${S.ocr.book}.clean.txt`, r.text, "text/plain;charset=utf-8");
 }
 $("#importfile").onchange = async e => {
-  const f = e.target.files[0]; if (!f) return;
+  const f = e.target.files[0]; if (!f || !canEdit()) return;
   try {
     const doc = await core.readJSONBlob(f);
     if (!(doc.schema || "").startsWith("lipi-drishti/decisions@")) throw new Error("not a decisions file");
@@ -952,6 +1074,7 @@ $("#importfile").onchange = async e => {
   e.target.value = "";
 };
 function bulk() {
+  if (!canEdit()) return;
   const vis = navItems().filter(it => !spanDecision(it.words));
   if (!vis.length) return alert("No undecided suspects among the kinds shown. Use the kind chips at the top to choose which.");
   const withS = vis.filter(it => it.suggest.length);
