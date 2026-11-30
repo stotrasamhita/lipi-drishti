@@ -167,6 +167,7 @@ dialog table td { padding: 3px 10px 3px 0; vertical-align: top; }
       <p style="margin:0 0 10px"><b>Drop a book's files here</b>, or <label style="color:var(--accent);cursor:pointer;text-decoration:underline">choose them<input id="files" type="file" multiple hidden></label>.</p>
       <p class="muted" style="margin:0;font-size:13px"><code>ocr.json.gz</code> (required) · <code>suspects.json</code> · <code>suggestions/*.json</code> · <code>decisions.json</code> to continue · the <b>PDF</b> or page images <code>0001.jpg…</code></p>
     </div>
+    <div id="loaderwho" class="store" style="margin:0 0 10px"></div>
     <div id="booklist"></div>
     <ul id="loaded" class="muted"></ul>
     <div style="display:flex;gap:8px;align-items:center"><button id="start" class="primary" disabled>Start reviewing</button><span id="loadmsg" class="muted"></span></div>
@@ -497,8 +498,8 @@ function canEdit() {
   toast(S.user ? `@${S.user.name} is not on the reviewers list: ask the editor to add you` : "Sign in with GitHub to make decisions", S.user ? [] : [["Sign in", () => S.shared.signIn()]]);
   return false;
 }
-function showWho() {
-  const el = $("#who");
+function showWho() { showWhoIn($("#who")); showWhoIn($("#loaderwho")); }
+function showWhoIn(el) {
   if (!S.shared) { el.innerHTML = ""; return; }
   el.innerHTML = "";
   if (S.user) {

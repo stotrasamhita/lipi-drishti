@@ -3,4 +3,5 @@
 window.LIPI_CONFIG = {
   supabaseUrl: "",       // e.g. "https://abcdefghijkl.supabase.co"
   supabaseAnonKey: "",   // the project's anon (public) key
+  relayUrl: "",          // if *.supabase.co is blocked: the lipi-relay worker, e.g. "https://lipi-relay.NAME.workers.dev"
 };

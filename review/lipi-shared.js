@@ -12,14 +12,52 @@
     });
   }
 
+  const TOKEN_KEY = "lipi-drishti:relay-token";
+
+  function decodeJWT(t) {
+    try {
+      const b = t.split(".")[1].replace(/-/g, "+").replace(/_/g, "/");
+      return JSON.parse(decodeURIComponent(escape(atob(b + "===".slice((b.length + 3) % 4)))));
+    } catch (e) { return null; }
+  }
+
+  // relay mode: the token the relay's GitHub sign-in put in the URL (#lipi_token=...), kept in this browser
+  function relayToken() {
+    const m = location.hash.match(/lipi_token=([^&]+)/);
+    if (m) {
+      try { localStorage.setItem(TOKEN_KEY, m[1]); } catch (e) {}
+      history.replaceState(null, "", location.pathname + location.search);
+    }
+    let t = null;
+    try { t = localStorage.getItem(TOKEN_KEY); } catch (e) {}
+    const p = t && decodeJWT(t);
+    if (!p || !p.exp || p.exp * 1000 < Date.now() + 60000) {
+      try { localStorage.removeItem(TOKEN_KEY); } catch (e) {}
+      return null;
+    }
+    return t;
+  }
+
   async function create(cfg) {
     if (root.LIPI_SHARED_API) return root.LIPI_SHARED_API(cfg);   // tests
     if (!root.supabase) await loadScript(SUPABASE_JS);
-    const sb = root.supabase.createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, {
-      auth: { persistSession: true, detectSessionInUrl: true },
-    });
-    const storageBase = `${cfg.supabaseUrl}/storage/v1/object/public/books/`;
+    const relay = (cfg.relayUrl || "").replace(/\/+$/, "");
+    const base = relay || cfg.supabaseUrl;
+    let sb, token = null;
+    if (relay) {
+      token = relayToken();
+      sb = root.supabase.createClient(base, cfg.supabaseAnonKey, { accessToken: async () => token });
+      if (token) sb.realtime.setAuth(token);
+    } else {
+      sb = root.supabase.createClient(base, cfg.supabaseAnonKey, { auth: { persistSession: true, detectSessionInUrl: true } });
+    }
+    const storageBase = `${base}/storage/v1/object/public/books/`;
     const userOf = s => s && s.user ? (s.user.user_metadata.user_name || s.user.user_metadata.preferred_username || s.user.email) : null;
+    const currentName = async () => {
+      if (relay) { const p = token && decodeJWT(token); return p ? p.user_metadata.user_name : null; }
+      const { data } = await sb.auth.getSession();
+      return userOf(data.session);
+    };
 
     async function all(query) {
       const out = [];
@@ -39,15 +77,20 @@
         return data;
       },
       async user() {
-        const { data } = await sb.auth.getSession();
-        const name = userOf(data.session);
+        const name = await currentName();
         if (!name) return null;
         const { data: rows } = await sb.from("reviewers").select("github,role").ilike("github", name);
         return { name, role: rows && rows.length ? rows[0].role : null };
       },
-      onAuth(cb) { sb.auth.onAuthStateChange(() => cb()); },
-      signIn() { return sb.auth.signInWithOAuth({ provider: "github", options: { redirectTo: location.href } }); },
-      signOut() { return sb.auth.signOut(); },
+      onAuth(cb) { if (!relay) sb.auth.onAuthStateChange(() => cb()); },
+      signIn() {
+        if (relay) { location.href = `${relay}/lipi/login?return=${encodeURIComponent(location.origin + location.pathname + location.search)}`; return; }
+        return sb.auth.signInWithOAuth({ provider: "github", options: { redirectTo: location.href } });
+      },
+      async signOut() {
+        if (relay) { token = null; try { localStorage.removeItem(TOKEN_KEY); } catch (e) {} location.reload(); return; }
+        return sb.auth.signOut();
+      },
       async load(book) {
         const rows = await all(() => sb.from("decisions").select("key,doc,deleted,updated_by,updated_at").eq("book", book).order("key"));
         const declined = await all(() => sb.from("declined").select("key").eq("book", book).order("key"));
@@ -81,5 +124,5 @@
     };
   }
 
-  root.LipiShared = { create };
+  root.LipiShared = { create, decodeJWT };
 })(typeof self !== "undefined" ? self : this);

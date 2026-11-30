@@ -92,14 +92,59 @@ commit it with `clean.txt`.
 - `lipi review` on your own machine still works as before, with `decisions.json` as its store; use
   `lipi pull` before and `lipi publish` after if you mix the two.
 
-## If supabase.co is blocked
+## If supabase.co is blocked: the relay
 
-Some Indian ISPs have blocked `*.supabase.co` since 2025: `lipi` reports "the secure connection ... was cut off"
-and the page cannot load decisions. Check with
-`curl -sv https://<ref>.supabase.co/rest/v1/ 2>&1 | tail -5`: an EOF or reset means the network blocks it;
-`{"message":"No API key found in request"}` means it is reachable. For your own `lipi publish`, another network or
-a VPN does; for reviewers, put a relay on another domain in front of the project (a Cloudflare Worker) or give
-the project a custom domain.
+Several Indian ISPs block `*.supabase.co` (2025-): the connection is cut off during the TLS handshake
+(`curl -sv https://<ref>.supabase.co/rest/v1/` ends in `SSL_ERROR_SYSCALL`; `lipi` says "the secure connection
+... was cut off"). Then everything goes through a small Cloudflare Worker, `relay/worker.js`, on
+`lipi-relay.<your-subdomain>.workers.dev`:
+
+- it forwards every request to the project (database, storage, live updates);
+- it runs the GitHub sign-in itself (Supabase's own sign-in would send the browser to supabase.co): GitHub
+  returns to the relay, which reads the GitHub username and hands the page a token signed with the project's
+  JWT secret. The database's rules are unchanged: they check the GitHub username in the token.
+  Supabase's own GitHub provider (step 3 above) is then not used.
+
+Setup (about 10 minutes; Cloudflare's free plan is plenty):
+
+1. **Cloudflare**: sign up at https://dash.cloudflare.com (free). Choose your `workers.dev` subdomain when asked
+   (*Workers & Pages*). On your machine you need Node.js (`node --version`).
+2. **GitHub OAuth app for the relay**: GitHub *Settings → Developer settings → OAuth Apps → New OAuth App*:
+   Homepage `https://stotrasamhita.github.io/lipi-drishti/`; callback
+   `https://lipi-relay.<your-subdomain>.workers.dev/lipi/callback`. *Generate a new client secret*.
+3. **The project's JWT secret**: Supabase *Project Settings → JWT Keys* → the **Legacy JWT secret** (reveal and
+   copy). It signs the reviewers' tokens, so it goes only into Cloudflare's secret store.
+4. **Deploy**, from the repository:
+   ```bash
+   cd relay
+   ```
+   ```bash
+   npx wrangler login
+   ```
+   ```bash
+   npx wrangler secret put GITHUB_CLIENT_ID
+   ```
+   ```bash
+   npx wrangler secret put GITHUB_CLIENT_SECRET
+   ```
+   ```bash
+   npx wrangler secret put SUPABASE_JWT_SECRET
+   ```
+   ```bash
+   npx wrangler deploy
+   ```
+   (Each `secret put` asks for the value; `deploy` prints the relay's address. If wrangler asks to create the
+   worker first, let it.) `wrangler.toml` has the project URL and the sites allowed to sign in
+   (`ALLOWED_ORIGINS`); edit them there if they change.
+5. **Check**: `curl https://lipi-relay.<sub>.workers.dev/lipi/ping` prints `lipi-relay ok`, and
+   `curl https://lipi-relay.<sub>.workers.dev/rest/v1/` answers with a JSON message from Supabase (no API key):
+   the relay reaches the project.
+6. **Use it**: in `review/config.js` set `relayUrl` to the relay's address (keep `supabaseUrl` and the anon key);
+   on your machine set `LIPI_SUPABASE_URL` to the relay's address too (the service key stays as it is).
+
+Signing in: *Sign in with GitHub* goes to the relay, then GitHub, then back to the page; the token lasts 7 days.
+The first time, the page should then show `@yourname (editor)`: that also proves the database accepts the
+relay's tokens.
 
 ## Costs and limits
 
