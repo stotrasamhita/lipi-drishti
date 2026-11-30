@@ -92,6 +92,15 @@ commit it with `clean.txt`.
 - `lipi review` on your own machine still works as before, with `decisions.json` as its store; use
   `lipi pull` before and `lipi publish` after if you mix the two.
 
+## If supabase.co is blocked
+
+Some Indian ISPs have blocked `*.supabase.co` since 2025: `lipi` reports "the secure connection ... was cut off"
+and the page cannot load decisions. Check with
+`curl -sv https://<ref>.supabase.co/rest/v1/ 2>&1 | tail -5`: an EOF or reset means the network blocks it;
+`{"message":"No API key found in request"}` means it is reachable. For your own `lipi publish`, another network or
+a VPN does; for reviewers, put a relay on another domain in front of the project (a Cloudflare Worker) or give
+the project a custom domain.
+
 ## Costs and limits
 
 Supabase's free plan: 500 MB database (decisions are tiny), 1 GB file storage (about 20 books of 250 pages

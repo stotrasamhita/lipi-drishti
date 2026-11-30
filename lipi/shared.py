@@ -30,7 +30,7 @@ class Client:
         if session is None:
             import requests
 
-            session = requests.Session()
+            session = _Guarded(requests.Session(), self.url)
         self.s = session
         self.s.headers.update({"apikey": key, "Authorization": f"Bearer {key}"})
 
@@ -78,6 +78,38 @@ class Client:
         self._check(self.s.post(f"{self.url}/storage/v1/object/{BUCKET}/{path}", data=data,
                                 headers={"Content-Type": content_type, "x-upsert": "true", "Cache-Control": "max-age=300"}),
                     f"upload {path}")
+
+
+class _Guarded:
+    """A requests.Session whose network failures become one-line SharedErrors."""
+
+    def __init__(self, s, url):
+        self._s, self._url = s, url
+        self.headers = s.headers
+
+    def _call(self, method, *a, **k):
+        import requests
+
+        k.setdefault("timeout", 120)
+        try:
+            return getattr(self._s, method)(*a, **k)
+        except requests.exceptions.SSLError as e:
+            raise SharedError(f"the secure connection to {self._url} was cut off ({type(e).__name__}). "
+                              "Usually the network blocks the site (some Indian ISPs block *.supabase.co): try "
+                              "another network or a VPN; docs/COLLABORATE.md, 'If supabase.co is blocked'") from None
+        except requests.exceptions.ConnectionError as e:
+            raise SharedError(f"cannot reach {self._url}: {str(e)[:200]}") from None
+        except requests.exceptions.Timeout:
+            raise SharedError(f"{self._url} did not answer in time") from None
+
+    def get(self, *a, **k):
+        return self._call("get", *a, **k)
+
+    def post(self, *a, **k):
+        return self._call("post", *a, **k)
+
+    def delete(self, *a, **k):
+        return self._call("delete", *a, **k)
 
 
 def _ctype(p):
