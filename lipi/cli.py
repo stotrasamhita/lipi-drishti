@@ -526,7 +526,13 @@ def main(argv=None):
     p.set_defaults(fn=cmd_doctor)
 
     a = ap.parse_args(argv)
-    a.fn(a)
+    from .shared import SharedError
+    from .vision import VisionError
+
+    try:
+        a.fn(a)
+    except (SharedError, VisionError) as e:
+        sys.exit(f"lipi {a.cmd}: {e}")
 
 
 if __name__ == "__main__":
