@@ -129,3 +129,6 @@ exception when duplicate_object then null; end $$;
 -- the public bucket for book files and page images (written only with the service key)
 insert into storage.buckets (id, name, public) values ('books', 'books', true)
   on conflict (id) do update set public = true;
+
+-- make the API see the new tables at once
+notify pgrst, 'reload schema';
