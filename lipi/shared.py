@@ -32,11 +32,20 @@ class Client:
 
             session = _Guarded(requests.Session(), self.url)
         self.s = session
-        self.s.headers.update({"apikey": key, "Authorization": f"Bearer {key}"})
+        if key.startswith("sb_"):
+            # new-style keys (sb_secret_..., sb_publishable_...) are not JWTs: apikey header only,
+            # the API gateway turns it into the right role
+            self.s.headers.update({"apikey": key})
+        else:
+            self.s.headers.update({"apikey": key, "Authorization": f"Bearer {key}"})
 
     def _check(self, r, what):
         if r.status_code >= 300:
-            raise SharedError(f"{what}: HTTP {r.status_code}: {r.text[:300]}")
+            hint = ""
+            if '"42501"' in r.text:
+                hint = (" (the key acts as an ordinary visitor: LIPI_SUPABASE_SERVICE_KEY must be the service_role"
+                        " / sb_secret_ key, not the anon / publishable one)")
+            raise SharedError(f"{what}: HTTP {r.status_code}: {r.text[:300]}{hint}")
         return r
 
     # ---------------- tables (PostgREST)
