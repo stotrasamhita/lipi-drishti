@@ -6,4 +6,4 @@ compatibility_date = "2024-09-23"
 
 [vars]
 SUPABASE_URL = "https://nvdltvkvwthyyaytaenn.supabase.co"
-ALLOWED_ORIGINS = "https://stotrasamhita.github.io,http://127.0.0.1:8765"
+ALLOWED_ORIGINS = "https://stotrasamhita.github.io,http://127.0.0.1:8765,http://localhost:8765"
