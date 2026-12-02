@@ -1,0 +1,18 @@
+# Claude reading pass, PDF page 150 (printed p.142), read against the 150-dpi scan in four strips.
+p150.w7	-	वामोरु	fix	print वामोरु (vāmoru, 'fair-thighed'); OCR read ो as ा
+p150.w9	-	कार्यं	fix	print कार्यं: anusvāra dropped on र्य (a known pattern in this print)
+p150.w13	-	॥	fix	print has a double daṇḍa after चात्मजा (end of the verse)
+p150.w48	-	सर्वमेकैवास्मि	fix	print सर्वमेकैवास्मि (एका एव अस्मि); OCR lost कै, which is why the verse was one syllable short
+p150.w64	p150.w65	सर्वकलाभिज्ञा	fix	print has one word, no space
+p150.w66	-	ज्ञातसर्वजनेङ्गिता ।	fix	print has a daṇḍa at the end of the line, missing in the OCR
+p150.w125	-	विलङ्घ्य	doubt	print reads बिलंघ्य or बिलंध्य; meant विलङ्घ्य (‘transgressing’); check whether to follow the print or correct it
+p150.w182	-	सार्थं	fix	print सार्थं: anusvāra dropped
+p150.w188	-	विप्रसतीं	fix	print विप्रसतीं; OCR lost ीं
+p150.w15	-	=	ok	print मिव (end of कि-|मिव across the line): correct, not शिव
+p150.w47	-	=	ok	print सखीजनं: correct
+p150.w82	-	=	ok	print स्नेहभेदोऽत्र: correct
+p150.w104	-	=	ok	print गूढहर्षपरासक्तमिदमाह: correct
+p150.w123	-	=	ok	print पितृमती: correct
+p150.w141	-	=	ok	print अस्तु: correct, not यस्तु
+p150.w166	-	=	ok	print सङ्गतसखीजना: correct
+p150.w207	-	=	ok	print गन्धर्वराजमद्राक्षीद्दुहित्रा (द्द): correct

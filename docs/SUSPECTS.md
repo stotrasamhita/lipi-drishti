@@ -55,6 +55,14 @@ Position matters: ॥ श्रीरस्तु ॥ at the head of a chapter r
 below the head band, so it stays. Left for review: page numbers that do not fit the offset (a misread
 number), heads seen on fewer than 3 pages, stamps.
 
+## Reading the print (`lipi suggest`, suggestions/claude.json)
+
+A proofreading pass reads each page image against the OCR and records what it finds in a TSV
+(`books/<id>/passes/*.tsv`), added with `lipi suggest BOOK FILE.tsv`. Kinds: `claude` (the print clearly
+differs: suggests the print's reading), `claude-doubt` (the print is unclear or itself faulty),
+`claude-ok` (a flagged word checked and found right: helps clear false alarms). `pages_read` lists the
+pages done. Pilot, Vrataratnakara p.150: 9 differences, 7 of them flagged by no other check.
+
 Not here, by design:
 - **The consonant-split and corpus checks**: run on the texts made from `clean.txt`, as for any text.
 - **A proofreading pass** reading the page images: it writes `suggestions/*.json`.

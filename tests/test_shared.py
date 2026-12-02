@@ -134,3 +134,19 @@ def test_missing_credentials(monkeypatch):
         assert "COLLABORATE" in str(e)
     else:
         raise AssertionError("expected SharedError")
+
+
+def test_suggest_tsv(tmp_path):
+    from lipi import suggest
+
+    book = make_book(tmp_path)
+    tsv = tmp_path / "p.tsv"
+    tsv.write_text("# pass\np1.w5\t-\tस्नानं\tfix\tprint स्नानं\np1.w7\tp1.w8\tविधिवत्\tfix\tone word\n"
+                   "p2.w4\t-\t=\tok\tcorrect\np2.w5\t-\tब्राह्मे\tdoubt\tunclear\np9.w1\t-\tx\tfix\tbad id\n", encoding="utf-8")
+    path, doc, problems = suggest.add(book, "claude", suggest.load_tsv(tsv))
+    by = {it["id"]: it for it in doc["items"]}
+    assert by["p1.w5"]["suggest"] == ["स्नानं"] and by["p1.w5"]["kinds"] == ["claude"]
+    assert by["p1.w7-8"]["text"] == "विधि-\nवत्" and by["p1.w7-8"]["suggest"] == ["विधिवत्"]
+    assert by["p2.w4"]["suggest"] == [] and "claude-ok" in by["p2.w4"]["kinds"]
+    assert "claude-doubt" in by["p2.w5"]["kinds"] and problems == ["p9.w1: unknown word id"]
+    assert doc["pages_read"] == [1, 2]

@@ -332,6 +332,18 @@ def cmd_reviewers(a):
         print(f"@{r['github']:24} {r['role']}")
 
 
+def cmd_suggest(a):
+    from . import suggest
+
+    book = Book(a.book)
+    rows = suggest.load_tsv(a.tsv)
+    path, doc, problems = suggest.add(book, a.name, rows, source=a.source)
+    print(f"{path}: {len(doc['items'])} proposals ({', '.join(f'{k} {v}' for k, v in doc['counts'].items())}); "
+          f"pages read: {len(doc['pages_read'])}")
+    for msg in problems:
+        print(f"  skipped {msg}")
+
+
 def cmd_info(a):
     book = Book(a.book)
     m = book.manifest()
@@ -507,6 +519,13 @@ def main(argv=None):
     p.add_argument("names", nargs="*")
     p.add_argument("--editor", action="store_true", help="add as editor (same rights today; shown on the page)")
     p.set_defaults(fn=cmd_reviewers)
+
+    p = sub.add_parser("suggest", help="add a proofreading pass's proposals (TSV) to suggestions/NAME.json")
+    p.add_argument("book")
+    p.add_argument("tsv")
+    p.add_argument("--name", default="claude")
+    p.add_argument("--source", default="claude", help="the kind shown on the review page")
+    p.set_defaults(fn=cmd_suggest)
 
     p = sub.add_parser("info", help="summary of a book")
     p.add_argument("book")

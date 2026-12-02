@@ -24,9 +24,12 @@ and docs/PLAN.md before changing anything.
 
 ## Proofreading pass (Claude in a session)
 
-For each page: look at `pages/NNNN.jpg` and at `lipi page BOOK N` (text with word ids, low confidences
-shown). Write proposals to `suggestions/claude.json` in the suspects format, with `"kinds": ["claude"]`,
-a reason for each item and the suggested reading. Never edit decisions.json. House conventions for
+For each page: fetch the scan (the published copy: `<relay>/storage/v1/object/public/books/<id>/pages/NNNN.jpg`,
+or `pages/NNNN.jpg`), cut it into 4 horizontal strips at 2× (the whole page is too small to read conjuncts),
+and read every line against `lipi page BOOK N` (text with word ids, low confidences shown). Record differences
+in `books/<id>/passes/claude-pNNN.tsv` (format in `lipi/suggest.py`: fix / doubt / ok, one reason each; also
+mark flagged words that are right as ok) and run `lipi suggest BOOK FILE.tsv`. Report only what the print
+shows; when the print itself looks wrong, use doubt. Never edit decisions.json. House conventions for
 Sanskrit (avagraha, consonant-final words, ṇatva) are in the proofreader repo's CLAUDE.md.
 
 ## Tests

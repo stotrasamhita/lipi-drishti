@@ -1,0 +1,315 @@
+{
+ "schema": "lipi-drishti/suspects@1",
+ "book": "vrataratnakara",
+ "source": "claude",
+ "items": [
+  {
+   "id": "p150.w7",
+   "page": 150,
+   "words": [
+    "p150.w7"
+   ],
+   "text": "वामारु",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: print वामोरु (vāmoru, 'fair-thighed'); OCR read ो as ा"
+   ],
+   "suggest": [
+    "वामोरु"
+   ]
+  },
+  {
+   "id": "p150.w9",
+   "page": 150,
+   "words": [
+    "p150.w9"
+   ],
+   "text": "कार्य",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: print कार्यं: anusvāra dropped on र्य (a known pattern in this print)"
+   ],
+   "suggest": [
+    "कार्यं"
+   ]
+  },
+  {
+   "id": "p150.w13",
+   "page": 150,
+   "words": [
+    "p150.w13"
+   ],
+   "text": "।",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: print has a double daṇḍa after चात्मजा (end of the verse)"
+   ],
+   "suggest": [
+    "॥"
+   ]
+  },
+  {
+   "id": "p150.w15",
+   "page": 150,
+   "words": [
+    "p150.w15"
+   ],
+   "text": "मिव",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: print मिव (end of कि-|मिव across the line): correct, not शिव"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p150.w47",
+   "page": 150,
+   "words": [
+    "p150.w47"
+   ],
+   "text": "सखीजनं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: print सखीजनं: correct"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p150.w48",
+   "page": 150,
+   "words": [
+    "p150.w48"
+   ],
+   "text": "सर्वमेवास्मि",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: print सर्वमेकैवास्मि (एका एव अस्मि); OCR lost कै, which is why the verse was one syllable short"
+   ],
+   "suggest": [
+    "सर्वमेकैवास्मि"
+   ]
+  },
+  {
+   "id": "p150.w64-65",
+   "page": 150,
+   "words": [
+    "p150.w64",
+    "p150.w65"
+   ],
+   "text": "सर्व कलाभिज्ञा",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: print has one word, no space"
+   ],
+   "suggest": [
+    "सर्वकलाभिज्ञा"
+   ]
+  },
+  {
+   "id": "p150.w66",
+   "page": 150,
+   "words": [
+    "p150.w66"
+   ],
+   "text": "ज्ञातसर्वजनेङ्गिता",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: print has a daṇḍa at the end of the line, missing in the OCR"
+   ],
+   "suggest": [
+    "ज्ञातसर्वजनेङ्गिता ।"
+   ]
+  },
+  {
+   "id": "p150.w82",
+   "page": 150,
+   "words": [
+    "p150.w82"
+   ],
+   "text": "स्नेहभेदोऽत्र",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: print स्नेहभेदोऽत्र: correct"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p150.w104",
+   "page": 150,
+   "words": [
+    "p150.w104"
+   ],
+   "text": "गूढहर्षपरासक्तमिदमाह",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: print गूढहर्षपरासक्तमिदमाह: correct"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p150.w123",
+   "page": 150,
+   "words": [
+    "p150.w123"
+   ],
+   "text": "पितृमती",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: print पितृमती: correct"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p150.w125",
+   "page": 150,
+   "words": [
+    "p150.w125"
+   ],
+   "text": "बिलंध्य",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: print reads बिलंघ्य or बिलंध्य; meant विलङ्घ्य (‘transgressing’); check whether to follow the print or correct it"
+   ],
+   "suggest": [
+    "विलङ्घ्य"
+   ]
+  },
+  {
+   "id": "p150.w141",
+   "page": 150,
+   "words": [
+    "p150.w141"
+   ],
+   "text": "अस्तु",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: print अस्तु: correct, not यस्तु"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p150.w166",
+   "page": 150,
+   "words": [
+    "p150.w166"
+   ],
+   "text": "सङ्गतसखीजना",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: print सङ्गतसखीजना: correct"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p150.w182",
+   "page": 150,
+   "words": [
+    "p150.w182"
+   ],
+   "text": "सार्थ",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: print सार्थं: anusvāra dropped"
+   ],
+   "suggest": [
+    "सार्थं"
+   ]
+  },
+  {
+   "id": "p150.w188",
+   "page": 150,
+   "words": [
+    "p150.w188"
+   ],
+   "text": "विप्रसत",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: print विप्रसतीं; OCR lost ीं"
+   ],
+   "suggest": [
+    "विप्रसतीं"
+   ]
+  },
+  {
+   "id": "p150.w207",
+   "page": 150,
+   "words": [
+    "p150.w207"
+   ],
+   "text": "गन्धर्वराजमद्राक्षीद्दुहित्रा",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: print गन्धर्वराजमद्राक्षीद्दुहित्रा (द्द): correct"
+   ],
+   "suggest": []
+  }
+ ],
+ "counts": {
+  "claude": 17,
+  "claude-ok": 8,
+  "claude-doubt": 1
+ },
+ "pages_read": [
+  150
+ ]
+}
