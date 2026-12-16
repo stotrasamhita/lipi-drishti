@@ -11,8 +11,10 @@ the text follows the print, including its own spellings and its line breaks.
   Bhāgavata keeps its Sanskrit speaker tags (सूत उवाच) and not the Hindi ones. The
   front matter goes with its parenthesised folios, and a plate goes with its caption
   (a page carrying a full-page image whose every line is set larger than the verse).
-  One printed line per output line: runs shown at one height in one column are joined,
-  and a line holding nothing but a number is folded into the line above it. Verse
+  One printed line per output line: runs shown at one height in one column are joined
+  (never across the second column's left edge), and a line holding nothing but a number
+  is folded into the line above it. A sarga's colophon, printed under both columns at
+  the foot of the page, is read after them, not at the end of the left column. Verse
   numbers are as the book prints them — the Rāmāyaṇa closes them (॥२४॥), the Bhāgavata
   opens them only (॥९), and nothing is added. What still leaks: the Bhāgavata's Hindi
   ārati (19 lines, printed twice) and Stotraratnāvalī's title page and contents heading.
@@ -20,7 +22,7 @@ the text follows the print, including its own spellings and its line breaks.
   with a `=== page N ===` marker per PDF page.
 
 Decoded 2026-12-15 with chanakya2unicode at commit 9c53a6b; the mulam files
-regenerated 2026-12-16 with mulam.py at commit 7e7d3d8. Audit over all ten books
+regenerated 2026-12-16 with mulam.py at commit f2c641d. Audit over all ten books
 (12.5 M glyphs): ~100 unresolved glyphs, all but one in the English/footnote layer, and
 three structural flags (one `ं्`, two mātrā-initial lines, all in Bhāgavata 1–8).
 Known unresolved Devanāgarī glyph: `⟨ccedilla⟩` on Ayodhyā p263 (one occurrence), left
