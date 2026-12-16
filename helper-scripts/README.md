@@ -112,27 +112,62 @@ numbers. It decides from the typesetting rather than from the words:
 
 * **family** separates scripts — keeping Devanagari drops an English
   translation. Per glyph, since one line carries a verse *and* its translation.
-* **weight** separates text from apparatus — in both books the mulam and its
-  headings are bold and the Hindi commentary is regular. That is a house habit,
-  not a rule, so `--weight any` turns it off and `--commentary` inverts it.
-* **position** drops the furniture — a running head is a line recurring at one
-  position in the page's top band; a page number is digits alone there. This
-  cannot be done on the text: a page number followed by a heading reads as a
-  single number (page ४६ before heading १५ becomes `४६१५—`).
+* **style and size** separate the text from the apparatus. The mulam is bold at
+  one size per book (14pt in the Rāmāyaṇa kāṇḍas, 16 in the Bhāgavata, 17 in
+  Stotraratnāvalī), learnt from the book: the bold size carrying the most
+  characters. Weight alone is not enough — the Bhāgavata sets its Hindi speaker
+  headings (`सूतजी कहते हैं—`) in bold too, one point smaller, which is why they
+  were landing in the mulam while the Sanskrit `सूत उवाच` was not: that is set in
+  **italic** Chanakya, which in every book checked is Sanskrit and never Hindi,
+  so italic is kept whatever its size. A heading *larger* than the verse size is
+  kept (`एकादशः सर्गः` is 20pt against a 14pt verse); a bold line smaller than it
+  is apparatus. `--weight any` turns the whole filter off, `--commentary` takes
+  the Hindi instead.
+* **position** gives the reading order and drops the furniture.
+  * Two columns are read one after the other. The Rāmāyaṇa sets its verses in
+    two columns, so sorting a page by height alone interleaves them — p101 of
+    the Ayodhyā-kāṇḍa came out 1, 5, 2, 6, 3, 7, 4, 8. Lines that start right of
+    the page centre are emitted after those left of it, but only when both sides
+    cover the same band, so a centred heading is not mistaken for a column.
+  * The position must be computed properly: PageMaker puts the point size in the
+    text matrix (`14 0 0 14 2.4 631.8 Tm`), so a `Td` or `T*` line advance is in
+    text-space units and has to be multiplied by that scale — unscaled, whole
+    blocks of a page collapse onto one height and shuffle.
+  * A running head is a line recurring at one position in the page's top band;
+    a page number is digits alone there. This cannot be done on the text: a page
+    number followed by a heading reads as a single number (page ४६ before
+    heading १५ becomes `४६१५—`). With the size filter on, the head is dropped by
+    its size, so the recurring-line rule is used only under `--weight any`,
+    where it cannot eat a real heading or speaker tag.
 * repeated draws at one position are collapsed, since PageMaker fakes bold by
   overprinting.
 
 Printed line structure is kept, one pada per line as the book sets it, and verse
 numbers are kept. Nothing is normalised and no editorial convention is applied.
 
-| Book | Lines | Verse-numbered | Latin left | Furniture dropped |
+| Book | Lines | Verse numbers | Backward steps | Latin left |
 |---|---|---|---|---|
-| Stotraratnāvalī | 3,267 | 946 | 0 | 551 |
-| Bāla-kāṇḍa | 5,084 | 2,264 | 0 | 0 (its heads are Nalanda, so the family filter takes them) |
+| Stotraratnāvalī | 2,675 | 741 | 61 (8.2%) | 0 |
+| Bāla-kāṇḍa | 4,827 | 2,346 | 29 (1.2%) | 0 |
+| Ayodhyā-kāṇḍa | 9,439 | 4,423 | 28 (0.6%) | 0 |
+| Araṇya-kāṇḍa | 5,356 | 2,548 | 30 (1.2%) | 0 |
+| Kiṣkindhā-kāṇḍa | 5,533 | 2,529 | 19 (0.8%) | 0 |
+| Sundara-kāṇḍa | 6,499 | 2,932 | 28 (1.0%) | 0 |
+| Yuddha-kāṇḍa | 12,854 | 5,914 | 42 (0.7%) | 0 |
+| Uttara-kāṇḍa | 7,527 | 3,652 | 12 (0.3%) | 0 |
+| Bhāgavata 1–8 | 24,392 | 7,968 | 113 (1.4%) | 0 |
+| Bhāgavata 9–12 | 19,594 | 7,213 | 68 (0.9%) | 0 |
 
-Both keep their section and canto headings (`१५—श्रीरुद्राष्टकम्`,
-`प्रथमः सर्गः`). Known leak: a colophon set in bold Hindi stays, e.g. the one
-closing the Govinda-Dāmodara stotra — one line in 3,267.
+"Backward steps" counts verse numbers that fall back by less than twelve — the
+signature of two columns read across. Before the column and text-matrix fixes
+the Rāmāyaṇa ran at 25–34%; what is left is sarga and chapter boundaries, where
+the numbering restarts (every residual case sampled in the Uttara-kāṇḍa and the
+Bhāgavata was one), and in Stotraratnāvalī the next stotra.
+
+Known leaks: the Bhāgavata's title page and table of contents are set in large
+bold Devanagari and stay at the front of its files, as does a Hindi heading set
+larger than the verse (`श्रीमद्भागवत-सप्ताहकी आवश्यक विधि`, 24pt), and one bold
+Hindi colophon in Stotraratnāvalī.
 
 ## Adding a book
 

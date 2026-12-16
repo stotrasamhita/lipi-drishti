@@ -25,6 +25,7 @@ def c2u():
     return _load()
 
 
+
 # (what the case pins down, glyph names, expected Devanagari)
 CASES = [
     # the bar rule: one stemless glyph is three different readings
@@ -205,3 +206,58 @@ def test_merge_dangling_joins_a_run_opening_with_a_combining_mark(c2u):
     merged = c2u.merge_dangling(runs)
     assert len(merged) == 1
     assert c2u.decode_run(merged[0]).startswith("श्रुत")
+
+
+# --- mulam.py: which Devanagari is the root text, and in what order ----------
+
+def test_style_names_the_four_cuts(mulam):
+    assert mulam.style("ABCDEF+ChanakyaBold") == "bold"
+    assert mulam.style("ABCDEF+Chanakya") == "reg"
+    assert mulam.style("ABCDEF+ChanakyaItalic") == "italic"
+    assert mulam.style("ABCDEF+ChanakyaBoldItalic") == "italic"
+
+
+def test_the_mulam_is_bold_at_the_verse_size_or_larger(c2u, mulam):
+    """A Bhagavata page: verse 16pt bold, sarga heading larger, the Hindi
+    speaker heading ("सूतजी कहते हैं—") bold but a point smaller, the Sanskrit
+    speaker tag (सूत उवाच) italic, the commentary regular, the running head 13."""
+    keep = lambda size, font: mulam.wanted_glyph(
+        c2u, "AAAAAA+" + font, size, "mulam", 16.0, 15.0)
+    assert keep(16.0, "ChanakyaBold")          # verse
+    assert keep(20.0, "ChanakyaBold")          # sarga heading
+    assert not keep(15.0, "ChanakyaBold")      # Hindi speaker heading
+    assert not keep(13.0, "ChanakyaBold")      # running head
+    assert keep(15.0, "ChanakyaItalic")        # Sanskrit speaker tag
+    assert not keep(15.0, "Chanakya")          # Hindi commentary
+
+
+def test_the_commentary_is_the_regular_size_with_its_bold_headings(c2u, mulam):
+    keep = lambda size, font: mulam.wanted_glyph(
+        c2u, "AAAAAA+" + font, size, "commentary", 16.0, 15.0)
+    assert keep(15.0, "Chanakya") and keep(15.0, "ChanakyaBold")
+    assert not keep(16.0, "ChanakyaBold")      # the verse itself
+    assert not keep(13.0, "Chanakya")          # running head
+
+
+def test_weight_any_keeps_every_devanagari_glyph(c2u, mulam):
+    for font in ("Chanakya", "ChanakyaBold", "ChanakyaItalic"):
+        assert mulam.wanted_glyph(c2u, "A+" + font, 9.0, "any", 16.0, 15.0)
+    assert not mulam.wanted_glyph(c2u, "A+Nalandatim", 16.0, "any", 16.0, 15.0)
+
+
+def test_two_columns_are_read_one_after_the_other(mulam):
+    """Ayodhya p101: verses 1-4 at x=2.4, verses 5-8 at x=228 of a 444pt page.
+    Sorted by height alone they interleave (1, 5, 2, 6, ...)."""
+    left  = [(348.4, 2.4, "v1"), (250.6, 2.4, "v2"), (152.4, 2.4, "v3")]
+    right = [(316.8, 228.0, "v5"), (233.2, 228.0, "v6"), (121.4, 228.0, "v7")]
+    page = sorted(left + right, key=lambda r: (-r[0], r[1]))
+    assert [t for _, _, t in page] == ["v1", "v5", "v2", "v6", "v3", "v7"]
+    assert [t for _, _, t in mulam.columns(page, 222.0)] == \
+        ["v1", "v2", "v3", "v5", "v6", "v7"]
+
+
+def test_a_centred_heading_is_not_a_second_column(mulam):
+    """One block down the page with a centred heading over it: left alone."""
+    page = [(501.6, 176.3, "heading"), (348.4, 2.4, "v1"), (250.6, 2.4, "v2"),
+            (152.4, 2.4, "v3")]
+    assert mulam.columns(page, 222.0) == page
