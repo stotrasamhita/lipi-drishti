@@ -9,12 +9,18 @@ the text follows the print, including its own spellings and its line breaks.
   heads, no page numbers (`mulam.py`). Read column by column, so the Rāmāyaṇa's
   two-column verse pages come out in verse order, and filtered by type size, so the
   Bhāgavata keeps its Sanskrit speaker tags (सूत उवाच) and not the Hindi ones. The
-  Bhāgavata files still carry the bold title page and table of contents at the front.
+  front matter goes with its parenthesised folios, and a plate goes with its caption
+  (a page carrying a full-page image whose every line is set larger than the verse).
+  One printed line per output line: runs shown at one height in one column are joined,
+  and a line holding nothing but a number is folded into the line above it. Verse
+  numbers are as the book prints them — the Rāmāyaṇa closes them (॥२४॥), the Bhāgavata
+  opens them only (॥९), and nothing is added. What still leaks: the Bhāgavata's Hindi
+  ārati (19 lines, printed twice) and Stotraratnāvalī's title page and contents heading.
 * `full/` — everything the text layer holds, Devanāgarī, Hindi and English together,
   with a `=== page N ===` marker per PDF page.
 
 Decoded 2026-12-15 with chanakya2unicode at commit 9c53a6b; the mulam files
-regenerated 2026-12-16 with mulam.py at commit 69fa35e. Audit over all ten books
+regenerated 2026-12-16 with mulam.py at commit 7e7d3d8. Audit over all ten books
 (12.5 M glyphs): ~100 unresolved glyphs, all but one in the English/footnote layer, and
 three structural flags (one `ं्`, two mātrā-initial lines, all in Bhāgavata 1–8).
 Known unresolved Devanāgarī glyph: `⟨ccedilla⟩` on Ayodhyā p263 (one occurrence), left
