@@ -201,18 +201,46 @@ def page_lines(c2u, pg, mode="mulam", verse=None, comm=None):
     return columns(uniq, (float(box.left) + float(box.right)) / 2)
 
 
-def book_sizes(c2u, pages):
-    """The point size the mulam is set at, and the one the commentary is: the
-    bold and the regular size that carry the most characters in the book."""
-    bold = {}; reg = {}
-    for pg in pages:
+FOLIO = re.compile(r"^\(\s*[0-9\u0966-\u096f]{1,4}\s*\)$")
+
+
+def book_profile(c2u, pages):
+    """One pass over the book for what the whole file decides:
+
+    * the point size the mulam is set at, and the one the commentary is: the
+      bold and the regular size that carry the most characters;
+    * which pages are FRONT MATTER.  Gita Press folios the front matter in
+      parentheses -- "(४)", "(41)" -- and the body with a bare number beside a
+      running head, so the front matter is every page up to the last
+      parenthesised folio: title page, dedication, contents, and the pūjā and
+      māhātmya extracts printed before the text.
+    """
+    bold = {}; reg = {}; folios = set()
+    for pi, pg in enumerate(pages, 1):
+        try: top = float(pg.mediabox.top)
+        except Exception: top = 0.0
         for x, y, run in placed_runs(c2u, pg):
             for f, g, z in run:
                 if c2u.family(f) != "chanakya": continue
                 d = bold if style(f) == "bold" else (reg if style(f) == "reg" else None)
                 if d is not None: d[z] = d.get(z, 0) + 1
+            if y > top - 30 and FOLIO.match(c2u.decode_run(
+                    [(f, g) for f, g, z in run]).strip()):
+                folios.add(pi)
     pick = lambda d: max(d, key=d.get) if d else None
-    return pick(bold), pick(reg)
+    return pick(bold), pick(reg), front_pages(folios, len(pages))
+
+
+def front_pages(folios, n_pages):
+    """Pages 1..k, where k ends the run of parenthesised folios that starts near
+    the front of the book.  Not every front page carries one (the title page has
+    no folio at all), and a stray parenthesised number elsewhere is not front
+    matter -- the last page of the Bhagavata carries "(१०२४)"."""
+    start = max(12, 0.12 * n_pages); last = 0
+    for pi in sorted(folios):
+        if (not last and pi <= start) or (last and pi - last <= 8): last = pi
+        elif last: break
+    return set(range(1, last + 1))
 
 
 DIGITS = "०१२३४५६७८९0123456789"
@@ -240,6 +268,9 @@ def main(argv=None):
                     help="override the mulam's point size (normally learnt)")
     ap.add_argument("--page-marks", action="store_true",
                     help="emit '=== page N ===' before each page")
+    ap.add_argument("--keep-front", action="store_true",
+                    help="keep the front matter (title page, contents, the pūjā "
+                         "and māhātmya extracts before the text)")
     ap.add_argument("--keep-heads", action="store_true",
                     help="keep running heads and page numbers")
     ap.add_argument("--report", action="store_true")
@@ -258,7 +289,8 @@ def main(argv=None):
     pages = c2u.PdfReader(a.pdf).pages
 
     mode = "any" if a.weight == "any" else ("commentary" if a.commentary else "mulam")
-    verse, comm = book_sizes(c2u, pages)
+    verse, comm, front = book_profile(c2u, pages)
+    if a.keep_front: front = set()
     if a.verse_size: verse = a.verse_size
 
     # A running head is whatever short line recurs in the top band of many pages.
@@ -281,9 +313,11 @@ def main(argv=None):
                                # would eat a real heading or speaker tag that
                                # happens to open a page
 
-    kept = dropped = 0
+    kept = dropped = 0; front_dropped = 0
     for pi, lines in tops.items():
         if want and pi not in want: continue
+        if pi in front:
+            front_dropped += len(lines); continue
         body = []
         for y, x, t in lines:
             if not a.keep_heads and is_furniture(t, y, lines[0][0], heads):
@@ -294,7 +328,8 @@ def main(argv=None):
         for t in body: print(t)
     if a.report:
         print(f"\n--- {len(tops)} pages, {kept} lines kept, "
-              f"{dropped} head/page-number lines dropped; "
+              f"{dropped} head/page-number and {front_dropped} front-matter "
+              f"lines dropped; "
               f"mulam {verse}pt, commentary {comm}pt", file=sys.stderr)
         if heads: print(f"    running head(s): {sorted(heads)}", file=sys.stderr)
     return 0

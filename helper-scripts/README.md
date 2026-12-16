@@ -133,6 +133,13 @@ numbers. It decides from the typesetting rather than from the words:
     text matrix (`14 0 0 14 2.4 631.8 Tm`), so a `Td` or `T*` line advance is in
     text-space units and has to be multiplied by that scale — unscaled, whole
     blocks of a page collapse onto one height and shuffle.
+  * **Front matter goes.** Gita Press folios the front matter in parentheses —
+    `(४)`, `(41)` — and the body with a bare number beside a running head, so the
+    front matter is every page up to the end of that run of folios: title page,
+    dedication, contents, and the pūjā and māhātmya extracts printed before the
+    text. A parenthesised number elsewhere is not front matter (the last page of
+    the Bhāgavata carries `(१०२४)`), and the title page itself has no folio, so
+    the run is taken from the front of the book. `--keep-front` keeps it all.
   * A running head is a line recurring at one position in the page's top band;
     a page number is digits alone there. This cannot be done on the text: a page
     number followed by a heading reads as a single number (page ४६ before
@@ -148,15 +155,15 @@ numbers are kept. Nothing is normalised and no editorial convention is applied.
 | Book | Lines | Verse numbers | Backward steps | Latin left |
 |---|---|---|---|---|
 | Stotraratnāvalī | 2,675 | 741 | 61 (8.2%) | 0 |
-| Bāla-kāṇḍa | 4,827 | 2,346 | 29 (1.2%) | 0 |
-| Ayodhyā-kāṇḍa | 9,439 | 4,423 | 28 (0.6%) | 0 |
-| Araṇya-kāṇḍa | 5,356 | 2,548 | 30 (1.2%) | 0 |
-| Kiṣkindhā-kāṇḍa | 5,533 | 2,529 | 19 (0.8%) | 0 |
-| Sundara-kāṇḍa | 6,499 | 2,932 | 28 (1.0%) | 0 |
-| Yuddha-kāṇḍa | 12,854 | 5,914 | 42 (0.7%) | 0 |
-| Uttara-kāṇḍa | 7,527 | 3,652 | 12 (0.3%) | 0 |
-| Bhāgavata 1–8 | 24,392 | 7,968 | 113 (1.4%) | 0 |
-| Bhāgavata 9–12 | 19,594 | 7,213 | 68 (0.9%) | 0 |
+| Bāla-kāṇḍa | 4,823 | 2,346 | 29 (1.2%) | 0 |
+| Ayodhyā-kāṇḍa | 9,435 | 4,423 | 28 (0.6%) | 0 |
+| Araṇya-kāṇḍa | 5,352 | 2,548 | 30 (1.2%) | 0 |
+| Kiṣkindhā-kāṇḍa | 5,529 | 2,529 | 19 (0.8%) | 0 |
+| Sundara-kāṇḍa | 6,495 | 2,932 | 28 (1.0%) | 0 |
+| Yuddha-kāṇḍa | 12,850 | 5,914 | 42 (0.7%) | 0 |
+| Uttara-kāṇḍa | 7,523 | 3,652 | 12 (0.3%) | 0 |
+| Bhāgavata 1–8 | 24,305 | 7,968 | 113 (1.4%) | 0 |
+| Bhāgavata 9–12 | 19,592 | 7,213 | 68 (0.9%) | 0 |
 
 "Backward steps" counts verse numbers that fall back by less than twelve — the
 signature of two columns read across. Before the column and text-matrix fixes
@@ -164,10 +171,10 @@ the Rāmāyaṇa ran at 25–34%; what is left is sarga and chapter boundaries, 
 the numbering restarts (every residual case sampled in the Uttara-kāṇḍa and the
 Bhāgavata was one), and in Stotraratnāvalī the next stotra.
 
-Known leaks: the Bhāgavata's title page and table of contents are set in large
-bold Devanagari and stay at the front of its files, as does a Hindi heading set
-larger than the verse (`श्रीमद्भागवत-सप्ताहकी आवश्यक विधि`, 24pt), and one bold
-Hindi colophon in Stotraratnāvalī.
+Known leaks, after the front matter is dropped: the Bhāgavata's Hindi ārati
+(19 lines, on the page just past the last parenthesised folio), a plate caption
+in some Rāmāyaṇa kāṇḍas (`ध्यानमग्न श्रीसीताजी…`, one line), and one bold Hindi
+colophon in Stotraratnāvalī.
 
 ## Adding a book
 

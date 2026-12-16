@@ -261,3 +261,21 @@ def test_a_centred_heading_is_not_a_second_column(mulam):
     page = [(501.6, 176.3, "heading"), (348.4, 2.4, "v1"), (250.6, 2.4, "v2"),
             (152.4, 2.4, "v3")]
     assert mulam.columns(page, 222.0) == page
+
+
+def test_front_matter_is_the_run_of_parenthesised_folios(mulam):
+    """Gita Press folios the front matter "(४)" and the body with a bare number.
+    The Bhagavata: folios on pages 3-30, and a stray "(१०२४)" on its last page."""
+    folios = {3, 5, 6, 7, 8} | set(range(10, 31)) | {1023}
+    assert mulam.front_pages(folios, 1023) == set(range(1, 31))
+    # the Bala-kanda: no folio until p21, then every page to p57
+    assert mulam.front_pages(set(range(21, 58)), 281) == set(range(1, 58))
+    assert mulam.front_pages(set(), 281) == set()
+    assert mulam.front_pages({150}, 281) == set()      # not near the front
+
+
+def test_a_folio_is_a_number_in_parentheses(mulam):
+    for t in ("(४)", "(41)", "( ११ )"):
+        assert mulam.FOLIO.match(t)
+    for t in ("41", "(19—22)", "(प्रथम-खण्ड)", "॥४१॥"):
+        assert not mulam.FOLIO.match(t)
