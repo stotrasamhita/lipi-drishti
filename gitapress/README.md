@@ -6,12 +6,15 @@ none of the house conventions** (avagraha, consonant-final splitting, ṇatva) a
 the text follows the print, including its own spellings and its line breaks.
 
 * `mulam/` — the Devanāgarī root text alone: no translation, no commentary, no running
-  heads, no page numbers (`mulam.py`, bold weight). The Bhāgavata files still carry the
-  bold title page and table of contents at the front.
+  heads, no page numbers (`mulam.py`). Read column by column, so the Rāmāyaṇa's
+  two-column verse pages come out in verse order, and filtered by type size, so the
+  Bhāgavata keeps its Sanskrit speaker tags (सूत उवाच) and not the Hindi ones. The
+  Bhāgavata files still carry the bold title page and table of contents at the front.
 * `full/` — everything the text layer holds, Devanāgarī, Hindi and English together,
   with a `=== page N ===` marker per PDF page.
 
-Decoded 2026-12-15 with chanakya2unicode at commit 9c53a6b. Audit over all ten books
+Decoded 2026-12-15 with chanakya2unicode at commit 9c53a6b; the mulam files
+regenerated 2026-12-16 with mulam.py at commit 69fa35e. Audit over all ten books
 (12.5 M glyphs): ~100 unresolved glyphs, all but one in the English/footnote layer, and
 three structural flags (one `ं्`, two mātrā-initial lines, all in Bhāgavata 1–8).
 Known unresolved Devanāgarī glyph: `⟨ccedilla⟩` on Ayodhyā p263 (one occurrence), left
