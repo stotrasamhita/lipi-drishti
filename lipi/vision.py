@@ -2,9 +2,10 @@
 
 Uses the synchronous `files:annotate` call (at most 5 PDF pages per request), so no
 Cloud Storage bucket is needed and nothing has to be cleaned up afterwards. The PDF is
-cut into small chunks locally (pypdf); a page too large to send as PDF is rasterised
-(pdftoppm) and sent through `images:annotate` instead. Each page's response is stored
-exactly as returned, so a run can stop and resume at any point.
+cut into small chunks locally (pypdf); a page too large to send as PDF, or whose scan Vision
+cannot decode inside a PDF ("Bad image data"), is rasterised (pdftocairo, at the scan's own
+resolution; see rasterise) and sent through `images:annotate` instead. Each page's response
+is stored exactly as returned, so a run can stop and resume at any point.
 
 Credentials, in this order:
   LIPI_VISION_API_KEY        an API key restricted to the Vision API, or
@@ -172,20 +173,57 @@ def plan_chunks(pdf_path, todo, max_bytes=DEFAULT_MAX_CHUNK_BYTES, per_request=M
         i += len(run)
 
 
+def page_scan(pdf_path, page):
+    """(ppi, bits per component, colour) of the largest image on a page, from `pdfimages -list`,
+    or None. A scanned book is one image per page; its ppi is the scan's own resolution."""
+    if not shutil.which("pdfimages"):
+        return None
+    out = subprocess.run(["pdfimages", "-list", "-f", str(page), "-l", str(page), str(pdf_path)],
+                         capture_output=True, text=True).stdout
+    best = None
+    for line in out.splitlines()[2:]:
+        f = line.split()
+        # page num type width height color comp bpc enc interp object ID x-ppi y-ppi size ratio
+        if len(f) < 14 or f[2] != "image":
+            continue
+        try:
+            area, bpc, ppi = int(f[3]) * int(f[4]), int(f[7]), float(f[12])
+        except ValueError:
+            continue
+        if best is None or area > best[0]:
+            best = (area, ppi, bpc, f[5])
+    return best[1:] if best else None
+
+
 def rasterise(pdf_path, page, dpi=300, quality=90, max_bytes=DEFAULT_MAX_CHUNK_BYTES):
-    if not shutil.which("pdftoppm"):
-        raise VisionError(f"page {page} is too large to send as PDF and pdftoppm (poppler) is not installed")
+    """Render one page for images:annotate. Returns (bytes, label).
+
+    Never finer than the scan itself: some PDFs declare 1 pixel = 1 point (72 ppi on a page
+    of thousands of points), where 300 dpi would blow each page up 17-fold. A black-and-white
+    scan (1 bit) goes as a lossless grayscale PNG, which stays small; anything else as JPEG."""
+    tool = "pdftocairo" if shutil.which("pdftocairo") else "pdftoppm"
+    if not shutil.which(tool):
+        raise VisionError(f"page {page} has to be sent as an image and poppler (pdftocairo) is not installed")
+    scan = page_scan(pdf_path, page)
+    bilevel = False
+    if scan:
+        ppi, bpc, _colour = scan
+        if ppi >= 1:
+            dpi = min(dpi, round(ppi))
+        bilevel = bpc == 1
+    fmt = ["-png", "-gray"] if bilevel else ["-jpeg", "-jpegopt", f"quality={quality}"]
+    ext = "png" if bilevel else "jpg"
     with tempfile.TemporaryDirectory() as td:
         while True:
             base = os.path.join(td, "p")
             subprocess.run(
-                ["pdftoppm", "-f", str(page), "-l", str(page), "-r", str(dpi), "-jpeg",
-                 "-jpegopt", f"quality={quality}", "-singlefile", str(pdf_path), base],
+                [tool, "-f", str(page), "-l", str(page), "-r", str(dpi), *fmt,
+                 "-singlefile", str(pdf_path), base],
                 check=True,
             )
-            data = open(base + ".jpg", "rb").read()
-            if len(data) <= max_bytes or dpi <= 150:
-                return data, dpi
+            data = open(f"{base}.{ext}", "rb").read()
+            if len(data) <= max_bytes or dpi <= 50:
+                return data, f"{dpi}dpi{'-png' if bilevel else ''}"
             dpi = int(dpi * 0.8)
 
 
@@ -221,24 +259,43 @@ def run(book, pdf_path, client, language_hints=(), pages=None, workers=4,
             m["pages"][str(n)] = {"via": via, "at": now(), **({"error": err} if err else {})}
             status[n] = "error" if err else "ok"
 
+    # Some PDFs hold images that Vision cannot decode inside a PDF ("Bad image data", e.g.
+    # JBIG2 or JPEG 2000 scans). Such pages are rendered with pdftoppm and sent as images; once
+    # one page needs that, the rest of the run goes the same way.
+    use_images = threading.Event()
+
+    def image_page(n):
+        img, how = rasterise(pdf_path, n, max_bytes=max_bytes)
+        r = client.annotate_image(img, language_hints)
+        r.setdefault("context", {})["pageNumber"] = n
+        save(n, r, f"image:{how}")
+
     def do(chunk):
         run_pages, kind, data = chunk
-        if kind == "pdf":
+        if kind == "pdf" and not use_images.is_set():
             resps = client.annotate_pdf(data, range(1, len(run_pages) + 1), language_hints)
             by_rel = {}
             for k, r in enumerate(resps):
                 rel = (r.get("context") or {}).get("pageNumber") or (k + 1)
                 by_rel[int(rel)] = r
+            undecodable = []
             for rel, n in enumerate(run_pages, 1):
                 r = by_rel.get(rel, {"error": {"message": "no response for this page"}})
+                if bad_image_data(r):
+                    undecodable.append(n)
+                    continue
                 r.setdefault("context", {})["pageNumber"] = n  # absolute PDF page
                 save(n, r, f"pdf:{run_pages[0]}-{run_pages[-1]}")
+            if undecodable:
+                if not use_images.is_set():
+                    use_images.set()
+                    log("  Vision cannot read the images inside this PDF (Bad image data):"
+                        " sending pages as rendered images instead")
+                for n in undecodable:
+                    image_page(n)
         else:
-            (n,) = run_pages
-            img, dpi = rasterise(pdf_path, n, max_bytes=max_bytes)
-            r = client.annotate_image(img, language_hints)
-            r.setdefault("context", {})["pageNumber"] = n
-            save(n, r, f"image:{dpi}dpi")
+            for n in run_pages:
+                image_page(n)
         return run_pages
 
     chunks = list(plan_chunks(pdf_path, todo, max_bytes=max_bytes))
@@ -263,6 +320,11 @@ def run(book, pdf_path, client, language_hints=(), pages=None, workers=4,
         for n in pages_:
             status[n] = f"failed: {e}"
     return status
+
+
+def bad_image_data(resp):
+    """True when Vision could not decode the page's image inside the PDF."""
+    return "bad image data" in ((resp.get("error") or {}).get("message") or "").lower()
 
 
 def page_error(raw):

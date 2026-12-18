@@ -165,6 +165,7 @@ class FakeResp:
 class FakeSession:
     calls = []
     fail_page = None
+    bad_image_pages = ()
 
     def post(self, url, json=None, timeout=None):
         from pypdf import PdfReader
@@ -172,6 +173,9 @@ class FakeSession:
 
         req = json["requests"][0]
         FakeSession.calls.append(url.rsplit("/", 1)[1])
+        if "image" in req:  # images:annotate; the fake rasteriser writes the page number
+            n = int(base64.b64decode(req["image"]["content"]).decode())
+            return FakeResp({"responses": [page_response(n, [[[f"पृष्ठ{n}", "चित्रम्"]]])]})
         data = base64.b64decode(req["inputConfig"]["content"])
         pdf = PdfReader(io.BytesIO(data))
         out = []
@@ -181,6 +185,8 @@ class FakeSession:
             n = int(label) - 100
             if n == FakeSession.fail_page:
                 out.append({"error": {"code": 13, "message": "internal"}, "context": {"pageNumber": rel}})
+            elif n in FakeSession.bad_image_pages:
+                out.append({"error": {"code": 3, "message": "Bad image data."}, "context": {"pageNumber": rel}})
             else:
                 r = page_response(n, [[[f"पृष्ठ{n}", "पाठः"]]])
                 r["context"]["pageNumber"] = rel
@@ -217,6 +223,26 @@ def test_engine_chunks_resumes_and_retries(tmp_path, monkeypatch):
     assert len(read_json(bk.ocr_path)["pages"]) == 12
     with pytest.raises(SystemExit):
         main(["ocr", str(pdf), "--out", str(tmp_path / "bk")])  # frozen
+
+
+def test_bad_image_data_falls_back_to_images(tmp_path, monkeypatch):
+    pdf = tmp_path / "b.pdf"
+    _pdf(pdf, 12)
+    real = vision.Client
+    monkeypatch.setattr(vision, "Client", lambda project=None: real(session_factory=FakeSession))
+    monkeypatch.setattr(vision, "rasterise", lambda path, n, **k: (str(n).encode(), "300dpi"))
+    FakeSession.calls, FakeSession.fail_page, FakeSession.bad_image_pages = [], None, range(1, 13)
+    try:
+        main(["ocr", str(pdf), "--out", str(tmp_path / "bk"), "--workers", "1"])
+    finally:
+        FakeSession.bad_image_pages = ()
+    bk = Book(tmp_path / "bk")
+    assert bk.frozen and bk.verify() == []
+    # the first chunk finds out; every later page goes straight to images
+    assert FakeSession.calls == ["files:annotate"] + ["images:annotate"] * 12
+    ocr = read_json(bk.ocr_path)
+    assert [p["words"][0]["t"] for p in ocr["pages"]] == [f"पृष्ठ{n}" for n in range(1, 13)]
+    assert read_json(bk.manifest_path)["pages"]["3"]["via"] == "image:300dpi"
 
 
 def test_chunk_size_limit(tmp_path):
@@ -279,3 +305,20 @@ def test_server(book):
             urllib.request.urlopen(base + "/book/../../etc/passwd")
     finally:
         srv.shutdown()
+
+
+@pytest.mark.skipif(not shutil.which("pdfimages") or not shutil.which("pdftocairo"), reason="poppler not installed")
+def test_rasterise_keeps_the_scans_own_resolution(tmp_path):
+    PIL = pytest.importorskip("PIL.Image")
+    img2pdf = pytest.importorskip("img2pdf")
+    im = PIL.new("1", (1781, 2713), 1)  # a 1-bit scan stored as 1 pixel = 1 point
+    for x in range(100, 1600):
+        im.putpixel((x, 500), 0)
+    tif, pdf = tmp_path / "s.tif", tmp_path / "s.pdf"
+    im.save(tif, compression="group4", dpi=(72, 72))
+    pdf.write_bytes(img2pdf.convert(str(tif)))
+    assert vision.page_scan(pdf, 1) == (72.0, 1, "gray")
+    data, how = vision.rasterise(pdf, 1)
+    assert how == "72dpi-png" and data[:8] == b"\x89PNG\r\n\x1a\n"
+    out = PIL.open(io.BytesIO(data))
+    assert out.size == (1781, 2713)

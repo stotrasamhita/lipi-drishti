@@ -24,7 +24,7 @@ git clone https://github.com/stotrasamhita/lipi-drishti && cd lipi-drishti
 pip install -e .
 ```
 
-Also needs `pdftoppm` (poppler-utils: `apt install poppler-utils`, `brew install poppler`).
+Also needs `pdftoppm`, `pdftocairo` and `pdfimages` (poppler-utils: `apt install poppler-utils`, `brew install poppler`).
 `lipi doctor` checks tools and credentials.
 
 ## Credentials (never committed)

@@ -393,7 +393,7 @@ def cmd_page(a):
 
 def cmd_doctor(a):
     ok = True
-    for tool in ("pdftoppm", "pdfinfo"):
+    for tool in ("pdftoppm", "pdftocairo", "pdfimages", "pdfinfo"):
         print(f"{tool}: {'ok' if shutil.which(tool) else 'missing (poppler-utils)'}")
     for mod in ("pypdf", "requests", "google.auth"):
         try:
