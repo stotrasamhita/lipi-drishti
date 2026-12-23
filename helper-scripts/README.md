@@ -295,7 +295,17 @@ font) needed no new Devanāgarī glyphs: the same table carried over unchanged.
 
 ## Files
 
-* `chanakya2unicode.py` — self-contained decoder: `python3 chanakya2unicode.py BOOK.pdf --report`
-* `mulam.py` — the Devanāgarī root text alone, clean
-* `stotraratnavali.txt` — the decoded book, one `=== page N ===` marker per page
-* `table.py` / `walk.py` / `decode.py` — the same logic as separate modules
+Everything lives in this directory; both scripts are self-contained (pypdf only) and depend on
+nothing else in `lipi-drishti`.
+
+* `chanakya2unicode.py` — the decoder. Whole book with page markers:
+  `python3 chanakya2unicode.py BOOK.pdf > BOOK.txt`; glyph audit: `--report`.
+* `mulam.py` — the Devanāgarī root text alone, clean:
+  `python3 mulam.py BOOK.pdf > BOOK-mulam.txt`. Flags in [mulam.py](#mulampy) above.
+* `README.md` — this file.
+* `tests/test_chanakya.py` (repo root, not here) — the tests for both, `python3 -m pytest -q`.
+
+**The decoded books are not in `main`.** They sit on the `gitapress-text` branch, under
+`gitapress/mulam/` (clean root text) and `gitapress/full/` (every line, with `=== page N ===`
+markers), with provenance and the source PDFs' checksums in `gitapress/README.md`. The PDFs
+themselves are in neither branch. Rebuild any file from `main`'s scripts whenever they change.
