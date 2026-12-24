@@ -3,7 +3,7 @@ every hit back onto OCR word ids, as suggestions/proofreader.json.
 
 The proofreader stays the only owner of gold, the n-gram model and the metre checker; this module
 only builds its input and reads its findings. Its checkout is found at --proofreader, else
-$LIPI_PROOFREADER, else ../proofreader next to this repository (it needs `proof.py setup` once).
+$LIPI_PROOFREADER, else the proofreader/ folder of this repository (it needs `proof.py setup` once).
 
 The text is the OCR words with the current decisions applied (so auto-resolved dandas and deleted
 running heads are already gone) and hyphenated line breaks joined. Verses are found from the dandas:
@@ -32,12 +32,12 @@ def syllables(text):
 
 
 def find_proofreader(path=None):
-    cands = [path, os.environ.get("LIPI_PROOFREADER"), REPO.parent / "proofreader"]
+    cands = [path, os.environ.get("LIPI_PROOFREADER"), REPO / "proofreader"]
     for c in cands:
         if c and (Path(c) / "proof.py").exists():
             return Path(c).resolve()
-    raise SystemExit("proofreader checkout not found: pass --proofreader PATH or set LIPI_PROOFREADER "
-                     "(git clone https://github.com/stotrasamhita/proofreader && cd proofreader && ./proof.py setup)")
+    raise SystemExit("proofreader not found: it is the proofreader/ folder of this repository "
+                     "(or pass --proofreader PATH / set LIPI_PROOFREADER)")
 
 
 def load_session(path=None, meter=True):

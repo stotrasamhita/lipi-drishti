@@ -32,7 +32,7 @@ your machine:  lipi publish  ──>  (files, images, auto decisions)        lip
      you want to test locally).
 4. **Tell the page where the project is.** Put the URL and the **anon** key in `review/config.js` and commit.
    Both are public by design; the database's rules decide who may write.
-5. **Your machine** (never commit these; e.g. in `~/.bashrc`):
+5. **Your machine** (never commit these; e.g. in your shell's startup file):
    ```bash
    export LIPI_SUPABASE_URL=https://<ref>.supabase.co
    export LIPI_SUPABASE_SERVICE_KEY=<service_role key>
@@ -51,7 +51,7 @@ your machine:  lipi publish  ──>  (files, images, auto decisions)        lip
 ## Per book
 
 ```bash
-lipi pages books/vrataratnakara --pdf /path/to/Vrataratnakara.pdf
+lipi pages books/vrataratnakara --pdf Vrataratnakara.pdf
 ```
 
 ```bash

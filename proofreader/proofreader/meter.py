@@ -13,7 +13,7 @@ import os
 import pickle
 import sys
 
-from .index import tool_dir
+from .index import repo_dir, tool_dir
 
 VERSE_CHECKER_URL = 'https://github.com/stotrasamhita/verse-checker'
 _CACHE_PATH = os.path.join(tool_dir(), 'index', 'meter-cache.pkl.gz')
@@ -23,7 +23,7 @@ def verse_checker():
     """$VERSE_CHECKER, a clone beside the proofreader (the StotraSamhita layout),
     or vendor/verse-checker (`proof.py setup`)."""
     for d in (os.environ.get('VERSE_CHECKER'),
-              os.path.join(os.path.dirname(tool_dir()), 'verse-checker'),
+              os.path.join(os.path.dirname(repo_dir()), 'verse-checker'),
               os.path.join(tool_dir(), 'vendor', 'verse-checker')):
         if d and os.path.isfile(os.path.join(d, 'scan.py')):
             return d

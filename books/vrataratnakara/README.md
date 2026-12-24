@@ -5,11 +5,11 @@ imported 2026-11-28 from the earlier Vision run (`lipi import`), so no new OCR w
 byte-identical to `proofread-review-archive/phaseG/ocr/Vrataratnakara.txt`.
 
 ```bash
-lipi pages books/vrataratnakara --pdf /path/to/Vrataratnakara.pdf
+lipi pages books/vrataratnakara --pdf Vrataratnakara.pdf
 ```
 
 ```bash
-lipi review books/vrataratnakara --pdf /path/to/Vrataratnakara.pdf
+lipi review books/vrataratnakara --pdf Vrataratnakara.pdf
 ```
 
 Known misreading in this print: व्र read as त्र (विनायकत्रतम्, 90 times), in `data/confusions.tsv`.

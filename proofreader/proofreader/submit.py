@@ -1,6 +1,7 @@
 """`proof.py submit ROUND`: a reviewed round, sent to the editor as a pull request.
 
-The pull request adds two files to the proofreader repo:
+The pull request adds two files to the lipi-drishti repo, in the proofreader's
+folder:
 
   decisions/<round>.json        the decisions (as decisions/ keeps them; nothing on who made them)
   decisions/<round>.rows.json   the rows they were made on, with the sources and commits reviewed
@@ -19,6 +20,7 @@ import sys
 import time
 from datetime import datetime, timezone
 
+from .index import tool_in_repo
 from .rounds import load_rounds
 
 
@@ -76,7 +78,8 @@ def payload(df, rid):
     summary = dict(rows=len(rows), decided=len(docs), accept=st.count('accept'),
                    reject=st.count('reject'), edited=edited, files=files, sources=sources,
                    own=own, title=rd.get('title') or title)
-    return {f'decisions/{rid}.json': _dumps(dec_doc), f'decisions/{rid}.rows.json': _dumps(rows_doc)}, summary
+    d = f'{tool_in_repo()}/decisions'
+    return {f'{d}/{rid}.json': _dumps(dec_doc), f'{d}/{rid}.rows.json': _dumps(rows_doc)}, summary
 
 
 def _body(rid, s):
@@ -108,13 +111,13 @@ def submit(df, repo, rid, dry_run=False, log=print):
             with open(os.path.join(out, os.path.basename(p)), 'w', encoding='utf-8') as f:
                 f.write(text)
         sys.exit(f'gh (the GitHub CLI) is not installed. The two files are in {out}: add them to '
-                 f'decisions/ in a pull request to https://github.com/{repo}, or install gh, '
+                 f'{tool_in_repo()}/decisions/ in a pull request to https://github.com/{repo}, or install gh, '
                  '`gh auth login`, and run this again.')
     try:
         me = gh('user')
         up = gh(f'repos/{repo}')
         base = up['default_branch']
-        if _exists(f'repos/{repo}/contents/decisions/{rid}.json?ref={base}'):
+        if _exists(f'repos/{repo}/contents/{tool_in_repo()}/decisions/{rid}.json?ref={base}'):
             sys.exit(f'round {rid} is already in {repo}: submit it under another id with --as')
         if up.get('permissions', {}).get('push'):
             head = repo

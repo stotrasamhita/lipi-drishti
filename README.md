@@ -1,6 +1,16 @@
 # lipi-dṛṣṭi (लिपिदृष्टि)
 
-OCR for StotraSamhita: turn a scanned PDF into a clean text you can trust.
+Proofreading for StotraSamhita, from a scanned page to a text you can trust. Two layers:
+
+- **[`proofreader/`](proofreader/README.md), the core engine**: the gold corpus of proofread texts,
+  the word and metre checks, review rounds and `apply`. It works on any text, typed or OCR'd.
+- **OCR** (`lipi`, below): a scanned PDF → frozen Vision output → suspects → review → clean text,
+  which then goes to the proofreader like any other text.
+
+Both share the review pages in `review/`. The proofreader was its own repository
+(stotrasamhita/proofreader) until 2026-12-24; its history is kept here.
+
+## OCR
 
 1. **OCR** the PDF with Google Cloud Vision (`DOCUMENT_TEXT_DETECTION`). The run can be resumed, and no bucket is needed.
 2. **Freeze** the engine's response for each page exactly as returned. It keeps every word's box,
@@ -11,7 +21,7 @@ OCR for StotraSamhita: turn a scanned PDF into a clean text you can trust.
    driven: fix, keep or mark as doubtful, then go on to the next one.
 5. **Apply**: clean text = frozen OCR + decisions, with a list of every change.
 
-Then run the [proofreader](https://github.com/stotrasamhita/proofreader) checks (gold words, n-grams,
+Then run the [proofreader](proofreader/README.md) checks (gold words, n-grams,
 metre, consonant splits) on the clean text, as for any other text.
 
 ## Install
@@ -33,7 +43,7 @@ Use one of these:
 
 - an **API key** restricted to the Cloud Vision API: `export LIPI_VISION_API_KEY=...`
 - **Application Default Credentials**: `gcloud auth application-default login`, or
-  `export GOOGLE_APPLICATION_CREDENTIALS=/path/to/service-account.json`
+  `export GOOGLE_APPLICATION_CREDENTIALS=SERVICE-ACCOUNT.json` (kept outside the repository)
 
 For billing/quota: `--project ID` or `export LIPI_GCP_PROJECT=ID`. The Vision API must be
 enabled on that project. Price: about $1.50 per 1,000 pages after the first 1,000 each month.
@@ -69,9 +79,9 @@ lipi proof books/mybook
 
 `lipi auto` resolves the mechanical suspects (ASCII strokes read for dandas, page numbers, running heads,
 decided by page position) as decisions you can un-resolve on the page. `lipi proof` runs the proofreader's
-word and metre checks against gold and puts the hits on the page (`suggestions/proofreader.json`); it needs
-a [proofreader](https://github.com/stotrasamhita/proofreader) checkout next to this one (or `--proofreader PATH`)
-with `./proof.py setup` done once.
+word and metre checks against gold and puts the hits on the page (`suggestions/proofreader.json`); it uses
+this repository's [`proofreader/`](proofreader/README.md) (or `--proofreader PATH`), with
+`./proof.py setup` run there once.
 
 ```bash
 lipi apply books/mybook

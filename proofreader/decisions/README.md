@@ -1,5 +1,6 @@
 # decisions/
 
+This folder is `proofreader/decisions/` in the lipi-drishti repository.
 One file per review round, written by `proof.py review` (and `proof.py import`):
 
 ```

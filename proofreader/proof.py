@@ -742,7 +742,7 @@ def main():
     p = sub.add_parser('submit', help='send a reviewed round to the editor as a pull request')
     p.add_argument('round', metavar='ROUND')
     p.add_argument('--as', dest='as_id', metavar='ID', help='submit under another round id (if ROUND is taken)')
-    p.add_argument('--repo', default='stotrasamhita/proofreader')
+    p.add_argument('--repo', default='stotrasamhita/lipi-drishti')
     p.add_argument('--decisions', help='decisions directory (default: decisions/)')
     p.add_argument('--dry-run', action='store_true', help='show what would be sent; send nothing')
     p.set_defaults(fn=cmd_submit)

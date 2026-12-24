@@ -22,15 +22,27 @@ LM_DISCOUNT = 0.75
 INDEX_VERSION = 4
 
 
+def tool_dir():
+    """The proofreader's own folder (proof.py, gold.txt, accepted.txt, ...)."""
+    return os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def repo_dir():
+    """The lipi-drishti checkout the proofreader folder sits in."""
+    return os.path.dirname(tool_dir())
+
+
+def tool_in_repo():
+    """The proofreader folder's path inside the repository, e.g. 'proofreader'."""
+    return os.path.relpath(tool_dir(), repo_dir()).replace(os.sep, '/')
+
+
 def root_dir():
     """Where the texts live: $PROOF_ROOT (a folder of fetched repos, see
-    fetch.py), else the StotraSamhita root, the parent of the proofreader."""
-    return os.path.abspath(os.environ.get('PROOF_ROOT')
-                           or os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
-
-
-def tool_dir():
-    return os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    fetch.py), else the folder that holds this repository's checkout, with the
+    text repos (stotra-sangrahah, gita, ...) beside it. Nothing here depends on
+    where that folder is on a machine."""
+    return os.path.abspath(os.environ.get('PROOF_ROOT') or os.path.dirname(repo_dir()))
 
 
 def rel(path):

@@ -11,8 +11,8 @@ before a consonant = anusvāra). Of the exact skeleton hits, the one nearest
 the item's expected place (its page's share of the stotram) wins; with no
 hit, the nearest stretch by edit distance within ±2500 letters.
 Columns: pos, ocr_line, ocr_name, note, stem, skeleton_dist, stotram_stretch, verse."""
-import sys, re
-sys.path.insert(0, '/data1/karthik_data/StotraSamhita/proofreader/corpus-checks')
+import os, sys, re
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 _argv = sys.argv; sys.argv = ['x', '/dev/null', '/dev/null']
 from namastotra import stem, lev
 sys.argv = _argv

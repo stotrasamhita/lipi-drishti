@@ -110,10 +110,10 @@ def test_pieces_apply_decisions_and_join_hyphens():
     assert [p[0] for p in ps] == ["अथ", "विधिवत्", "॥"] and ps[1][1] == ["p1.w2", "p1.w3"]
 
 
-PROOFREADER = Path(__file__).resolve().parents[2] / "proofreader"
+PROOFREADER = Path(__file__).resolve().parents[1] / "proofreader"
 
 
-@pytest.mark.skipif(not (PROOFREADER / "index").exists(), reason="no proofreader checkout with an index next to this repo")
+@pytest.mark.skipif(not (PROOFREADER / "index").exists(), reason="no proofreader index yet (run proofreader/proof.py setup)")
 def test_proofreader_bridge_maps_hits_to_words():
     ocr = {"book": "t", "pages": [page(1, [(0.2, 0.23, ["शृणु", "पार्थ", "प्रवक्ष्यामि", "व्रतानामुत्तमं", "व्रतम्", "।"]),
                                             (0.24, 0.27, ["यं", "कृत्वा", "सर्वपापेभ्यो", "मुच्यते", "नात्र", "संशयः", "॥"]),

@@ -1,22 +1,28 @@
 # StotraSamhita proofreader
 
+The core engine of lipi-dṛṣṭi: the gold corpus, the word and metre checks, review
+rounds and `apply`. The OCR layer (`lipi`, in the repository root) feeds it.
+
 Flags likely errors in Sanskrit texts by comparing them with a **gold corpus**
 of already-proofread texts, and by checking metre. The output is a ranked list
 of words and verses to look at, with suggested corrections where possible.
 
-Run it from this directory. It expects the StotraSamhita repos as sibling
-directories (`../stotra-sangrahah`, `../Mahabharatam`, `../verse-checker`, …).
+Run it from this directory. The texts are looked for in the folder that holds
+this repository's checkout, with the StotraSamhita text repos (stotra-sangrahah,
+Mahabharatam, gita, …) and verse-checker cloned beside it. To keep them anywhere
+else, set `PROOF_ROOT` or pass `--root DIR`. Nothing depends on where these
+folders are on a machine. In the examples, `TEXTS` stands for that folder.
 
 ```sh
 ./proof.py build                                  # (re)build the index from gold.txt
-./proof.py check ../puja-vidhanam/kathas/ekadashi --sort score
+./proof.py check TEXTS/puja-vidhanam/kathas/ekadashi --sort score
 ./proof.py check FILE.tex --threshold 8 --no-meter
 ./proof.py check FILE.tex --format tsv > flags.tsv   # for a spreadsheet
 ./proof.py selfcheck --sort score                 # gold files, each against the rest
 ./proof.py eval ORIG.tex FIXED.tex --show-missed  # measure on a before/after pair
 ./proof.py accept वेधं --note "Ekadashi technical term"
 ./proof.py accept --verse 'शरणागतानां देवानां सहायं कुरु वै प्रभो' --note hypermetric
-./proof.py approve ../puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/40-utpanna.tex
+./proof.py approve FILE.tex                       # add a proofread file to gold
 ```
 
 ## Without the StotraSamhita repos
@@ -135,9 +141,9 @@ the artifact's database instead. No reviewer identity is stored anywhere.
 ### Without a server
 
 ```sh
-./proof.py site review/phaseE/rounds/round-E1.json --out /tmp/e1            # index.html + edits.json
-./proof.py site round-E1.json round-C3.json --out /tmp/rv --inline          # one file, opens from disk
-./proof.py import review/phaseE/rounds/round-E1.json ~/Downloads/decisions-E1.json
+./proof.py site round-E1.json --out DIR                     # index.html + edits.json
+./proof.py site round-E1.json round-C3.json --out DIR --inline   # one file, opens from disk
+./proof.py import round-E1.json decisions-E1.json               # the reviewer's export
 ./proof.py apply E1
 ```
 
@@ -152,7 +158,7 @@ docs exported from a Claude page.
 ## House style
 
 ```sh
-./proof.py style ../stotra-sangrahah/stotras --summary        # counts per rule
+./proof.py style TEXTS/stotra-sangrahah/stotras --summary    # counts per rule
 ./proof.py style FILE.tex                                      # list issues
 ./proof.py style FILE.tex --apply mechanical                   # write nasal/final-m fixes
 ```
@@ -211,7 +217,7 @@ Between two gold texts it is an error or a variant reading to decide on.
 | `skip-meter.txt` | Files whose verses are not metre-checked (e.g. Awadhi). |
 | `index/` | Generated: gold index and metre cache. Rebuild with `build`. |
 | `corpus-checks/` | Corpus-wide consistency and near-miss checks, plus the round tools (mis-click check, apply, audit). `corpus-checks/METHODS.md` lists every proofreading method used so far and how to run them on a new text. |
-| `patches/verse-checker-py3.patch` | Two Python 3 fixes to `../verse-checker`; apply with `git -C ../verse-checker apply ../proofreader/patches/verse-checker-py3.patch`. |
+| `patches/verse-checker-py3.patch` | Two Python 3 fixes to verse-checker; `git apply` it inside whichever verse-checker copy is used (beside the text repos, or `vendor/verse-checker` after `proof.py setup`). |
 
 ## How a word is scored
 

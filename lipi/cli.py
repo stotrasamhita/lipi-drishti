@@ -498,7 +498,7 @@ def main(argv=None):
 
     p = sub.add_parser("proof", help="proofreader word + metre checks, mapped onto the page (suggestions/proofreader.json)")
     p.add_argument("book")
-    p.add_argument("--proofreader", help="path to a proofreader checkout (default $LIPI_PROOFREADER or ../proofreader)")
+    p.add_argument("--proofreader", help="path to a proofreader checkout (default $LIPI_PROOFREADER or this repository's proofreader/)")
     p.add_argument("--threshold", type=float, help="the proofreader's word-score threshold (default its own)")
     p.add_argument("--no-meter", action="store_true")
     p.set_defaults(fn=cmd_proof)

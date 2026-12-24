@@ -8,8 +8,8 @@ word check misses, because gold had the wrong form often enough to vouch for it:
   drstum   द्रुष्टुं → द्रष्टुं (Phase B2 round 1, Virāṭa 53-21).
   natva    प्रभावेन → प्रभावेण (the editor's house spelling, 2026-11-08).
 Columns: rule, word, proposed, file:line, line."""
-import re, sys
-sys.path.insert(0, '..')
+import os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from proofreader.text import parse_file, clean
 
 # A compound member that starts with tattva/sattva: word start, or after a member

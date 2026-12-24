@@ -1,6 +1,6 @@
 # Gold (proofread) corpus manifest.
-# One glob per line, relative to the StotraSamhita root (the parent of this
-# directory). Lines starting with '-' exclude matching files. The index is
+# One glob per line, relative to the folder of text repos: the one that holds
+# this repository's checkout, or $PROOF_ROOT / --root. Lines starting with '-' exclude matching files. The index is
 # rebuilt from exactly these files by `proof.py build`.
 
 stotra-sangrahah/stotras/**/*.tex
