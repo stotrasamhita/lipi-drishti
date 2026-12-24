@@ -1,0 +1,49 @@
+# Gold (proofread) corpus manifest.
+# One glob per line, relative to the StotraSamhita root (the parent of this
+# directory). Lines starting with '-' exclude matching files. The index is
+# rebuilt from exactly these files by `proof.py build`.
+
+stotra-sangrahah/stotras/**/*.tex
+Mahabharatam/parvas/04-virāṭaparva.tex
+AdhyatmaRamayanam/TeX/*.tex
+gita/gita.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/51-mohini.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/52-apara.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/53-nirjala.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/54-yogini.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/55-shayani.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/56-kamika.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/57-putrada.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/58-aja.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/59-padma.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/36-trisprisha.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/37-unmilani.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/38-pakshavardhini.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/39-jagaranamahima.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/40-utpanna.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/41-mokshada.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/42-saphala.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/43-putrada.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/44-shattila.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/45-jaya.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/46-vijaya.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/47-amalaki.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/48-papamochani.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/49-kamada.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/50-varuthini.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/60-indira.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/61-pashankusha.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/62-rama.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/63-prabodhini.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/64-kamala.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/65-parama.tex
+puja-vidhanam/kathas/ekadashi/padma-puranam/chapters/70-shravana-dvadashi.tex
+gita/mahatmyam-padma-puranam.tex
+
+# Vedic texts (vedamantra-book), read without svaras; ꣳ/ꣴ keyed as ं. Added 2026-11-29 at the editor's request:
+# the Āraṇyaka praśnas (with the Kāṭhaka), the Brāhmaṇa aṣṭakas, Taittirīya Saṃhitā 1.1-6.1 (per-praśna files only;
+# the Kandam-N and Kandas master files hold the same text).
+vedamantra-book/aranyakas/*.tex
+vedamantra-book/ashtakas/*.tex
+vedamantra-book/kandas/TaittiriyaSamhita-[1-5]-[1-8].tex
+vedamantra-book/kandas/TaittiriyaSamhita-6-1.tex

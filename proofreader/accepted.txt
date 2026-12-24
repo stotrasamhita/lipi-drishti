@@ -1,0 +1,1131 @@
+अंहः  # reviewed correct
+अण्डजाश्चैव  # reviewed correct
+आत्तसज्जधनुषाविषुस्पृशौ  # reviewed correct
+उपहासं  # reviewed correct
+ऐहिकं  # reviewed correct
+ओतुर्भवति  # reviewed correct
+कामक्रोधाभिमानेर्ष्यालोभपैशुन्यवर्जितः  # reviewed correct
+कुलटे  # reviewed correct
+कृत्वौर्ध्वदैहिकं  # reviewed correct
+कृसरं  # reviewed correct
+क्षौद्रं  # reviewed correct
+खण्फण्म्रसि॑  # reviewed correct
+गुणलयो  # reviewed correct
+घृतदीपमखण्डव्रतहेतवे  # reviewed correct
+ङकाराकारशुण्डभृत्  # reviewed correct
+चणकान्कोद्रवांस्तथा  # reviewed correct
+चाण्डाल  # reviewed correct
+चूर्णैर्यछ्राद्धं  # reviewed correct
+जातीपुष्पैः  # reviewed correct
+झलझलञ्चलित  # reviewed correct
+णेत्रं  # reviewed correct
+तत्रर्ग्वेद  # reviewed correct
+तथाऽघं  # reviewed correct
+तातस्ते  # reviewed correct
+तातो  # reviewed correct
+तापसी  # reviewed correct
+दन्तघर्षं  # reviewed correct
+दर्शयन्कौतुकान्बहून्  # reviewed correct
+दर्शयन्विविधान्भृत्यान्स्वेच्छालापान्  # reviewed correct
+देवखातेषु  # reviewed correct
+देहपातकजेन  # reviewed correct
+ध्रौव्याऽध्रौव्ये  # reviewed correct
+नामितः  # reviewed correct
+नारकं  # reviewed correct
+निःक्षत्रियां  # reviewed correct
+निःष्यन्द  # reviewed correct
+नितम्बौ  # reviewed correct
+नैच्छद्  # reviewed correct
+पङ्कजे  # reviewed correct
+पठसे  # reviewed correct
+पदबन्धच्युतिं  # reviewed correct
+पदबन्धस्खलज्जिह्वो  # reviewed correct
+पश्यञ्शृण्वन्  # reviewed correct
+पाटलान्बदरानपि  # reviewed correct
+पार्थध्वजाग्रसंवासी  # reviewed correct
+पितृयज्ञनिष्ठे  # reviewed correct
+पिशाचौ  # reviewed correct
+पीलुभिः  # reviewed correct
+पुण्डरीकोऽथ  # reviewed correct
+पूगीफलैर्नालिकेरैः  # reviewed correct
+प्रगच्छति  # reviewed correct
+फलै  # reviewed correct
+बहुफलं  # reviewed correct
+बौद्धेशो  # reviewed correct
+ब्राह्मणनिन्दकान्  # reviewed correct
+मखकोट्यधिका  # reviewed correct
+माल्यवतौ  # reviewed correct
+मासकस्य  # reviewed correct
+मूषिकवाहनः  # reviewed correct
+यज्ञायुतफलं  # reviewed correct
+यवैर्व्रीहितिलैर्माषैर्गोधूमैश्चणकैस्तथा  # reviewed correct
+याच्ञया  # reviewed correct
+रञ्जयन्वैष्णवान्गणान्  # reviewed correct
+रागेण  # reviewed correct
+राजन्नग्निष्टोमफलं  # reviewed correct
+रामार्थंसङ्गतानि  # reviewed correct
+रोमाञ्चकञ्चुकितमञ्चितघर्मबिन्दु  # reviewed correct
+लभेते  # reviewed correct
+लोभबुद्ध्या  # reviewed correct
+वामदेवोऽशृणोत्  # reviewed correct
+वितथभाषणम्  # reviewed correct
+विद्वन्सकृत्प्राप्य  # reviewed correct
+विधिवदध्यात्मध्यानचिन्तकः  # reviewed correct
+विमौहितौ  # reviewed correct
+वेधं  # reviewed correct
+शमीखदिरपालाशकरीरैः  # reviewed correct
+शात्रवः  # reviewed correct
+शृगालाञ्शशकानपि  # reviewed correct
+शृण्वन्नुलूकविरुतं  # reviewed correct
+शैवः  # reviewed correct
+श्रीवत्सधारिणे  # reviewed correct
+श्वश्रूशुश्रूषणपरा  # reviewed correct
+संशुष्कगलकन्धरः  # reviewed correct
+संसारघर्मपरितापजुषां  # reviewed correct
+सम्यगथास्तु  # reviewed correct
+स्पृष्टाऽथ  # reviewed correct
+स्वेदजोद्भिजजातीनां  # reviewed correct
+होमस्नानजपध्यानसत्रादिपुण्यकर्मणाम्  # reviewed correct
+ह्यवमानं  # reviewed correct
+ह्याषाढर्क्षं  # reviewed correct
+meter: त्वत्समीपं गताः सर्वे त्वमेव शरणं प्रभो  # reviewed correct
+meter: शृणु ब्रह्मन् प्रवक्ष्यामि द्वादशीमाहात्म्यमुत्तमम्  # reviewed correct
+meter: मत्पितुर्वेश्मनि प्रभो भोक्तव्यं नाद्य केनचित्  # reviewed correct
+meter: भागवतं शृणुते यस्तु पुराणं च पठेन्नरः  # reviewed correct
+meter: ॐ नमो देवदेवेश देवदानववन्दित  # reviewed correct
+meter: अयनं भगवतस्तस्मान्नारायण इति स्मृतः  # reviewed correct
+meter: यत्फलं सर्वपुष्पेषु सर्वपत्रेषु नारद  # reviewed correct
+meter: स्वजातिं च परित्यज्य या गताधमजातिषु  # reviewed correct
+meter: इतः परं त्वच्चरणारविन्दयोः  # reviewed correct
+meter: शालग्रामशिलाभूतां दत्त्वा मूर्धनि प्रत्यहम्  # reviewed correct
+meter: संहरिष्यति त्रैलोक्यं सुप्ते चैव जर्नादने  # reviewed correct
+meter: तुलसीदलानि पुष्पाणि ये यच्छन्ति जनार्दने  # reviewed correct
+meter: त्रिभुवनेषु च देवेश चतुर्युगेषु साम्प्रतम्  # reviewed correct
+meter: इष्ट्वा क्रतुशतैर्देवान्दत्त्वा दानान्यनेकशः  # reviewed correct
+meter: श्रीराम राजीवदलायताक्ष  # reviewed correct
+meter: परिधानं ततः कार्यं वस्त्रयुग्मेन चान्वितम्  # reviewed correct
+अत्र्यादिसप्तऋषयः  # reviewed correct
+एकादशमहारुद्रैःस्तुतश्चैकादशाक्षरः  # reviewed correct
+कर्णेजपनयनपैशुन्यचकिता  # reviewed correct
+काचित्तमःकन्दली  # reviewed correct
+काम्बोजाधिपतिस्तुलावृषभगश्चौदुम्बरैस्तर्पितः  # reviewed correct
+कालीयफणिमाणिक्यरञ्जितश्रीपदाम्बुजः  # reviewed correct
+किलकिल्याबूबुरोच्चघोरशब्दकराय  # reviewed correct
+केशशैवालशाड्वलाम्  # reviewed correct
+क्षेमः  # reviewed correct
+गीःप्रसन्नो  # reviewed correct
+गुरूनहत्वा  # reviewed correct
+ग्रन्थभूमिर्ग्रहश्रेष्ठो  # reviewed correct
+घुण्टस्तदाऽऽश्वस्तः  # reviewed correct
+घुमघुमायमान  # reviewed correct
+ङकारवाच्यो  # reviewed correct
+ङाकारो  # reviewed correct
+चतुर्भुजात्तचक्रासिगदाशङ्खाम्बुजायुधः  # reviewed correct
+जक्षध्वं  # reviewed correct
+झलझलं  # reviewed correct
+झल्झल्ध्वनिं  # reviewed correct
+टेङ्कारजपसौख्यदः  # reviewed correct
+तपःफलकरी  # reviewed correct
+तेजःश्रियोज्ज्वलधृतपादाङ्गुलि  # reviewed correct
+त्वदनुचिन्तनबद्धतृष्णं  # reviewed correct
+त्वम्बरडम्बरं  # reviewed correct
+दशनागसहस्राणि  # reviewed correct
+दीर्घिकाहंसी  # reviewed correct
+दैव्या  # reviewed correct
+परामृतझरीप्लुता  # reviewed correct
+पापेऽस्य  # reviewed correct
+पुष्पवत्सुविनिर्दिष्टराहुरक्षःशिरोहरः  # reviewed correct
+प्रणष्टचक्षुषः  # reviewed correct
+प्रत्यपिंषन्  # reviewed correct
+बाडबेषु  # reviewed correct
+बेगड  # reviewed correct
+ब्रह्माण्डकुम्भश्चिद्व्योमभालःसत्यशिरोरुहः  # reviewed correct
+भेरीमृदङ्गैर्बहुऋक्षवानरैः  # reviewed correct
+मनःशुद्धिर्मनःशुद्धिप्रदायिनी  # reviewed correct
+मन्दारस्रङ्निवीतं  # reviewed correct
+मुहुर्द्यौर्दौस्थ्यं  # reviewed correct
+रंरम्यते  # reviewed correct
+लिखति  # reviewed correct
+वनेचरो  # reviewed correct
+वरत्रासत्राणस्फटिकघुटिकापुस्तककराम्  # reviewed correct
+सद्यःस्विद्यत्तटघटितकूर्पासभिदुरौ  # reviewed correct
+सनत्कुमारऋषिः  # reviewed correct
+हंसध्वनि  # reviewed correct
+ददर्शाभ्रंलिहं  # reviewed correct
+राक्षसश्च  # reviewed correct
+एतस्याहं  # reviewed correct
+करिष्यता  # reviewed correct
+करुण  # reviewed correct
+कुतूहलं  # reviewed correct
+केतन  # reviewed correct
+क्रीं  # reviewed correct
+गाति  # reviewed correct
+चाभयं  # reviewed correct
+तपःस्वी  # reviewed correct
+तवेव  # reviewed correct
+तृतीयका  # reviewed correct
+त्यजतु  # reviewed correct
+त्रैलोक्येन  # reviewed correct
+त्वघं  # reviewed correct
+नमोऽस्तुत  # reviewed correct
+नर्मसु  # reviewed correct
+नाडी  # reviewed correct
+नान्यैः  # reviewed correct
+नाहो  # reviewed correct
+नियतासनः  # reviewed correct
+निर्मदो  # reviewed correct
+निर्मिते  # reviewed correct
+निर्मित्य  # reviewed correct
+पठता  # reviewed correct
+पठन्ती  # reviewed correct
+पातुमर्हसि  # reviewed correct
+पुत्रदाय  # reviewed correct
+पुष्यं  # reviewed correct
+प्रगायते  # reviewed correct
+प्रतीक्षेते  # reviewed correct
+प्रदां  # reviewed correct
+प्राकृते  # reviewed correct
+प्राञ्जलिमब्रवीत्  # reviewed correct
+ब्रूषि  # reviewed correct
+भीतेन  # reviewed correct
+मदमेव  # reviewed correct
+मधुरे  # reviewed correct
+महाकायां  # reviewed correct
+माद्रिपुत्रौ  # reviewed correct
+मामव  # reviewed correct
+माये  # reviewed correct
+मुच्येत्  # reviewed correct
+मृतको  # reviewed correct
+मैथिलम्  # reviewed correct
+मोहात्मने  # reviewed correct
+यजन्त  # reviewed correct
+यज्ञेश  # reviewed correct
+यस्यापि  # reviewed correct
+यांश्च  # reviewed correct
+यामस्य  # reviewed correct
+योधेन  # reviewed correct
+योध्यते  # reviewed correct
+रमया  # reviewed correct
+राक्षसीव  # reviewed correct
+रिष्यति  # reviewed correct
+रोचतु  # reviewed correct
+वर्षी  # reviewed correct
+विद्युन्माला  # reviewed correct
+विधुः  # reviewed correct
+विश्वस  # reviewed correct
+वेक्ष्यामि  # reviewed correct
+शतेषु  # reviewed correct
+शरासनात्  # reviewed correct
+शारद  # reviewed correct
+शुद्धिः  # reviewed correct
+श्रीमदध्यात्मरामायणं  # reviewed correct
+षोडशोऽध्याये  # reviewed correct
+सगरौ  # reviewed correct
+सङ्ग्रामेण  # reviewed correct
+सभ्यं  # reviewed correct
+समरो  # reviewed correct
+समवलोक्य  # reviewed correct
+सर्गस्य  # reviewed correct
+सर्वशास्त्रभृतां  # reviewed correct
+सव्यमेव  # reviewed correct
+सूर्यौ  # reviewed correct
+सौराणां  # reviewed correct
+स्मितां  # reviewed correct
+स्यान्  # reviewed correct
+स्वरोम्  # reviewed correct
+सप्तषष्टितमोऽध्यायः  # reviewed correct
+भौमवारे  # reviewed correct
+आसीच्छोधितकरणः  # reviewed correct
+meter: उदितवति त्वयि विकसति मुकुलीयति समस्त-मस्तमितबिम्बे
+meter: शम्भो महादेव देव
+meter: भेरीमृदङ्गैर्बहुऋक्षवानरैः
+meter: तव हितमेकं वचनं वक्ष्ये श‍ृणु सुख-कामो यदि सततं
+meter: अधश्चोर्ध्वं प्रसृतास्तस्य शाखाः
+meter: येन विनेदं तिमिरं जगदेत्य ग्रसति चरमचरमखिलम्
+meter: द्व्यधिकं दशमुष्य वत्सराणां
+meter: आपूर्यमाणमचलप्रतिष्ठं
+meter: ॐ तत् सदिति निर्देशो ब्रह्मणस्त्रिविधः स्मृतः
+meter: न चैतद् विद्मः कतरन्नो गरीयो
+meter: प्रयाणकाले मनसाऽचलेन
+meter: स्रक्-चन्दन-वनितादीन् विषयान् सुखदान् मत्वा तत्र विहरसे
+meter: अमी हि त्वां सुरसङ्घा विशन्ति
+meter: आकृति-साम्याच्छाल्मलि-कुसुमे स्थल-नलिनत्व-भ्रममकरोः
+meter: महान्ति चीनांशुदुकूलकानि
+meter: रामं लक्ष्मणपूर्वजं रघुवरं सीतापतिं सुन्दरं
+meter: ते तं भुक्त्वा स्वर्गलोकं विशालं
+meter: एतच्छ्रुत्वा वचनं केशवस्य
+meter: मन्दाकिनी-सलिलचन्दन-चर्चिताय
+meter: भज गोविन्दं भज गोविन्दं
+meter: सहस्रबाहुसशरं महितं सचापं
+meter: कस्माच्च ते न नमेरन् महात्मन्
+meter: वानर-निकराध्यक्षं दानव-कुल-कुमुद-रविकर-सदृशम्
+meter: इत्यर्जुनं वासुदेवस्तथोक्त्वा
+meter: वासांसि जीर्णानि यथा विहाय
+meter: देवगणार्चितसेवितलिङ्गं भावैर्भक्तिभिरेव च लिङ्गम्
+meter: कार्पण्यदोषोपहतस्वभावः
+meter: ततः पदं तत् परिमार्गितव्यं
+meter: तस्मात् त्वमुत्तिष्ठ यशो लभस्व
+meter: मा ते व्यथा मा च विमूढभावो
+meter: रूपं महत् ते बहुवक्त्रनेत्रं
+meter: कालोऽस्मि लोकक्षयकृत् प्रवृद्धो
+meter: सखेति मत्वा प्रसभं यदुक्तं
+meter: अनेकबाहूदरवक्त्रनेत्रं
+meter: शुक्तौ रजत-प्रतिभा जाता कटकाद्यर्थ-समर्था चेद्
+meter: वक्त्राणि ते त्वरमाणा विशन्ति
+meter: अमी च त्वां धृतराष्ट्रस्य पुत्राः
+meter: त्वत्-प्रभु-जीव-प्रियमिच्छसि चेन्नरहरि-पूजां कुरु सततं
+meter: त्रैविद्या मां सोमपाः पूतपापाः
+meter: मदनुग्रहाय परमं गुह्यमध्यात्मसंज्ञितम्
+meter: रुद्रादित्या वसवो ये च साध्याः
+meter: द्यावापृथिव्योरिदमन्तरं हि
+meter: आश्चर्यवत् पश्यति कश्चिदेनम्
+meter: किरीटिनं गदिनं चक्रिणं च
+meter: कविं पुराणम् अनुशासितारम्
+meter: किरीटिनं गदिनं चक्रहस्तम्
+meter: न जायते म्रियते वा कदाचित्
+meter: न रूपमस्येह तथोपलभ्यते
+meter: यदक्षरं वेदविदो वदन्ति
+meter: आख्याहि मे को भवानुग्ररूपो
+तेजसं
+meter: ततोऽविदूरे परिगृह्य चापं
+meter: रामस्तमाकृष्य सुदीर्घबाहुर्-
+meter: को वा दयालुः स्मृतकामधेनुः
+meter: साश्वं ससूतं सरथं स पार्थं
+शस्त्रास्त्रेषु  # reviewed correct
+ब्रह्मबन्धो  # reviewed correct
+meter: यतिवरहृदयेसदाविभान्तं  # Phase B round 1: checked against the mūlam / your call
+meter: वृषभकृतमिदमिष्टसिद्धिदं  # Phase B round 1: checked against the mūlam / your call
+meter: इत्थं विचिन्त्याखिलराक्षसेन्द्रो  # Phase B round 1: checked against the mūlam / your call
+meter: अहमशेषमिदं मुनिवाक्यतः  # Phase B round 1: checked against the mūlam / your call
+meter: ब्रह्मणोक्तमरविन्दलोचन  # Phase B round 1: checked against the mūlam / your call
+meter: अथ प्रभाते मुनिना समेतो  # Phase B round 1: checked against the mūlam / your call
+एवंरूपा  # runon.py: compound written joined on purpose
+एवंवीर्यं  # runon.py: compound written joined on purpose
+ज्योतिःस्वभावे  # runon.py: compound written joined on purpose
+तपःसक्तो  # runon.py: compound written joined on purpose
+तपःसिद्धिः  # runon.py: compound written joined on purpose
+त्रिःपरिक्रम्य  # runon.py: compound written joined on purpose
+नभःस्थले  # runon.py: compound written joined on purpose
+निःसङ्कल्पो  # runon.py: compound written joined on purpose
+निःसङ्गो  # runon.py: compound written joined on purpose
+प्रातःकृत्यं  # runon.py: compound written joined on purpose
+बहिःप्राणो  # runon.py: compound written joined on purpose
+बहिःस्थिताः  # runon.py: compound written joined on purpose
+भुवःपुत्रो  # runon.py: compound written joined on purpose
+मनःप्रिया  # runon.py: compound written joined on purpose
+मनःस्थितं  # runon.py: compound written joined on purpose
+शिरःस्नातो  # runon.py: compound written joined on purpose
+स्वयंश्रेष्ठो  # runon.py: compound written joined on purpose
+स्वयंसिद्धः  # runon.py: compound written joined on purpose
+स्वःस्थितः  # runon.py: compound written joined on purpose
+ह्रींशीला  # runon.py: compound written joined on purpose
+meter: तमापतन्तं परमेण तेजसा  # Phase B round 1: marked correct on the page
+meter: तमब्रवीत् किञ्चिदिव प्रहस्य  # Phase B round 1: marked correct on the page
+meter: तानर्जुनो दूरतरं विभज्य  # Phase B round 1: marked correct on the page
+meter: युधिष्ठिरश्चापि सुसम्प्रहृष्टो  # Phase B round 1: marked correct on the page
+meter: धनञ्जयेनासि पुनर्वनाय  # Phase B round 1: marked correct on the page
+meter: युधिष्ठिराय दास्यामि यातु ते मानसो ज्वरः  # Phase B round 1: marked correct on the page
+meter: करोति दुःखेन हि कर्मतन्त्रं  # Phase B round 1: marked correct on the page
+meter: इमां कथां यः शृणुयात् पठेद् वा  # Phase B round 1: marked correct on the page
+meter: पश्यन्ति ये सर्वगुहाशयस्थं  # Phase B round 1: marked correct on the page
+meter: ओं गणेश्वरो गणाध्यक्षो गणाराध्यो गणप्रियः  # Phase B round 1: marked correct on the page
+meter: श्रीनाथ कमलपत्राक्ष वासुदेव जगत्पते  # Phase B round 1: marked correct on the page
+meter: श्रीनाथ कमलपत्राक्ष गोविन्द मधुसूदन  # Phase B round 1: marked correct on the page
+meter: स्तन्यं पिबन्तं जननीमुखाम्बुजं  # Phase B round 1: marked correct on the page
+meter: देहि मे तनयं राम दशरथ-प्रियनन्दन  # Phase B round 1: marked correct on the page
+meter: राम राघव सीतेश लक्ष्मणाग्रज देहि मे  # Phase B round 1: marked correct on the page
+meter: अपराजितः सर्वसहो विदग्धः सर्ववाहनः  # Phase B round 1: marked correct on the page
+meter: शान्तं पद्मानस्थं शशिधरमुकुटं पञ्चवक्त्रं त्रिनेत्रं  # Phase B round 1: marked correct on the page
+meter: त्रिदशस्त्रिकालधृक् कर्मसर्वबन्धविमोचनः  # Phase B round 1: marked correct on the page
+meter: सोमपोऽमृतपः सोमः पुरुजित् पुरुसत्तमः  # Phase B round 1: marked correct on the page
+meter: धनुर्धरो धनुर्वेदो दण्डो दमयिता दमः  # Phase B round 1: marked correct on the page
+meter: युधिष्ठिरो धर्ममयो महाद्रुमः  # Phase B round 1: marked correct on the page
+meter: मूढः कश्चन वैयाकरणो  # Phase B round 1: marked correct on the page
+meter: भज गोविन्दं भज गोविन्दं  # Phase B round 1: marked correct on the page
+meter: त्वं हि यजुर्ऋक् साम त्वमागमस्त्वं वषट्कारः  # Phase B round 1: marked correct on the page
+meter: ॐ स्वस्तिश्च नमः स्वाहा स्वधा त्वं दक्षिणा तथा  # Phase B round 1: marked correct on the page
+meter: तव देववरस्य नामभिर्बहुपापा अपि ते पवित्रिताः  # Phase B round 1: marked correct on the page
+meter: निष्प्रपञ्चनिर्विकल्पनिर्मलं निरामयम्  # Phase B round 1: marked correct on the page
+meter: चन्द्र-कान्ताननाम्भोजं चन्द्रबिम्ब-उपमाननाम्  # Phase B round 1: marked correct on the page
+meter: मोक्षप्रियां शुभां नित्यां सुभगां शोभनप्रियाम्  # Phase B round 1: marked correct on the page
+meter: शुभं दिशतु नो देवी कामाक्षी सर्वमङ्गला  # Phase B round 1: marked correct on the page
+meter: अयि मयि दीनदयालुतया कृपयैव त्वया भवितव्यमुमे  # Phase B round 1: marked correct on the page
+meter: इत्युक्त्वा परशुरामश्च नत्वा तां च रुरोद ह  # Phase B round 1: marked correct on the page
+meter: पाण्ड्येशवंशतिलकं केरळे केलिविग्रहम्  # Phase B round 1: marked correct on the page
+meter: त्र्यम्बकपुरादीशं गणाधिपसमन्वितम्  # Phase B round 1: marked correct on the page
+meter: ॐकारसन्निभमिभाननमिन्दुभालं  # Phase B round 1: marked correct on the page
+meter: कुलाचलांसो व्योमनाभिः कल्पद्रुमवनालयः  # Phase B round 1: marked correct on the page
+meter: गजेशो गरीयान् गद्येड्यो गतभीर्गदितागमः  # Phase B round 1: marked correct on the page
+meter: पुरुषोत्तमे भक्तसखं चक्रतीर्थे सुदर्शनम्  # Phase B round 1: marked correct on the page
+meter: अगणितगुणमप्रमेयमाद्यं  # Phase B round 1: marked correct on the page
+meter: निरवधिसुखमिष्टदातारमीड्यं  # Phase B round 1: marked correct on the page
+meter: अविरतभवभावनातिदूरं  # Phase B round 1: marked correct on the page
+meter: कृतनिलयमनिशं वटाकमूले  # Phase B round 1: marked correct on the page
+meter: द्रुहिणसुतपूजिताङ्घ्रिपद्मं  # Phase B round 1: marked correct on the page
+meter: स्मितधवलविकासिताननाब्जं  # Phase B round 1: marked correct on the page
+meter: रमानाथो महीभर्ता भूधरः पुरुषोत्तमः  # Phase B round 1: marked correct on the page
+meter: ततोऽविदूरे परिगृह्य चापं  # Phase B round 1: marked correct on the page
+meter: मर्त्यावतारे मनुजाकृतिं हरिं  # Phase B round 1: marked correct on the page
+meter: एवं सुदुःखेन परिप्लुता सा  # Phase B round 1: marked correct on the page
+meter: ततस्तु काले महति प्रयाते  # Phase B round 1: marked correct on the page
+meter: गच्छन्तमालोक्य रमासमेतं  # Phase B round 1: marked correct on the page
+meter: अथाऽऽगतस्तत्र पितामहो महान्  # Phase B round 1: marked correct on the page
+meter: पितामहप्रार्थनया स रामः  # Phase B round 1: marked correct on the page
+meter: विचित्ररत्नाञ्चितसूत्रनद्ध-  # Phase B round 1: marked correct on the page
+meter: न स्त्रियो जातु मन्येत बाह्ये वाऽभ्यन्तरेऽपि वा  # Phase B round 1: marked correct on the page
+meter: नाक्षत्रियो नूनमयं भविष्यति  # Phase B round 1: marked correct on the page
+meter: तस्याग्रतः स्वानि धनूंषि पार्थिवो  # Phase B round 1: marked correct on the page
+meter: एवं विराटेन समेत्य पाण्डवो  # Phase B round 1: marked correct on the page
+meter: अनुमानये त्वां सैरन्ध्रि नावमन्ये कथञ्चन  # Phase B round 1: marked correct on the page
+meter: शरणागतेयं सुश्रोणी मया दत्ताभया च सा  # Phase B round 1: marked correct on the page
+meter: प्रदुद्रुवुश्चाप्यपरे तथा जना  # Phase B round 1: marked correct on the page
+meter: योऽयं युवा वारणयूथपोपमो  # Phase B round 1: marked correct on the page
+meter: सैरन्ध्रि जानासि मम व्रतं हि  # Phase B round 1: marked correct on the page
+meter: सा प्राद्रवत् काञ्चनमाल्यधारिणी  # Phase B round 1: marked correct on the page
+meter: तन्वी समाङ्गी मृदुमन्द्रलोचना  # Phase B round 1: marked correct on the page
+meter: सा नागनासोपमसंहितोरू-  # Phase B round 1: marked correct on the page
+meter: किमागता काञ्चनमाल्यधारिणी  # Phase B round 1: marked correct on the page
+meter: सम्यक् प्रजानन्नपि सत्यविक्रमो  # Phase B round 1: marked correct on the page
+meter: अथोत्तरो वर्म महाप्रभावं  # Phase B round 1: marked correct on the page
+meter: स तं दृष्ट्वा रथानीकं पार्थः सारथिमब्रवीत्  # Phase B round 1: marked correct on the page
+meter: विक्रोशमात्रं यात्वा तु पार्थो वैराटिमब्रवीत्  # Phase B round 1: marked correct on the page
+meter: कृशाऽतिदीना परिकर्मवर्जिता  # Phase B round 1: marked correct on the page
+meter: रामस्तु पद्भ्यां सरयूजलं सकृत्  # Phase B round 1: marked correct on the page
+meter: रामः परात्मा पुरुषः पुराणो  # Phase B round 1: marked correct on the page
+meter: प्रविश्य वेश्मान्तरसंस्थितो मुदा  # Phase B round 1: marked correct on the page
+meter: निहत्य कर्णस्य ततः किरीटी  # Phase B round 1: marked correct on the page
+meter: युद्धात् प्रयाताः कुरवो हि मार्गे  # Phase B round 1: marked correct on the page
+meter: ततोऽब्रवीद् धर्मसुतः प्रहस्य  # Phase B round 1: marked correct on the page
+meter: निशम्य राजा सहदेवभाषितं  # Phase B round 1: marked correct on the page
+meter: न चाहमनुगच्छेयं धर्मराजं युधिष्ठिरम्  # Phase B round 1: marked correct on the page
+meter: सा वज्रमुक्तामणिहेमकुण्डला  # Phase B round 1: marked correct on the page
+meter: अक्षान्निवप्तुं कुशलोऽस्म्यहं सदा  # Phase B round 1: marked correct on the page
+meter: एवं सर्वं विनिश्चित्य व्यवहर्ताऽसि न्यायतः  # Phase B round 1: marked correct on the page
+meter: धनञ्जयं सिंहमिवाऽऽत्तशस्त्रं  # Phase B round 1: marked correct on the page
+meter: ततः स भागीरथिसूनुवाक्यं  # Phase B round 1: marked correct on the page
+meter: ततः प्रासृजदुग्राणि शरजालानि पाण्डवः  # Phase B round 1: marked correct on the page
+meter: सा वज्रवैडूर्यविकारकुण्डला  # Phase B round 1: marked correct on the page
+meter: रथी शरी चारुमाली निषङ्गी  # Phase B round 1: marked correct on the page
+meter: शुभार्ह राष्ट्रं न खिलीकृतं भवेद्  # Phase B round 1: marked correct on the page
+meter: नेच्छन्त्यसत्येन सुरेन्द्रलोकं  # Phase B round 1: marked correct on the page
+meter: त्वं कालरात्रीमिव कश्चिदातुरः  # Phase B round 1: marked correct on the page
+meter: विदितं भवतां सर्वे र्धार्तराष्ट्रैर्यथा वयम्  # Phase B round 1: marked correct on the page
+meter: यस्त्वेव पार्श्वेऽस्य महाधनुष्माञ्-  # Phase B round 1: marked correct on the page
+meter: नेयं मया जातु पुरेह दृष्टा  # Phase B round 1: marked correct on the page
+meter: तमेवमुक्त्वा परिशङ्कमानन्  # Phase B round 1: marked correct on the page
+meter: हरन्ति वित्तं कुरवः पितुर्मे  # Phase B round 1: marked correct on the page
+meter: सम्मन्त्र्य रात्रौ बहुभिः सुहृद्भिर्-  # Phase B round 1: marked correct on the page
+meter: तथावरुद्धश्चारण्ये दशवर्षाणि त्रीणि च  # Phase B round 1: marked correct on the page
+meter: शतं सहस्राणि गवां हि सन्ति  # Phase B round 1: marked correct on the page
+meter: ततः स वह्निप्रतिमो महाकपिः  # Phase B round 1: marked correct on the page
+meter: तथा व्रजन्तं वरभूषणैर्वृतं  # Phase B round 1: marked correct on the page
+meter: ततो विराटः परमाभितप्तः  # Phase B round 1: marked correct on the page
+meter: कङ्को हि नाम्ना विषयं तवाऽऽगतो  # Phase B round 1: marked correct on the page
+meter: यस्याः कृतेऽयं निहतो महात्मा  # Phase B round 1: marked correct on the page
+meter: समेत्य दूतेन स राजपुत्रो  # Phase B round 1: marked correct on the page
+meter: शरार्दितास्ते युधि पाण्डवेन  # Phase B round 1: marked correct on the page
+meter: तमब्रवीद् धर्मसुतो विराटम्  # Phase B round 1: marked correct on the page
+meter: भीमसेनोऽपि मांसानि भक्ष्याणि विविधानि च  # Phase B round 1: marked correct on the page
+meter: नाहं शक्या त्वया स्प्रष्टुं श्वपचेनेव ब्राह्मणी  # Phase B round 1: marked correct on the page
+meter: आन्तं न शक्यं कपटेन भोक्तुं  # Phase B round 1: marked correct on the page
+meter: अनेन पाञ्चालसुताऽथ कृष्णा  # Phase B round 1: marked correct on the page
+meter: ततो दिशश्चानुदिशो निवार्य  # Phase B round 1: marked correct on the page
+meter: निधाय तच्चायुधमाजिमर्दनः  # Phase B round 1: marked correct on the page
+meter: ततो नृपं वाक्यमुवाच पाण्डवो  # Phase B round 1: marked correct on the page
+meter: त्रिगर्ताः कुरवः सर्वे सङ्ग्रामे निर्जिता मया  # Phase B round 1: marked correct on the page
+meter: अतोऽभिलाषः परमो न विद्यते  # Phase B round 1: marked correct on the page
+meter: पुत्रं श्रियं श्रियं पुत्रं पुत्रं मे देहि माधव  # Phase B round 1: marked correct on the page
+meter: दिशतु दिशतु पुत्रं देवकीनन्दनोऽयं  # Phase B round 1: marked correct on the page
+meter: भक्तमन्दार गम्भीर शङ्कराच्युत माधव  # Phase B round 1: marked correct on the page
+meter: नारीस्तनभरनाभीदेशं  # Phase B round 1: marked correct on the page
+meter: बालस्तावत्क्रीडासक्तः  # Phase B round 1: marked correct on the page
+meter: इमं नरः स्तवराजं मुमुक्षुः  # Phase B round 1: marked correct on the page
+meter: गोविन्दाष्टकमेतदधीते गोविन्दार्पितचेता यः  # Phase B round 1: marked correct on the page
+meter: विदग्धगोपिकामनोमनोज्ञतल्पशायिनं  # Phase B round 1: marked correct on the page
+meter: शैलेन्द्रादवतारिणी निजजल-मज्जज्जनोत्तारिणी  # Phase B round 1: marked correct on the page
+meter: श्रीमद्भवानीभवनैकवेणी लक्ष्मीसरस्वत्यभिमानवेणी  # Phase B round 1: marked correct on the page
+meter: विहाररासस्वेदभेदधीरतीरमारुता  # Phase B round 1: marked correct on the page
+meter: भास्वानर्कसमिच्च रक्तकिरणः सिंहाधिपः काश्यपो  # Phase B round 1: marked correct on the page
+meter: स्रष्टा स्वयम्भूर्भुवनत्रयस्य त्राता हरीशो हरते पिनाकी  # Phase B round 1: marked correct on the page
+meter: मृतसुधासदृशैरघनाशनैः सुचरितैरवकीर्य महीतलम्  # Phase B round 1: marked correct on the page
+meter: आदौ रामतपोवनादिगमनं हत्वा मृगं काञ्चनं  # Phase B round 1: marked correct on the page
+meter: श्रीरामचन्द्रचरणौ मनसा स्मरामि  # Phase B round 1: marked correct on the page
+meter: परास्य शक्तिर्विविधैव श्रूयसे  # Phase B round 1: marked correct on the page
+meter: वाणी पुस्तकमम्बिके गिरिसुते पद्मानि पद्मासना  # Phase B round 1: marked correct on the page
+meter: हरिवरासनं विश्वमोहनं  # Phase B round 1: marked correct on the page
+meter: यतिवरहृदये सदा विभान्तं  # Phase B round 1: marked correct on the page
+meter: भुक्तिमुक्तिदायकं प्रशस्तचारुविग्रहं  # Phase B round 1: marked correct on the page
+meter: अङ्गे विराजद्भुजङ्गम् अभ्र-गङ्गा-तरङ्गाभि-रामोत्तमाङ्गम्  # Phase B round 1: marked correct on the page
+meter: नागेन्द्रहाराय त्रिलोचनाय  # Phase B round 1: marked correct on the page
+meter: ध्यात्वा चित्ते शिवाख्यं प्रचुरतरधनं नैव दत्तं द्विजेभ्यो  # Phase B round 1: marked correct on the page
+meter: अतो भवानेव च विश्वकारणं  # Phase B round 1: marked correct on the page
+meter: नमोऽस्तु ते क्षत्रविनाशनाय  # Phase B round 1: marked correct on the page
+meter: नताः स्म विष्णुं जगदादिभूतं  # Phase B round 1: marked correct on the page
+meter: म्लेच्छान्तकायापि च कल्किनाम्ने  # Phase B round 1: marked correct on the page
+meter: यस्याः कृतेऽयं निहतो महात्मा  # Phase B round 4: marked correct on the page
+meter: अनेन पाञ्चालसुताऽथ कृष्णा  # Phase B round 4: marked correct on the page
+meter: ततोऽब्रवीद् धर्मसुतः प्रहस्य  # Phase B round 4: marked correct on the page
+meter: नाहं शक्या त्वया स्प्रष्टुं श्वपचेनेव ब्राह्मणी  # Phase B round 4: marked correct on the page
+meter: भीमसेनोऽपि मांसानि भक्ष्याणि विविधानि च  # Phase B round 4: marked correct on the page
+meter: धनञ्जयं सिंहमिवाऽऽत्तशस्त्रं  # Phase B round 4: marked correct on the page
+meter: तमेवमुक्त्वा परिशङ्कमानन्  # Phase B round 4: marked correct on the page
+meter: तमब्रवीद् धर्मसुतो विराटम्  # Phase B round 4: marked correct on the page
+meter: नेच्छन्त्यसत्येन सुरेन्द्रलोकं  # Phase B round 4: marked correct on the page
+meter: समेत्य दूतेन स राजपुत्रो  # Phase B round 4: marked correct on the page
+meter: रथी शरी चारुमाली निषङ्गी  # Phase B round 4: marked correct on the page
+meter: विदितं भवतां सर्वे र्धार्तराष्ट्रैर्यथा वयम्  # Phase B round 4: marked correct on the page
+meter: न चाहमनुगच्छेयं धर्मराजं युधिष्ठिरम्  # Phase B round 4: marked correct on the page
+meter: सम्मन्त्र्य रात्रौ बहुभिः सुहृद्भिर्-  # Phase B round 4: marked correct on the page
+meter: एवं सर्वं विनिश्चित्य व्यवहर्ताऽसि न्यायतः  # Phase B round 4: marked correct on the page
+meter: ततो दिशश्चानुदिशो निवार्य  # Phase B round 4: marked correct on the page
+meter: शरार्दितास्ते युधि पाण्डवेन  # Phase B round 4: marked correct on the page
+meter: त्वं कालरात्रीमिव कश्चिदातुरः  # Phase B round 4: marked correct on the page
+meter: आन्तं न शक्यं कपटेन भोक्तुं  # Phase B round 4: marked correct on the page
+meter: अक्षान्निवप्तुं कुशलोऽस्म्यहं सदा  # Phase B round 4: marked correct on the page
+meter: युद्धात् प्रयाताः कुरवो हि मार्गे  # Phase B round 4: marked correct on the page
+meter: ततः स भागीरथिसूनुवाक्यं  # Phase B round 4: marked correct on the page
+meter: दिशतु दिशतु पुत्रं देवकीनन्दनोऽयं  # Phase B round 4: marked correct on the page
+meter: नारीस्तनभरनाभीदेशं  # Phase B round 4: marked correct on the page
+meter: शैलेन्द्रादवतारिणी निजजल-मज्जज्जनोत्तारिणी  # Phase B round 4: marked correct on the page
+meter: श्रीमद्भवानीभवनैकवेणी लक्ष्मीसरस्वत्यभिमानवेणी  # Phase B round 4: marked correct on the page
+meter: भास्वानर्कसमिच्च रक्तकिरणः सिंहाधिपः काश्यपो  # Phase B round 4: marked correct on the page
+meter: स्रष्टा स्वयम्भूर्भुवनत्रयस्य त्राता हरीशो हरते पिनाकी  # Phase B round 4: marked correct on the page
+meter: मृतसुधासदृशैरघनाशनैः सुचरितैरवकीर्य महीतलम्  # Phase B round 4: marked correct on the page
+meter: आदौ रामतपोवनादिगमनं हत्वा मृगं काञ्चनं  # Phase B round 4: marked correct on the page
+meter: श्रीरामचन्द्रचरणौ मनसा स्मरामि  # Phase B round 4: marked correct on the page
+meter: वाणी पुस्तकमम्बिके गिरिसुते पद्मानि पद्मासना  # Phase B round 4: marked correct on the page
+meter: भुक्तिमुक्तिदायकं प्रशस्तचारुविग्रहं  # Phase B round 4: marked correct on the page
+meter: अङ्गे विराजद्भुजङ्गम् अभ्र-गङ्गा-तरङ्गाभि-रामोत्तमाङ्गम्  # Phase B round 4: marked correct on the page
+meter: नागेन्द्रहाराय त्रिलोचनाय  # Phase B round 4: marked correct on the page
+meter: ध्यात्वा चित्ते शिवाख्यं प्रचुरतरधनं नैव दत्तं द्विजेभ्यो  # Phase B round 4: marked correct on the page
+meter: दृष्ट्वाऽथ रामं जनकात्मजायुतं  # metre pass 2026-10-17: Upajāti mix / ārṣa, no small fix
+meter: दशवर्षसहस्राणि तपस्तप्यति यो नरः  # metre pass 2026-10-17: Upajāti mix / ārṣa, no small fix
+meter: यन्मण्डलं देवगणैः सुपूजितं विप्रैः स्तुतं भावनमुक्तिकोविदम्  # metre pass 2026-10-17: Upajāti mix / ārṣa, no small fix
+meter: यन्मण्डलं सर्वजनैश्च पूजितं ज्योतिश्च कुर्यादिह मर्त्यलोके  # metre pass 2026-10-17: Upajāti mix / ārṣa, no small fix
+meter: मनोज्ञरम्भावनखण्डखण्डितान्  # metre pass 2026-10-17: Upajāti mix / ārṣa, no small fix
+meter: पुन्नागनीलोत्पलकुन्दजाती-  # metre pass 2026-10-17: Upajāti mix / ārṣa, no small fix
+meter: ततो भवन्तं कतमोऽपि देव  # metre pass 2026-10-17: Upajāti mix / ārṣa, no small fix
+meter: जयदेवेन खड्गबाहोः प्रीत्या नीतो महीभुजा  # B6-119 reviewed: Gītā Māhātmya adhyāya 191, verse 12, 17-syllable line kept
+तत्तटे  # B9-68: “on its bank”, kept joined
+तत्तादृङ्मम  # B9-69: kept joined
+तत्तादृशफलाप्तये  # B9-70: kept joined
+तत्तादृशा  # B9-71: kept joined
+तत्रतत्र  # B10 reviewed: kept as written
+शतंशतम्  # B10 reviewed: kept as written
+येनकेनचित्  # B10 reviewed: kept as written
+यत्रयत्र  # B10 reviewed: kept as written
+यत्रकुत्रापि  # B10 reviewed: kept as written
+यस्यकस्यचित्  # B10 reviewed: kept as written
+मनसानुचिन्तयन्  # B10 reviewed: kept as written
+ददर्शात्रेः  # B10 reviewed: kept as written
+नादाय  # B10 reviewed: kept as written
+कौण्डण्य  # C1-66 reviewed: kept as printed
+प्रहास्य  # C1-68 reviewed: kept as printed
+बहुन्  # C1-68 reviewed: kept as printed
+वियोगसंयोगजन्म  # C1-75 reviewed: kept as printed
+meter: नष्टे लोके द्विपरार्धावसाने  # C1-97 reviewed: kept as printed
+meter: मर्त्यो मृत्युव्यालभीतः पलायन्  # C1-98 reviewed: kept as printed
+meter: स त्वं घोरादुग्रसेनात्मजान्नस्  # C1-99 reviewed: kept as printed
+meter: विश्वं यदेतत्स्वतनौ निशान्ते  # C1-100 reviewed: kept as printed
+meter: मासि भाद्रपदेऽष्टम्यां निशीथे कृष्णपक्षके  # C1-101 reviewed: kept as printed
+meter: जगाम सूतिकागेहं देवक्याः प्रस्खलन् पथि  # C1-102 reviewed: kept as printed
+meter: न केवलं मे भवतश्च राजन्स वै बलं बलिनां चापरेषाम्  # C1-104 reviewed: kept as printed
+meter: मनवः प्रजानां पतयो गन्धर्वाप्सरचारणाः  # C1-105 reviewed: kept as printed
+meter: यो नो गतिं योगसिद्धामसाधुरहार्षीद्योगतपोबलेन  # C1-106 reviewed: kept as printed
+meter: नाहं बिभेम्यजित तेऽतिभयानकास्य  # C1-107 reviewed: kept as printed
+meter: एवं जनं निपतितं प्रभवाहिकूपे  # C1-108 reviewed: kept as printed
+meter: तत्तेऽर्हत्तम नमः स्तुतिकर्मपूजाः  # C1-109 reviewed: kept as printed
+meter: नानात्मवन्तस्तु वने चरन्ति  # C1-110 reviewed: kept as printed
+meter: एकस्य धर्मेण सतां मतेन  # C1-111 reviewed: kept as printed
+meter: सतां सदा शाश्वतधर्मवृत्तिः  # C1-112 reviewed: kept as printed
+meter: सन्तो हि सत्येन नयन्ति सूर्यं  # C1-113 reviewed: kept as printed
+meter: न च प्रसादः सत्पुरुषेषु मोघो  # C1-114 reviewed: kept as printed
+meter: तथा प्रशस्य ह्यभिपूज्य चैव  # C1-115 reviewed: kept as printed
+meter: नमो नमस्ते गुरवे महात्मने  # C1-117 reviewed: kept as printed
+meter: स्वाराज्य-साम्राज्य-विभूतिरेषा  # C1-118 reviewed: kept as printed
+meter: वेदान्तोदर-वर्ति भास्वदमलं ध्वान्त-च्छिदस्मद्-धियः  # C1-119 reviewed: kept as printed
+meter: तेनापि देवता दृष्टा जनानां वचनं श्रुतम्  # C1-121 reviewed: kept as printed
+meter: अवैष्णवे च यत्पापं यत्पापं दाम्भिके जने  # C1-122 reviewed: kept as printed
+meter: असच्छास्त्रार्थनिपुणज्ञपुराणार्थविवर्जिते  # C1-123 reviewed: kept as printed
+meter: निर्विघ्ने तु कार्याणि कथं सिध्यन्ति सूतज  # C1-125 reviewed: kept as printed
+meter: तं पादमूले पतितं स्वपुत्रं  # C1-126 reviewed: kept as printed
+meter: तत्कण्ठरत्नज्वलमानरूपी  # C1-127 reviewed: kept as printed
+meter: समागतोऽयं हरिदश्वदीधिति  # C1-128 reviewed: kept as printed
+meter: यदा यदा पश्यति कार्यमुत्थितं  # C1-129 reviewed: kept as printed
+meter: शरण्ये त्रिजगद्वन्द्ये विष्णुवक्षस्थलस्थिते  # C1-130 reviewed: kept as printed
+meter: भक्त्या करोति विपुलान्  # C1-131 reviewed: kept as printed
+meter: स श्लाघ्यः स कुशलम्बी च स शूरः स च पण्डितः  # C1-132 reviewed: kept as printed
+meter: इति प्रपन्नां शरणं द्विजाङ्गना-  # C1-116 reviewed: Vaṃśastha lines 1 and 3, Indravajrā/Upendravajrā lines 2 and 4, kept
+तथायुतम्  # C3-44 reviewed: kept as printed (Śrāvaṇa 5229)
+वैखानसस्तदा  # C4-15 reviewed: kept as printed (Vrata-rāja; Padma वैखानसस्तथा)
+सफलायां तथाऽनघ  # C4-20 reviewed: kept as printed (Vrata-rāja; Padma सफलायास्तथाऽनघ)
+मुरनामा हि  # C4-6 reviewed: kept as printed (Vrata-rāja; Padma मुरनामेति)
+महारौद्रः  # C4-7 reviewed: kept as printed (Vrata-rāja; Padma महारौद्र)
+प्रीयन्ताम्  # E1-54 reviewed: kept (नान्दीमुखाः पितरः प्रीयन्ताम्, Kāśī-yātrā)
+नेत्रावत्यादि  # E1-55 reviewed: kept (Gaṅgā-kalpa pūjā saṅkalpa)
+ओङ्कारममलेश्वरे  # E1-59 reviewed: kept as printed (Dvādaśa-jyotirliṅga)
+गङ्गातरङ्गकमनीयजटाकलापं  # E1-61 reviewed: kept as printed (Viśvanāthāṣṭakam)
+स्वर्गसोपानगङ्गे  # E1-69 reviewed: kept (Gaṅgāṣṭakam)
+मातर्जाह्नवि  # E1-71 reviewed: kept (Gaṅgāṣṭakam; the book मातः शाम्भवि)
+यथोक्तमकरोत्तथा  # C4-99 reviewed: kept as printed (Vrata-rāja; Padma यथोक्तमकरोत्तदा)
+चैत्रे मासि  # C4-125 reviewed: kept as printed (Vrata-rāja; Padma चैत्रमासि)
+गीतगानं  # C4-130 reviewed: kept as printed (Vrata-rāja; Padma गीतं गानं)
+तापपीडितः  # C4-135 reviewed: kept as printed (Vrata-rāja; Padma पापपीडितः)
+शुक्लपक्षेऽस्ति  # C4-140 reviewed: kept as printed (Vrata-rāja; Padma शुक्लपक्षोऽस्ति)
+स्वपत्युत्तारणाय  # C4-145 reviewed: kept as printed (Vrata-rāja; Padma स्वपत्युस्तारणाय)
+द्यूतक्रीडां  # C4-155 reviewed: kept as printed (Vrata-rāja; Padma द्यूतं क्रीडां)
+स्वदेहभूषणान्येवं  # C4-168 reviewed: kept as printed (Vrata-rāja; Padma स्वदेहभूषणान्येव)
+हतपापो  # C4-176 reviewed: kept as printed (Vrata-rāja; Padma गतपापो)
+कुम्भे केदारदर्शनात्  # C4-185 reviewed: kept as printed (Vrata-rāja; Padma कुम्भकेदारदर्शनात्)
+पीताम्बरधराः  # C4-198 reviewed: kept as printed (Vrata-rāja; Padma पीताम्बरधरा)
+दुष्टास्ते  # C4-206 reviewed: kept as printed (Vrata-rāja; Padma मुष्टास्ते)
+योगक्षेमो  # C4-230 reviewed: kept as printed (Vrata-rāja; Padma योगः क्षेमो)
+व्रतप्रभावेण  # C4-536 sign-off; then the editor (2026-11-08): प्रभावेण is the correct spelling, all -प्रभावेन in gold changed to -ण
+परित्राणपरायणः  # C4-8 reviewed: kept as printed (Vrata-rāja; Padma परित्राता परायणः)
+राजसौख्यसमन्वितम्  # C4-16 reviewed: kept as printed (Vrata-rāja; Padma राज्ञः सौख्यसमन्वितम्)
+मन्त्रमुपवासपरो  # C4-200 reviewed: kept as printed (Vrata-rāja; Padma मन्त्र उपवासपरो)
+सुखदायकम्  # C4-238 reviewed: kept as printed (Vrata-rāja; Padma सुखदायकः)
+जातस्तद्विचार्यताम्  # C4-255 reviewed: kept as printed (Vrata-rāja; Padma जातस्तद् विमृश्यताम्)
+नृपोत्तमम्  # C4-279 reviewed: kept as printed (Vrata-rāja; Padma नृपोत्तमः)
+कृत्वौर्ध्वदेहिकं  # C4-315 reviewed: kept as printed (Vrata-rāja; Padma कृत्वौर्ध्वदैहिकं)
+विष्णुप्रियतरा  # C4-338 reviewed: kept as printed (Vrata-rāja; Padma विष्णोः प्रियतरा)
+ब्राह्मणैर्वेष्टितः  # C4-357 reviewed: kept as printed (Vrata-rāja; Padma ब्राह्मणैर्वेष्टितो)
+फलभक्षकः  # C4-359 reviewed: kept as printed (Vrata-rāja; Padma फलभक्षणे)
+योऽस्मान्  # C4-364 reviewed: kept as printed (Vrata-rāja; Padma योऽस्माकं)
+मृष्टभोजनैः  # C4-370 reviewed: kept as printed (Vrata-rāja; Padma मिष्टभोजनैः)
+पुत्रवन्  # C4-371 reviewed: kept as printed (Vrata-rāja; Padma पुत्रवत्)
+जघनस्थलम्  # C4-392 reviewed: kept as printed (Vrata-rāja; Padma जघनस्थली)
+मदोत्कटाः  # C4-425 reviewed: kept as printed (Vrata-rāja; Padma महोत्कटाः)
+विष्णुभक्तिपरः  # C4-435 reviewed: kept as printed (Vrata-rāja; Padma विष्णुभक्तिरतः)
+दक्षिणश्च  # C4-440 reviewed: kept as printed (Vrata-rāja; Padma पक्षिणश्च)
+उपयुञ्जीत  # C4-447 reviewed: kept as printed (Vrata-rāja; Padma उपभुञ्जीत)
+शुक्लाः  # C4-449 reviewed: kept as printed (Vrata-rāja; Padma शुक्लः)
+बहुवर्षगणो  # C4-461 reviewed: kept as printed (Vrata-rāja; Padma बहुवर्षगणा)
+प्रजास्तत्र  # C4-462 reviewed: kept as printed (Vrata-rāja; Padma प्रजास्तस्य)
+तदभावेन  # C4-463 reviewed: kept as printed (Vrata-rāja; Padma तदभावे)
+दुग्धमाश्वयुजे  # C4-467 reviewed: kept as printed (Vrata-rāja; Padma दुग्धमाश्वयुजि)
+लोमशनामानं  # C4-479 reviewed: kept as printed (Vrata-rāja; Padma लोमशनामायं)
+माहात्म्यमेतस्याः  # C4-486 reviewed: kept as printed (Vrata-rāja; Padma माहात्म्यमेतस्या)
+विमुक्तयोः  # C4-511 reviewed: kept as printed (Vrata-rāja; Padma वियुक्तयोः)
+समीरितं  # C5-6 reviewed: kept as printed (Vrata-rāja; Padma समाहितं)
+गर्जति  # C5-144 reviewed: kept as printed (Vrata-rāja; Padma गर्जन्ति)
+माघकृष्णैकादश्याः  # C5-266 reviewed: kept as printed (Vrata-rāja word check)
+अर्चद्भिश्च  # C5-381 reviewed: kept as printed (Vrata-rāja word check)
+चातुर्मास्यव्रतग्रहणं  # C5-396 reviewed: kept as printed (Vrata-rāja word check)
+सत्यशौचपरायणः  # C5-422 reviewed: kept as printed (Vrata-rāja word check)
+त्वनड्वाहं  # C5-480 reviewed: kept as printed (Vrata-rāja word check)
+पञ्चगव्याशनः  # C5-518 reviewed: kept as printed (Vrata-rāja word check)
+ध्यायतेऽथो  # C5-521 reviewed: kept as printed (Vrata-rāja word check)
+अपूजयच्च  # C5-544 reviewed: kept as printed (Vrata-rāja word check)
+रौप्यतण्डुलसंयुतम्  # C5-550 reviewed: kept as printed (Vrata-rāja word check)
+अवतीर्यागमद्धीमानम्बरान्नारदो  # C5-553 reviewed: kept as printed (Vrata-rāja word check)
+गीरसज्ञाय  # D1-24 reviewed: kept as printed (Gakārādi Gaṇapati 1000, checked against the print; stotram गीरसन्नोऽथ)
+ऊषुस्ते  # B2-1-1 reviewed: kept as printed
+तद्रामवचनमट्टहासमथाकरोत्  # B2-1-2 reviewed: kept as printed
+तेऽत्र  # B2-1-3 reviewed: kept as printed
+उत्तरीयार्धखण्डेन  # B2-1-4 reviewed: kept as printed
+याच्ञां  # B2-1-5 reviewed: kept as printed
+प्रभातकालेऽजिनचीरयुक्तः  # B2-1-6 reviewed: kept as printed
+देहतः  # B2-1-7 reviewed: kept as printed
+प्रधर्षथ  # B2-1-9 reviewed: kept as printed
+निषेदुरुदधेस्तीरे  # B2-1-10 reviewed: kept as printed
+धीमन्  # B2-1-12 reviewed: kept as printed
+निजमैशमेकम्  # B2-1-13 reviewed: kept as printed
+द्यौश्च  # B2-1-14 reviewed: kept as printed
+प्रेप्सुरातिष्ठच्छुकापकरणोद्यतः  # B2-1-15 reviewed: kept as printed
+सऋषयो  # B2-1-16 reviewed: kept as printed
+पिशाचवदनैर्घोरैः  # B2-1-18 reviewed: kept as printed
+सुखज्ञानैकरूपिणः  # B2-1-19 reviewed: kept as printed
+धनधान्यऋद्धिमद्दीर्घायुरारोग्यकरं  # B2-1-20 reviewed: kept as printed
+येऽस्य  # B2-1-22 reviewed: kept as printed
+अनडुहो  # B2-1-23 reviewed: kept as printed
+किंरूपधारी  # B2-1-24 reviewed: kept as printed
+सङ्घतात्मवान्  # B2-1-25 reviewed: kept as printed
+बुभूषथः  # B2-1-26 reviewed: kept as printed
+मृदवः  # B2-1-29 reviewed: kept as printed
+एवंविधबलो  # B2-1-30 reviewed: kept as printed
+दैवस्य  # B2-1-33 reviewed: kept as printed
+पृथवः  # B2-1-43 reviewed: kept as printed
+यदज्ञानादवोचं  # B2-1-45 reviewed: kept as printed
+खमभवत्  # B2-1-46 reviewed: kept as printed
+विस्फोटमशनेर्भुवि  # B2-1-47 reviewed: kept as printed
+वादित्रोद्घुष्टघोषाश्च  # B2-1-48 reviewed: kept as printed
+शरी  # B2-1-50 reviewed: kept as printed
+पार्थमुक्तैरजिह्मगैः  # B2-1-51 reviewed: kept as printed
+मातङ्गास्तोमराङ्कुशचोदिताः  # B2-1-52 reviewed: kept as printed
+रूपतश्चिह्नतश्चैव  # B2-1-53 reviewed: kept as printed
+वेणूनामासीत्  # B2-1-57 reviewed: kept as printed
+अश्वाञ्छोणान्  # B2-1-58 reviewed: kept as printed
+सेहे  # B2-1-76 reviewed: kept as printed
+शय्याफणिफणारत्नमरीच्यामिश्रतेजसम्  # B2-1-77 reviewed: kept as printed
+यौगपद्येन  # B2-1-78 reviewed: kept as printed
+विठ्ठलं  # B2-1-79 reviewed: kept as printed
+बटवः  # B2-1-80 reviewed: kept as printed
+कौचिद्  # B2-1-82 reviewed: kept as printed
+मुञ्चेति  # B2-1-90 reviewed: kept as printed
+धेनुस्तथाऽम्मयी  # B2-1-101 reviewed: kept as printed
+सांवत्सरी  # B2-1-102 reviewed: kept as printed
+गिरौशायी  # B2-1-106 reviewed: kept as printed
+उत्तराखण्डे  # B2-1-107 reviewed: kept as printed
+पुष्पक्ऌप्ते  # B2-1-112 reviewed: kept as printed
+सङ्क्ऌप्तहेमतिलकां  # B2-1-114 reviewed: kept as printed
+पतगः  # B2-1-129 reviewed: kept as printed
+फट्  # B2-1-130 reviewed: kept as printed
+वैमुख्यहतदैत्यश्रीः  # B2-1-131 reviewed: kept as printed
+कुक्षिस्थयक्षगन्धर्वरक्षःकिन्नरमानुषः  # B2-1-132 reviewed: kept as printed
+आखुमहारथः  # B2-1-133 reviewed: kept as printed
+उडुभृन्मौलिरुडुनाथकरप्रियः  # B2-1-134 reviewed: kept as printed
+टङ्कारस्फारसंरावष्टङ्कारमणिनूपुरः  # B2-1-135 reviewed: kept as printed
+ढुण्ढिविनायकः  # B2-1-136 reviewed: kept as printed
+षडृतुकुसुमस्रग्वी  # B2-1-137 reviewed: kept as printed
+वषण्णमः  # B2-1-138 reviewed: kept as printed
+अष्टपीठोपपीठश्रीरष्टमातृसमावृतः  # B2-1-139 reviewed: kept as printed
+क्षयकुष्ठप्रमेहार्शभगन्दरविषूचिकाः  # B2-1-140 reviewed: kept as printed
+वातपित्तकफद्वन्द्वत्रिदोषजनितज्वरम्  # B2-1-141 reviewed: kept as printed
+ढुण्ढिर्विनायकः  # B2-1-142 reviewed: kept as printed
+शुभ्रैरभ्रैरदभ्रैरुपरिविरचितैर्मुक्तपीयूषवर्षैः  # B2-1-143 reviewed: kept as printed
+दिवःस्पृक्  # B2-1-144 reviewed: kept as printed
+नैकजोऽग्रजः  # B2-1-145 reviewed: kept as printed
+त्रीँल्लोकान्  # B2-1-146 reviewed: kept as printed
+णषष्ठवाच्यनाशाय  # B2-1-147 reviewed: kept as printed
+वटपादपमूलपट्टभद्रं  # B2-1-148 reviewed: kept as printed
+याज्ञीको  # B2-1-21 reviewed: kept as printed
+पानकरागषाडवैः  # B2-1-27 reviewed: kept as printed
+सशृङ्गिबेरार्द्रकभूस्तृणाङ्कुरम्  # B2-1-28 reviewed: kept as printed
+पर्यशङ्कत  # B2-1-31 reviewed: kept as printed
+संरब्धतररक्ताक्षं  # B2-1-32 reviewed: kept as printed
+पिंषे  # B2-1-34 reviewed: kept as printed
+षाष्टिहायनाः  # B2-1-35 reviewed: kept as printed
+मत्तमातङ्गास्तोमराङ्कुशचोदिताः  # B2-1-36 reviewed: kept as printed
+पदातिरथनागेन्द्रहयारोहबलौघवान्  # B2-1-37 reviewed: kept as printed
+सम्यगथोदिते  # B2-1-38 reviewed: kept as printed
+सैरन्ध्य्राह  # B2-1-39 reviewed: kept as printed
+सर्वाञ्जिगीषूनवजित्य  # B2-1-40 reviewed: kept as printed
+प्राहसन्  # B2-1-41 reviewed: kept as printed
+शववाहमिवाशुचिम्  # B2-1-42 reviewed: kept as printed
+कस्यार्थमसयश्चैते  # B2-1-44 reviewed: kept as printed
+दुःसहचित्रसेनौ  # B2-1-54 reviewed: kept as printed
+तानर्जुनबाहुमुक्ताञ्शराञ्छरौघैः  # B2-1-56 reviewed: kept as printed
+विबभुः  # B2-1-60 reviewed: kept as printed
+महांश्चटचटाशब्दो  # B2-1-61 reviewed: kept as printed
+समाहतः  # B2-1-63 reviewed: kept as printed
+रणमध्यादपययुः  # B2-1-65 reviewed: kept as printed
+कुम्भललाटमध्ये  # B2-1-66 reviewed: kept as printed
+जानीथ  # B2-1-68 reviewed: kept as printed
+प्रैहि  # B2-1-69 reviewed: kept as printed
+द्वाःस्थः  # B2-1-70 reviewed: kept as printed
+यज्ञधर्मपरो  # B2-1-72 reviewed: kept as printed
+निघ्नंस्तेषां  # B2-1-73 reviewed: kept as printed
+सवधूजनम्  # B2-1-74 reviewed: kept as printed
+यौधिष्ठिरं  # B2-1-75 reviewed: kept as printed
+निखन्यमानादत्युग्रो  # B2-1-81 reviewed: kept as printed
+निह्राददिग्धनीरन्ध्रसमीरणविलोडिते  # B2-1-83 reviewed: kept as printed
+उन्मीलित्त्रिवलीपुष्पगुच्छसौरभनिर्भरे  # B2-1-84 reviewed: kept as printed
+दशमाध्यायः  # B2-1-85 reviewed: kept as printed
+पान्थजनैः  # B2-1-86 reviewed: kept as printed
+भवज्जठरनिर्मग्नः  # B2-1-87 reviewed: kept as printed
+पान्थैः  # B2-1-88 reviewed: kept as printed
+पान्थमेकमभक्षयत्  # B2-1-89 reviewed: kept as printed
+पान्था  # B2-1-91 reviewed: kept as printed
+चञ्चच्चकोरचञ्च्वग्रगलत्पीयूषसीकराम्  # B2-1-92 reviewed: kept as printed
+मनोभवमहासिंहकुलटाकण्ठकर्तरीम्  # B2-1-93 reviewed: kept as printed
+वाद्यडिण्डिमडम्बरम्  # B2-1-94 reviewed: kept as printed
+अलक्ष्यमाणवेगेऽस्मिञ्शुनीयुगलके  # B2-1-95 reviewed: kept as printed
+सरभभेरुण्डः  # B2-1-96 reviewed: kept as printed
+भेजे  # B2-1-97 reviewed: kept as printed
+विसर्जितसभालोको  # B2-1-98 reviewed: kept as printed
+सरभभेरुण्डो  # B2-1-99 reviewed: kept as printed
+गणजिद्गणगर्भस्थो  # B2-1-103 reviewed: kept as printed
+गच्छभर्ता  # B2-1-105 reviewed: kept as printed
+आलस्यदुर्विषयसक्त्यपलापनिद्रापद्मामदाधिगदनीचसमागमादीन्  # B2-1-108 reviewed: kept as printed
+सांसारिकानवधिखेदपरम्परासून्मज्जन्निमज्जदिव  # B2-1-109 reviewed: kept as printed
+भवानघफलार्त्यनुभावनासु  # B2-1-110 reviewed: kept as printed
+अत्यङ्कुरार्णमुखखेदमहार्णवेऽस्मिन्  # B2-1-111 reviewed: kept as printed
+पश्चिमतनूपहितोपबर्हं  # B2-1-113 reviewed: kept as printed
+गोपिकार्जितपङ्केजमरन्दासक्तमानस  # B2-1-115 reviewed: kept as printed
+यदालोकौत्सुक्यादमरललना  # B2-1-116 reviewed: kept as printed
+द्विष्षट्त्रिंशन्मनसि  # B2-1-117 reviewed: kept as printed
+भेत्तुश्चित्तप्रशमरसविद्रावणफले  # B2-1-118 reviewed: kept as printed
+सूक्तीरमृतलहरीकौशलहरीः  # B2-1-119 reviewed: kept as printed
+नासावंशस्तुहिनगिरिवंशध्वजपटि  # B2-1-120 reviewed: kept as printed
+गतिगमकगीतैकनिपुणे  # B2-1-121 reviewed: kept as printed
+क्रीडल्लक्ष्मीचरणतललाक्षारसचणम्  # B2-1-122 reviewed: kept as printed
+तनूभूतं  # B2-1-123 reviewed: kept as printed
+स्तनतटभरेण  # B2-1-124 reviewed: kept as printed
+सुभगमणिमञ्जीररणितच्छलादाचक्षाणं  # B2-1-125 reviewed: kept as printed
+तदैकं  # B2-1-126 reviewed: kept as printed
+उषङ्गुश्च  # B2-1-127 reviewed: kept as printed
+जैगीषव्य  # B2-1-128 reviewed: kept as printed
+अपलून्यादिनिषाकसिद्धनेतॄन्  # B2-1-149 reviewed: kept as printed
+जिनबुद्धकपालिशक्तिवह्नीन्द्विनसेवासु  # B2-1-150 reviewed: kept as printed
+प्रथते  # B2-1-151 reviewed: kept as printed
+मलयाद्र्यगस्त्यकूटस्थलयातूयितभैरवप्रमोटम्  # B2-1-152 reviewed: kept as printed
+लपितैर्ज्यौतिषम्  # B2-1-153 reviewed: kept as printed
+ऊनम्  # B2-1-154 reviewed: kept as printed
+कुवादिजैनजेतॄन्  # B2-1-155 reviewed: kept as printed
+ओकः  # B2-1-156 reviewed: kept as printed
+कृतसट्टकसत्रिनाट्यबन्धव्रतयायावरराजशेखरान्ध्यम्  # B2-1-157 reviewed: kept as printed
+खलवैष्णवतैन्त्रिणीककोलाहलहेलाहितगालिरुक्तिजालैः  # B2-1-158 reviewed: kept as printed
+पवित्रितेतराद्वैतमठपीठीशिरोभुवे  # B2-1-159 reviewed: kept as printed
+सर्वज्ञचन्द्रनाम्ना  # B2-1-160 reviewed: kept as printed
+ईडीमहि  # B2-1-161 reviewed: kept as printed
+नवषष्टितमैः  # B2-1-162 reviewed: kept as printed
+इनस्तु  # B2-1-163 reviewed: kept as printed
+डुकृञ्करणाध्ययन  # B2-1-164 reviewed: kept as printed
+राजञ्शुचिर्भूत्वा  # B2-1-165 reviewed: kept as printed
+शिरःकपालमालाय  # B2-1-166 reviewed: kept as printed
+तुरगरजोविधूम्रविष्वक्कचलुलितश्रमवार्यलङ्कृतास्ये  # B2-1-167 reviewed: kept as printed
+येनाञ्जसोल्बणमुरुव्यसनं  # B2-1-168 reviewed: kept as printed
+शश्वद्गोखुरनिर्धूतोद्गतधूलीधूसरसौभाग्यम्  # B2-1-169 reviewed: kept as printed
+श्रीकृष्णनामदारूत्थवह्निदग्धः  # B2-1-170 reviewed: kept as printed
+विदग्धगोपिकामनोमनोज्ञतल्पशायिनं  # B2-1-171 reviewed: kept as printed
+पूतनिजगीतलवधूतदुरितं  # B2-1-172 reviewed: kept as printed
+वातमुखधातुजनिपातभयघातं  # B2-1-173 reviewed: kept as printed
+पापकदुरापमतितापहरशोभस्वापघनमामतदुमापतिसमेतम्  # B2-1-174 reviewed: kept as printed
+पैङ्गानाडु  # B2-1-175 reviewed: kept as printed
+नन्दात्मजवल्लभायै  # B2-1-176 reviewed: kept as printed
+दिग्घस्तिभिः  # B2-1-177 reviewed: kept as printed
+बिभृयादखिलं  # B2-1-178 reviewed: kept as printed
+शरटः  # B2-1-179 reviewed: kept as printed
+दाछलम्  # B2-1-180 reviewed: kept as printed
+विलोलराधिकाकचान्तचम्पकालिमालिनी  # B2-1-181 reviewed: kept as printed
+सहस्राभीशोरभीशु  # B2-1-182 reviewed: kept as printed
+जीवश्चोत्तरदिङ्मुखोत्तरककुभ्जातोऽङ्गिरो  # B2-1-183 reviewed: kept as printed
+पैडीनसिः  # B2-1-184 reviewed: kept as printed
+वृष्टिप्रमोचनविनिग्रहहेतुभूतं  # B2-1-185 reviewed: kept as printed
+औपसर्गिकादि  # B2-1-186 reviewed: kept as printed
+सुफलां  # B2-1-187 reviewed: kept as printed
+सुफलां  # B2-1-188 reviewed: kept as printed
+षडर्धनयनः  # B2-1-189 reviewed: kept as printed
+यज्ञघ्नान्  # B2-1-190 reviewed: kept as printed
+पञ्चवटीतटसुस्थित  # B2-1-191 reviewed: kept as printed
+स्मिताढ्यैः  # B2-1-192 reviewed: kept as printed
+सासितूणधनुर्बाणपाणिं  # B2-1-193 reviewed: kept as printed
+मण्टपे  # B2-1-194 reviewed: kept as printed
+यशःश्रीकपोलाम्  # B2-1-195 reviewed: kept as printed
+समपृच्छद्वाल्मिकिं  # B2-1-196 reviewed: kept as printed
+परिरम्भनितम्बबिम्बं  # B2-1-197 reviewed: kept as printed
+रत्नाङ्गुलीयलसदङ्गुलिपल्लवाढ्याम्  # B2-1-198 reviewed: kept as printed
+नानाविधाडाम्बिकां  # B2-1-199 reviewed: kept as printed
+तमःकन्दली  # B2-1-200 reviewed: kept as printed
+स्मितद्युतिकणैः  # B2-1-201 reviewed: kept as printed
+कविश्रेणीवाक्परिपाटिकामृतझरीसूतीगृहेभ्यः  # B2-1-202 reviewed: kept as printed
+मनोज्ञमन्दहसितज्योतिष्कणेभ्यो  # B2-1-203 reviewed: kept as printed
+शीतलारुङ्  # B2-1-205 reviewed: kept as printed
+चूलीसनाथत्रिके  # B2-1-206 reviewed: kept as printed
+खेन्दूज्ज्वले  # B2-1-207 reviewed: kept as printed
+श्रेष्ठधर्मात्मवन्दिता  # B2-1-208 reviewed: kept as printed
+देहस्थषट्चक्रदेवी  # B2-1-209 reviewed: kept as printed
+निखिलगदवनप्रौढदावाग्निलीलम्  # B2-1-210 reviewed: kept as printed
+बगला  # B2-1-211 reviewed: kept as printed
+चारुकह्लारहस्ता  # B2-1-212 reviewed: kept as printed
+चारुचाम्पेयनिभनासिका  # B2-1-213 reviewed: kept as printed
+कौस्तुभभृतः  # B2-1-214 reviewed: kept as printed
+कोशलक्ष्मीसमाश्रितः  # B2-1-215 reviewed: kept as printed
+अधोक्षजोऽक्षरः  # B2-1-216 reviewed: kept as printed
+ऋचः  # B2-1-218 reviewed: kept as printed
+सोमवारिनभूहुताशनसोमपानिलखाकृतिं  # B2-1-219 reviewed: kept as printed
+कालग्रहग्राहभयापनुत्त्यै  # B2-1-220 reviewed: kept as printed
+समरपुङ्गवदीक्षितकृतयात्राप्रबन्धग्रन्थे  # B2-1-221 reviewed: kept as printed
+जननमरणदुःखच्छेददक्षं  # B2-1-222 reviewed: kept as printed
+दक्षसुयज्ञविनाशनलिङ्गं  # B2-1-223 reviewed: kept as printed
+रम्भाचूतकपित्थकण्टकफलैर्द्राक्षारसस्वादुमत्खर्जूरैर्मधुरेक्षुखण्डशकलैः  # B2-1-224 reviewed: kept as printed
+मनोज्ञरम्भावनखण्डखण्डितान्  # B2-1-225 reviewed: kept as printed
+जम्बीरनीराञ्चितशृङ्गबेरं  # B2-1-226 reviewed: kept as printed
+गगनधुनीविमलजलैः  # B2-1-227 reviewed: kept as printed
+कृपीटयोनि  # B2-1-228 reviewed: kept as printed
+अतद्  # B2-1-229 reviewed: kept as printed
+वैचित्र्यादृजुकुटिल  # B2-1-230 reviewed: kept as printed
+अहरहरनवद्यं  # B2-1-231 reviewed: kept as printed
+लक्ष्मीस्तोयतरङ्गभङ्गचपला  # B2-1-232 reviewed: kept as printed
+महसश्छलतः  # B2-1-233 reviewed: kept as printed
+चरणघन  # B2-1-234 reviewed: kept as printed
+ढमरु  # B2-1-235 reviewed: kept as printed
+कन्नड  # B2-1-236 reviewed: kept as printed
+रेगुप्ती  # B2-1-237 reviewed: kept as printed
+सुरटी  # B2-1-238 reviewed: kept as printed
+सुरटीचौण्डोवाद्य  # B2-1-239 reviewed: kept as printed
+कालियफणे  # B2-1-240 reviewed: kept as printed
+मकरन्दरसानुविद्धझङ्कारगीत  # B2-1-241 reviewed: kept as printed
+श्रीदेवतागृहभुजान्तरदिव्यमूर्ते  # B2-1-242 reviewed: kept as printed
+बडिशाग्र  # B2-1-243 reviewed: kept as printed
+वराय  # D2-41 reviewed: kept as printed
+रावणाकम्प्य  # D2-42 reviewed: kept as printed
+स्फुट  # D2-43 reviewed: kept as printed
+विषीदद्  # D2-44 reviewed: kept as printed
+अक्ष  # D2-45 reviewed: kept as printed
+कुल्या  # D2-46 reviewed: kept as printed
+जम्बुमालि  # D2-47 reviewed: kept as printed
+रघु  # D2-48 reviewed: kept as printed
+रयाकराय  # D2-49 reviewed: kept as printed
+भगवच्छ्लिष्ट  # D2-50 reviewed: kept as printed
+भिक्षु  # D2-51 reviewed: kept as printed
+भूमी  # D2-52 reviewed: kept as printed
+भूति  # D2-53 reviewed: kept as printed
+गन्त्रे  # D2-54 reviewed: kept as printed
+मुक्ती  # D2-55 reviewed: kept as printed
+अष्टोत्तरशत  # D2-56 reviewed: kept as printed
+दण्डधारिणे  # D2-57 reviewed: kept as printed
+सर्वचराचरहृदयस्थाय  # D2-58 reviewed: kept as printed
+रुद्राक्षकिरीटधारिणे  # D2-59 reviewed: kept as printed
+शैव  # D2-60 reviewed: kept as printed
+भेद  # D2-61 reviewed: kept as printed
+शङ्खहस्ताय  # D2-62 reviewed: kept as printed
+वीणामृदङ्गसकलवाद्य  # D2-63 reviewed: kept as printed
+चमक  # D2-64 reviewed: kept as printed
+लघुभक्तिमार्गोपदेशकाय  # D2-65 reviewed: kept as printed
+चतुर्मठसमदृष्टाय  # D2-66 reviewed: kept as printed
+श्रीत्रिपुरसुन्दरी  # D2-68 reviewed: kept as printed
+यज्ञनाथाय  # D2-69 reviewed: kept as printed
+दुष्टशमन्यै  # D2-70 reviewed: kept as printed
+विशाखकान्तायै  # D2-71 reviewed: kept as printed
+स्कन्दवल्लभायै  # D2-72 reviewed: kept as printed
+मातृपूज्यायै  # D2-73 reviewed: kept as printed
+चन्द्रचूडभवप्रियायै  # D2-74 reviewed: kept as printed
+महेशतनयप्रियायै  # D2-75 reviewed: kept as printed
+निशुम्भशुम्भहनन्यै  # D2-76 reviewed: kept as printed
+पूष्णे  # D2-77 reviewed: kept as printed
+लम्बजठराय  # D2-78 reviewed: kept as printed
+गुहज्यायसे  # D2-79 reviewed: kept as printed
+सुधाकलशहस्ताय  # D2-80 reviewed: kept as printed
+पञ्चहस्ताय  # D2-81 reviewed: kept as printed
+पथ  # D2-82 reviewed: kept as printed
+ऋण  # D2-83 reviewed: kept as printed
+नर  # D2-84 reviewed: kept as printed
+हृते  # D2-85 reviewed: kept as printed
+नग  # D2-86 reviewed: kept as printed
+आखण्डल  # D2-87 reviewed: kept as printed
+वनावासायै  # D2-88 reviewed: kept as printed
+शफरी  # D2-89 reviewed: kept as printed
+सन्ध  # D2-90 reviewed: kept as printed
+सुतायै  # D2-91 reviewed: kept as printed
+सरण्यै  # D2-92 reviewed: kept as printed
+शीतायै  # D2-93 reviewed: kept as printed
+धृते  # D2-95 reviewed: kept as printed
+खग  # D2-96 reviewed: kept as printed
+वागिन्द्र  # D2-97 reviewed: kept as printed
+नृवरात्मजाय  # D2-99 reviewed: kept as printed
+कालकण्ठ्यै  # D2-101 reviewed: kept as printed
+जम्बूद्वीप  # D2-114 reviewed: kept as printed
+साधन  # D2-115 reviewed: kept as printed
+टिट्टिभारावस  # D2-116 reviewed: kept as printed
+ठङ्कारनाद  # D2-117 reviewed: kept as printed
+थान्त  # D2-118 reviewed: kept as printed
+पापिष्ठजन  # D2-119 reviewed: kept as printed
+स्वमातृक  # D2-120 reviewed: kept as printed
+क्लौम  # D2-121 reviewed: kept as printed
+दुर्जयांहःप्रमार्जन्यै  # D2-122 reviewed: kept as printed
+स्नान  # D2-123 reviewed: kept as printed
+लघूकृत  # D2-124 reviewed: kept as printed
+सौभरिक्षेत्र  # D2-125 reviewed: kept as printed
+मधुघ्ने  # D2-126 reviewed: kept as printed
+शौरये  # D2-127 reviewed: kept as printed
+जूं  # D2-129 reviewed: kept as printed
+गुरूदरश्रोणये  # D2-360 reviewed: kept as printed
+गौतमापत्परिहराय  # D2-361 reviewed: kept as printed
+गताज्ञानाय  # D2-365 reviewed: kept as printed
+गायकेशाय  # D2-366 reviewed: kept as printed
+गाढगङ्गाजलाय  # D2-368 reviewed: kept as printed
+गर्गदेवाय  # D2-371 reviewed: kept as printed
+गर्भगौरवसन्धानसाधनाय  # D2-372 reviewed: kept as printed
+सर्वतूर्यनिनादिने  # D2-373 reviewed: kept as printed
+अबलगणाय  # D2-390 reviewed: kept as printed
+वर्धनाय  # D2-391 reviewed: kept as printed
+विख्यातलोकाय  # D2-392 reviewed: kept as printed
+सवितामृताय  # D2-393 reviewed: kept as printed
+पूत  # D2-94 reviewed: kept as printed
+शमन  # D2-98 reviewed: kept as printed
+गुप्ततरायै  # D2-102 reviewed: kept as printed
+पद्मरागकिरीटायै  # D2-103 reviewed: kept as printed
+सिद्धान्तपुरवासिन्यै  # D2-104 reviewed: kept as printed
+पुराणागमरूपिण्यै  # D2-105 reviewed: kept as printed
+पञ्चाशत्पीठरूपिण्यै  # D2-106 reviewed: kept as printed
+आशान्त  # D2-107 reviewed: kept as printed
+एधिताखिल  # D2-108 reviewed: kept as printed
+अच्छ  # D2-109 reviewed: kept as printed
+कुम्भघोण  # D2-110 reviewed: kept as printed
+खगराज  # D2-111 reviewed: kept as printed
+प्रवाह  # D2-112 reviewed: kept as printed
+चुञ्चुक्षेत्र  # D2-113 reviewed: kept as printed
+श्रीमृत्युञ्जयरुद्रो  # D2-128 reviewed: kept as printed
+कोटिधनुर्धर  # D2-130 reviewed: kept as printed
+अघोत्तङ्क  # D2-131 reviewed: kept as printed
+अमोघ  # D2-132 reviewed: kept as printed
+हिरण्यकशिपोर्वक्षोविदारणनखाङ्कुशाय  # D2-133 reviewed: kept as printed
+सटाच्छटाच्छिन्नघटाय  # D2-134 reviewed: kept as printed
+कद्रुजोल्बणनाशनाय  # D2-135 reviewed: kept as printed
+समुद्रसलिलोद्भूत  # D2-136 reviewed: kept as printed
+ओजःप्रपूरिताशेष  # D2-137 reviewed: kept as printed
+अखिलत्रात्रे  # D2-138 reviewed: kept as printed
+वीरजिते  # D2-139 reviewed: kept as printed
+उद्यत्कलहहाकार  # D2-140 reviewed: kept as printed
+दैतेयवक्षोदलनसान्द्रीकृतनखायुधाय  # D2-141 reviewed: kept as printed
+अशेषप्राणिभयदप्रचण्डोद्दण्डताण्डवाय  # D2-142 reviewed: kept as printed
+निटिलस्रुतघर्माम्बुबिन्दुसञ्ज्वलिताननाय  # D2-143 reviewed: kept as printed
+संहार  # D2-144 reviewed: kept as printed
+व्रात  # D2-145 reviewed: kept as printed
+सम्प्रीणन  # D2-146 reviewed: kept as printed
+चाप  # D2-147 reviewed: kept as printed
+प्रीति  # D2-148 reviewed: kept as printed
+चित्रकूट  # D2-149 reviewed: kept as printed
+भराय  # D2-150 reviewed: kept as printed
+प्रतिज्ञात  # D2-151 reviewed: kept as printed
+आशर  # D2-152 reviewed: kept as printed
+गति  # D2-153 reviewed: kept as printed
+जटायुर्  # D2-154 reviewed: kept as printed
+विक्षेपिणे  # D2-155 reviewed: kept as printed
+एकेषु  # D2-156 reviewed: kept as printed
+सेतु  # D2-157 reviewed: kept as printed
+कुम्भीन्द्र  # D2-158 reviewed: kept as printed
+दशग्रीवान्धतामिस्र  # D2-159 reviewed: kept as printed
+वृष  # D2-160 reviewed: kept as printed
+सम्मग्न  # D2-161 reviewed: kept as printed
+महोज्ज्वलाय  # D2-162 reviewed: kept as printed
+दाय  # D2-163 reviewed: kept as printed
+पारावारतटे  # D2-166 reviewed: kept as printed
+अहये  # D2-167 reviewed: kept as printed
+सीर  # D2-168 reviewed: kept as printed
+पृथ्वी  # D2-169 reviewed: kept as printed
+त्रिपथ  # D2-170 reviewed: kept as printed
+त्रात  # D2-171 reviewed: kept as printed
+पूत  # D2-172 reviewed: kept as printed
+मृत्यु  # D2-173 reviewed: kept as printed
+नाथैक  # D2-174 reviewed: kept as printed
+भात्र्यै  # D2-175 reviewed: kept as printed
+एकादशरुद्रास्त्राय  # D2-177 reviewed: kept as printed
+बडबानलास्त्राय  # D2-178 reviewed: kept as printed
+अजमुखासुरसंहारास्त्राय  # D2-179 reviewed: kept as printed
+भानवे  # D2-184 reviewed: kept as printed
+रुग्घन्त्रे  # D2-185 reviewed: kept as printed
+ऋक्षचक्रचराय  # D2-186 reviewed: kept as printed
+ऋकारमातृकावर्णरूपाय  # D2-187 reviewed: kept as printed
+औच्चस्थान  # D2-189 reviewed: kept as printed
+अहस्कराय  # D2-190 reviewed: kept as printed
+दुष्टदमनाय  # D2-247 reviewed: kept as printed
+योद्ध्रे  # D2-248 reviewed: kept as printed
+संहताय  # D2-249 reviewed: kept as printed
+यूने  # D2-250 reviewed: kept as printed
+नैसर्गिकसुहृदे  # D2-251 reviewed: kept as printed
+कृपापीयूषजलधये  # D2-252 reviewed: kept as printed
+बालार्कद्युतिषट्किरीटविलसत्केयूरहारान्वितम्  # D2-253 reviewed: kept as printed
+कर्णालम्बितकुण्डलप्रविलसद्गण्डस्थलाशोभितम्  # D2-254 reviewed: kept as printed
+चित्रमयूरवाहनगतं  # D2-255 reviewed: kept as printed
+अभयाय  # D2-256 reviewed: kept as printed
+अघहराय  # D2-257 reviewed: kept as printed
+अचञ्चलाय  # D2-258 reviewed: kept as printed
+आपन्नार्तिविनाशनाय  # D2-259 reviewed: kept as printed
+इभवक्त्रानुजाय  # D2-260 reviewed: kept as printed
+इभासुरहरात्मजाय  # D2-261 reviewed: kept as printed
+इष्टापूर्तफलप्राप्तये  # D2-262 reviewed: kept as printed
+ईडनीयाय  # D2-263 reviewed: kept as printed
+ईशपुत्राय  # D2-264 reviewed: kept as printed
+उद्वेगघ्नोरगेश्वराय  # D2-265 reviewed: kept as printed
+ऋतम्बराय  # D2-266 reviewed: kept as printed
+ऋताय  # D2-267 reviewed: kept as printed
+एणाङ्कधरसत्पुत्राय  # D2-268 reviewed: kept as printed
+एनोविनाशनाय  # D2-269 reviewed: kept as printed
+ऐतिह्याय  # D2-270 reviewed: kept as printed
+ओजोदाय  # D2-271 reviewed: kept as printed
+ओदनप्रदाय  # D2-272 reviewed: kept as printed
+औमेयाय  # D2-273 reviewed: kept as printed
+औग्राय  # D2-274 reviewed: kept as printed
+औषधकराय  # D2-275 reviewed: kept as printed
+अंशुमालीड्याय  # D2-276 reviewed: kept as printed
+अन्धत्वहारिणे  # D2-277 reviewed: kept as printed
+क्रूरघ्नाय  # D2-278 reviewed: kept as printed
+कलुषघ्नाय  # D2-279 reviewed: kept as printed
+खेटधराय  # D2-280 reviewed: kept as printed
+खस्थाय  # D2-281 reviewed: kept as printed
+खस्थलाय  # D2-282 reviewed: kept as printed
+गर्वघ्नाय  # D2-283 reviewed: kept as printed
+घनगम्भीरघोषणाय  # D2-284 reviewed: kept as printed
+चपलद्युतये  # D2-285 reviewed: kept as printed
+चन्द्रमौलितनूभवाय  # D2-286 reviewed: kept as printed
+छरितामृतसागराय  # D2-287 reviewed: kept as printed
+छन्दगामिने  # D2-288 reviewed: kept as printed
+छविश्छदाय  # D2-289 reviewed: kept as printed
+जनलोचनशोभनाय  # D2-290 reviewed: kept as printed
+झञ्जानिलमहावेगाय  # D2-291 reviewed: kept as printed
+टङ्कितैनस्तमोरवये  # D2-292 reviewed: kept as printed
+ढालितासुरसङ्कुलाय  # D2-293 reviewed: kept as printed
+ढौकितामरसन्दोहाय  # D2-294 reviewed: kept as printed
+तापसप्रियाय  # D2-295 reviewed: kept as printed
+दर्पणशोभिताय  # D2-296 reviewed: kept as printed
+द्विषट्कर्णाय  # D2-297 reviewed: kept as printed
+द्विषड्बाहवे  # D2-298 reviewed: kept as printed
+दन्दशूकेश्वराय  # D2-299 reviewed: kept as printed
+दमाय  # D2-300 reviewed: kept as printed
+दीर्घवृत्ताय  # D2-301 reviewed: kept as printed
+दीर्घदृष्टये  # D2-302 reviewed: kept as printed
+दुरोदरघ्नाय  # D2-303 reviewed: kept as printed
+दैवज्ञाय  # D2-304 reviewed: kept as printed
+दैवचिन्तकाय  # D2-305 reviewed: kept as printed
+धूतकिल्बिषाय  # D2-306 reviewed: kept as printed
+धर्मशूराय  # D2-307 reviewed: kept as printed
+परिवृढाय  # D2-308 reviewed: kept as printed
+पृथुपराक्रमाय  # D2-309 reviewed: kept as printed
+फडुच्चाटितपापौघाय  # D2-310 reviewed: kept as printed
+बृहच्छक्तिधनुर्धराय  # D2-311 reviewed: kept as printed
+रत्नाङ्गदधराय  # D2-312 reviewed: kept as printed
+राजद्वेदागमस्तुत्याय  # D2-313 reviewed: kept as printed
+रत्नसन्मौलिशोभाढ्याय  # D2-314 reviewed: kept as printed
+षडूर्मिघ्नाय  # D2-316 reviewed: kept as printed
+षट्किरीटधराय  # D2-317 reviewed: kept as printed
+सुधृतये  # D2-318 reviewed: kept as printed
+हृताघाय  # D2-319 reviewed: kept as printed
+क्षन्त्रे  # D2-320 reviewed: kept as printed
+क्षतदोषाय  # D2-321 reviewed: kept as printed
+कोटव्यै  # D2-165 reviewed: kept as printed
+अस्त्रायुधाष्टोत्तरशतनामावलिः  # D2-181 reviewed: kept as printed
+अहस्पतये  # D2-182 reviewed: kept as printed
+इनाय  # D2-183 reviewed: kept as printed
+अं  # D2-191 reviewed: kept as printed
+अद्भ्यो  # D2-192 reviewed: kept as printed
+ऐन्धनाग्नये  # D2-193 reviewed: kept as printed
+दोषहीनायै  # D2-194 reviewed: kept as printed
+दुःखहन्त्र्यै  # D2-195 reviewed: kept as printed
+नाशहीनायै  # D2-196 reviewed: kept as printed
+नागनुतायै  # D2-197 reviewed: kept as printed
+राज्ञ्यै  # D2-198 reviewed: kept as printed
+वराहपुराणान्तर्गता  # D2-199 reviewed: kept as printed
+सरस्स्वामितटीजुषे  # D2-201 reviewed: kept as printed
+त्यक्तवैकुण्ठलोकाय  # D2-202 reviewed: kept as printed
+शङ्खराजन्यनेत्राब्जविषयाय  # D2-203 reviewed: kept as printed
+मायागूढविमानाय  # D2-204 reviewed: kept as printed
+ब्रह्मादिदेवदुर्दर्शविश्वरूपाय  # D2-205 reviewed: kept as printed
+वाक्पतिब्रह्मधात्रे  # D2-206 reviewed: kept as printed
+नारायणनगेशाय  # D2-207 reviewed: kept as printed
+विश्वतीर्थाघहारिणे  # D2-208 reviewed: kept as printed
+जानुदघ्नसमुद्भूतपोत्रिणे  # D2-209 reviewed: kept as printed
+वैखानसमुनिश्रेष्ठपूजिताय  # D2-210 reviewed: kept as printed
+दुर्मेधः  # D2-211 reviewed: kept as printed
+शुकदृग्गोचराय  # D2-212 reviewed: kept as printed
+माधवीयाघहारिणे  # D2-213 reviewed: kept as printed
+श्वेतकोलवराय  # D2-214 reviewed: kept as printed
+मधुघातिने  # D2-215 reviewed: kept as printed
+वैकुण्ठाचलवासिने  # D2-216 reviewed: kept as printed
+वराहपुराणे  # D2-217 reviewed: kept as printed
+इज्याशीलसमिज्ज्येष्ठायै  # D2-218 reviewed: kept as printed
+कण्ड्वै  # D2-219 reviewed: kept as printed
+ज्ञानभव्याय  # D2-222 reviewed: kept as printed
+अघनाशनाय  # D2-224 reviewed: kept as printed
+कलङ्कघ्ने  # D2-225 reviewed: kept as printed
+स्वभावभद्राय  # D2-226 reviewed: kept as printed
+मरीचये  # D2-227 reviewed: kept as printed
+अगदाय  # D2-228 reviewed: kept as printed
+गोपिगोपालसंवृताय  # D2-229 reviewed: kept as printed
+रैणुकेयबलापहाय  # D2-230 reviewed: kept as printed
+लोकगर्भाय  # D2-231 reviewed: kept as printed
+कैटभमर्दनाय  # D2-233 reviewed: kept as printed
+नयिने  # D2-234 reviewed: kept as printed
+नयाय  # D2-235 reviewed: kept as printed
+नगधराय  # D2-236 reviewed: kept as printed
+आशवे  # D2-237 reviewed: kept as printed
+रघवे  # D2-238 reviewed: kept as printed
+जविनां  # D2-239 reviewed: kept as printed
+हृत्पुण्डरीकशयनाय  # D2-241 reviewed: kept as printed
+कबन्धमथनाय  # D2-242 reviewed: kept as printed
+शक्तित्रयफलाय  # D2-244 reviewed: kept as printed
+स्वभावभद्राय  # D2-245 reviewed: kept as printed
+केशिघ्ने  # D2-246 reviewed: kept as printed
+लोकलोचनरञ्जिताय  # D2-315 reviewed: kept as printed

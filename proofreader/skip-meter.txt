@@ -1,0 +1,3 @@
+# Non-Sanskrit (Hindi/Awadhi) files: no metre check and no Sanskrit house-style
+# rules. Globs relative to the StotraSamhita root.
+stotra-sangrahah/stotras/hanuman/HanumanChalisa.tex
