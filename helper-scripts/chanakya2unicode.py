@@ -66,7 +66,7 @@ def unescape(b):
     b=re.sub(rb"\\(.)", lambda m:ESC.get(m.group(1),m.group(1)), b)
     return b
 
-TOK=re.compile(rb"/([A-Za-z0-9#_.+-]+)\s+[-\d.]+\s+Tf|\((?:[^()\\]|\\.)*\)\s*Tj|\[(?:[^\[\]\\]|\\.)*\]\s*TJ|TD|Td|T\*|ET", re.S)
+TOK=re.compile(rb"/([A-Za-z0-9#_.+-]+)\s+[-\d.]+\s+Tf|\((?:[^()\\]|\\.)*\)\s*Tj|\[(?:\s|[-\d.]+|\((?:[^()\\]|\\.)*\))*\]\s*TJ|TD|Td|T\*|ET", re.S)
 
 def page_runs(pg):
     enc=page_encodings(pg)

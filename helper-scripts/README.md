@@ -293,6 +293,61 @@ font) needed no new Devanāgarī glyphs: the same table carried over unchanged.
   proof-reading pass and none of the house conventions (avagraha, consonant-final
   splitting, ṇatva) applied.
 
+## vlc2unicode.py — a second legacy font, a second book
+
+`Agni_Puranam.pdf` (970 pages, "Agni_Purana_proofed.qxd", Peter Freund, 2006) is from the
+Maharishi University of Management **Vedic Literature Collection**: QuarkXPress on Windows,
+printed to Distiller 5. It has the same disease as the Gita Press books and needs its own
+cure, so it has its own script. Copying out of it gives
+
+    ai¶pur;,m(          for    अग्निपुराणम्
+
+The font is a different one: the subsets are named `MSTT31b3f9fa67O15204302` and such (Quark's
+own naming), so the original font's name is gone. Unlike Chanakya it is a **syllable-piece
+encoding, not a stroke encoding** — one byte is one akṣara piece, with no detached bars to
+reassemble — which makes it much the easier of the two:
+
+* `k` क, `%` ख, `g` ग … full consonants, with the inherent *a*;
+* `K` क्, `N` न्, `S` स् … half forms, in the capitals;
+* about 90 one-byte conjuncts: `¶` ग्न, `˜` ह्म, `≈` श्र, `∑` ष्ट, `’` कृ, `£` क्र, `¤` ङ्क्त;
+* `;` ा, `u` ु, `e` े, `'` ं, `"` ः, `(` ्, `å` ऽ, `[` ्र under the cluster;
+* digits print as Devanāgarī (`1` is १), and `)` is a daṇḍa.
+
+Three things are not in reading order, and the script puts them right:
+
+* **ि is written before its consonant**, and the font carries *six* width-matched variants of
+  it (`i … ≤ · æ Æ`). It has to be held until the whole cluster is written: `ip[y` is प्रिय.
+* **repha is written after the syllable it is read before** (`sg;Rid"` is सर्गादिः), in four
+  variants, and `|` is repha and anusvāra in one glyph (`ikmq|` is किमर्थं).
+* **a half form followed by a vowel sign is a full consonant** — the sign supplies the stem,
+  so `Xo` is शो, not श्ो. One ligature takes two codes (`ˇ_` is क्त, while `ˇ` alone is त्त),
+  and a mark may stand between them (`xiˇ'_` is शक्तिं).
+
+Devanāgarī and roman runs are told apart by the size of the font's `/Differences`: the
+Devanāgarī subsets carry the whole 8-bit page (≥ 120 glyphs), the roman ones a few dozen.
+Roman lines (the running heads) are passed through as they are.
+
+### How good it is
+
+The whole book decodes in three seconds to **932,623 Devanāgarī characters** over 25,786 lines.
+
+* **Unresolved codes: 3, fifteen occurrences in all** (`Ÿ` 11, in `SpOÇŸv;po`; `â` and `ã`,
+  twice each, in mantra syllables). They are printed as they are and `--report` lists them.
+* **Structural audit: two flags in the whole book** — one doubled anusvāra (`पिलिपिञ्जंं`) and
+  one doubled vowel sign in a mantra (`ह्लुू`); no virāma before a vowel sign, no doubled
+  virāma, no line starting with a vowel sign.
+* Pages 1, 35, 41 and 154 were read against the rendered page: identical, line for line,
+  including the Narasiṃha mantra's prose and the colophons. Where the print has a slip
+  (`सर्वतोऽनत` for `सर्वतोऽनन्त`, `इत्यदिमहापुराणे`), the slip is kept: this is a decoder, not
+  an editor.
+
+### Known limits
+
+* The edition prints no daṇḍas inside a verse — a verse ends with its number alone — so the
+  output has none either.
+* Verse-internal line breaks follow the printed line, as with the Gita Press books.
+* The text has had no proof-reading pass and none of the house conventions applied.
+
 ## Files
 
 Everything lives in this directory; both scripts are self-contained (pypdf only) and depend on
@@ -302,6 +357,9 @@ nothing else in `lipi-drishti`.
   `python3 chanakya2unicode.py BOOK.pdf > BOOK.txt`; glyph audit: `--report`.
 * `mulam.py` — the Devanāgarī root text alone, clean:
   `python3 mulam.py BOOK.pdf > BOOK-mulam.txt`. Flags in [mulam.py](#mulampy) above.
+* `vlc2unicode.py` — the Vedic Literature Collection decoder:
+  `python3 vlc2unicode.py BOOK.pdf > BOOK.txt`, `--pages 35` or `--pages 35-40` for part of
+  it, `--report` for the fonts and every code the table does not cover.
 * `README.md` — this file.
 * `tests/test_chanakya.py` (repo root, not here) — the tests for both, `python3 -m pytest -q`.
 
