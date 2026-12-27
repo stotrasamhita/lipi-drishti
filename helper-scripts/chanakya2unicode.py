@@ -189,6 +189,11 @@ def _continues(names):
                 or g in (REPH,REPH_ANUSVARA))
     return False
 
+def shapes(run):
+    """The glyph names of a run, with those of other fonts marked: the `A` of a
+    Roman line is a letter, the `A` of Chanakya a sign hung under one."""
+    return [x[1] if x[1]=="space" or family(x[0])=="chanakya" else "roman."+x[1] for x in run]
+
 def merge_onto(before, names):
     """How many runs back the run `names` has to be joined: 0 none, 1 the last
     one, 2 the one before it.  before: the glyph names of the runs so far.
@@ -218,9 +223,9 @@ def merge_dangling(runs):
     """Join the runs that a cluster is spread over, so it is decoded whole."""
     out=[]; before=[]
     for run in runs:
-        names=[x[1] for x in run]; k=merge_onto(before,names)
+        names=shapes(run); k=merge_onto(before,names)
         if k:
-            if names[0] in LOWERED.values(): out[-k]=trim(out[-k]); before[-k]=[x[1] for x in out[-k]]
+            if names[0] in LOWERED.values(): out[-k]=trim(out[-k]); before[-k]=shapes(out[-k])
             out[-k]=out[-k]+run; before[-k]=before[-k]+names
             if k==2 and set(before[-1])=={"space"}: del out[-1], before[-1]
         else: out.append(run); before.append(names)

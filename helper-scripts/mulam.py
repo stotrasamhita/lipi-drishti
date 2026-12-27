@@ -144,14 +144,14 @@ def placed_runs(c2u, pg):
         if last is not None and 0.03 < (last - y) / (run[0][2] or 1) < c2u.LOW_MAX:
             run = c2u.lower(run)
         last = y
-        here = [g for f, g, z in run]
+        here = c2u.shapes(run)
         k = c2u.merge_onto(names[-2:], here)
         if k:
             mx, my, before = merged[-k]
             if here[0] in c2u.LOWERED.values():
                 before = c2u.trim(before)
             merged[-k] = (mx, my, before + run)
-            names[-k] = [g for f, g, z in merged[-k][2]]
+            names[-k] = c2u.shapes(merged[-k][2])
             if k == 2 and set(names[-1]) == {"space"}:
                 del merged[-1], names[-1]
         else:

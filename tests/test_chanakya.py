@@ -244,6 +244,12 @@ def test_above_marks_are_derived_from_the_table(c2u):
     assert "cent" in c2u.ABOVE
 
 
+def test_a_roman_line_is_not_joined_to_the_one_above(c2u):
+    F = "/A+Nalandahelvatica"
+    runs = [[(F, "y"), (F, "period")], [(F, "A"), (F, "t")]]
+    assert len(c2u.merge_dangling(runs)) == 2
+
+
 def test_merge_dangling_joins_a_run_opening_with_a_combining_mark(c2u):
     """The other half of the same break: श् ends a run and ्रु opens the next."""
     runs = [[("/Chanakya", g) for g in ["daggerdbl"]],
