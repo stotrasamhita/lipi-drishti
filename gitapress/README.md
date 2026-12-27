@@ -23,7 +23,19 @@ the text follows the print, including its own spellings and its line breaks.
   with a `=== page N ===` marker per PDF page.
 
 Decoded 2026-12-15 with chanakya2unicode at commit 9c53a6b; the mulam files
-regenerated 2026-12-16 with mulam.py at commit 86648e4. Audit over all ten books
+regenerated 2026-12-16 with mulam.py at commit 86648e4. **Decoded again on
+2026-12-27** from the same PDFs (sha256 below all match) after a bug found while
+writing the Vedic Literature Collection decoder: a TJ array whose strings contain
+`]` was skipped whole, so its text was dropped. The ten PDFs were re-fetched and
+re-decoded, and the whole output compared with the old:
+
+* **all ten `mulam/` files are byte-identical** — the dropped runs were all in the
+  Hindi and running-head layer, which the mulam filter leaves out anyway;
+* the seven Rāmāyaṇa `full/` files are byte-identical too;
+* three `full/` files gained text and lost none: `stotraratnavali.txt` +1,371
+  characters (Hindi translation lines carrying bracketed glosses), Bhāgavata 1–8
+  +3,432 and 9–12 +2,070 (the `[अ० N` chapter markers in the running head, and the
+  verse lines they were written with). Audit over all ten books
 (12.5 M glyphs): ~100 unresolved glyphs, all but one in the English/footnote layer, and
 three structural flags (one `ं्`, two mātrā-initial lines, all in Bhāgavata 1–8).
 Known unresolved Devanāgarī glyph: `⟨ccedilla⟩` on Ayodhyā p263 (one occurrence), left
