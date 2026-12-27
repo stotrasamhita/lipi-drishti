@@ -56,7 +56,9 @@ Devanāgarī. That is what `chanakya2unicode.py` does.
 
 ## The font model (the part worth keeping)
 
-Chanakya is **glyph-level, not syllable-level**. Reconstructing Unicode needs five rules:
+Chanakya is **glyph-level, not syllable-level**. The decoder collects
+everything drawn for one syllable and then writes it in Unicode order, whatever order it was typed
+in. Reconstructing Unicode needs these rules:
 
 1. **Stemless consonants + a shared vertical bar.** A `STEM` glyph is drawn without
    its vertical stroke. *Bare* it is the **half form** (consonant + `U+094D`);
@@ -77,7 +79,8 @@ Chanakya is **glyph-level, not syllable-level**. Reconstructing Unicode needs fi
    (ऊर्ध्वम्, not ऊध्र्वम्; चातुर्वर्ण्यं, not चातुर्वण्र्यं).
    `Idieresis` and `Igrave` are reph **+ pre-posed i in one glyph**, and the two parts
    go opposite ways: the reph onto the cluster just closed, the `ि` onto the one that
-   follows (कीर्ति, महर्षि, पूर्ति, चतुर्विंशति). 2,164 of them in two books.
+   follows (कीर्ति, महर्षि, पूर्ति). 2,164 of them in two books. `Idieresis` is the same
+   glyph **with an anusvāra** (महर्षिं, चतुर्विंश); `Igrave` has none.
    The same hook after इ spells ई (कोई, ईश्वर), not a reph.
 5. **The anusvāra is pre-posed too.** `ं` / `ँ` are drawn ahead of the cluster they are
    read after: after a bare stem (तस्मिंस्त्वां, not तसिंमस्त्वां), with a pre-posed `ि`
@@ -87,6 +90,19 @@ Chanakya is **glyph-level, not syllable-level**. Reconstructing Unicode needs fi
 6. **Zero-width spacers and CR line wraps** (`U`, `section`, `Ocircumflex`, byte `0x0D`)
    occupy a slot but contribute nothing — and the bar look-ahead must see *past* them,
    or `शरण` comes out as `शरण्ा`.
+
+7. **ॄ has no glyph.** It is ृ struck twice with the second hook moved *down* (about
+   0.145 em, from the vertical offset of the `Td`): पितॄणां. Two ृ at the same height are
+   fake bold and one sign (शृणु, पृथ्वी). `lower()` marks the lowered one.
+8. **A word space may be a jump of the pen**, a number in the `TJ` array and no glyph
+   (निशम्य च, मे बलम्). `shown()` reads a net jump of 0.24 em or more before a letter as a
+   space; 0.10–0.23 only tightens a pair (वाङ्मुख). The jump is summed across signs of no
+   width, and is unknown until a letter has been shown.
+9. **Quotes** are single glyphs (‘ ’); two of them make “ ”.
+
+What fits no rule is reported, not guessed: `chanakya2unicode.py --report` lists such places.
+Over ten books they are slips of the typing (a vowel sign struck twice, a sign with no letter),
+and the page shows them too: भु्ङ्क्ते, Rāmāyaṇa 6.92.43.
 
 A justified line can break **between a pre-posed mātrā and its consonant**, which lands
 them in two different runs; such runs are joined before decoding (`merge_dangling`).

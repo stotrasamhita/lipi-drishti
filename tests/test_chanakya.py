@@ -81,6 +81,51 @@ CASES = [
     ("explicit virama after stem + bar",
      ["guillemotleft", "Egrave", "summation", "section", "Icircumflex",
       "Udieresis", "Ecircumflex", "tilde"], "डुकृञ्"),
+    # reph + i + anusvara is one glyph too, and not the same one as reph + i
+    ("reph + pre-posed i + anusvara, one glyph",
+     ["lozenge", "quotedblbase", "U", "Idieresis", "periodcentered"], "महर्षिं"),
+    ("reph + i, then a conjunct",
+     ["oslash", "Atilde", "Egrave", "Idieresis", "fl", "daggerdbl", "Ecircumflex"], "चतुर्विंश"),
+    # signs are written in Unicode order whatever order they were typed in
+    ("anusvara typed before the vowel sign",
+     ["summation", "section", "Atilde", "cedilla", "cent", "Egrave"], "कर्तुं"),
+    ("a rakar typed after i and u",
+     ["Atilde", "edieresis", "questiondown", "Egrave", "hungarumlaut", "agrave", "fl",
+      "Ecircumflex"], "तच्छ्रुत्वा"),
+    ("a rakar typed after the consonant of a pre-posed i",
+     ["edieresis", "Aacute", "questiondown", "hungarumlaut", "Atilde"], "च्छ्रित"),
+    ("nukta typed after the vowel sign",
+     ["quoteright", "guillemotleft", "apple", "product"], "बड़े"),
+    ("reph goes before a joined ya", ["OE", "Ecircumflex", "ellipsis", "cedilla", "K", "cent"],
+     "दार्ढ्यं"),
+    ("e on E is AI", ["infinity", "apple", "quotesinglbase", "Ecircumflex"], "ऐसा"),
+    ("anusvara and the II hook in one glyph", ["quotedblbase", "Egrave", "germandbls", "Z"], "हुईं"),
+    ("a vowel sign struck twice is fake bold",
+     ["caron", "Ecircumflex", "apple", "apple", "logicalnot"], "क्षेप"),
+    ("vocalic r struck twice in one place is still short",
+     ["o", "Icircumflex", "Icircumflex", "aacute", "Ecircumflex", "Egrave"], "शृणु"),
+    ("a second hook set lower is long vocalic r",
+     ["Atilde", "Icircumflex", "Icircumflex.low", "Ydieresis", "tilde"], "तॄन्"),
+    ("candrabindu inside lla is the nasal l",
+     ["fl", "Ecircumflex", "Agrave", "degree", "guilsinglleft", "Ugrave", "summation"],
+     "वाँल्लोक"),
+    ("candrabindu + virama with no letter is the Vedic sign",
+     ["caron", "Ecircumflex", "space", "tilde", "tilde", "degree", "space"], "क्षꣳ "),
+    # rare glyphs, each read off a word
+    ("dbra", ["ydieresis", "mu", "r", "Ecircumflex"], "यद्ब्रह्म"),
+    ("kva", ["grave", "section", "Aacute", "oslash", "Atilde", "tilde"], "क्वचित्"),
+    ("kka", ["summation", "Egrave", "P", "Egrave", "approxequal"], "कुक्कुट"),
+    ("chva", ["edieresis", "J", "logicalnot", "oslash", "cent"], "च्छ्वपचं"),
+    ("na drawn under the letter twice is fake bold",
+     ["lozenge", "Iacute", "Igrave", "oe", "A", "A"], "मूर्ध्नि"),
+    ("half pha", ["S", "ccedilla", "ydieresis"], "स्फ्य"),
+    ("la drawn under the letter", ["summation", "sterling", "apple", "daggerdbl", "Ecircumflex"],
+     "क्लेश"),
+    ("Marathi / Vedic lla", ["lozenge", "Edieresis", "guilsinglright", "apple"], "मीळे"),
+    ("candra o", ["guillemotleft", "Ecircumflex", "Uacute", "zero"], "डॉ०"),
+    ("single quotes, and a pair for a double one",
+     ["quotedblleft", "bullet", "quotedblright", "quotedblleft", "quotedblleft", "bullet",
+      "quotedblright", "quotedblright"], "‘अ’“अ”"),
     ("candrabindu, not vocalic r",
      ["quotedblbase", "Iacute", "Ocircumflex", "degree"], "हूँ"),
 ]
@@ -428,3 +473,51 @@ def test_an_italic_colophon_is_kept_whatever_the_verse_size(c2u, mulam):
     # the floor stays relative to the verse below 14, so the Bhāgavata's Hindi
     # italic (a Braj quotation, 13pt against a 16pt verse) stays out
     assert not keep(13.0, 16.0)
+
+
+def test_a_lowered_hook_is_told_from_fake_bold(c2u, mulam, monkeypatch):
+    """Long vocalic r is two short hooks, the second set a little lower."""
+    F = "/A+ChanakyaBold"
+    r = lambda *names: [(F, g, 14.0) for g in names]
+    raw = [(10.0, 483.5, r("lozenge", "Ecircumflex", "Atilde", "Icircumflex", "space")),
+           (37.2, 483.5, r("space")),
+           (45.0, 481.4, r("Icircumflex")),
+           (44.6, 483.5, r("aacute", "Ecircumflex", "Ecircumflex", "cent")),
+           (10.0, 467.0, r("Atilde", "Icircumflex", "Icircumflex", "Ydieresis"))]
+    monkeypatch.setattr(mulam, "raw_runs", lambda c, pg: pg)
+    text = ["".join(c2u.decode_run([(f, g) for f, g, z in run]))
+            for x, y, run in mulam.placed_runs(c2u, raw)]
+    assert text == ["मातॄ", "णां", "तृन"]
+
+
+def test_a_footnote_number_does_not_part_a_sign_from_its_letter(c2u):
+    F = "/A+ChanakyaBold"
+    runs = [[(F, "divide")], [(F, "two")], [(F, "Ecircumflex"), (F, "fl")]]
+    assert [c2u.decode_run(r) for r in c2u.merge_dangling(runs)] == ["भाव", "२"]
+
+
+def test_a_word_space_made_by_moving_the_pen(c2u):
+    enc = {1: "oslash", 2: "oe", 3: "ae", 4: "tilde", 5: "lozenge", 6: "H", 7: "one", 8: "cedilla",
+           9: "section", 10: "summation"}
+    F = "/A+Chanakya"
+    read = lambda op: c2u.decode(c2u.shown(op, F, enc))
+    assert read(rb"[(\001)-253.9(\002)]TJ") == "च ध"
+    assert read(rb"[(\003\004)-201(\005)]TJ") == "ङ्म"        # a tightened pair
+    assert read(rb"[(\001)205(\010)-246(\005)]TJ") == "र्चम"    # there and back for the reph
+    assert read(rb"[(\010)-321(\005)]TJ") == "र्म"              # a sign placed on its own
+    assert read(rb"[(\012)205(\011\010)-246(\005)]TJ") == "र्कम"   # the hook of क too
+    assert read(rb"[(\003\004)-246(\005)]TJ") == "ङ्म"
+    assert read(rb"[(\006)-255(\007)]TJ") == "॥१"             # not before a number
+
+
+def test_what_does_not_fit_is_reported(c2u):
+    odd = []
+    assert c2u.decode(["H", "yen"], odd) == "॥ं"
+    assert [why for i, why in odd] == ["signs without a letter"]
+
+
+def test_a_letter_in_the_wrong_weight_keeps_its_sign(c2u, mulam):
+    run = [("/R+Chanakya", "udieresis", 14.0), ("/B+ChanakyaBold", "Ecircumflex", 14.0),
+           ("/B+ChanakyaBold", "Egrave", 14.0)]
+    kept = mulam.whole_letters(c2u, run, [False, True, True])
+    assert c2u.decode_run([(f, g) for f, g, z in kept]) == "श्रु"

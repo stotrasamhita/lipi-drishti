@@ -71,7 +71,7 @@ TOK = re.compile(rb"""
 """, re.S | re.X)
 
 
-def placed_runs(c2u, pg):
+def raw_runs(c2u, pg):
     """[(x, y, [(basefont, glyphname, size), ...]), ...] in content-stream order.
 
     Positions are in page space: the text matrix is composed with the graphics
@@ -132,17 +132,30 @@ def placed_runs(c2u, pg):
         else:
             bf, em = enc.get(cur, ("", {}))
             size = round(tf * tscy * ctm[1], 1)
-            for lit in re.findall(rb"\((?:[^()\\]|\\.)*\)", mt.group("show")):
-                for byte in c2u.unescape(lit[1:-1]):
-                    buf.append((bf, em.get(byte, f"?{byte:02X}"), size))
+            buf.extend((bf, g, size) for g in c2u.shown(mt.group("show"), bf, em))
     flush()
-    merged = []                      # a line broken mid-cluster (see c2u.merge_dangling)
-    for x, y, run in out:
-        if merged and (c2u._dangling([g for f, g, z in merged[-1][2]])
-                       or c2u._continues([g for f, g, z in run])):
-            merged[-1] = (merged[-1][0], merged[-1][1], merged[-1][2] + run)
+    return out
+
+
+def placed_runs(c2u, pg):
+    """raw_runs with the runs that a cluster is spread over joined up."""
+    merged = []; names = []; last = None
+    for x, y, run in raw_runs(c2u, pg):
+        if last is not None and 0.03 < (last - y) / (run[0][2] or 1) < c2u.LOW_MAX:
+            run = c2u.lower(run)
+        last = y
+        here = [g for f, g, z in run]
+        k = c2u.merge_onto(names[-2:], here)
+        if k:
+            mx, my, before = merged[-k]
+            if here[0] in c2u.LOWERED.values():
+                before = c2u.trim(before)
+            merged[-k] = (mx, my, before + run)
+            names[-k] = [g for f, g, z in merged[-k][2]]
+            if k == 2 and set(names[-1]) == {"space"}:
+                del merged[-1], names[-1]
         else:
-            merged.append((x, y, run))
+            merged.append((x, y, run)); names.append(here)
     return merged
 
 
@@ -262,6 +275,23 @@ def join_runs(lines, edge=None, tol=0.2):
     return out
 
 
+def whole_letters(c2u, run, want):
+    """The wanted glyphs of a run, with any letter that a wanted sign is drawn on.
+
+    A letter is now and then left in the wrong weight (the श्र of one श्रुत्वा in
+    the Yuddha-kāṇḍa is not bold); its vowel sign must not lose it."""
+    want = list(want)
+    for i in range(1, len(run)):
+        f, g, z = run[i]
+        if not want[i] or not c2u._continues([g]):
+            continue
+        k = i - 1
+        while k >= 0 and not want[k] and run[k][2] == z and run[k][1] != "space" \
+                and c2u.family(run[k][0]) == "chanakya":
+            want[k] = True; k -= 1
+    return [x for x, w in zip(run, want) if w]
+
+
 def page_lines(c2u, pg, mode="mulam", verse=None, comm=None):
     """Devanagari lines of one page as [(y, x, text, size)], in reading order.
 
@@ -269,8 +299,8 @@ def page_lines(c2u, pg, mode="mulam", verse=None, comm=None):
     plate caption or a display heading rather than text (see display_page)."""
     wanted = []
     for i, (x, y, run) in enumerate(placed_runs(c2u, pg)):
-        keep = [(f, g) for f, g, z in run
-                if wanted_glyph(c2u, f, z, mode, verse, comm)]
+        keep = [(f, g) for f, g, z in whole_letters(c2u, run,
+                [wanted_glyph(c2u, f, z, mode, verse, comm) for f, g, z in run])]
         if not keep:
             continue
         text = c2u.decode_run(keep)
