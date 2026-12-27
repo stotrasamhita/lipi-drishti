@@ -22,12 +22,14 @@ the text follows the print, including its own spellings and its line breaks.
 * `full/` — everything the text layer holds, Devanāgarī, Hindi and English together,
   with a `=== page N ===` marker per PDF page.
 
-Decoded 2026-12-15 with chanakya2unicode at commit 9c53a6b; the mulam files
-regenerated 2026-12-16 with mulam.py at commit 86648e4. Audit over all ten books
-(12.5 M glyphs): ~100 unresolved glyphs, all but one in the English/footnote layer, and
-three structural flags (one `ं्`, two mātrā-initial lines, all in Bhāgavata 1–8).
-Known unresolved Devanāgarī glyph: `⟨ccedilla⟩` on Ayodhyā p263 (one occurrence), left
-as a marker rather than guessed.
+Decoded again 2026-12-27, `full/` and `mulam/` both, with `chanakya2unicode.py` and `mulam.py` at commit
+4743d15. Against the first decoding (2026-12-15): the anusvāra of महर्षिं and चतुर्विंश, long ॄ, vowel signs in
+Unicode order (च्छ्रि, ऐ), rare glyphs, single and double quotes, words torn by a footnote number, letters typed in
+the wrong weight, and the word spaces the print makes by moving the pen (most of the Hindi words that ran together).
+
+No unresolved glyph is left in `mulam/`; 24 are left in `full/`, in ornaments and the English layer, as markers rather than
+guesses. What still looks wrong in `mulam/` is typed so in the print (भु्ङ्क्ते, Yuddha 92.43): `mulam.py --report`
+and `chanakya2unicode.py --report` list such places.
 
 This branch is text only; it is kept off `main` on purpose. The PDFs are not in the
 repo. sha256 of the sources:
