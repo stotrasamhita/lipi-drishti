@@ -275,21 +275,30 @@ def join_runs(lines, edge=None, tol=0.2):
     return out
 
 
-def whole_letters(c2u, run, want):
-    """The wanted glyphs of a run, with any letter that a wanted sign is drawn on.
+def stray(c2u, basefont, name, size, verse):
+    """A letter at exactly the verse size, but in the regular cut."""
+    return verse is not None and c2u.family(basefont) == "chanakya" \
+        and style(basefont) == "reg" and abs(size - verse) < 0.5 \
+        and name not in ("space", "asterisk")
 
-    A letter is now and then left in the wrong weight (the श्र of one श्रुत्वा in
-    the Yuddha-kāṇḍa is not bold); its vowel sign must not lose it."""
-    want = list(want)
-    for i in range(1, len(run)):
-        f, g, z = run[i]
-        if not want[i] or not c2u._continues([g]):
-            continue
-        k = i - 1
-        while k >= 0 and not want[k] and run[k][2] == z and run[k][1] != "space" \
-                and c2u.family(run[k][0]) == "chanakya":
-            want[k] = True; k -= 1
-    return [x for x, w in zip(run, want) if w]
+
+def verse_glyphs(c2u, runs, mode, verse, comm):
+    """The wanted glyphs of each run, with the letters typed in the wrong weight.
+
+    A letter of the verse is now and then not bold (the रु of one रुधिर and the
+    श्र of one श्रुत्वा in the Yuddha-kāṇḍa).  On a line that has wanted glyphs it
+    is part of the text; the Hindi is never set at the verse size on such a line.
+    Nine places in ten books."""
+    want = [[wanted_glyph(c2u, f, z, mode, verse, comm) for f, g, z in run]
+            for x, y, run in runs]
+    if mode == "mulam":
+        rows = [y for (x, y, run), w in zip(runs, want)
+                if any(k and g != "space" for k, (f, g, z) in zip(w, run))]
+        for (x, y, run), w in zip(runs, want):
+            st = [stray(c2u, f, g, z, verse) for f, g, z in run]
+            if any(st) and any(abs(y - r) < 1.5 for r in rows):
+                w[:] = [a or b for a, b in zip(w, st)]
+    return [[t for t, k in zip(run, w) if k] for (x, y, run), w in zip(runs, want)]
 
 
 def page_lines(c2u, pg, mode="mulam", verse=None, comm=None):
@@ -298,15 +307,14 @@ def page_lines(c2u, pg, mode="mulam", verse=None, comm=None):
     The size is the largest the line carries: it says whether the line is a
     plate caption or a display heading rather than text (see display_page)."""
     wanted = []
-    for i, (x, y, run) in enumerate(placed_runs(c2u, pg)):
-        keep = [(f, g) for f, g, z in whole_letters(c2u, run,
-                [wanted_glyph(c2u, f, z, mode, verse, comm) for f, g, z in run])]
+    runs = placed_runs(c2u, pg)
+    for i, keep in enumerate(verse_glyphs(c2u, runs, mode, verse, comm)):
         if not keep:
             continue
-        text = c2u.decode_run(keep)
+        x, y, run = runs[i]
+        text = c2u.decode_run([(f, g) for f, g, z in keep])
         if text.strip():
-            size = max(z for f, g, z in run
-                       if wanted_glyph(c2u, f, z, mode, verse, comm))
+            size = max(z for f, g, z in keep)
             wanted.append((round(y, 1), round(x, 1), text, size, i))
     seen = set(); uniq = []                      # collapse fake-bold overprints
     for y, x, t, z, i in wanted:

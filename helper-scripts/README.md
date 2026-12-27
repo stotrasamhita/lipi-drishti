@@ -143,7 +143,9 @@ numbers. It decides from the typesetting rather than from the words:
   Three Hindi italic tags come in with them (`अर्जुनने पूछा—`), and a lower floor
   brings in more Hindi, so 14 is where it stops. A heading *larger* than the verse size is
   kept (`एकादशः सर्गः` is 20pt against a 14pt verse); a bold line smaller than it
-  is apparatus. `--weight any` turns the whole filter off, `--commentary` takes
+  is apparatus. A letter typed in the regular cut at
+  exactly the verse size, on a line of verse, is kept (रु of रुधिर, Yuddha 46.5; nine places in ten
+  books). `--weight any` turns the whole filter off, `--commentary` takes
   the Hindi instead.
 * **position** gives the reading order and drops the furniture.
   * Two columns are read one after the other. The Rāmāyaṇa sets its verses in

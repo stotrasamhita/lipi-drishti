@@ -516,8 +516,17 @@ def test_what_does_not_fit_is_reported(c2u):
     assert [why for i, why in odd] == ["signs without a letter"]
 
 
+def test_a_first_letter_in_the_wrong_weight_is_kept_on_a_verse_line(c2u, mulam):
+    ru = (228.0, 334.9, [("/R+Chanakya", "L", 14.0)])
+    rest = (231.0, 334.9, [("/B+ChanakyaBold", "Aacute", 14.0), ("/B+ChanakyaBold", "oe", 14.0)])
+    hindi = (2.4, 100.0, [("/R+Chanakya", "L", 14.0)])
+    small = (240.0, 334.9, [("/R+Chanakya", "L", 11.0)])
+    kept = mulam.verse_glyphs(c2u, [ru, rest, hindi, small], "mulam", 14.0, None)
+    assert [len(k) for k in kept] == [1, 2, 0, 0]
+
+
 def test_a_letter_in_the_wrong_weight_keeps_its_sign(c2u, mulam):
     run = [("/R+Chanakya", "udieresis", 14.0), ("/B+ChanakyaBold", "Ecircumflex", 14.0),
            ("/B+ChanakyaBold", "Egrave", 14.0)]
-    kept = mulam.whole_letters(c2u, run, [False, True, True])
+    kept, = mulam.verse_glyphs(c2u, [(0, 0, run)], "mulam", 14.0, None)
     assert c2u.decode_run([(f, g) for f, g, z in kept]) == "श्रु"
