@@ -28,8 +28,11 @@ Read README.md, docs/FORMATS.md, docs/SUSPECTS.md and docs/PLAN.md before changi
   a clone of the old stotrasamhita/proofreader made before that date.
 - Every new proofreader check goes in `proofreader/corpus-checks/` with a `METHODS.md` entry, in the
   same change.
-- Commit and push only with the editor's OK. Identity: `git -c user.name="Karthik Raman"
-  -c user.email=karthikraman@users.noreply.github.com`.
+- Commit and push only with the editor's OK. The point of the identity rule is to keep the editor's
+  real (Gmail) address out of the history, nothing more: committing as `Claude
+  <noreply@anthropic.com>` is fine, and GitHub shows those commits verified. His own identity,
+  `git -c user.name="Karthik Raman" -c user.email=karthikraman@users.noreply.github.com`, is equally
+  fine; the earlier commits use it.
 
 ## Proofreading pass (Claude in a session)
 
