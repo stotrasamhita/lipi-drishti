@@ -27,6 +27,10 @@ Decoded again 2026-12-27, `full/` and `mulam/` both, with `chanakya2unicode.py` 
 Unicode order (च्छ्रि, ऐ), rare glyphs, single and double quotes, words torn by a footnote number, letters typed in
 the wrong weight, and the word spaces the print makes by moving the pen (most of the Hindi words that ran together).
 
+This includes the TJ-array fix of the same day (8ea58e9: a TJ array whose strings contain `]` had been skipped whole).
+It gave back Hindi and running-head text in three `full/` files: Stotraratnāvalī, Bhāgavata 1–8 and 9–12. The `mulam/`
+files had lost nothing by it.
+
 No unresolved glyph is left in `mulam/`; 24 are left in `full/`, in ornaments and the English layer, as markers rather than
 guesses. What still looks wrong in `mulam/` is typed so in the print (भु्ङ्क्ते, Yuddha 92.43): `mulam.py --report`
 and `chanakya2unicode.py --report` list such places.
