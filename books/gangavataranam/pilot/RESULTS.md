@@ -34,7 +34,7 @@ The book often prints द्ध where today's spelling has ध, before य and �
 
 - None was marked `[?]`, and all 18 agree with the Gita Press text.
 - Eight are on lines that had been looked at against the print because something else in them differed. The check missed them.
-- Lines with ध before य, व or र, or after र, and lines read as द्ध, have now been looked at for this. Other lines with ध have not.
+- All 132 lines read with ध or द्ध have now been looked at for this. The last 84 had no more: every one is plain ध or न्ध.
 
 ## The first three misreadings
 
