@@ -14,7 +14,7 @@ import sys, os, re, collections
 import corpus
 from proofreader.text import clean, WORD_RE
 
-target = sys.argv[2:] or corpus.gold()
+target = corpus.targets(sys.argv[2:]) or corpus.gold()
 CLS = {'ङ': 'कखगघ', 'ञ': 'चछजझ', 'ण': 'टठडढ', 'न': 'तथदध', 'म': 'पफबभ'}
 NAS = re.compile('([ङञणनम])्(?=([क-म]))')
 ANU = re.compile('ं(?=[क-म])')

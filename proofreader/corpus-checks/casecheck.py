@@ -18,7 +18,7 @@ import sys, os, re, collections
 import corpus
 from proofreader.text import parse_file, clean, WORD_RE
 
-target = sys.argv[2:] or corpus.gold()
+target = corpus.targets(sys.argv[2:]) or corpus.gold()
 VOICELESS = set('कखचछटठतथपफशषस')
 # a-stem endings (masc./neut.), longest first
 ENDS = [('ेषु', 'loc.pl'), ('ेभ्यः', 'dat.pl'), ('ानाम्', 'gen.pl'), ('ानां', 'gen.pl'), ('ाणाम्', 'gen.pl'), ('ाणां', 'gen.pl'),

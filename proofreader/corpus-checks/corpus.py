@@ -4,6 +4,7 @@ gold()       the proofread texts (proofreader/gold.txt), with the Padma Purāṇ
              master file in place of its generated chapters/.
 reference()  every other .tex in the repos, minus generated, backup and Vedic
              (accented) copies. Used only for word counts, never flagged.
+targets(args)  the files named on a command line, in the same root-relative form.
 skip_meter() texts not in verse (or not in Sanskrit), from skip-meter.txt.
 """
 import os, re, sys, glob
@@ -18,7 +19,8 @@ PADMA_M = 'puja-vidhanam/kathas/ekadashi/padma-puranam/ekadashi-mahatmyam-padma-
 
 def gold():
     fs = [f for f in read_manifest() if not f.startswith(PADMA_CH)]
-    return fs + ([PADMA_M] if PADMA_M not in fs else [])
+    # the master file is there only when puja-vidhanam is checked out
+    return fs + ([PADMA_M] if PADMA_M not in fs and os.path.exists(os.path.join(ROOT, PADMA_M)) else [])
 
 
 def reference():
@@ -30,6 +32,19 @@ def reference():
             continue
         out.append(r)
     return sorted(out)
+
+
+def targets(args):
+    """Command-line files as root-relative paths, each once. gold() and
+    reference() are root-relative, so a file named any other way (absolute,
+    ./x, relative to the current folder) would be read, and counted, twice."""
+    out = []
+    for a in args:
+        p = a if os.path.exists(os.path.join(ROOT, a)) else os.path.abspath(a)
+        r = os.path.relpath(os.path.join(ROOT, p), ROOT)
+        if r not in out:
+            out.append(r)
+    return out
 
 
 def skip_meter():

@@ -23,7 +23,7 @@ from proofreader.text import clean, WORD_RE
 ASP = {'द': 'ध', 'त': 'थ', 'ग': 'घ', 'ब': 'भ', 'ज': 'झ', 'ड': 'ढ', 'क': 'ख', 'च': 'छ', 'ट': 'ठ', 'प': 'फ'}
 DBL = re.compile('र्([क-ह])्(?=([क-ह]))')
 everything = corpus.gold() + corpus.reference()
-target = sys.argv[2:] or everything
+target = corpus.targets(sys.argv[2:]) or everything
 
 
 RDDHI = re.compile('र्द्धि(?![तनष])')
