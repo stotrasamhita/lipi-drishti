@@ -83,6 +83,46 @@ def test_a_kerning_piece_is_drawn_as_nothing():
     assert d("a;yu„m;ÆHx…b") == "आयुष्माञ्शिबि"
 
 
+def test_the_wide_ai_sign():
+    """p430 तद्भैक्ष्यभुक्, p402 स्पृष्ट्वैवापो: a second, wider ऐ-sign."""
+    assert d("t∫Ÿ+y.uk™") == "तद्भैक्ष्यभुक्"
+    assert d("SpOÇŸv;po") == "स्पृष्ट्वैवापो"
+    assert d("p[Â!Ÿ\"") == "प्ररूढैः"
+
+
+def test_the_second_post_base_ra():
+    """p798, the Kubjika mantra: स्फ्रौं, not स्फौं."""
+    assert d("Sfâ*'") == "स्फ्रौं"
+    assert d("Sfâ'") == "स्फ्रं"
+
+
+def test_the_two_visarga_allophones():
+    """p868 कᳵ खनेत् … कᳶ पठेत्: jihvamuliya before क/ख, upadhmaniya before प/फ."""
+    assert d("kã%net(") == "क\u1cf5खनेत्"
+    assert d("k\u1cf6p#πt(") == "क\u1cf6पठेत्"      # from the second subset
+
+
+def test_long_i_is_written_as_short_i_plus_the_repha_hook():
+    """p99 ईशाद्यान्: र्इ is never a word; the hook is ई's own."""
+    assert d("îRx;¥;n(") == "ईशाद्यान्"
+    assert d("îRêr;t(") == "ईश्वरात्"
+
+
+def test_a_mark_struck_twice_is_one_mark():
+    """p99 पिलिपिञ्जं: the anusvara is drawn twice, at width 0."""
+    assert d("ipilipÔ''") == "पिलिपिञ्जं"
+
+
+def test_the_long_u_under_a_conjunct_is_two_pieces():
+    """p107 ह्लू, in the weapon mantra."""
+    assert d("ÓuU") == "ह्लू"
+
+
+def test_the_virama_belongs_to_its_consonant():
+    """p947 विवर्जितम्ं: the print's own stray anusvara, kept, but after ्."""
+    assert d("ivv…jRtm'(") == "विवर्जितम्ं"
+
+
 def test_an_unknown_code_is_passed_through_and_counted():
     import collections
     seen = collections.Counter()
@@ -112,6 +152,30 @@ def test_the_devanagari_font_is_the_one_carrying_the_whole_8_bit_page():
     assert v.is_devanagari(big)
     assert not v.is_devanagari(small)
     assert not v.is_devanagari(Font({}))
+
+
+def test_a_small_subset_is_told_by_its_metrics():
+    """The Devanagari face needs a second subset; its /Differences is tiny.
+
+    p868 is the only page in the Agni Purana that uses one.  Widths are in em
+    units, so the same typeface at another size still gives the same numbers;
+    the filler widths of codes the subset does not draw are left out.
+    """
+    class Font(dict):
+        pass
+
+    main = {102: 515, 108: 511, 116: 361, 230: 205}
+    second = Font({"/FirstChar": 102,
+                   "/Widths": [515] + [721] * 5 + [511] + [721] * 7 + [361]
+                              + [721] * 113 + [452]})
+    roman = Font({"/FirstChar": 101, "/Widths": [498] * 20})
+    chars = {102: "f", 108: "l", 116: "t", 230: "\u00e6"}
+    assert v.same_typeface(second, chars, main)
+    assert not v.same_typeface(roman, {101: "e", 108: "l", 116: "t"}, main)
+    # and the one code it re-encodes is the upadhmaniya, not the ि it is in
+    # the main subset
+    assert v.EXTRA[(230, 452)] == "\u1cf6"
+    assert v.font_widths(second)[230] == 452
 
 
 def test_the_roman_face_is_a_transliteration_font():
