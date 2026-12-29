@@ -33,7 +33,9 @@ recurring misreading, then `lipi suspects BOOK` again.
 | `metre` | a verse that does not scan (`\twolineshloka` built from the OCR: text closed by ॥ that splits at one । into two halves of 13–48 syllables, ratio ≤ 4:3) | – | the reasons mark the offending syllables («») and give the pattern; the span is the whole verse |
 
 The input is the OCR with the current decisions applied (run `lipi auto` first, so ASCII dandas and running
-heads are gone) and hyphenated line breaks joined. `lipi proof` also drops `rare` and confidence-only suspects
+heads are gone) and words broken at a line end joined, also across a page
+turn (Vision seldom marks the break: the hyphen is usually just the last character of the line). The `rare`
+check joins them the same way. `lipi proof` also drops `rare` and confidence-only suspects
 on words gold knows (the proofreader's key), e.g. स्थानं, which the `rare` check alone took for a misreading
 of स्नानं. Not run here: the consonant-split checks (`freeword.py`, `tjoin.py`) and the corpus checks; they
 read the .tex texts.

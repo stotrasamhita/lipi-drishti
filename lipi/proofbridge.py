@@ -6,7 +6,7 @@ only builds its input and reads its findings. Its checkout is found at --proofre
 $LIPI_PROOFREADER, else the proofreader/ folder of this repository (it needs `proof.py setup` once).
 
 The text is the OCR words with the current decisions applied (so auto-resolved dandas and deleted
-running heads are already gone) and hyphenated line breaks joined. Verses are found from the dandas:
+running heads are already gone) and words broken at a line end joined, also across a page turn. Verses are found from the dandas:
 text closed by ॥ that splits at one । into two halves of verse length becomes a \\twolineshloka,
 so the metre checker sees it; everything else is prose, one OCR line per source line.
 """
@@ -20,11 +20,15 @@ from pathlib import Path
 
 from . import SUSPECTS_SCHEMA
 from .apply import check as check_decisions
+from .suspects import unhyphen
 
 REPO = Path(__file__).resolve().parent.parent
 
 _C = "[क-हक़-य़]"
 _SYL = re.compile(f"{_C}(?!्)|[अ-औॠॡ]")
+
+
+_LETTER = re.compile("[\u0904-\u0939\u0958-\u0961]")
 
 
 def syllables(text):
@@ -76,18 +80,33 @@ def pieces(ocr, decisions):
             for w in ws[k:k + n]:
                 page_pieces.append([w["t"], [w["id"]], w["brk"], p["n"]])
             k += n
-        # join words hyphenated across lines
-        joined = []
-        for pc in page_pieces:
-            if joined and joined[-1][2] == "-\n":
-                joined[-1][0] += pc[0]
-                joined[-1][1] = joined[-1][1] + pc[1]
-                joined[-1][2] = pc[2]
-            else:
-                joined.append(pc)
-        if joined:
-            joined[-1][2] = "\n"
-        out.extend(joined)
+        if page_pieces and page_pieces[-1][2] != "-\n":
+            page_pieces[-1][2] = "\n"
+        out.extend(page_pieces)
+    return _join_hyphens(out)
+
+
+def _join_hyphens(ps):
+    """Join words broken at a line end, on one page or from one page to the next."""
+    out = []
+    page = None  # the page the last piece ends on
+    for pc in ps:
+        prev = out[-1] if out else None
+        # a hyphen Vision made a word of its own, right after a word: that word's hyphen
+        if prev and pc[0] in ("-", "–", "—") and pc[2].endswith("\n") and prev[2] == "" and page == pc[3] \
+                and unhyphen(prev[0] + pc[0], pc[2]) is not None:
+            prev[0], prev[1], prev[2] = prev[0] + pc[0], prev[1] + pc[1], pc[2]
+            continue
+        head = unhyphen(prev[0], prev[2]) if prev else None
+        if head is not None and pc[3] - page in (0, 1) and _LETTER.match(pc[0]):
+            prev[0], prev[1], prev[2] = head + pc[0], prev[1] + pc[1], pc[2]
+        else:
+            if prev and prev[2] == "-\n":
+                prev[2] = "\n"
+            out.append(list(pc))
+        page = pc[3]
+    if out and out[-1][2] == "-\n":
+        out[-1][2] = "\n"
     return out
 
 
@@ -162,7 +181,7 @@ def _tex_safe(s):
 
 
 def build_tex(units):
-    """Return (tex text, {tex line number: [(token, ids), ...]}, {tex line number: all ids})."""
+    """Return (tex text, {tex line number: [(token, ids, text of the piece), ...]}, {tex line number: all ids})."""
     from proofreader.text import WORD_RE  # noqa: E402  (proofreader is on sys.path by now)
 
     lines, tokmap, allids = [], {}, {}
@@ -172,7 +191,7 @@ def build_tex(units):
         for seg in parts:
             for text, pids, _, _ in seg:
                 for t in WORD_RE.findall(text):
-                    toks.append((t, pids))
+                    toks.append((t, pids, text))
                 ids.extend(pids)
         if kind == "verse":
             halves = [_tex_safe(" ".join(pc[0] for pc in seg)) for seg in parts]
@@ -237,20 +256,27 @@ def run(ocr, decisions, proofreader=None, threshold=None, meter=True, log=print)
     for f in findings:
         if f.kind == "word":
             toks = tokmap.get(f.line, [])
-            matches = [ids for t, ids in toks if t == f.text]
+            matches = [(ids, text) for t, ids, text in toks if t == f.text]
             k = used[(f.line, f.text)]
             used[(f.line, f.text)] += 1
             if not matches:
                 unmapped += 1
                 continue
-            ids = matches[min(k, len(matches) - 1)]
+            ids, whole = matches[min(k, len(matches) - 1)]
             sugg = []
-            if f.suggestion and len(ids) == 1 and words_by_id[ids[0]]["t"] != f.text:
+            reasons = [f"proofreader: {r}" for r in f.reasons] or ["proofreader: unusual word"]
+            two_pages = page_of[ids[0]] is not page_of[ids[-1]]
+            if len(ids) > 1 and "\n" in "".join(words_by_id[i]["brk"] for i in ids[:-1]) or two_pages:
+                reasons.append(f"read as one word across the {'page' if two_pages else 'line'} break: {whole}")
+            if two_pages and f.suggestion:
+                # the span can only cover this page's half, so the whole word must not replace it
+                reasons.append(f"likely reading of the whole word: {whole.replace(f.text, f.suggestion, 1)}")
+            elif f.suggestion and len(ids) == 1 and words_by_id[ids[0]]["t"] != f.text:
                 # the OCR word carries punctuation around the token: keep it
                 sugg = [words_by_id[ids[0]]["t"].replace(f.text, f.suggestion, 1)]
             elif f.suggestion:
-                sugg = [f.suggestion]
-            add(ids, "word", f.score, [f"proofreader: {r}" for r in f.reasons] or ["proofreader: unusual word"], sugg)
+                sugg = [whole.replace(f.text, f.suggestion, 1)]
+            add(ids, "word", f.score, reasons, sugg)
         elif f.kind == "meter":
             ids = allids.get(f.line)
             if not ids:
@@ -289,7 +315,8 @@ def prune_suspects(sus, is_known):
     keep, dropped = [], 0
     for it in sus["items"]:
         kinds = set(it["kinds"])
-        if len(it["words"]) == 1 and kinds & {"rare", "conf"} and is_known(it["text"]):
+        text, broken = re.subn(r"[-–—]\n", "", it["text"])  # a word broken at a line end: judge it whole
+        if len(it["words"]) == 1 + broken and kinds & {"rare", "conf"} and is_known(text):
             rest = kinds - {"rare", "conf"}
             if not rest:
                 dropped += 1

@@ -169,3 +169,24 @@ def test_section_title_in_a_deep_band_is_left():
     dec = {"items": {}}
     auto.resolve(ocr, dec)
     assert "p15.w2" in dec["items"] and "p18.w2" not in dec["items"]
+
+
+def test_pieces_join_literal_hyphens():
+    """Vision usually leaves the hyphen as the line's last character, with a plain line break."""
+    ocr = {"pages": [page(1, [(0.2, 0.23, ["आश्रित्य", "नितरा-"]), (0.24, 0.27, ["मयोध्यायां", "राम", "-"]),
+                              (0.28, 0.31, ["चन्द्रः", "॥", "-"]), (0.32, 0.35, ["सुर-"])]),
+                     page(2, [(0.03, 0.05, ["२"]), (0.2, 0.23, ["चितम्", "इति-"]), (0.24, 0.27, ["॥"])])]}
+    ocr["pages"][0]["words"][3]["brk"] = ""        # राम + a hyphen that is its own word
+    dec = {"items": {"p2.w1": {"words": ["p2.w1"], "old": "२", "new": "", "status": "fix"}}}
+    ps = proofbridge.pieces(ocr, dec)
+    assert [p[0] for p in ps] == ["आश्रित्य", "नितरामयोध्यायां", "रामचन्द्रः", "॥", "-", "सुरचितम्", "इति-", "॥"]
+    assert ps[1][1] == ["p1.w2", "p1.w3"] and ps[5][1] == ["p1.w9", "p2.w2"]
+
+
+def test_rare_check_reads_broken_words_whole():
+    from lipi import suspects
+
+    lines = [(0.2, 0.23, ["नितरां"] * 6 + ["कखगघ"] * 2000), (0.3, 0.33, ["नितरा-"]), (0.34, 0.37, ["मयोध्यायां", "नितरीं"])]
+    col = suspects.Collector()
+    suspects.check_rare_repeat([page(1, lines)], col)
+    assert [it["text"] for it in col.result()] == ["नितरीं"]
