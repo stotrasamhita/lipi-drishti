@@ -13,6 +13,9 @@ import mimetypes
 import os
 from pathlib import Path
 
+from .sections import SHARED_SUFFIX
+from .sections import merge as merge_sections
+
 BUCKET = "books"
 
 
@@ -135,7 +138,7 @@ def publish(book, client, images=True, decisions=True, force_images=False, log=p
     client.upsert("books", [{"id": bid, "title": m.get("title") or bid}])
     if m.get("kind") == "spelling":
         return _publish_rounds(book, client, bid, decisions, log)
-    files = [book.ocr_path, book.suspects_path, book.root / "pages.json", book.manifest_path]
+    files = [book.ocr_path, book.suspects_path, book.root / "pages.json", book.sections_path, book.manifest_path]
     sugg = sorted(book.suggestions_dir.glob("*.json")) if book.suggestions_dir.exists() else []
     for f in files:
         if f.exists():
@@ -144,6 +147,9 @@ def publish(book, client, images=True, decisions=True, force_images=False, log=p
         client.upload(f"{bid}/suggestions/{f.name}", f.read_bytes(), _ctype(f))
     client.upload(f"{bid}/suggestions/index.json", json.dumps({"files": [f.name for f in sugg]}).encode(), "application/json")
     log(f"book files uploaded ({len(files) + len(sugg)})")
+    if book.sections_path.exists():
+        # the site's edits to sections are rows of this second "book"; what it holds is never overwritten here
+        client.upsert("books", [{"id": bid + SHARED_SUFFIX, "title": f"{m.get('title') or bid}: sections"}])
     if images:
         imgs = sorted(book.pages_dir.glob("*.jpg")) if book.pages_dir.exists() else []
         have = set() if force_images else client.list_objects(f"{bid}/pages/")
@@ -231,6 +237,12 @@ def pull(book, client, log=print):
     local["items"] = dict(sorted(items.items()))
     local["auto_declined"] = sorted(set(local.get("auto_declined", [])) | set(declined))
     write_json(book.decisions_path, local)
+    edits = client.select("decisions", {"book": f"eq.{bid}{SHARED_SUFFIX}", "select": "key,doc,deleted", "order": "key"})
+    if edits:
+        before = read_json(book.sections_path) if book.sections_path.exists() else None
+        after = merge_sections(before, edits, read_json(book.ocr_path))
+        write_json(book.sections_path, after)
+        log(f"{book.sections_path}: {len(after['sections'])} sections, with the {len(edits)} edited on the site")
     log(f"{book.decisions_path}: {len(items) - kept} shared decisions"
         + (f" ({', '.join(f'@{k} {v}' for k, v in sorted(by.items(), key=lambda kv: -kv[1]))})" if by else "")
         + (f"; {kept} decisions only on this machine kept (lipi publish shares them)" if kept else ""))

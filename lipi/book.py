@@ -99,6 +99,10 @@ class Book:
         return self.root / "decisions.json"
 
     @property
+    def sections_path(self):
+        return self.root / "sections.json"
+
+    @property
     def suggestions_dir(self):
         return self.root / "suggestions"
 

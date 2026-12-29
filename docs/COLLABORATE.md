@@ -89,6 +89,9 @@ commit it with `clean.txt`.
   If two people decide the same words, the later one stands; the log keeps both.
 - Undo is shared too (the row is marked undone, so everyone's page drops it). Un-resolving an auto decision
   is remembered for everyone (`declined`).
+- Sections (`sections.html`): `lipi publish` uploads `sections.json` as the draft; changes made on the site are kept over it, as
+  rows under the book id `ID~sections`, apart from the decisions. Publishing again never overwrites them. `lipi pull`
+  writes the result to `sections.json`: pull before editing that file by hand.
 - `lipi review` on your own machine still works as before, with `decisions.json` as its store; use
   `lipi pull` before and `lipi publish` after if you mix the two.
 
