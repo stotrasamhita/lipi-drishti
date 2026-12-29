@@ -122,3 +122,50 @@ def test_proofreader_bridge_maps_hits_to_words():
     assert res["settings"]["verses"] == 1 and res["settings"]["unmapped"] == 0
     hit = next(it for it in res["items"] if it["text"] == "अरणये")
     assert hit["words"] == ["p1.w14"] and "अरण्ये" in hit["suggest"]
+
+
+def low_head_book(skip_from=30, bodies=BODY):
+    """Heads at 8-11% of the page; two printed pages are missing before PDF page `skip_from`."""
+    pages = []
+    names = ["प्रथमस्तोत्रम्", "गङ्गाष्टकम्", "शीतलास्तवः", "भवानीभुजङ्गम्"]
+    for n in range(15, 45):
+        v = str(n - (10 if n < skip_from else 8)).translate(str.maketrans("0123456789", "०१२३४५६७८९"))
+        pages.append(page(n, [(0.085, 0.11, [v]), (0.08, 0.108, ["[", names[n % 4] + "कखगघचछजझटठ"[n % 10] * 4]),
+                              (0.13, 0.16, list(bodies)), (0.17, 0.2, ["ततो", "॥"])]))
+    return {"book": "t", "pages": pages}
+
+
+def test_low_heads_and_shifting_offset():
+    ocr = low_head_book()
+    assert 0.11 < auto.top_band(ocr["pages"]) < 0.13
+    dec = {"items": {}}
+    added, printed, _ = auto.resolve(ocr, dec)
+    assert added["layout: page number"] == 30 and added["layout: running head"] == 30
+    assert printed[29] == 19 and printed[30] == 22
+    assert auto.offset_runs(printed) == [[15, 29, 10], [30, 44, 8]]
+    text, _, problems = apply.clean_text(ocr, dec, markers=False)
+    assert problems == [] and "[" not in text and text.count("प्रवक्ष्यामि") == 30
+
+
+def test_misread_number_and_bracketed_verse_are_left():
+    ocr = low_head_book()
+    p20, p21 = ocr["pages"][5], ocr["pages"][6]
+    p20["words"][0]["t"] = "१२"                     # fits neither offset near it (10)
+    p21["words"][2]["t"] += "।"                     # a danda: verse, not a head
+    dec = {"items": {}}
+    _, printed, _ = auto.resolve(ocr, dec)
+    assert 20 not in printed and "p20.w1" not in dec["items"] and "p21.w2" not in dec["items"]
+
+
+def test_high_heads_keep_the_default_band():
+    assert auto.top_band(book()["pages"]) == auto.TOP_BAND
+
+
+def test_section_title_in_a_deep_band_is_left():
+    ocr = low_head_book()
+    for p in ocr["pages"][:4]:
+        p["words"][1]["t"], p["words"][2]["t"] = "देवी", "स्तोत्राणि"
+    ocr["pages"][3]["words"][2]["t"] = "स्तोत्राणि।"
+    dec = {"items": {}}
+    auto.resolve(ocr, dec)
+    assert "p15.w2" in dec["items"] and "p18.w2" not in dec["items"]

@@ -276,13 +276,17 @@ def cmd_auto(a):
     added, printed, off = auto.resolve(ocr, dec)
     write_json(book.decisions_path, dec)
     if printed:
-        write_json(book.root / "pages.json", {"schema": "lipi-drishti/pages@1", "offset": off,
+        runs = auto.offset_runs(printed)
+        write_json(book.root / "pages.json", {"schema": "lipi-drishti/pages@1", "offset": off, "offsets": runs,
                                                "printed": {str(k): v for k, v in sorted(printed.items())}})
     print(f"{sum(added.values())} auto decisions added to {book.decisions_path} ({before} decisions were there)")
     for rule, n in sorted(added.items(), key=lambda kv: -kv[1]):
         print(f"  {n:5}  {rule}")
     if printed:
         print(f"  printed page numbers: {len(printed)} pages, PDF page − {off} (pages.json)")
+        if len(runs) > 1:
+            print("  the offset shifts (missing, repeated or unnumbered leaves?): "
+                  + ", ".join(f"{a}-{b}: {o}" for a, b, o in runs))
     declined = len(dec.get("auto_declined", []))
     if declined:
         print(f"  {declined} auto decision(s) you undid were not re-applied")

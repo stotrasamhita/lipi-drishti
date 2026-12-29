@@ -4,12 +4,15 @@ Only where the evidence is unambiguous:
 - punct: ASCII strokes read for dandas. `|` → ।, `||` and `।।` → ॥ always on a Devanagari page; `1`, `11`,
   `l`, `I` only between Devanagari words (or at a line's end) and with a tall box, like a danda.
 - page numbers: a line of digits only, in the top or bottom band of the page, whose value is the PDF page
-  minus the book's page offset (the offset most page-number lines agree on). The printed page numbers
-  found this way are written to pages.json.
+  minus the page offset there: one that 3+ number lines agree on within a few pages (missing or repeated
+  leaves shift it inside a book), else the offset most lines of the book agree on. The printed page
+  numbers found this way are written to pages.json.
 - running heads and feet: a line in the top (or bottom) band whose text, with digits, spaces and
   punctuation removed, recurs in that band on 3+ pages, or is within two character edits of such a
   line (an OCR-garbled head: त्रतरत्नाकरः for व्रतरत्नाकरः). Printers' signature marks at the foot
   (Vratha - 2, Vratha - 3, ...) come under the same rule.
+  So does a section name set off by a bracket in the head ([ सौंदर्यलहरी, देवीसूक्तम् ]), if 3+ pages have one.
+- the top band is 7.5% of the page, or deeper where the book's own page numbers sit lower (top_band).
 
 An undone auto decision is listed in decisions.json `auto_declined` and never re-applied.
 Every rule is in docs/SUSPECTS.md.
@@ -25,6 +28,10 @@ from .suspects import DEVA, page_is_deva, span_text
 DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 TOP_BAND = 0.075      # a line ending above this (fraction of page height) is in the head band
 BOTTOM_BAND = 0.93    # a line starting below this is in the foot band
+TOP_SEARCH = 0.15     # a book's head band is never taken to reach below this
+BAND_MARGIN = 0.005   # added below the lowest usual page number
+NEAR = 8              # pages either side whose number lines vouch for an offset
+AGREE = 3             # number lines that must agree on an offset
 DANDA_ASPECT = 1.2    # height/width of a danda-like box (a real 1 or 11 in this size is rarer)
 
 
@@ -42,10 +49,10 @@ def _number(text):
     return int(s) if s.isdigit() and len(s) <= 4 else None
 
 
-def _band(line):
+def _band(line, top=TOP_BAND):
     if not line.get("box"):
         return None
-    if line["box"][3] <= TOP_BAND:
+    if line["box"][3] <= top:
         return "top"
     if line["box"][1] >= BOTTOM_BAND:
         return "bottom"
@@ -79,19 +86,69 @@ def punct_rules(page):
                 yield i, new, f"punct: {t} → {new} (between Devanagari words, danda-shaped box)"
 
 
-def page_offset(pages):
-    """The printed-page offset most edge-band number lines agree on, and how many agree."""
-    votes = Counter()
+def _number_lines(pages, top):
+    """[(PDF page, offset, line)] for the digits-only lines in the edge bands."""
+    out = []
     for p in pages:
         for line in p["lines"]:
-            if _band(line):
+            if _band(line, top):
                 v = _number(_line_text(p, line))
                 if v is not None:
-                    votes[p["n"] - v] += 1
+                    out.append((p["n"], p["n"] - v, line))
+    return out
+
+
+def _local_offsets(numbers):
+    """{offset: sorted PDF pages} -> function(n, off): do AGREE number pages near n have this offset?"""
+    at = defaultdict(set)
+    for n, off, _line in numbers:
+        at[off].add(n)
+
+    def supported(n, off):
+        return sum(1 for m in at.get(off, ()) if abs(m - n) <= NEAR) >= AGREE
+
+    return supported
+
+
+def top_band(pages):
+    """Depth of the head band: TOP_BAND, or deeper if this book's page numbers sit lower.
+
+    Measured on number lines whose offset the pages around confirm, so a verse number alone on a
+    line does not count. The deepest 2% are left out (skewed scans)."""
+    numbers = [x for x in _number_lines(pages, TOP_SEARCH) if x[2]["box"][3] <= TOP_SEARCH]
+    supported = _local_offsets(numbers)
+    ends = sorted(line["box"][3] for n, off, line in numbers if supported(n, off))
+    if len(ends) < 10:
+        return TOP_BAND
+    return min(TOP_SEARCH, max(TOP_BAND, ends[int(0.98 * (len(ends) - 1))] + BAND_MARGIN))
+
+
+def page_offset(pages, top=TOP_BAND):
+    """The printed-page offset most edge-band number lines agree on, and how many agree."""
+    votes = Counter(off for _n, off, _line in _number_lines(pages, top))
     if not votes:
         return None, 0
-    off, n = votes.most_common(1)[0]
-    return off, n
+    return votes.most_common(1)[0]
+
+
+def offset_runs(printed):
+    """{PDF page: printed page} -> [[first PDF page, last PDF page, offset], ...]."""
+    runs = []
+    for n in sorted(printed):
+        off = n - printed[n]
+        if runs and runs[-1][2] == off:
+            runs[-1][1] = n
+        else:
+            runs.append([n, n, off])
+    return runs
+
+
+BRACKET = re.compile(r"^\s*\[|\]\s*$|\s[\[\]]\s")
+
+
+def _bracketed(text):
+    """A section name set off by a bracket, as in a running head; never a line of verse (dandas)."""
+    return bool(BRACKET.search(text)) and not re.search("[।॥|]", text)
 
 
 def _head_key(text):
@@ -115,30 +172,47 @@ def _close(a, b, k=2):
 
 def layout_rules(pages, min_repeat=3):
     """Yield (page, [word indices], rule, group) for page-number and running-head lines; also the page map."""
-    off, agree = page_offset(pages)
+    top = top_band(pages)
+    off, agree = page_offset(pages, top)
+    numbers = _number_lines(pages, top)
+    supported = _local_offsets(numbers)
+    offsets = {o for _n, o, _line in numbers}
+
+    def fits(n, v):
+        if supported(n, n - v):
+            return True
+        # no local support: the book's main offset, unless the pages around have another
+        return n - v == off and agree >= AGREE and not any(supported(n, o) for o in offsets)
+
     printed = {}
+    bracketed = set()
     seen = {"top": defaultdict(set), "bottom": defaultdict(set)}
     for p in pages:
         for line in p["lines"]:
-            band = _band(line)
+            band = _band(line, top)
             if band:
-                key = _head_key(_line_text(p, line))
+                text = _line_text(p, line)
+                if band == "top" and _bracketed(text):
+                    bracketed.add(p["n"])
+                key = _head_key(text)
                 if len(key) >= 4:
                     seen[band][key].add(p["n"])
     frequent = {band: {k: v for k, v in d.items() if len(v) >= min_repeat} for band, d in seen.items()}
     found = []
     for p in pages:
         for line in p["lines"]:
-            band = _band(line)
+            band = _band(line, top)
             if not band:
                 continue
             text = _line_text(p, line)
             v = _number(text)
             idx = _line_words(p, line)
-            if v is not None and off is not None and agree >= 3 and p["n"] - v == off:
+            if v is not None and fits(p["n"], v):
                 printed[p["n"]] = v
-                found.append((p, idx, f"layout: page number {v} ({band} of the page; PDF page − {off})", "layout: page number"))
+                found.append((p, idx, f"layout: page number {v} ({band} of the page; PDF page − {p['n'] - v})", "layout: page number"))
                 continue
+            if band == "top" and line["box"][3] > TOP_BAND and re.search("[।॥|]", text):
+                continue  # in a deepened band a danda means verse, or a section's title page
             key = _head_key(text)
             if len(key) < 4:
                 continue
@@ -149,6 +223,9 @@ def layout_rules(pages, min_repeat=3):
                 near = [k for k in frequent[band] if _close(key, k)]
                 if near:
                     found.append((p, idx, f"layout: {what}, OCR-garbled ({band} of the page; like {near[0]})", f"layout: {what}"))
+                    continue
+            if band == "top" and len(bracketed) >= min_repeat and _bracketed(text):
+                found.append((p, idx, f"layout: {what}, bracketed ({band} of the page)", f"layout: {what}"))
     return found, printed, off
 
 

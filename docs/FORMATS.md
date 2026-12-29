@@ -11,7 +11,7 @@ A book is a folder, normally `books/<id>/`:
 | `ocr.json.gz` | `normalize` | yes | derived from `raw/` (same input → same output) |
 | `suspects.json` | `suspects` | yes | regenerable at any time |
 | `suggestions/*.json` | `lipi proof` (proofreader.json), a proofreading pass | yes | regenerable / added per pass |
-| `pages.json` | `lipi auto` | yes | printed page numbers: `{"offset": 8, "printed": {"150": 142, ...}}` |
+| `pages.json` | `lipi auto` | yes | printed page numbers: `{"offset": 8, "offsets": [[first PDF page, last, offset], ...], "printed": {"150": 142, ...}}` |
 | `decisions.json` | the review page | yes | **the work** |
 | `clean.txt`, `corrections.tsv` | `apply` | yes | derived from the files above |
 | `pages/*.jpg`, the PDF | `pages` | no | |

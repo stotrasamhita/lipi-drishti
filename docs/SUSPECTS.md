@@ -48,8 +48,12 @@ re-applied (`auto_declined`). `lipi auto BOOK --undo` removes them all. Never to
 |---|---|---|
 | `punct: \| → ।`, `punct: \|\| → ॥`, `punct: ।। → ॥` | the whole word, on a mostly-Devanagari page | । / ॥ |
 | `punct: 1 → ।`, `punct: 11 → ॥` (also l, I) | between Devanagari words or at a line end, not alone on its line, no Latin letter or digit next to it, box at least 1.2× as tall as wide | । / ॥ |
-| `layout: page number` | a digits-only line (spaces and stray . : * " allowed) in the top band (ends above 7.5% of the page height) or bottom band (starts below 93%), whose value = PDF page − the book's offset (the offset most such lines agree on, ≥ 3 of them) | deleted; the number goes to pages.json |
-| `layout: running head` / `running foot / signature mark` | a line in the top (bottom) band whose text, digits and punctuation removed, recurs in that band on ≥ 3 pages, or is within 2 character edits of such a line (an OCR-garbled head) | deleted |
+| `layout: page number` | a digits-only line (spaces and stray . : * " allowed) in the top band (see below) or bottom band (starts below 93%), whose value = PDF page − an offset that ≥ 3 such lines within 8 pages agree on (so it may shift inside a book); with no such agreement nearby, the offset most lines of the book agree on (≥ 3) | deleted; the number goes to pages.json |
+| `layout: running head` / `running foot / signature mark` | a line in the top (bottom) band whose text, digits and punctuation removed, recurs in that band on ≥ 3 pages, or is within 2 character edits of such a line (an OCR-garbled head); or, in the top band, a section name set off by a square bracket (`[ सौंदर्यलहरी`, `देवीसूक्तम् ]`), no danda in the line, when ≥ 3 pages have one | deleted |
+
+The top band is a line ending above 7.5% of the page height, or deeper if the book's own page numbers sit lower:
+just below the 98th percentile of the page-number lines that nearby pages confirm (at least 10 of them; never
+below 15%). Below 7.5%, a line with a danda is never taken for a head: it is verse, or a section title (गायत्रीस्तोत्राणि ।). A shift of the offset inside a book (`offsets` in pages.json) points to missing or repeated leaves.
 
 Position matters: ॥ श्रीरस्तु ॥ at the head of a chapter recurs on 15 pages of the Vrataratnakara but sits
 below the head band, so it stays. Left for review: page numbers that do not fit the offset (a misread
