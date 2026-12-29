@@ -87,6 +87,10 @@ main { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(340px, 1fr)
 #stage svg rect.doubt { fill: rgba(139,75,194,.15); stroke: #8b4bc2; stroke-width: 1.5; }
 #stage svg rect.cur { fill: rgba(45,95,180,.18); stroke: #2d5fb4; stroke-width: 3; }
 #stage svg text { font-family: "Noto Sans Devanagari", sans-serif; fill: #222; pointer-events: none; }
+.loading { position: absolute; inset: 0; color: #555; background: #f4f4f2; }
+.loading span { position: sticky; top: 35vh; display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 60px 0; }
+.loading i { width: 36px; height: 36px; border: 4px solid #ccc; border-top-color: #2d5fb4; border-radius: 50%; animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
 .noimage { position: absolute; top: 6px; right: 8px; font-size: 12px; color: #555; background: #fffbe8; border: 1px solid #e5d9a6; padding: 2px 8px; border-radius: 4px; }
 
 #panel { overflow: auto; padding: 12px 14px 60px; }
@@ -736,10 +740,14 @@ async function drawPage() {
   const token = ++drawToken;
   const p = S.pagesByN.get(S.page);
   const stage = $("#stage");
+  let aspect = p && p.width && p.height ? p.height / p.width : 1.414;
+  // never leave the previous page up (its boxes are clickable) while this one's image is fetched;
+  // an image already in the cache replaces this before the browser paints it
+  stage.innerHTML = `<div style="padding-top:${aspect * 100}%"></div><div class="loading" role="status"><span><i></i>Loading page ${S.page}…</span></div>`;
+  applyZoom();
   const im = await pageImage(S.page);
   if (token !== drawToken) return;
   stage.innerHTML = "";
-  let aspect = p && p.width && p.height ? p.height / p.width : 1.414;
   if (im) {
     stage.appendChild(im instanceof HTMLCanvasElement ? cloneCanvas(im) : im.cloneNode());
     aspect = (im.naturalHeight || im.height) / (im.naturalWidth || im.width);
