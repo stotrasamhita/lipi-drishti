@@ -22,7 +22,7 @@ import sys, os, re
 import corpus
 from proofreader.meter import syllables
 
-target = sys.argv[2:] or corpus.gold()
+target = corpus.targets(sys.argv[2:]) or corpus.gold()
 accepted = {l.split('#')[0].strip() for l in open(os.path.join(corpus.HERE, '..', 'accepted.txt'), encoding='utf-8')}
 VOW = 'अआइईउऊऋॠएऐओऔ'
 SIGN = 'ािीुूृॄेैोौ'

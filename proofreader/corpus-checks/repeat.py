@@ -12,7 +12,7 @@ import sys, os, re, collections
 import corpus
 from proofreader.text import clean, WORD_RE
 
-target = sys.argv[2:] or corpus.gold()
+target = corpus.targets(sys.argv[2:]) or corpus.gold()
 
 
 def words(f):

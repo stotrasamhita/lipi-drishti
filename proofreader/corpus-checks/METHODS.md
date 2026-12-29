@@ -16,6 +16,7 @@ These are the ideas used to bring the gold corpus to a clean state (October 2026
 - **Question:** is this rare word one edit away from a common word? An edit is one letter changed, added, dropped, or two neighbours swapped.
 - **Counts come from every text in the repos, not just the target.** Gold has राघवौ only twice; the whole corpus has it 85 times.
 - **Leave out unproofread OCR copies** (`-orig.tex`) from the counts. They repeat the same errors and make a typo look attested: गोङ्गेयो only surfaced once the Virāṭa `-orig` file was excluded.
+- **Name the target file any way you like.** `corpus.targets()` puts it in the form the corpus uses. Before 2026-12-29 a full path was counted twice, as target and as reference, which hid most hits: 71 instead of 380 on the Gita Press Rāmāyaṇa.
 - **Require context support.** The common word should appear somewhere next to the same neighbour word (सह राघवौ). Without that, almost every hit is a real word one letter from another (रमया/मया, करालं/कालं).
 - **Ranking:** edits inside the word first, then edits in the last two letters. Those are mostly case endings (राघवं/राघवौ).
 - **Caught on gold:** 11 clear slips that every earlier round missed, including दुष्ट्वा, श्रूत्वा, माहामुनिः, सुग्रिवेण, विनिर्भुक्तो, गोङ्गेयो and कावरी.

@@ -20,7 +20,7 @@ import corpus
 from proofreader.text import parse_file, clean, WORD_RE
 
 RARE, COMMON = 2, 5
-target = sys.argv[2:] or corpus.gold()
+target = corpus.targets(sys.argv[2:]) or corpus.gold()
 JOIN = re.compile('[ःं](?=[क-हक़-य़])')
 accepted = {l.split('#')[0].strip() for l in open(os.path.join(corpus.HERE, '..', 'accepted.txt'), encoding='utf-8')}
 

@@ -4,7 +4,8 @@ import sys, os, re, collections, csv
 import corpus
 from proofreader.text import parse_file, clean
 from proofreader.index import read_manifest, root_dir
-files = corpus.gold() + sys.argv[2:]
+files = corpus.gold()
+files += [f for f in corpus.targets(sys.argv[2:]) if f not in files]
 skipm = corpus.skip_meter()
 files = [f for f in files if f not in skipm]
 toks = {f: [(clean(w), ln.lineno) for u in parse_file(os.path.join(root_dir(), f)) for w, ln in u.words()] for f in files}

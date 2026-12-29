@@ -19,7 +19,7 @@ import sys, os, collections
 import corpus
 from proofreader.text import parse_file, clean, WORD_RE
 
-target = sys.argv[2:] or corpus.gold()
+target = corpus.targets(sys.argv[2:]) or corpus.gold()
 cnt = collections.Counter()                    # all texts
 bi = collections.Counter()                     # (word, next word), all texts
 ctx = collections.defaultdict(list)            # target word -> [(prev, next)]

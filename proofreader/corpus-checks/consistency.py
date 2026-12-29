@@ -11,7 +11,8 @@ from proofreader.text import parse_file, key, clean
 from proofreader.index import read_manifest, root_dir
 
 ROOT = root_dir()
-files = corpus.gold() + sys.argv[2:]
+files = corpus.gold()
+files += [f for f in corpus.targets(sys.argv[2:]) if f not in files]
 
 CONS = re.compile('[\u0915-\u0939\u0958-\u095F]')
 def syl(s):

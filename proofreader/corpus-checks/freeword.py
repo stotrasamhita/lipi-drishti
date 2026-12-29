@@ -25,7 +25,7 @@ import sys, os, re, collections
 import corpus
 from proofreader.text import clean, WORD_RE
 
-target = sys.argv[2:] or corpus.gold()
+target = corpus.targets(sys.argv[2:]) or corpus.gold()
 accepted = {l.split('#')[0].strip() for l in open(os.path.join(corpus.HERE, '..', 'accepted.txt'), encoding='utf-8')}
 SUFFIX = {'तं', 'ते', 'तौ', 'तु', 'ता', 'तः', 'ती', 'या', 'यैः', 'यां', 'त्वाद्', 'तम्'}
 
