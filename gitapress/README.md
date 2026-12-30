@@ -31,6 +31,10 @@ This includes the TJ-array fix of the same day (8ea58e9: a TJ array whose string
 It gave back Hindi and running-head text in three `full/` files: Stotraratnāvalī, Bhāgavata 1–8 and 9–12. The `mulam/`
 files had lost nothing by it.
 
+The two Bhāgavata files again 2026-12-30, with the decoder at commit 5b0e158: an anusvāra typed under a short i whose
+syllable has its nasal already is dropped, since the page does not show it (किञ्चित्, not किञ्चिंत्): 40 lines of `mulam/`, 46 of
+`full/`. The `mulam/` files of the other books come out the same with it.
+
 No unresolved glyph is left in `mulam/`; 24 are left in `full/`, in ornaments and the English layer, as markers rather than
 guesses. What still looks wrong in `mulam/` is typed so in the print (भु्ङ्क्ते, Yuddha 92.43): `mulam.py --report`
 and `chanakya2unicode.py --report` list such places.
