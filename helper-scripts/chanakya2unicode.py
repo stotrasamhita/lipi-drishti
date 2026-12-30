@@ -243,11 +243,12 @@ INDEPENDENT={("अ","ा"):"आ",("अ","े"):"ए",("अ","ै"):"ऐ",("अ",
 
 class _Cluster:
     """One written syllable: everything drawn on it, in whatever order."""
-    __slots__=("base","open","pre","vowels","virama","reph","above","visarga","nukta","nasal_l")
+    __slots__=("base","open","pre","vowels","virama","reph","above","visarga","nukta","nasal_l","under_i")
     def __init__(self):
         self.base=""; self.open=False      # open: a stem still waiting for its bar
         self.pre=False; self.vowels=[]; self.virama=False; self.reph=False
         self.above=[]; self.visarga=False; self.nukta=False
+        self.under_i=False    # a dot typed straight after the pre-posed i
         self.nasal_l=False    # candrabindu typed inside ल्ल: the first l is nasal
 
     def takes_more(self):
@@ -294,6 +295,14 @@ class _Cluster:
 
 REPH_TEXT="र"+VIRAMA
 
+def _has_its_nasal(base,before):
+    """A dot typed straight after a pre-posed i is usually covered by the hook of
+    the i in print; it shows over a wide letter (भक्तिं).  It is read (भक्तिं, पाणिं),
+    except where the syllable has its nasal already (सञ्चिन्तित, अङ्गिरस्, किंचित्):
+    there it is a slip of the typist's that the page does not show."""
+    if base[:2] in ("ञ"+VIRAMA,"ङ"+VIRAMA): return base[2:3] in tuple("कखगघचछजझ")
+    return before.endswith(("\u0902","ञ"+VIRAMA,"ङ"+VIRAMA)) and base in tuple("कखगघचछजझ")
+
 
 def decode(names, odd=None):
     """Glyph names -> Devanagari.
@@ -306,15 +315,19 @@ def decode(names, odd=None):
     def close():
         nonlocal cur
         if cur is not None:
-            n0=[]; out.append(cur.text(n0)); notes.extend((i,x) for x in n0)
+            n0=[]
+            if cur.under_i and _has_its_nasal(cur.base,out[-1] if out else ""):
+                cur.above.remove("\u0902")
+            out.append(cur.text(n0)); notes.extend((i,x) for x in n0)
             cur=None
     def on():                      # the cluster a following sign is drawn on
         nonlocal cur
         if cur is None: cur=_Cluster()
         return cur
-    i=-1
-    for i,g in enumerate(names):
-        if _dropped(g): continue
+    i=-1; g=None
+    for i,x in enumerate(names):
+        if _dropped(x): continue
+        last,g=g,x
         if g=="K" and cur is not None and cur.base and not cur.visarga:
             cur.join("य",False); continue                 # -ya drawn onto the letter
         if g==HCONS or g in CONS or g in STEM:
@@ -349,6 +362,7 @@ def decode(names, odd=None):
             v=POST[g]; c=on()
             if v in ("\u0902","\u0901","\ua8f3"):
                 if v not in c.above: c.above.append(v)
+                if g=="cent" and last=="Aacute": c.under_i=True
                 if v=="\u0901" and not c.vowels and c.base[:1]=="ल": c.nasal_l=True
             elif v==VIRAMA: c.virama=True; c.open=False
             elif v=="ः": c.visarga=True

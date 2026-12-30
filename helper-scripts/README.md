@@ -87,6 +87,9 @@ in. Reconstructing Unicode needs these rules:
    (मुक्तिं, not मुंक्ति), and before a rakār or a post-base consonant (शीघ्रं, अग्निं).
    A bar may reach *past* one to complete its stem (सं). PageMaker also draws it twice
    for fake bold, which is one sign, not two.
+   A dot typed straight after a pre-posed `ि` is usually covered by the hook in print (it shows over a
+   wide letter, भक्तिं). It is read, except where the syllable has its nasal already (सञ्चिन्तित, अङ्गिरस्,
+   किंचित्: 40 lines in the Bhāgavata), where it is a slip of the typist's that the page does not show.
 6. **Zero-width spacers and CR line wraps** (`U`, `section`, `Ocircumflex`, byte `0x0D`)
    occupy a slot but contribute nothing — and the bar look-ahead must see *past* them,
    or `शरण` comes out as `शरण्ा`.

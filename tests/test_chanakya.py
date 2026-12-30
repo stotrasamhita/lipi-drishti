@@ -37,6 +37,12 @@ CASES = [
      ["daggerdbl", "Ecircumflex", "Ugrave", "divide", "Ecircumflex"], "शोभा"),
     ("bar+hook after a bare stem is -e",
      ["daggerdbl", "Ugrave", "pi"], "शेख"),
+    # typed straight after the i it is hidden under the hook: a slip where the syllable has its nasal
+    ("a dot under the i beside a nasal is dropped",
+     ["Aacute", "cent", "Udieresis", "oslash", "Atilde", "tilde"], "ञ्चित्"),
+    ("a dot under the i that the word needs is kept", ["divide", "Aacute", "cent", "Q"], "भक्तिं"),
+    ("a dot under the i after an anusvara is dropped",
+     ["daggerdbl", "Ecircumflex", "cent", "Aacute", "cent", "summation", "Atilde", "emdash"], "शंकितः"),
     # the anusvara is drawn ahead of the cluster it is read after
     ("anusvara after a bare stem waits for the cluster",
      ["Atilde", "Aacute", "S", "cent", "lozenge"], "तस्मिं"),
