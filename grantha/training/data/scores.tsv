@@ -6,3 +6,6 @@ fine-tuned on real lines, 2 rounds	Vratacudamani	3689	535	85.50
 fine-tuned on real lines, 5 rounds	Gangavataranam	4574	296	93.53
 fine-tuned on real lines, 5 rounds	Vratacudamani	3689	431	88.32
 fine-tuned on real lines, 5 rounds	Balakanda 1920	12449	1417	88.62
+fine-tuned on real lines, 46 rounds (final)	Gangavataranam	4574	202	95.58
+fine-tuned on real lines, 46 rounds (final)	Vratacudamani	3689	311	91.57
+fine-tuned on real lines, 46 rounds (final)	Balakanda 1920	12449	1342	89.22

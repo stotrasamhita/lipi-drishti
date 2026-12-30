@@ -10,11 +10,13 @@ License, access by form at huggingface.co/bodhan-ai/indic-ocr). `pack.py` puts t
 
 Characters right on pages kept out of training; full table in `data/scores.tsv`.
 
-| Test pages | kraken_grantha unchanged | fine-tuned, 5 rounds |
-|---|---|---|
-| Gangavataranam 8, 16, 24, 33, 40 | 57.4% | 93.5% |
-| Vratacudamani 80, 360, 364 | 54.6% | 88.3% |
-| Balakanda 1920, every tenth page | not tested | 88.6% |
+| Test pages | kraken_grantha unchanged | fine-tuned, 5 rounds | final, 46 rounds |
+|---|---|---|---|
+| Gangavataranam 8, 16, 24, 33, 40 | 57.4% | 93.5% | **95.6%** |
+| Vratacudamani 80, 360, 364 | 54.6% | 88.3% | **91.6%** |
+| Balakanda 1920, every tenth page | not tested | 88.6% | **89.2%** |
+
+This model learned only from the 980 real lines of the first two books: no synthetic lines, none of the Balakanda.
 
 **Not true accuracies.** The first two are measured against Claude's readings, which no editor has corrected. The third uses the
 Gita Press text on lines the model could already match, and counts the edition's own differences as errors. No GPU run is in this table.
