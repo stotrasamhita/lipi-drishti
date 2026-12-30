@@ -6,6 +6,7 @@ A book is a folder, normally `books/<id>/`:
 |---|---|---|---|
 | `manifest.json` | `ocr` / `import` | yes | while OCR runs; then fixed |
 | `raw/vision/NNNN.json.gz` | `ocr` / `import` | yes | **frozen** |
+| `raw/kraken/NNNN.json.gz` | `read` | yes | **frozen**; in place of `raw/vision/` for a book read with Kraken |
 | `raw/SHA256SUMS` | when every page is done | yes | **frozen**; `lipi verify` |
 | `raw/ocr.txt` | `normalize` | yes | derived; Vision's own page text in the old format |
 | `ocr.json.gz` | `normalize` | yes | derived from `raw/` (same input → same output) |
@@ -25,6 +26,28 @@ pages within its chunk; an import of a PDF split into parts keeps the part's num
 `manifest.json` → `pages` records how each page was obtained (`pdf:1-5` = chunk, `image:300dpi` =
 rasterised because it was too large or Vision could not decode its scan inside a PDF; never finer than the
 scan's own resolution, and `image:72dpi-png` for a 1-bit scan sent as a lossless grayscale PNG; `import`).
+
+## raw/kraken/NNNN.json.gz (`lipi-drishti/kraken@1`)
+
+A page of Grantha print read on this computer by `lipi read` (`lipi/kraken.py`). Text is in the script of the print; boxes are pixels
+of the page image at the manifest's `engine.dpi`, on the page as scanned (`angle` is how far it was turned to straighten it).
+
+```json
+{"schema": "lipi-drishti/kraken@1", "page": 8, "width": 1305, "height": 2130, "angle": -0.5, "pitch": 67.0,
+ "lines": [{"box": [x0, y0, x1, y1],
+            "words": [{"t": "𑌕𑍍𑌤", "box": [...], "sp": true,
+                       "ch": [["𑌕", 0.99], ["𑍍", 0.61, [["𑌰", 0.31], ["", 0.05]]], ["𑌤", 0.98]],
+                       "miss": [[1, "𑍍", 0.2]]}]}]}
+```
+
+- `ch`: each letter with its probability, then the model's other choices for that place (`""` = no letter there).
+- `miss`: letters it half saw and left out: `[place in the word, letter, probability]`.
+- `sp`: a space follows. Dandas are words of their own.
+- `manifest.json` → `engine` records the model's file name and sha256. Word ids belong to one reading: a better
+  model means a new book folder, or decisions would point at the wrong words. `lipi read` refuses to mix models.
+
+`normalize` turns it into the same `ocr.json.gz`, in Devanagari. There a word's `c` is its weakest letter's
+probability, and two fields are extra: `alt` (`[place, other letter, probability]`) and `miss`.
 
 ## ocr.json.gz (`lipi-drishti/ocr@1`)
 

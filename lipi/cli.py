@@ -122,6 +122,40 @@ def cmd_ocr(a):
     _derive(book, lang=a.lang, vedic=a.vedic)
 
 
+def cmd_read(a):
+    from . import kraken, vision
+
+    pdf, model = Path(a.pdf), Path(a.model)
+    if not model.exists():
+        sys.exit(f"no such model: {model}")
+    book = Book(a.out or pdf.with_suffix(""))
+    sha = sha256_file(model)
+    if book.exists():
+        m = book.manifest()
+        if m.get("pdf") and m["pdf"]["sha256"] != sha256_file(pdf):
+            sys.exit(f"{book.root} was made from a different PDF ({m['pdf']['name']}); use another --out")
+        if (m.get("engine") or {}).get("name") != "kraken":
+            sys.exit(f"{book.root} was not read with Kraken; use another --out")
+        if m["engine"]["model_sha256"] != sha:
+            sys.exit(f"{book.root} was read with another model ({m['engine']['model']}). Word ids, and so decisions, belong to "
+                     "one reading: use another --out")
+        if book.frozen:
+            sys.exit(f"{book.root} is frozen (raw/SHA256SUMS). Its raw reading is final; nothing to do.")
+    else:
+        engine = {"name": "kraken", "model": model.name, "model_sha256": sha, "dpi": a.dpi, "script": "Grantha", "lipi": __version__}
+        m = new_manifest(a.id or slug(pdf.stem), pdf, pages=vision.pdf_page_count(pdf), engine=engine, title=a.title)
+        book.save_manifest(m)
+    total = m["pdf"]["pages"]
+    status = kraken.run(book, pdf, model, parse_pages(a.pages) or list(range(1, total + 1)), dpi=m["engine"]["dpi"])
+    bad = [n for n, s in status.items() if s != "ok"]
+    if bad:
+        print(f"{len(bad)} page(s) not read: {_ranges(bad)}. Run the same command again to retry them.")
+    if len(book.raw_pages()) == total and not a.no_freeze:
+        book.freeze()
+        print("all pages read: raw output frozen (raw/SHA256SUMS)")
+    _derive(book, lang=a.lang, vedic=a.vedic)
+
+
 def cmd_import(a):
     from . import importer
 
@@ -507,6 +541,19 @@ def main(argv=None):
     p.add_argument("--no-freeze", action="store_true", help="don't freeze even when all pages are done")
     lang_opts(p)
     p.set_defaults(fn=cmd_ocr)
+
+    p = sub.add_parser("read", help="read a PDF in Grantha print with a Kraken model, on this computer (resumable)")
+    p.add_argument("pdf")
+    p.add_argument("--model", required=True, help="Kraken model file (.safetensors)")
+    p.add_argument("--out", help="book folder (default: the PDF's name)")
+    p.add_argument("--id")
+    p.add_argument("--title")
+    p.add_argument("--pages", help="e.g. 4-27,29 (default: all)")
+    p.add_argument("--dpi", type=int, default=300)
+    p.add_argument("--no-freeze", action="store_true")
+    p.add_argument("--lang", default="sa")
+    p.add_argument("--vedic", action="store_true", help="the text carries svaras")
+    p.set_defaults(fn=cmd_read)
 
     p = sub.add_parser("import", help="import Vision JSON from an earlier run (GCS output files)")
     p.add_argument("sources", nargs="+", help="directories/files of output JSON, in page order if the PDF was split")

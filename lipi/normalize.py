@@ -132,6 +132,48 @@ def normalise_page(n, resp):
     return out
 
 
+# Grantha -> Devanagari. The two Unicode blocks run in parallel; Grantha print uses the Tamil digits.
+GRANTHA = {c: c - 0x10A00 for c in range(0x11300, 0x11380)}
+GRANTHA.update({0x0BE6 + d: 0x0966 + d for d in range(10)})
+
+
+def to_devanagari(s):
+    return s.translate(GRANTHA)
+
+
+def normalise_kraken_page(n, raw):
+    """A page read by lipi/kraken.py in the same shape as one from Vision, in Devanagari.
+
+    Two fields are its own: a word's `alt`, [place, other letter ("" = none), probability], and `miss`,
+    [place, letter the model half saw there, probability]. The word's confidence is its weakest letter's."""
+    out = {"n": n, "words": [], "lines": [], "blocks": []}
+    W, H = raw["width"], raw["height"]
+    out["width"], out["height"], out["lang"] = W, H, ["sa"]
+
+    def frac(b):
+        return [round(b[0] / W, 5), round(b[1] / H, 5), round(b[2] / W, 5), round(b[3] / H, 5)]
+
+    for line in raw["lines"]:
+        first = len(out["words"])
+        for w in line["words"]:
+            o = {"id": f"p{n}.w{len(out['words']) + 1}", "t": to_devanagari(w["t"]), "c": min(c[1] for c in w["ch"]),
+                 "box": frac(w["box"]), "brk": " " if w["sp"] else "", "sy": [[to_devanagari(c[0]), c[1]] for c in w["ch"]],
+                 "line": len(out["lines"])}
+            alt = [[k, to_devanagari(a), p] for k, c in enumerate(w["ch"]) if len(c) > 2 for a, p in c[2]]
+            if alt:
+                o["alt"] = alt
+            if w.get("miss"):
+                o["miss"] = [[k, to_devanagari(a), p] for k, a, p in w["miss"]]
+            out["words"].append(o)
+        out["words"][-1]["brk"] = "\n"
+        out["lines"].append({"id": f"p{n}.l{len(out['lines']) + 1}", "box": frac(line["box"]),
+                             "w": [first, len(out["words"]) - 1], "block": 0, "para": 0})
+    if out["words"]:
+        out["words"][-1]["brk"] = ""
+        out["blocks"].append({"box": _union(l["box"] for l in out["lines"]), "type": "TEXT", "c": None})
+    return out
+
+
 def words_text(page):
     return "".join(w["t"] + w["brk"] for w in page["words"])
 
@@ -143,6 +185,9 @@ def normalise_book(book):
     pages = []
     for n, path in book.raw_pages().items():
         raw = read_json(path)
+        if str(raw.get("schema", "")).startswith("lipi-drishti/kraken"):
+            pages.append(normalise_kraken_page(n, raw))
+            continue
         resp = (raw.get("responses") or [{}])[0]
         p = normalise_page(n, resp)
         text = page_text(resp)
@@ -171,8 +216,12 @@ def write_ocr_txt(book, path=None, digits=4):
 
     parts = []
     for n, p in book.raw_pages().items():
-        resp = (read_json(p).get("responses") or [{}])[0]
-        parts.append(old_format_page(n, page_text(resp), digits))
+        raw = read_json(p)
+        if str(raw.get("schema", "")).startswith("lipi-drishti/kraken"):
+            text = words_text(normalise_kraken_page(n, raw))
+        else:
+            text = page_text((raw.get("responses") or [{}])[0])
+        parts.append(old_format_page(n, text, digits))
     path = path or book.ocr_txt_path
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("".join(parts), encoding="utf-8")
