@@ -1,0 +1,8 @@
+model	test	characters	errors	right %
+kraken_grantha, unchanged	Gangavataranam	4574	1948	57.41
+kraken_grantha, unchanged	Vratacudamani	3689	1674	54.62
+fine-tuned on real lines, 2 rounds	Gangavataranam	4574	411	91.01
+fine-tuned on real lines, 2 rounds	Vratacudamani	3689	535	85.50
+fine-tuned on real lines, 5 rounds	Gangavataranam	4574	296	93.53
+fine-tuned on real lines, 5 rounds	Vratacudamani	3689	431	88.32
+fine-tuned on real lines, 5 rounds	Balakanda 1920	12449	1417	88.62
