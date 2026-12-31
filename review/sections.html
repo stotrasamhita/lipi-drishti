@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sections · lipi-dṛṣṭi</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#f6f5f1; --panel:#fff; --ink:#1d1c1a; --muted:#6b6860; --line:#dedbd2; --accent:#2d5fb4; --accent-ink:#fff; --chip:#efede6; --bad:#b3261e; --ok:#1a8f4c; }
+@media (prefers-color-scheme: dark) { :root { --bg:#161614; --panel:#201f1c; --ink:#ecebe6; --muted:#a29f95; --line:#393731; --accent:#7aa7ff; --accent-ink:#0b1630; --chip:#2c2a26; --bad:#ff8a80; --ok:#4cc47f; } }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { display: flex; flex-direction: column; background: var(--bg); color: var(--ink); font: 14px/1.45 "Noto Sans", "Noto Sans Devanagari", system-ui, sans-serif; }
+button, input { font: inherit; color: inherit; }
+button { background: var(--chip); border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; cursor: pointer; }
+button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+button:disabled { opacity: .5; cursor: default; }
+input { background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; }
+a { color: var(--accent); }
+header { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 10px 14px; background: var(--panel); border-bottom: 1px solid var(--line); }
+header h1 { font-size: 15px; margin: 0; }
+.grow { flex: 1; } .muted { color: var(--muted); } .bad { color: var(--bad); } .ok { color: var(--ok); }
+main { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(300px, 420px) 1fr; }
+#list { overflow: auto; border-right: 1px solid var(--line); }
+#list input { position: sticky; top: 0; width: 100%; border-width: 0 0 1px; border-radius: 0; padding: 9px 14px; z-index: 1; }
+.row { display: grid; grid-template-columns: 46px 1fr auto; gap: 8px; padding: 7px 14px; border-bottom: 1px solid var(--line); cursor: pointer; }
+.row:hover { background: var(--chip); } .row.cur { background: var(--accent); color: var(--accent-ink); } .row.cur * { color: inherit; }
+.row small { display: block; }
+#edit { overflow: auto; padding: 14px; }
+.fields { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-bottom: 10px; }
+.fields label { display: flex; flex-direction: column; font-size: 12px; color: var(--muted); }
+.fields label input { color: var(--ink); font-size: 15px; }
+.ends { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+.end { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+.end h2 { font-size: 14px; margin: 0 0 8px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.scan { position: relative; background: #fff; }
+.scan img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.scan .wait { position: absolute; inset: 0; display: grid; place-items: center; color: #777; }
+.scan svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.scan rect { fill: rgba(120,120,120,.28); cursor: pointer; }
+.scan rect.in { fill: rgba(45,95,180,.10); } .scan rect.edge { fill: rgba(26,143,76,.32); stroke: #1a8f4c; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.scan rect:hover { stroke: #2d5fb4; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.picking .scan rect:hover { fill: rgba(224,106,0,.35); stroke: #e06a00; }
+#toast { position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); background: #222; color: #fff; padding: 9px 14px; border-radius: 8px; display: none; max-width: 90vw; }
+@media (max-width: 800px) { main { grid-template-columns: 1fr; grid-template-rows: 35vh 1fr; } #list { border-right: 0; border-bottom: 1px solid var(--line); } }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Sections</h1>
+  <a id="back" href="index.html">‹ review page</a>
+  <button id="undo" disabled title="undo the last change made here">Undo</button>
+  <button id="new" title="then click the line where the new section begins">New section…</button>
+  <span class="grow"></span>
+  <span id="status" class="muted"></span><span id="who"></span>
+</header>
+<main>
+  <section id="list"><input id="find" placeholder="find a section by number or name" aria-label="find a section"><div id="rows"></div></section>
+  <section id="edit"><p class="muted" id="msg">Loading the book…</p></section>
+</main>
+<div id="toast" role="status"></div>
+<script src="config.js"></script>
+<script src="lipi-core.js"></script>
+<script src="lipi-shared.js"></script>
+<script src="lipi-sections.js"></script>
+<script>
+"use strict";
+const $ = s => document.querySelector(s), core = window.LipiCore, LS = window.LipiSections;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const params = new URLSearchParams(location.search);
+const S = { ocr: null, idx: null, pages: new Map(), doc: null, base: null, rows: [], cur: null, view: {}, history: [], picking: false, items: [], cover: new Map(), img: null, save: null, user: null, api: null, printed: {} };
+async function fetchJSON(u) { const r = await fetch(u, { cache: "no-store" }); if (!r.ok) throw new Error(`${u}: ${r.status}`); return core.readJSONBlob(await r.blob()); }
+let tt; function toast(m) { const t = $("#toast"); t.textContent = m; t.style.display = "block"; clearTimeout(tt); tt = setTimeout(() => t.style.display = "none", 4500); }
+function status(m, cls) { $("#status").textContent = m; $("#status").className = cls || "muted"; }
+
+async function boot() {
+  let info = null;
+  try { const r = await fetch("api/book", { cache: "no-store" }); if (r.ok) info = await r.json(); } catch (e) {}
+  const sus = [], opt = async u => { try { return await fetchJSON(u); } catch (e) { return null; } };
+  let dec;
+  if (info) {
+    S.ocr = await fetchJSON(info.files["ocr.json.gz"]);
+    S.base = info.files["sections.json"] ? await fetchJSON(info.files["sections.json"]) : null;
+    if (info.files["suspects.json"]) sus.push(await opt(info.files["suspects.json"]));
+    for (const u of info.suggestions || []) sus.push(await opt(u));
+    dec = info.files["decisions.json"] ? await opt(info.files["decisions.json"]) : null;
+    S.printed = ((info.files["pages.json"] && await opt(info.files["pages.json"])) || {}).printed || {};
+    S.img = n => `book/pages/${String(n).padStart(4, "0")}.jpg`;
+    S.save = async () => {
+      const r = await fetch("api/sections", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(S.doc) });
+      if (!r.ok) throw new Error((await r.json()).error || r.status);
+    };
+  } else {
+    const book = params.get("book"), cfg = window.LIPI_CONFIG || {};
+    if (!book || !cfg.supabaseUrl) { $("#msg").textContent = "Open this page from a book's review page."; return; }
+    S.api = await LipiShared.create(cfg);
+    const who = async () => { S.user = await S.api.user(); showWho(); };
+    await who(); S.api.onAuth(who);
+    const b = S.api.bookBase(book), key = book + LS.SUFFIX;
+    const files = await Promise.all([fetchJSON(b + "ocr.json.gz"), opt(b + "sections.json"), opt(b + "suspects.json"), opt(b + "suggestions/index.json"), opt(b + "pages.json"), S.api.load(key), S.api.load(book)]);
+    S.ocr = files[0]; S.base = files[1]; sus.push(files[2]); S.printed = (files[4] || {}).printed || {};
+    for (const n of (files[3] || {}).files || []) sus.push(await opt(b + "suggestions/" + n));
+    S.rows = files[5].rows;
+    dec = { items: Object.fromEntries(files[6].rows.filter(r => !r.deleted).map(r => [r.key, r.doc])) };
+    S.img = n => `${b}pages/${String(n).padStart(4, "0")}.jpg`;
+    S.save = async before => {
+      const rows = LS.diff(before, S.doc);
+      await S.api.upsert(key, rows);
+      for (const [k, doc] of Object.entries(rows)) setRow({ key: k, doc, deleted: false });
+    };
+    S.api.subscribe(key, row => {
+      if (S.user && row.updated_by && row.updated_by.toLowerCase() === S.user.name.toLowerCase()) return;
+      setRow(row); S.doc = LS.merge(S.base, S.rows, S.idx); S.history = []; render();
+      toast(`@${row.updated_by || "someone"} changed section ${row.key}`);
+    });
+  }
+  S.idx = core.indexWords(S.ocr);
+  S.ocr.pages.forEach(p => S.pages.set(p.n, p));
+  S.doc = LS.merge(S.base || { book: S.ocr.book, sections: [], skip: [] }, S.rows, S.idx);
+  for (const [k, d] of Object.entries((dec || { items: {} }).items)) (d.words || [k]).forEach(w => S.cover.set(w, k));
+  const seen = new Set();
+  for (const d of sus) for (const it of (d || { items: [] }).items) { const k = it.words.join(); if (!seen.has(k) && S.idx.has(it.words[0])) { seen.add(k); S.items.push(it.words); } }
+  $("#title").textContent = `${S.ocr.title || S.ocr.book}: sections`;
+  const want = params.get("section");
+  S.cur = (S.doc.sections.find(s => s.id === want) || S.doc.sections[0] || {}).id || null;
+  resetView(); render();
+  const c = document.querySelector(".row.cur"); if (c) c.scrollIntoView({ block: "center" });
+}
+function setRow(r) { S.rows = S.rows.filter(x => x.key !== r.key).concat(r); }
+function showWho() {
+  const el = $("#who"); el.innerHTML = "";
+  if (S.user) { el.textContent = S.user.role ? `@${S.user.name} (${S.user.role})` : `@${S.user.name}: read-only, not a reviewer`; return; }
+  const b = document.createElement("button"); b.className = "primary"; b.textContent = "Sign in with GitHub"; b.onclick = () => S.api.signIn(); el.append(b);
+}
+function canEdit() {
+  if (!S.api || (S.user && S.user.role)) return true;
+  toast(S.user ? `@${S.user.name} is not on the reviewers list` : "Sign in with GitHub to change sections"); return false;
+}
+
+// ---------------------------------------------------------------- changes
+let saving = Promise.resolve();
+function change(fn) {
+  if (!canEdit()) return false;
+  const before = JSON.parse(JSON.stringify(S.doc)), cur = S.cur;
+  if (fn() === false) { S.doc = before; return false; }
+  S.doc = LS.merge(S.doc, [], S.idx);
+  if (JSON.stringify(before) === JSON.stringify(S.doc)) { render(); return false; }
+  S.history.push([before, cur]);
+  store(before); render(); return true;
+}
+function store(before) {
+  status("saving…");
+  saving = saving.then(() => S.save(before)).then(() => status(`saved ${new Date().toTimeString().slice(0, 5)}`, "ok"), e => status(`NOT saved: ${e.message}`, "bad"));
+}
+$("#undo").onclick = () => {
+  if (!S.history.length || !canEdit()) return;
+  const now = S.doc, [doc, cur] = S.history.pop();
+  S.doc = doc; S.cur = cur; store(now); resetView(); render();
+};
+const cur = () => S.doc.sections.find(s => s.id === S.cur) || null;
+// the word before / after a word, over page ends, not counting skipped pages
+function step(id, dir) {
+  let [p, k] = S.idx.get(id); k += dir;
+  while (p && !p.words[k]) {
+    const i = S.ocr.pages.indexOf(p) + dir; p = S.ocr.pages[i];
+    while (p && (S.doc.skip.includes(p.n) || !p.words.length)) p = S.ocr.pages[S.ocr.pages.indexOf(p) + dir];
+    if (p) k = dir > 0 ? 0 : p.words.length - 1;
+  }
+  return p ? p.words[k].id : null;
+}
+function setEnd(which, line, page) {
+  const id = page.words[line.w[which === "from" ? 0 : 1]].id;
+  const ok = change(() => {
+    const s = cur(), i = S.doc.sections.indexOf(s), other = S.doc.sections[which === "from" ? i - 1 : i + 1];
+    const dir = which === "from" ? -1 : 1, touching = other && step(s[which], dir) === other[which === "from" ? "to" : "from"];
+    s[which] = id;
+    if (LS.cmp(LS.pos(S.idx, s.from), LS.pos(S.idx, s.to)) > 0) { toast("The section would end before it begins"); return false; }
+    // a neighbour that began or ended exactly here moves along, so nothing falls between the two
+    if (touching) {
+      const w = step(id, dir);
+      if (w) other[which === "from" ? "to" : "from"] = w;
+      if (LS.cmp(LS.pos(S.idx, other.from), LS.pos(S.idx, other.to)) > 0) { toast(`That would swallow section ${other.id}: remove it first`); return false; }
+    }
+  });
+  if (!ok) render();
+}
+function lineText(p, l) { return p.words.slice(l.w[0], l.w[1] + 1).map(w => w.t).join(" "); }
+function addAt(line, page) {
+  const id = page.words[line.w[0]].id, m = lineText(page, line).match(/^[^०-९]*([०-९](?:\s?[०-९]){0,3})\s*[.,]\s*([^\d०-९।॥|]{3,})/);
+  const guess = m ? m[1].replace(/\s/g, "").replace(/[०-९]/g, d => "०१२३४५६७८९".indexOf(d)) : "";
+  setPicking(false);
+  const no = (prompt("Number (or a short name) of the new section:", guess) || "").trim();
+  if (!no) return;
+  if (S.doc.sections.some(s => s.id === no)) return toast(`There is already a section ${no}`);
+  if (no.startsWith("@")) return toast("A section's number cannot begin with @");
+  const title = prompt("Title:", m ? m[2].trim() : ""); if (title === null) return;
+  change(() => {
+    const at = LS.pos(S.idx, id), R = LS.resolve(S.doc, S.idx), inside = R.find(at);
+    let to;
+    if (inside) {
+      const s = S.doc.sections.find(x => x.id === inside.id); to = s.to;
+      if (s.from === id) { toast(`Section ${s.id} already begins here`); return false; }
+      s.to = step(id, -1);
+    } else {
+      const next = R.list.find(s => LS.cmp(s.a, at) > 0), lastPage = S.ocr.pages.filter(p => p.words.length).pop();
+      to = next ? step(next.from, -1) : lastPage.words[lastPage.words.length - 1].id;
+    }
+    S.doc.sections.push({ id: no, title: title.trim(), from: id, to }); S.cur = no;
+  });
+  resetView(); render();
+}
+function removeCur() {
+  const s = cur(), i = S.doc.sections.indexOf(s), prev = S.doc.sections[i - 1];
+  const join = prev && step(s.from, -1) === prev.to;
+  if (!confirm(`Remove section ${s.id} ${s.title}?\n\n` + (join ? `Its text goes to ${prev.id} ${prev.title}.` : "Its text will be in no section.") + "\nNo decision is lost.")) return;
+  change(() => { if (join) prev.to = s.to; S.doc.sections.splice(i, 1); S.cur = (prev || S.doc.sections[0] || {}).id || null; });
+  resetView(); render();
+}
+function setField(k, v) {
+  v = v.trim();
+  change(() => {
+    const s = cur();
+    if (k === "id") {
+      if (!v || v.startsWith("@") || S.doc.sections.some(x => x !== s && x.id === v)) { toast("That number is empty or already used"); return false; }
+      S.cur = v;
+    }
+    s[k] = v; if (k === "note" && !v) delete s.note;
+  }) || render();
+}
+
+// ---------------------------------------------------------------- drawing
+function resetView() { const s = cur(); if (s && S.idx.has(s.from) && S.idx.has(s.to)) S.view = { from: S.idx.get(s.from)[0].n, to: S.idx.get(s.to)[0].n }; }
+function setPicking(on) { S.picking = on; document.body.classList.toggle("picking", on); $("#new").textContent = on ? "Click its first line (cancel)" : "New section…"; $("#new").classList.toggle("primary", on); }
+$("#new").onclick = () => { if (S.picking) return setPicking(false); if (canEdit()) { setPicking(true); toast("Go to its page in either scan, then click the line where the new section begins"); } };
+$("#find").oninput = () => renderList();
+function render() { $("#undo").disabled = !S.history.length; const b = params.get("book"); $("#back").href = "./?" + new URLSearchParams({ ...(b ? { book: b } : {}), ...(S.cur ? { section: S.cur } : {}) }); renderList(); renderEdit(); }
+function renderList() {
+  const R = LS.resolve(S.doc, S.idx), n = new Map(), q = $("#find").value.trim().normalize("NFC").replace(/[०-९]/g, d => "०१२३४५६७८९".indexOf(d));
+  let out = 0;
+  for (const ws of S.items) {
+    const k = S.cover.get(ws[0]);
+    if (k !== undefined && ws.every(w => S.cover.get(w) === k)) continue;
+    const s = R.find(LS.pos(S.idx, ws[0])); if (s) n.set(s.id, (n.get(s.id) || 0) + 1); else out++;
+  }
+  $("#rows").innerHTML = S.doc.sections.filter(s => !q || s.id.startsWith(q) || s.title.includes(q)).map(s => {
+    const a = S.idx.get(s.from), b = S.idx.get(s.to), bad = R.problems.get(s.id);
+    return `<div class="row${s.id === S.cur ? " cur" : ""}" data-id="${esc(s.id)}"><b>${esc(LS.deva(s.id))}</b><span>${esc(s.title)}<small class="${bad ? "bad" : "muted"}">${bad ? "⚠ " + esc(bad) : `p. ${a[0].n}${b[0].n !== a[0].n ? "–" + b[0].n : ""}`}${s.note ? " · " + esc(s.note) : ""}</small></span><span class="muted">${n.get(s.id) || 0} left</span></div>`;
+  }).join("") + `<p class="muted" style="padding:0 14px">${S.doc.sections.length} sections · ${out} places left outside them${S.doc.skip.length ? ` · pages in no section: ${S.doc.skip.join(", ")}` : ""} <button id="skipbtn">change pages…</button></p>`;
+  document.querySelectorAll(".row").forEach(r => r.onclick = () => { S.cur = r.dataset.id; resetView(); render(); });
+  $("#skipbtn").onclick = () => {
+    const v = prompt("PDF pages that belong to no section (a leaf scanned twice, for example), separated by commas:", S.doc.skip.join(", "));
+    if (v !== null) change(() => { S.doc.skip = [...new Set(v.split(/[\s,]+/).map(Number).filter(n => S.pages.has(n)))].sort((a, b) => a - b); });
+  };
+}
+function renderEdit() {
+  const s = cur(), el = $("#edit");
+  if (!s) { el.innerHTML = `<p class="muted">No sections yet. Run <code>lipi sections BOOK</code> to draft them from the printed headings, or add one with “New section…”.</p>`; if (!S.view.from) S.view = { from: S.ocr.pages[0].n, to: S.ocr.pages[0].n }; }
+  else el.innerHTML = `<div class="fields">
+      <label>Number<input id="f-id" size="6" value="${esc(s.id)}"></label>
+      <label style="flex:1;min-width:220px">Title<input id="f-title" value="${esc(s.title)}"></label>
+      <label style="flex:1;min-width:180px">Note<input id="f-note" value="${esc(s.note || "")}"></label>
+      <button id="f-rm">Remove…</button></div>
+    <p class="muted" style="margin-top:0">Click a line to make it the first, or the last, line of this section. A section that touches it moves along. Only the grouping changes: scans, OCR text and decisions stay as they are.</p>`;
+  el.insertAdjacentHTML("beforeend", `<div class="ends"><div class="end" id="e-from"></div><div class="end" id="e-to"></div></div>`);
+  if (s) { ["id", "title", "note"].forEach(k => $("#f-" + k).onchange = e => setField(k, e.target.value)); $("#f-rm").onclick = removeCur; }
+  drawEnd("from"); drawEnd("to");
+}
+function drawEnd(which) {
+  const s = cur(), n = S.view[which], p = S.pages.get(n), el = $("#e-" + which), pr = S.printed[String(n)];
+  el.innerHTML = `<h2>${which === "from" ? "Begins" : "Ends"} <span class="grow"></span><button data-d="-1" title="previous page">‹</button><span>p. ${n}${pr != null ? ` <span class="muted">(printed ${pr})</span>` : ""}</span><button data-d="1" title="next page">›</button></h2>
+    <div class="scan"><div class="wait">Loading page ${n}…</div></div>`;
+  el.querySelectorAll("[data-d]").forEach(b => b.onclick = () => { const i = S.ocr.pages.indexOf(p) + +b.dataset.d; if (S.ocr.pages[i]) { S.view[which] = S.ocr.pages[i].n; drawEnd(which); } });
+  const box = el.querySelector(".scan"), aspect = p.width && p.height ? p.height / p.width : 1.5;
+  box.style.paddingTop = aspect * 100 + "%";
+  const im = new Image(); im.onload = () => { const w = box.querySelector(".wait"); if (w) w.replaceWith(im); }; im.onerror = () => { const w = box.querySelector(".wait"); if (w) w.textContent = "no page image"; }; im.src = S.img(n); im.alt = "";
+  const NS = "http://www.w3.org/2000/svg", svg = document.createElementNS(NS, "svg"); svg.setAttribute("viewBox", "0 0 1000 1000"); svg.setAttribute("preserveAspectRatio", "none");
+  const a = s && LS.pos(S.idx, s.from), b = s && LS.pos(S.idx, s.to), skipped = S.doc.skip.includes(n);
+  for (const l of p.lines) {
+    if (!l.box) continue;
+    const r = document.createElementNS(NS, "rect"), [x0, y0, x1, y1] = l.box;
+    r.setAttribute("x", x0 * 1000); r.setAttribute("y", y0 * 1000); r.setAttribute("width", (x1 - x0) * 1000); r.setAttribute("height", (y1 - y0) * 1000);
+    const at = s && (which === "from" ? a : b), edge = at && at[0] === n && l.w[0] <= at[1] && at[1] <= l.w[1];
+    const inside = s && !skipped && LS.cmp(a, [n, l.w[1]]) <= 0 && LS.cmp([n, l.w[0]], b) <= 0;
+    r.setAttribute("class", edge ? "edge" : inside ? "in" : "");
+    const t = document.createElementNS(NS, "title"); t.textContent = lineText(p, l); r.append(t);
+    r.onclick = () => S.picking ? addAt(l, p) : s && setEnd(which, l, p);
+    svg.append(r);
+  }
+  box.append(svg);
+}
+boot().catch(e => { $("#msg").textContent = `Could not open the book: ${e.message}`; });
+</script>
+</body>
+</html>

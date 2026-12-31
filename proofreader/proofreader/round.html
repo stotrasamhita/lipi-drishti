@@ -442,7 +442,7 @@ document.addEventListener('click', e => {
   if (rd) { selectRound(rd.dataset.round); return; }
   if (c) { cat = c.dataset.cat; store.set('cat', cat); render(); }
   else if (st) { stat = st.dataset.stat; store.set('stat', stat); render(); }
-  else if (a) { const id = +a.closest('.edit').dataset.id; cur = id; decide(rows.find(r => r.id === id), a.dataset.act); }
+  else if (a) { const id = a.closest('.edit').dataset.id, r = rows.find(x => String(x.id) === id); cur = r.id; decide(r, a.dataset.act); }
 });
 $('#q').addEventListener('input', renderList);
 $('#chap').addEventListener('change', e => { chap = e.target.value; renderList(); });
@@ -450,7 +450,7 @@ $('#bulkOk').addEventListener('click', () => bulk('accept'));
 $('#bulkNo').addEventListener('click', () => bulk('reject'));
 document.addEventListener('keydown', e => {
   const fi = e.target.closest && e.target.closest('[data-fix]');
-  if (fi && e.key === 'Enter' && (fi.tagName !== 'TEXTAREA' || e.metaKey || e.ctrlKey)) { e.preventDefault(); const r = rows.find(x => x.id === +fi.dataset.fix); cur = r.id; decide(r, 'accept'); return; }
+  if (fi && e.key === 'Enter' && (fi.tagName !== 'TEXTAREA' || e.metaKey || e.ctrlKey)) { e.preventDefault(); const r = rows.find(x => String(x.id) === fi.dataset.fix); cur = r.id; decide(r, 'accept'); return; }
   if (/INPUT|TEXTAREA/.test(document.activeElement.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
   const r = rows.find(x => x.id === cur);
   if (e.key === 'j') move(1);

@@ -20,7 +20,7 @@ import sys, os, re
 import corpus
 from proofreader.text import clean, WORD_RE
 
-target = sys.argv[2:] or corpus.gold()
+target = corpus.targets(sys.argv[2:]) or corpus.gold()
 accepted = {l.split('#')[0].strip() for l in open(os.path.join(corpus.HERE, '..', 'accepted.txt'), encoding='utf-8')}
 FREE = ['सर्वमेतत्', 'एतत्', 'तत्', 'यत्', 'स्यात्', 'भवेत्', 'कुर्यात्', 'पठेत्', 'भजेत्', 'धारयेत्', 'भूयात्',
         'सोऽभवत्', 'अभवत्', 'आसीत्', 'तस्मात्', 'पश्चात्', 'कोपात्', 'दूरात्', 'पुरात्', 'सम्भ्रमात्', 'चेत्',

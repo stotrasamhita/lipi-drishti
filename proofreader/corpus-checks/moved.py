@@ -30,7 +30,7 @@ import corpus
 from proofreader.text import parse_file, clean, WORD_RE
 
 RARE, COMMON = 1, 10
-target = sys.argv[2:] or corpus.gold()
+target = corpus.targets(sys.argv[2:]) or corpus.gold()
 accepted = {l.split('#')[0].strip() for l in open(os.path.join(corpus.HERE, '..', 'accepted.txt'), encoding='utf-8')}
 C = '[\u0915-\u0939\u0958-\u095f]\u093c?'
 UNIT = re.compile(f'{C}्|{C}|[ा-ौॢॣ]|[ंःँ]|.')

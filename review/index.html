@@ -78,6 +78,9 @@ main { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(340px, 1fr)
 #stage canvas, #stage img { display: block; width: 100%; height: auto; }
 #stage svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 #stage svg rect { fill: transparent; stroke: none; cursor: pointer; vector-effect: non-scaling-stroke; }
+#stage svg rect.out { fill: rgba(236,234,228,.72); }
+#section { max-width: 300px; background: var(--chip); border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; }
+#secedit { color: var(--accent); font-size: 12px; }
 #stage svg rect:hover { stroke: #888; stroke-width: 1; }
 #stage svg rect.s1 { stroke: var(--sus1); stroke-width: 1.5; }
 #stage svg rect.s2 { stroke: var(--sus2); stroke-width: 2; }
@@ -87,6 +90,10 @@ main { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(340px, 1fr)
 #stage svg rect.doubt { fill: rgba(139,75,194,.15); stroke: #8b4bc2; stroke-width: 1.5; }
 #stage svg rect.cur { fill: rgba(45,95,180,.18); stroke: #2d5fb4; stroke-width: 3; }
 #stage svg text { font-family: "Noto Sans Devanagari", sans-serif; fill: #222; pointer-events: none; }
+.loading { position: absolute; inset: 0; color: #555; background: #f4f4f2; }
+.loading span { position: sticky; top: 35vh; display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 60px 0; }
+.loading i { width: 36px; height: 36px; border: 4px solid #ccc; border-top-color: #2d5fb4; border-radius: 50%; animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
 .noimage { position: absolute; top: 6px; right: 8px; font-size: 12px; color: #555; background: #fffbe8; border: 1px solid #e5d9a6; padding: 2px 8px; border-radius: 4px; }
 
 #panel { overflow: auto; padding: 12px 14px 60px; }
@@ -198,6 +205,7 @@ dialog table td { padding: 3px 10px 3px 0; vertical-align: top; }
     <span id="pagecount" class="muted"></span>
     <button id="nextpage" title="next page (])">›</button>
   </div>
+  <span id="secbox" hidden><select id="section" aria-label="section to review" title="review one section at a time"></select> <a id="secedit" href="sections.html" title="see and change where the sections begin and end">sections…</a></span>
   <button id="progressbtn" title="all decisions: summary, list, export"><span class="bar"><i id="barfill"></i></span><span id="progress"></span></button>
   <div class="chips" id="kinds" title="which kinds of suspect to go through"></div>
   <label class="toggle" title="after a decision, go to the next suspect still to decide"><input type="checkbox" id="auto"> auto-advance</label>
@@ -252,6 +260,7 @@ dialog table td { padding: 3px 10px 3px 0; vertical-align: top; }
 <script src="config.js"></script>
 <script src="lipi-core.js"></script>
 <script src="lipi-shared.js"></script>
+<script src="lipi-sections.js"></script>
 <script>
 "use strict";
 const $ = s => document.querySelector(s);
@@ -264,7 +273,7 @@ const S = {
   dec: null, cover: new Map(), page: 1, sel: [], curItem: null, history: [],
   kindsOff: new Set(), zoom: 1, auto: false,
   pdf: null, pdfUrl: null, pdfFile: null, images: new Map(), imageBase: null, imgCache: new Map(),
-  store: null, drawerFilter: null, drawerLimit: 300, printed: {},
+  store: null, drawerFilter: null, drawerLimit: 300, printed: {}, secBase: null, secRows: [], secs: null, sec: null,
 };
 try { S.auto = localStorage.getItem("lipi-drishti:auto") === "1"; } catch (e) {}
 $("#auto").checked = S.auto;
@@ -315,6 +324,7 @@ async function boot() {
       const dec = info.files["decisions.json"] ? await fetchJSON(info.files["decisions.json"]) : null;
       S.pdfUrl = info.pdf;
       if (info.files["pages.json"]) { try { S.printed = (await fetchJSON(info.files["pages.json"])).printed || {}; } catch (e) {} }
+      if (info.files["sections.json"]) { try { S.secBase = await fetchJSON(info.files["sections.json"]); } catch (e) {} }
       (info.images || []).forEach(n => S.images.set(parseInt(n, 10), `book/pages/${n}`));
       S.store = localStore();
       return start(ocr, sus, dec);
@@ -344,6 +354,8 @@ async function boot() {
           for (const n of names) { try { sus.push(await fetchJSON(base + "suggestions/" + n)); } catch (e) {} }
         } catch (e) {}
         try { S.printed = (await fetchJSON(base + "pages.json")).printed || {}; } catch (e) {}
+        try { S.secBase = await fetchJSON(base + "sections.json"); S.secRows = (await api.load(bookId + LipiSections.SUFFIX)).rows; } catch (e) {}
+        if (S.secBase) api.subscribe(bookId + LipiSections.SUFFIX, row => { S.secRows = S.secRows.filter(r => r.key !== row.key).concat(row); setSections(); buildKindChips(); render(); });
         S.imageBase = base + "pages/";
         S.store = sharedStore(api, bookId);
         const dec = await S.store.fetch(ocr);
@@ -396,8 +408,12 @@ function start(ocr, suspectDocs, decisions) {
   $("#title").textContent = ocr.title || ocr.book || "lipi-dṛṣṭi";
   document.title = `${ocr.book} · lipi-dṛṣṭi`;
   $("#pagecount").textContent = `/ ${ocr.pages.length ? ocr.pages[ocr.pages.length - 1].n : 0}`;
+  const want = new URLSearchParams(location.search).get("section");
+  setSections(want);
+  if (want && !S.sec) toast(`This book has no section ${want}: showing the whole book`);
   buildKindChips();
   $("#loader").style.display = "none";
+  if (S.sec) { enterSection(); showStore(); return; }
   const first = navItems().find(it => !spanDecision(it.words)) || navItems()[0];
   if (first) selectItem(first, false); else goPage(ocr.pages[0] ? ocr.pages[0].n : 1);
   showStore();
@@ -637,10 +653,50 @@ function describe(d) {
 }
 
 // ---------------------------------------------------------------- navigation
-function navItems() { return S.items.filter(it => it.kinds.some(k => !S.kindsOff.has(k))); }
+// Sections (sections.json, edited on sections.html) only choose what is shown and stepped through:
+// decisions are the book's, whichever section is open.
+function setSections(id = S.sec && S.sec.id) {
+  S.secs = S.secBase ? LipiSections.resolve(LipiSections.merge(S.secBase, S.secRows, S.idx), S.idx) : null;
+  if (S.secs && !S.secs.list.length) S.secs = null;
+  S.sec = S.secs && id ? S.secs.list.find(s => s.id === String(id)) || null : null;
+  S.items.forEach(it => { it.sec = S.secs ? S.secs.find(LipiSections.pos(S.idx, it.words[0])) : null; });
+  $("#secbox").hidden = !S.secs;
+  const sel = $("#section"); sel.innerHTML = "";
+  if (S.secs) for (const s of [null, ...S.secs.list]) { const o = document.createElement("option"); o.value = s ? s.id : ""; sel.append(o); }
+}
+function scopeItems() { return S.sec ? S.items.filter(it => it.sec === S.sec) : S.items; }
+function chooseSection(id) {
+  S.sec = S.secs && id ? S.secs.list.find(s => s.id === id) || null : null;
+  const u = new URL(location.href); S.sec ? u.searchParams.set("section", S.sec.id) : u.searchParams.delete("section");
+  history.replaceState(null, "", u);
+  buildKindChips();
+  if (S.sec) enterSection(); else render();
+}
+function enterSection() {
+  const list = navItems(), it = list.find(x => !spanDecision(x.words));
+  if (it) selectItem(it, true); else goPage(S.sec.a[0]);
+  if (S.sec.note) toast(`${LipiSections.deva(S.sec.id)} ${S.sec.title}: ${S.sec.note}`);
+}
+function nextSection() { const l = S.secs.list, n = l[l.indexOf(S.sec) + 1]; if (n) chooseSection(n.id); else toast("That was the last section"); }
+function renderSections() {
+  if (!S.secs) return;
+  const left = new Map(); let all = 0;
+  for (const it of S.items) if (!spanDecision(it.words)) { all++; if (it.sec) left.set(it.sec, (left.get(it.sec) || 0) + 1); }
+  const sel = $("#section");
+  [null, ...S.secs.list].forEach((s, i) => {
+    const n = s ? left.get(s) || 0 : all;
+    sel.options[i].textContent = s ? `${LipiSections.deva(s.id)} ${s.title} · ${n ? n + " left" : "✓"}` : `Whole book · ${n} left`;
+  });
+  sel.value = S.sec ? S.sec.id : "";
+  const q = new URLSearchParams(location.search); S.sec ? q.set("section", S.sec.id) : q.delete("section");
+  $("#secedit").href = "sections.html?" + q;
+}
+$("#section").onchange = e => { e.target.blur(); chooseSection(e.target.value); };
+
+function navItems() { return scopeItems().filter(it => it.kinds.some(k => !S.kindsOff.has(k))); }
 function buildKindChips() {
   const counts = {};
-  S.items.forEach(it => it.kinds.forEach(k => counts[k] = (counts[k] || 0) + 1));
+  scopeItems().forEach(it => it.kinds.forEach(k => counts[k] = (counts[k] || 0) + 1));
   const box = $("#kinds"); box.innerHTML = "";
   for (const [k, n] of Object.entries(counts).sort((a, b) => b[1] - a[1])) {
     const b = document.createElement("button");
@@ -668,7 +724,11 @@ function stepAll(dir) {
 }
 function nextToDo() {
   const list = navItems().filter(it => !spanDecision(it.words));
-  if (!list.length) { toast("Every suspect shown is decided 🎉"); return false; }
+  if (!list.length) {
+    if (S.sec) toast(`Every suspect shown in ${LipiSections.deva(S.sec.id)} ${S.sec.title} is decided 🎉`, [["Next section", nextSection]]);
+    else toast("Every suspect shown is decided 🎉");
+    return false;
+  }
   const a = anchorId();
   const t = (a && list.find(it => cmpPos(it.words[0], a) > 0)) || list[0];
   selectItem(t, true);
@@ -736,10 +796,14 @@ async function drawPage() {
   const token = ++drawToken;
   const p = S.pagesByN.get(S.page);
   const stage = $("#stage");
+  let aspect = p && p.width && p.height ? p.height / p.width : 1.414;
+  // never leave the previous page up (its boxes are clickable) while this one's image is fetched;
+  // an image already in the cache replaces this before the browser paints it
+  stage.innerHTML = `<div style="padding-top:${aspect * 100}%"></div><div class="loading" role="status"><span><i></i>Loading page ${S.page}…</span></div>`;
+  applyZoom();
   const im = await pageImage(S.page);
   if (token !== drawToken) return;
   stage.innerHTML = "";
-  let aspect = p && p.width && p.height ? p.height / p.width : 1.414;
   if (im) {
     stage.appendChild(im instanceof HTMLCanvasElement ? cloneCanvas(im) : im.cloneNode());
     aspect = (im.naturalHeight || im.height) / (im.naturalWidth || im.width);
@@ -782,13 +846,14 @@ function updateOverlay(scroll) {
   const p = S.pagesByN.get(S.page);
   if (!p) return;
   const susp = new Map();
-  for (const it of S.items) if (it.page === S.page && it.kinds.some(k => !S.kindsOff.has(k))) it.words.forEach(w => susp.set(w, Math.max(susp.get(w) || 0, it.score)));
+  for (const it of scopeItems()) if (it.page === S.page && it.kinds.some(k => !S.kindsOff.has(k))) it.words.forEach(w => susp.set(w, Math.max(susp.get(w) || 0, it.score)));
   const sel = new Set(S.sel);
   let first = null;
   document.querySelectorAll("#stage svg rect").forEach(r => {
     const id = r.dataset.id;
     const d = S.cover.has(id) ? S.dec.items[S.cover.get(id)] : null;
     let cls = d ? d.status : susp.has(id) ? scoreClass(susp.get(id)) : "";
+    if (S.sec && !S.secs.has(S.sec, [S.page, S.idx.get(id)[1]])) cls = "out";
     if (sel.has(id)) { cls = "cur"; first = first || r; }
     r.setAttribute("class", cls);
   });
@@ -812,9 +877,10 @@ function deva(s) { return `<span class="deva">${esc(show(s))}</span>`; }
 
 function render() {
   $("#pageno").value = S.page;
-  const total = S.items.length, done = S.items.filter(it => spanDecision(it.words)).length;
+  const scope = scopeItems(), total = scope.length, done = scope.filter(it => spanDecision(it.words)).length;
   const n = Object.keys(S.dec.items).length;
-  $("#progress").textContent = `${done} / ${total} suspects decided · ${n} decisions`;
+  $("#progress").textContent = S.sec ? `${total - done} left · ${done} / ${total} decided in this section` : `${done} / ${total} suspects decided · ${n} decisions`;
+  renderSections();
   $("#barfill").style.width = (total ? 100 * done / total : 0) + "%";
   updateOverlay();
   renderCard();
@@ -977,8 +1043,8 @@ function toast(msg, actions = []) {
 
 function renderPageList() {
   const ul = $("#pagelist");
-  const its = S.items.filter(it => it.page === S.page);
-  $("#pagelisthead").textContent = `${pageLabel(S.page)}: ${its.length} suspect${its.length === 1 ? "" : "s"}`;
+  const its = scopeItems().filter(it => it.page === S.page);
+  $("#pagelisthead").textContent = `${pageLabel(S.page)}: ${its.length} suspect${its.length === 1 ? "" : "s"}${S.sec ? " in this section" : ""}`;
   ul.innerHTML = "";
   for (const it of its) {
     const d = spanDecision(it.words);
@@ -1118,7 +1184,12 @@ $("#help").onclick = () => $("#helpdlg").showModal();
 window.addEventListener("resize", () => { applyZoom(); if (S.sel.length) renderCard(); });
 
 function prevNextPage(dir) {
-  const ns = S.ocr.pages.map(p => p.n), i = ns.indexOf(S.page);
+  let ns = S.ocr.pages.map(p => p.n), i = ns.indexOf(S.page);
+  if (S.sec) {
+    ns = ns.filter(n => n >= S.sec.a[0] && n <= S.sec.b[0] && !S.secs.skip.has(n)); i = ns.indexOf(S.page);
+    if (i < 0) return goPage(dir > 0 ? ns.find(n => n > S.page) || ns[ns.length - 1] : [...ns].reverse().find(n => n < S.page) || ns[0]);
+    if (!ns[i + dir]) return toast(dir > 0 ? "This section ends on this page" : "This section begins on this page", dir > 0 ? [["Next section", nextSection]] : []);
+  }
   goPage(ns[Math.max(0, Math.min(ns.length - 1, i + dir))]);
 }
 function moveWord(dir, extend) {

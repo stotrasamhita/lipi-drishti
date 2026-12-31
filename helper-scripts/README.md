@@ -327,9 +327,13 @@ reassemble — which makes it much the easier of the two:
 
 * `k` क, `%` ख, `g` ग … full consonants, with the inherent *a*;
 * `K` क्, `N` न्, `S` स् … half forms, in the capitals;
+* several marks come in width-matched variants, chosen to fit the letter: four of ु, three of
+  ी, four of े and four of ै (`w ì ¯ Ÿ`, the last the wide one, over भ, ठ, ढ);
 * about 90 one-byte conjuncts: `¶` ग्न, `˜` ह्म, `≈` श्र, `∑` ष्ट, `’` कृ, `£` क्र, `¤` ङ्क्त;
 * `;` ा, `u` ु, `e` े, `'` ं, `"` ः, `(` ्, `å` ऽ, `[` ्र under the cluster;
-* digits print as Devanāgarī (`1` is १), and `)` is a daṇḍa.
+* digits print as Devanāgarī (`1` is १), and `)` is a daṇḍa;
+* `ã` is the **jihvāmūlīya** ᳵ, the visarga before क and ख (`kã%net(` is कᳵखनेत्); the
+  **upadhmānīya** ᳶ, its mate before प and फ, is in the second subset (below).
 
 Three things are not in reading order, and the script puts them right:
 
@@ -341,23 +345,51 @@ Three things are not in reading order, and the script puts them right:
   so `Xo` is शो, not श्ो. One ligature takes two codes (`ˇ_` is क्त, while `ˇ` alone is त्त),
   and a mark may stand between them (`xiˇ'_` is शक्तिं).
 
+Four pieces are drawn rather than spelled, and are put together again:
+
+* **ई is इ plus the hook that elsewhere is repha** (`îRx;¥;n(` is ईशाद्यान्; र्इ is not a
+  possible word), and **ू under a conjunct is ु plus a tail** (`ÓuU` is ह्लू).
+* **A mark drawn twice is one mark**: the anusvāra has width 0, so a second strike lands on
+  the first (`ipilipÔ''` is पिलिपिञ्जं, with one dot on the page).
+* **A virāma written after an anusvāra belongs to the consonant** (`m'(` is म्ं).
+
 Devanāgarī and roman runs are told apart by the size of the font's `/Differences`: the
 Devanāgarī subsets carry the whole 8-bit page (≥ 120 glyphs), the roman ones a few dozen.
 Roman lines (the running heads) are passed through as they are.
 
+Two things that only the page geometry can tell:
+
+* **A second Devanāgarī subset.** The face needs more than 256 slots, so Quark writes the
+  overflow as a subset of its own with a few glyphs and an encoding of its own — too small for
+  the `/Differences` test, and its glyph names say nothing. Its **widths** give it away: they
+  are in em units, so the same typeface at another size still gives the same numbers. A code
+  whose width differs from the main subset's is a re-encoded glyph and is looked up in `EXTRA`
+  (in the Agni Purāṇa there is one, the upadhmānīya, on p868); any other such code is reported
+  rather than guessed.
+* **A word space can be a move of the pen** rather than a space glyph, as in the Gita Press
+  books. A run that starts further right than the previous run ended, by half a space or more,
+  takes a space — unless it starts with a mark, which is the pen placing a mark on the letter
+  before it.
+
 ### How good it is
 
-The whole book decodes in three seconds to **932,623 Devanāgarī characters** over 25,786 lines.
+The whole book decodes in three seconds to **932,421 Devanāgarī characters** over 25,784 lines.
 
-* **Unresolved codes: 3, fifteen occurrences in all** (`Ÿ` 11, in `SpOÇŸv;po`; `â` and `ã`,
-  twice each, in mantra syllables). They are printed as they are and `--report` lists them.
-* **Structural audit: two flags in the whole book** — one doubled anusvāra (`पिलिपिञ्जंं`) and
-  one doubled vowel sign in a mantra (`ह्लुू`); no virāma before a vowel sign, no doubled
-  virāma, no line starting with a vowel sign.
+* **No unresolved codes.** The first pass left three (`Ÿ`, `â`, `ã`, fifteen occurrences); each
+  was read off the page and is now in the table — the wide ै, the second ्र, the jihvāmūlīya.
+  `--report` still lists anything the table does not cover.
+* **The structural audit is clean**: no doubled anusvāra, no two vowel signs together, no
+  virāma before a vowel sign, no doubled virāma, no line opening with a mātrā. The three flags
+  of the first pass (`पिलिपिञ्जंं`, `ह्लुू`, `विवर्जितमं्`) were all the decoder's, not the
+  print's, and are fixed.
+* **No Devanāgarī line carries stray Latin**, which is what a missed glyph or a misread font
+  would leave behind.
 * Pages 1, 35, 41 and 154 were read against the rendered page: identical, line for line,
-  including the Narasiṃha mantra's prose and the colophons. Where the print has a slip
-  (`सर्वतोऽनत` for `सर्वतोऽनन्त`, `इत्यदिमहापुराणे`), the slip is kept: this is a decoder, not
-  an editor.
+  including the Narasiṃha mantra's prose and the colophons; pages 99, 107, 430, 798, 868 and
+  947 were read for the points above. Where the print has a slip (`सर्वतोऽनत` for
+  `सर्वतोऽनन्त`, `इत्यदिमहापुराणे`, and `त्रिभिर्वषैर्` on p430 against `त्रिभिर्वर्षैर्` on
+  p441), the slip is kept: this is a decoder, not an editor. The stray anusvāra of
+  `विवर्जितम्ं` (p947) is the print's own too.
 
 ### Known limits
 
@@ -406,7 +438,9 @@ nothing else in `lipi-drishti`.
   pdfminer.six and fontTools: `python3 glyphnames2unicode.py BOOK.pdf > BOOK.txt`.
 * `README.md` — this file.
 * `tests/test_textchecks.py::test_glyph_names` (repo root) — its name and reordering rules.
-* `tests/test_chanakya.py` (repo root, not here) — the tests for both, `python3 -m pytest -q`.
+* `tests/test_chanakya.py` and `tests/test_vlc.py` (repo root, not here) — the tests for the
+  two decoders, `python3 -m pytest -q`. Every expected reading in them was taken off a printed
+  page, never from the decoder's own output.
 
 **The decoded books are not in `main`.** They sit on the `gitapress-text` branch, under
 `gitapress/mulam/` (clean root text) and `gitapress/full/` (every line, with `=== page N ===`

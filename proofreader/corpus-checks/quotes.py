@@ -13,7 +13,7 @@ import sys, os, re, difflib, collections
 import corpus
 
 ref = sys.argv[2] if len(sys.argv) > 2 else 'gita/gita.tex'
-target = sys.argv[3:] or [f for f in corpus.gold() if f != ref]
+target = corpus.targets(sys.argv[3:]) or [f for f in corpus.gold() if f != ref]
 DEV = re.compile('[ऀ-ॿ]')
 
 

@@ -74,7 +74,7 @@
       async books() {
         const { data, error } = await sb.from("books").select("id,title,created_at").order("created_at");
         if (error) throw new Error(error.message);
-        return data;
+        return data.filter(b => !b.id.includes("~"));   // "ID~sections": edits to a book's sections
       },
       async user() {
         const name = await currentName();

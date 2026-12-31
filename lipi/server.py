@@ -14,6 +14,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
+from .sections import SECTIONS_SCHEMA
 from .book import write_json
 
 REVIEW = Path(__file__).resolve().parent.parent / "review"
@@ -56,7 +57,7 @@ def make_handler(book, pdf=None):
                 return self._file(REVIEW / "index.html")
             if p == "/api/book":
                 files = {}
-                for name in ("ocr.json.gz", "suspects.json", "decisions.json", "pages.json"):
+                for name in ("ocr.json.gz", "suspects.json", "decisions.json", "pages.json", "sections.json"):
                     if (root / name).exists():
                         files[name] = f"/book/{name}"
                 sugg = sorted(str(x.relative_to(root)) for x in (root / "suggestions").glob("*.json")) if (root / "suggestions").exists() else []
@@ -82,15 +83,21 @@ def make_handler(book, pdf=None):
             return self._send(404, {"error": "not found"})
 
         def do_POST(self):
-            if urlparse(self.path).path != "/api/decisions":
+            path = urlparse(self.path).path
+            if path not in ("/api/decisions", "/api/sections"):
                 return self._send(404, {"error": "not found"})
             n = int(self.headers.get("Content-Length") or 0)
             try:
                 doc = json.loads(self.rfile.read(n).decode("utf-8"))
+                if path == "/api/sections":
+                    assert doc.get("schema") == SECTIONS_SCHEMA and isinstance(doc.get("sections"), list)
+                    with lock:
+                        write_json(book.sections_path, doc)
+                    return self._send(200, {"saved": len(doc["sections"])})
                 assert doc.get("schema", "").startswith("lipi-drishti/decisions@")
                 assert isinstance(doc.get("items"), dict)
             except Exception as e:
-                return self._send(400, {"error": f"bad decisions document: {e}"})
+                return self._send(400, {"error": f"bad document: {e}"})
             with lock:
                 write_json(book.decisions_path, doc)
             return self._send(200, {"saved": len(doc["items"])})

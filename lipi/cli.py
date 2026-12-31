@@ -245,6 +245,8 @@ def cmd_apply(a):
     ocr = read_json(book.ocr_path)
     dpath = Path(a.decisions) if a.decisions else book.decisions_path
     decisions = read_json(dpath) if dpath.exists() else apply.empty_decisions(ocr)
+    if a.section:
+        return _apply_section(a, book, ocr, decisions)
     text, valid, problems = apply.clean_text(ocr, decisions, markers=not a.plain, doubt_mark=a.doubt_mark)
     out = Path(a.out) if a.out else book.root / "clean.txt"
     out.write_text(text, encoding="utf-8")
@@ -257,6 +259,63 @@ def cmd_apply(a):
         print(f"  NOT applied {key}: {msg}")
     if problems:
         sys.exit(1)
+
+
+def _item_docs(book):
+    files = [book.suspects_path] + (sorted(book.suggestions_dir.glob("*.json")) if book.suggestions_dir.exists() else [])
+    return [read_json(f) for f in files if f.exists()]
+
+
+def _apply_section(a, book, ocr, decisions):
+    from . import sections
+
+    if not book.sections_path.exists():
+        sys.exit(f"{book.sections_path}: no sections yet; run `lipi sections {a.book}`")
+    doc = read_json(book.sections_path)
+    try:
+        text, problems = sections.section_text(ocr, decisions, doc, a.section, markers=not a.plain, doubt_mark=a.doubt_mark)
+    except KeyError:
+        sys.exit(f"no section {a.section}: `lipi sections {a.book}` lists them")
+    s = next(s for s in doc["sections"] if str(s["id"]) == a.section)
+    out = Path(a.out) if a.out else book.root / "sections" / f"{a.section}.txt"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(text, encoding="utf-8")
+    total, left = sections.counts(ocr, doc, _item_docs(book), decisions)[a.section]
+    print(f"wrote {out}: {s['id']} {s['title']}; {left} of {total} flagged places still to decide")
+    if s.get("note"):
+        print(f"  note: {s['note']}")
+    for msg in problems:
+        print(f"  problem: {msg}")
+
+
+def cmd_sections(a):
+    from . import apply, sections
+
+    book = Book(a.book)
+    ocr = read_json(book.ocr_path)
+    if a.draft or not book.sections_path.exists():
+        doc = sections.draft(ocr)
+        if not doc["sections"]:
+            sys.exit("no numbered headings found: write sections.json by hand (docs/FORMATS.md)")
+        out = book.sections_path if not book.sections_path.exists() else book.root / "sections.draft.json"
+        write_json(out, doc)
+        print(f"drafted {len(doc['sections'])} sections from the printed headings: {out}. Check it by eye.")
+    else:
+        doc = read_json(book.sections_path)
+    _, problems = sections.ranges(ocr, doc)
+    dec = read_json(book.decisions_path) if book.decisions_path.exists() else apply.empty_decisions(ocr)
+    n = sections.counts(ocr, doc, _item_docs(book), dec)
+    for s in doc["sections"]:
+        total, left = n.get(str(s["id"]), (0, 0))
+        print(f"{s['id']:>6}  {left:4} left of {total:4}  {s['from']}-{s['to']}  {s['title']}" + (f"  ({s['note']})" if s.get("note") else ""))
+    print(f"{len(doc['sections'])} sections; outside them: {n[None][1]} left of {n[None][0]}"
+          + (f"; pages skipped: {', '.join(map(str, doc['skip']))}" if doc.get("skip") else ""))
+    nums = sorted(int(s["id"]) for s in doc["sections"] if str(s["id"]).isdigit())
+    gaps = [str(v) for v in range(nums[0], nums[-1]) if v not in set(nums)] if nums else []
+    if gaps:
+        print(f"numbers with no section: {', '.join(gaps)}")
+    for msg in problems:
+        print(f"problem: {msg}")
 
 
 def cmd_auto(a):
@@ -276,13 +335,17 @@ def cmd_auto(a):
     added, printed, off = auto.resolve(ocr, dec)
     write_json(book.decisions_path, dec)
     if printed:
-        write_json(book.root / "pages.json", {"schema": "lipi-drishti/pages@1", "offset": off,
+        runs = auto.offset_runs(printed)
+        write_json(book.root / "pages.json", {"schema": "lipi-drishti/pages@1", "offset": off, "offsets": runs,
                                                "printed": {str(k): v for k, v in sorted(printed.items())}})
     print(f"{sum(added.values())} auto decisions added to {book.decisions_path} ({before} decisions were there)")
     for rule, n in sorted(added.items(), key=lambda kv: -kv[1]):
         print(f"  {n:5}  {rule}")
     if printed:
         print(f"  printed page numbers: {len(printed)} pages, PDF page − {off} (pages.json)")
+        if len(runs) > 1:
+            print("  the offset shifts (missing, repeated or unnumbered leaves?): "
+                  + ", ".join(f"{a}-{b}: {o}" for a, b, o in runs))
     declined = len(dec.get("auto_declined", []))
     if declined:
         print(f"  {declined} auto decision(s) you undid were not re-applied")
@@ -489,7 +552,13 @@ def main(argv=None):
     p.add_argument("--out")
     p.add_argument("--plain", action="store_true", help="no ### page markers")
     p.add_argument("--doubt-mark", default=" [?]", help="appended to an unsure reading (default ' [?]')")
+    p.add_argument("--section", help="only this section (id in sections.json): writes BOOK/sections/ID.txt")
     p.set_defaults(fn=cmd_apply)
+
+    p = sub.add_parser("sections", help="list the book's sections (stotras, chapters) and what is left in each; the first run drafts them from the printed headings")
+    p.add_argument("book")
+    p.add_argument("--draft", action="store_true", help="draft again, into sections.draft.json if there is a sections.json")
+    p.set_defaults(fn=cmd_sections)
 
     p = sub.add_parser("auto", help="auto-resolve the mechanical suspects (ASCII dandas, page numbers, running heads)")
     p.add_argument("book")

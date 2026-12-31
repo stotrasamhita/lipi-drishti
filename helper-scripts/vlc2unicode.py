@@ -25,6 +25,11 @@ Agni_Puranam.pdf.  Three things are not linear and need rebuilding:
     सर्गादिः), and `|` is repha and anusvara in one glyph;
   * a few ligatures take two codes (`ˇ_` is क्त).
 
+Two more are visible only in the page geometry: the face overflows 256 slots,
+so Quark writes a second subset with an encoding of its own, told from the
+roman faces by its glyph widths; and a word space can be a move of the pen
+rather than a space glyph.
+
 Usage:
     python3 vlc2unicode.py BOOK.pdf             whole book, page markers
     python3 vlc2unicode.py BOOK.pdf --pages 35  one page or a range (35-40)
@@ -83,6 +88,7 @@ POST = {";": "ा", "u": "ु", "⁄": "ु", "ë": "ु", "ü": "ु",
         "O": "ृ", "»": "ृ", "é": "ृ", "ø": "ॄ",
         "I": "ी", "°": "ी", "«": "ी",
         "e": "े", "º": "े", "π": "े", "É": "े", "w": "ै", "ì": "ै", "¯": "ै",
+        "\u0178": "ै",                   # a wide ऐ-sign, over भ, ठ, ढ, ष्ट्व
         "o": "ो", "*": "ौ"}
 
 # The vowel sign i, which this font writes before its consonant.
@@ -95,12 +101,28 @@ MARK = {"'": "ं", "˘": "ं", "÷": "ं", "\\": "ँ", '"': "ः",
         "å": "ऽ", "(": "्", "™": "्", "±": "्", ")": "।"}
 
 PUNCT = {" ": " ", ".": None}        # '.' is भ; a real stop never occurs here
-POSTBASE = {"[": "्र", "^": "्र", "‰": "्य"}    # drawn under the cluster
+POSTBASE = {"[": "्र", "^": "्र", "\u00e2": "्र",   # drawn under the cluster
+            "‰": "्य"}
+
+# Spacing symbols of their own: the two visarga allophones this edition prints
+# before a guttural (क, ख) and before a labial (प, फ).
+SPACING = {"\u00e3": "\u1cf5"}        # jihvamuliya; upadhmaniya: see EXTRA
 REPHA = {"R", "ú", "\u2039", "\u2265"}                   # र्, written after its syllable
 REPHA_ANUSVARA = {"|"}               # र् and ं in one glyph
 DIGITS = {str(n): chr(0x0966 + n) for n in range(10)}
 SKIP = {"\u2260"}                    # a thin kerning piece, drawn as nothing
-PASS = {"-", "(", ")"}               # real punctuation, left alone
+PASS = {"-", "(", ")", "\u1cf6"}     # real punctuation, left alone
+
+# The Devanagari face needs more than 256 slots, so Quark writes a second
+# subset for the few glyphs that do not fit, with an encoding of its own.  A
+# code whose width differs from the main subset's is one of those: this maps
+# (code, width) to the glyph the page actually shows.
+EXTRA = {(230, 452): "\u1cf6"}       # upadhmaniya, printed before प and फ
+
+# Pieces that belong to the letter before them: a gap in front of one of these
+# is the pen placing a mark, never a word space.
+HANGS_ON = (set(POST) | set(MARK) | set(POSTBASE) | REPHA | REPHA_ANUSVARA
+            | SKIP)
 
 # The roman faces are transliteration fonts: a few slots carry diacritics.
 ROMAN = {"\u0152": "\u0101", "\u00e5": "\u0101", "\u00a5": "\u012b",
@@ -113,7 +135,10 @@ def decode_roman(text):
 
 # अ followed by a vowel sign is one letter in Unicode.
 NORM = [("अा", "आ"), ("अै", "ऐ"), ("अौ", "औ"), ("अे", "ए"), ("अो", "ओ"),
-        ("ाे", "ो"), ("ाै", "ौ")]       # the font writes ो as ा + े
+        ("ाे", "ो"), ("ाै", "ौ"),       # the font writes ो as ा + े
+        ("ुू", "ू"),                     # ू under a conjunct: hook plus tail
+        ("ंं", "ं"),                     # the same mark struck twice, width 0
+        ("ं्", "्ं")]                    # the virama belongs to the consonant
 
 
 def decode(text, unknown=None):
@@ -186,9 +211,16 @@ def decode(text, unknown=None):
             cluster.append(POST.get(ch) if ch in POST else MARK[ch])
         elif ch in REPHA or ch in REPHA_ANUSVARA:
             flush()
-            cluster.insert(0, "र्")      # read before its own syllable
-            if ch in REPHA_ANUSVARA:
-                cluster.append("ं")
+            if ch in REPHA and cluster == ["इ"]:
+                cluster[0] = "ई"        # ई is drawn as इ plus that same hook
+            else:
+                cluster.insert(0, "र्")  # read before its own syllable
+                if ch in REPHA_ANUSVARA:
+                    cluster.append("ं")
+        elif ch in SPACING:
+            flush()
+            close()
+            out.append(SPACING[ch])
         elif ch in DIGITS:
             flush()
             close()
@@ -259,6 +291,28 @@ def is_devanagari(font):
     return len([d for d in diffs if not isinstance(d, int)]) >= 120
 
 
+def font_widths(font):
+    """code -> advance width, in 1/1000 em, so it does not depend on the size."""
+    first = int(font.get("/FirstChar", 0))
+    return {first + i: int(w) for i, w in enumerate(font.get("/Widths") or [])}
+
+
+def same_typeface(font, chars, main):
+    """Is this small subset the Devanagari face too?
+
+    A subset that holds only a handful of glyphs cannot be told apart by the
+    size of its /Differences, and the glyph names say nothing.  Its metrics do:
+    the widths are in em units, so the same typeface at another size still
+    gives the same numbers.  Only the codes the subset really draws count --
+    the rest of its /Widths is a filler value.
+    """
+    own = font_widths(font)
+    shared = [c for c in chars if c in own and c in main]
+    if len(shared) < 3:
+        return False
+    return sum(own[c] == main[c] for c in shared) >= 0.6 * len(shared)
+
+
 ESC = {b"n": b"\n", b"r": b"\r", b"t": b"\t", b"b": b"\b", b"f": b"\f"}
 
 
@@ -303,11 +357,31 @@ def page_lines(pg):
     """
     res = pg.get("/Resources", {})
     fonts = (res.get("/Font") or {})
-    tables, kinds = {}, {}
+    tables, kinds, widths = {}, {}, {}
+    main = {}
+    for ref in fonts.values():
+        f = ref.get_object()
+        if is_devanagari(f):
+            main = font_widths(f)
+            break
     for key, ref in fonts.items():
         f = ref.get_object()
-        tables[key] = font_chars(f)
-        kinds[key] = is_devanagari(f)
+        table = font_chars(f)
+        dev = is_devanagari(f)
+        if not dev and main and same_typeface(f, table, main):
+            dev = True                  # the second Devanagari subset
+            own = font_widths(f)
+
+            def reencoded(c, ch):
+                """A code this subset draws at another width is another glyph."""
+                if c not in own or c not in main or own[c] == main[c]:
+                    return ch
+                return EXTRA.get((c, own[c]), "\ufffd")
+
+            table = {c: reencoded(c, ch) for c, ch in table.items()}
+        tables[key] = table
+        kinds[key] = dev
+        widths[key] = font_widths(f)
     try:
         content = pg.get_contents().get_data()
     except Exception:
@@ -315,10 +389,11 @@ def page_lines(pg):
     if content[:2] == b"\x78\x9c":
         content = zlib.decompress(content)
 
-    runs = []                      # (y, x, is_devanagari, text)
+    runs = []                 # (y, x, is_devanagari, text, space_before)
     x = y = 0.0
     leading = 0.0
     font = None
+    pen = None                # where the previous run ended, in text units
     for m in TOK.finditer(content):
         tok = m.group(0)
         if tok.endswith(b"Tf"):
@@ -331,30 +406,41 @@ def page_lines(pg):
         elif tok.endswith(b"Tm"):
             x = float(m.group(4))
             y = float(m.group(5))
+            pen = None        # a new matrix: x is no longer comparable
         elif tok.endswith(b"TL"):
             leading = float(m.group(6))
         elif tok == b"T*":
             y -= leading
+            pen = None
         elif tok.endswith(b"Tj") or tok.endswith(b"TJ"):
             table = tables.get(font, {})
-            text = "".join(
-                "".join(table.get(c, chr(c)) for c in unescape(s[1:-1]))
-                for s in STR.findall(tok))
+            codes = [c for s in STR.findall(tok) for c in unescape(s[1:-1])]
+            text = "".join(table.get(c, chr(c)) for c in codes)
+            width = widths.get(font, {})
+            adv = sum(width.get(c, 0) for c in codes) / 1000.0
+            # Quark often makes a word space by moving the pen instead of
+            # drawing one, so a gap wider than half a space is a space.
+            gap = pen is not None and x - pen >= 0.5 * (width.get(32) or 250) / 1000.0
             if text:
-                runs.append((round(y, 1), x, kinds.get(font, False), text))
+                runs.append((round(y, 1), x, kinds.get(font, False), text, gap))
+            pen = x + adv
 
     lines = collections.defaultdict(list)
-    for n, (ry, rx, kind, text) in enumerate(runs):
-        lines[ry].append((n, kind, text))
+    for n, (ry, rx, kind, text, gap) in enumerate(runs):
+        lines[ry].append((n, kind, text, gap))
 
     out = []
     for ry in sorted(lines, reverse=True):          # top of the page first
         parts = sorted(lines[ry])                   # as written: Quark sets a
         joined, kind = [], parts[0][1]              # line left to right, and
-        for _, k, t in parts:                       # only the pen's x moves
+        for _, k, t, gap in parts:                  # only the pen's x moves
             if k != kind and joined:
                 out.append((kind, "".join(joined)))
                 joined, kind = [], k
+            if (gap and joined and not joined[-1].endswith(" ")
+                    and not t.startswith(" ")
+                    and not (k and t[:1] in HANGS_ON)):
+                joined.append(" ")
             joined.append(t)
         if joined:
             out.append((kind, "".join(joined)))

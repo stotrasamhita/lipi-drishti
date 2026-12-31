@@ -94,6 +94,38 @@ def span_text(page, idx):
     return "".join(w["t"] + w["brk"] for w in ws[:-1]) + ws[-1]["t"]
 
 
+LINE_HYPHEN = re.compile(r"(?<=[\u0900-\u0963\u0970-\u097F])[-–—]$")
+
+
+def unhyphen(text, brk, last=False):
+    """The first half of a word broken at a line end, without its hyphen; None if it is not one.
+
+    Vision seldom marks the break (HYPHEN, brk "-\\n"); usually the hyphen is just the word's last
+    character. `last`: the word ends its page, where the break after it is empty."""
+    if brk == "-\n":
+        return text
+    if (brk.endswith("\n") or last) and LINE_HYPHEN.search(text):
+        return text[:-1]
+    return None
+
+
+def whole_words(page):
+    """[(text, [word indices])]: the page's words, those broken at a line end joined. A half whose
+    other half is on the next page is left out."""
+    ws, out, k = page["words"], [], 0
+    while k < len(ws):
+        text, idx, half = "", [], True
+        while half and k < len(ws):
+            head = unhyphen(ws[k]["t"], ws[k]["brk"], last=k == len(ws) - 1)
+            half = head is not None
+            text += head if half else ws[k]["t"]
+            idx.append(k)
+            k += 1
+        if not half:
+            out.append((text, idx))
+    return out
+
+
 def page_is_deva(page):
     letters = "".join(w["t"] for w in page["words"])
     d = len(DEVA.findall(letters))
@@ -213,22 +245,23 @@ def check_layout(pages, col, min_repeat=3, edge_lines=2):
 def check_rare_repeat(pages, col, top=None):
     """Words that occur once in the book but differ from a frequent word by one character."""
     # Kept cheap: only for books with enough text to make frequency meaningful.
-    counts = Counter(w["t"] for p in pages for w in p["words"] if DEVA.search(w["t"]))
+    # A word broken at a line end counts as the whole word, never as its halves.
+    whole = [(p, whole_words(p)) for p in pages]
+    counts = Counter(t for _, ws in whole for t, _ in ws if DEVA.search(t))
     if sum(counts.values()) < 2000:
         return
     frequent = {t for t, c in counts.items() if c >= 5 and len(t) >= 4}
     by_len = defaultdict(list)
     for t in frequent:
         by_len[len(t)].append(t)
-    for p in pages:
-        for i, w in enumerate(p["words"]):
-            t = w["t"]
+    for p, ws in whole:
+        for t, idx in ws:
             if counts.get(t) != 1 or len(t) < 4:
                 continue
             near = [f for f in by_len.get(len(t), ()) if sum(a != b for a, b in zip(f, t)) == 1]
             if near:
                 near.sort(key=lambda f: -counts[f])
-                col.add(p, [i], "rare", 1.5,
+                col.add(p, idx, "rare", 1.5,
                         f"occurs once; {near[0]} occurs {counts[near[0]]}x", near[:3])
 
 

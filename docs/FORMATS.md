@@ -11,7 +11,8 @@ A book is a folder, normally `books/<id>/`:
 | `ocr.json.gz` | `normalize` | yes | derived from `raw/` (same input → same output) |
 | `suspects.json` | `suspects` | yes | regenerable at any time |
 | `suggestions/*.json` | `lipi proof` (proofreader.json), a proofreading pass | yes | regenerable / added per pass |
-| `pages.json` | `lipi auto` | yes | printed page numbers: `{"offset": 8, "printed": {"150": 142, ...}}` |
+| `pages.json` | `lipi auto` | yes | printed page numbers: `{"offset": 8, "offsets": [[first PDF page, last, offset], ...], "printed": {"150": 142, ...}}` |
+| `sections.json` | `lipi sections` (draft), then the editor | yes | named stretches of the book: stotras, chapters |
 | `decisions.json` | the review page | yes | **the work** |
 | `clean.txt`, `corrections.tsv` | `apply` | yes | derived from the files above |
 | `pages/*.jpg`, the PDF | `pages` | no | |
@@ -95,3 +96,14 @@ and may carry the text itself (`text/<vol>.json.gz`: chapters split into blocks)
 block on `review/text.html` (the main page sends `?book=ID` to the manifest's `review` page). Decisions use the same shared table and `decisions.json`, keyed by
 the row's `key`; `lipi publish` uploads the manifest, rounds and text, `lipi pull` brings the decisions home.
 `books/deivattin-kural/README.md` describes the row and decision formats.
+
+## sections.json (`lipi-drishti/sections@1`)
+
+```json
+{"schema": "lipi-drishti/sections@1", "book": "id", "skip": [130, 131],
+ "sections": [{"id": "410", "title": "आदित्यहृदयम्", "from": "p425.w25", "to": "p438.w5", "note": "optional"}]}
+```
+
+`from` and `to` are word ids, both included, so a section can begin or end inside a page. `skip` lists PDF pages in no
+section (a leaf scanned twice). Sections only group: raw OCR, flags and decisions know nothing of them, so
+changing a section never changes or loses a decision. `lipi/sections.py` and `review/lipi-sections.js` hold the same rules.
