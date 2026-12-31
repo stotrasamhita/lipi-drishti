@@ -76,3 +76,14 @@ better: < 0.5 flags 4% of words and catches 11% of the rows. Hence the low thres
 confidence is a weak signal for this kind of print. The known confusions, the proofreader checks and a
 reading against the page image matter more. Caveat: the rows are mostly word-check flags, not all
 confirmed errors.
+
+## Text books: notes on text.html (`proofreader/corpus-checks/textflags.py`, books/<id>/flags/)
+
+A text book (existing typed text, `kind: "spelling"`, deivattin-kural) has no OCR and so no suspects. Its
+checks are flags, shown under each block on `text.html`: one-letter slips and leftovers (`prose.py`),
+Sanskrit found in the Devanāgarī corpus (`goldverse.py`), a verse quoted differently elsewhere
+(`verses.py`), and a second copy of the text (`witness.py`). They are described, with what they found,
+in `proofreader/corpus-checks/METHODS.md` (27–31); tests in `tests/test_textchecks.py`. A flag never
+changes the text: "Use this" opens the reviewer's edit with the proposal in place, and the edit is a text
+decision like any other.
+

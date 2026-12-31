@@ -119,6 +119,62 @@ ins { background: var(--ins); color: var(--ins-ink); }
 .empty { color: var(--muted); padding: 40px 0; }
 .notice { margin: 10px 0; padding: 10px 12px; border-radius: 6px; background: var(--no-bg); color: var(--no); font-size: 14px; }
 
+/* sections, sub-sections, progress */
+.toc details { margin: 2px 0; }
+.toc summary { list-style: none; cursor: pointer; display: flex; gap: 6px; align-items: baseline; padding: 4px 6px; border-radius: 5px; }
+.toc summary::-webkit-details-marker { display: none; }
+.toc summary:hover { background: var(--hover); }
+.toc summary::before { content: "▸"; font-size: 10px; color: var(--muted); width: 10px; flex: none; }
+.toc details[open] > summary::before { content: "▾"; }
+.toc .sec-h { font: 600 13.5px/1.4 var(--tamil); }
+.toc .sec-h small { font: 500 11.5px var(--mono); color: var(--muted); margin-right: 4px; }
+.toc .sub-h { font: 13px/1.4 var(--tamil); color: var(--muted); }
+.toc details details { margin-left: 12px; }
+.toc details > a, .toc details > details { margin-left: 12px; }
+.toc .meta { margin-left: auto; font: 500 11px var(--ui); color: var(--muted); white-space: nowrap; }
+.bar { height: 3px; background: var(--line); border-radius: 2px; margin: 0 6px 4px 22px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--ok); }
+.toc a .dot.f { color: var(--accent); }
+.toc a .dot.r { color: var(--ok); }
+.toc a.done span:not(.dot):not(small) { color: var(--muted); }
+.navrow { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 13px; color: var(--muted); }
+.navrow label { display: flex; gap: 5px; align-items: center; cursor: pointer; }
+.navrow input { width: auto; }
+
+.flags { margin: 4px 0 2px; display: flex; flex-direction: column; gap: 4px; }
+.flag { border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; background: var(--surface);
+  padding: 6px 10px; font-size: 13.5px; }
+.flag.done { border-left-color: var(--ok); opacity: .75; }
+.flag.cur { outline: 2px solid var(--accent); outline-offset: 1px; }
+.flag .fh { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.flag .kind { font: 600 11px var(--ui); letter-spacing: .04em; text-transform: uppercase; color: var(--accent); }
+.flag.done .kind { color: var(--ok); }
+.flag .why { color: var(--ink); }
+.flag .why q { font-family: var(--tamil); quotes: none; }
+.flag .sug { font: 15.5px/1.8 var(--tamil); margin: 4px 0 2px; overflow-wrap: anywhere; }
+.flag .sug pre { font: 16px/1.8 var(--deva); margin: 2px 0; white-space: pre-wrap; }
+.flag .acts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; align-items: center; }
+.flag .acts .btn { padding: 2px 9px; font-size: 12.5px; }
+.flag .acts .muted { color: var(--muted); font-size: 12.5px; }
+.readbox { margin: 28px 0 0; padding: 12px 14px; border: 1px dashed var(--line); border-radius: 8px; display: flex; flex-wrap: wrap;
+  gap: 8px 14px; align-items: center; max-width: 46em; }
+.readbox .who { color: var(--muted); font-size: 13.5px; }
+.readbox.read { border-style: solid; border-color: var(--ok); }
+
+#progress h2 { font-size: 18px; margin: 18px 0 4px; }
+#progress table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+#progress th { text-align: left; font: 600 11.5px var(--ui); letter-spacing: .04em; color: var(--muted); padding: 6px 8px; border-bottom: 1px solid var(--line); }
+#progress td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+#progress td.t { font-family: var(--tamil); }
+#progress td.n { font: 13px var(--mono); text-align: right; white-space: nowrap; }
+#progress .pbar { width: 120px; height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+#progress .pbar i { display: block; height: 100%; background: var(--ok); }
+#progress tr.vol td { font-weight: 600; background: var(--hover); }
+#progress a { color: var(--accent); }
+.tablewrap { overflow-x: auto; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; color: var(--muted); margin: 8px 0; }
+.legend b { color: var(--accent); font: 600 11px var(--ui); text-transform: uppercase; letter-spacing: .04em; }
+
 #drawer { position: fixed; inset: 0 0 0 auto; width: min(520px, 100%); background: var(--surface); border-left: 1px solid var(--line);
   z-index: 20; display: flex; flex-direction: column; box-shadow: -8px 0 30px rgba(0,0,0,.15);
   padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); padding-right: env(safe-area-inset-right, 0px); }
@@ -153,6 +209,7 @@ ins { background: var(--ins); color: var(--ins-ink); }
 <div class="top">
   <a href="./">lipi-dṛṣṭi</a><span>·</span><span id="bookname">text</span><span>·</span>
   <a class="here" id="totext" href="#">Text</a><a id="tospell" href="#">Spelling</a>
+  <button class="link" id="toprog">Progress</button>
   <button class="link" id="openlist">All edits <span id="count"></span></button>
   <span class="store" id="store"></span>
   <span class="who" id="who"></span>
@@ -162,12 +219,16 @@ ins { background: var(--ins); color: var(--ins-ink); }
     <select id="vol" aria-label="Volume"></select>
     <button class="btn" id="navtoggle" hidden>Chapters</button>
     <input id="find" type="search" placeholder="Find a chapter" aria-label="Find a chapter">
+    <div class="navrow" id="navrow"><label><input type="checkbox" id="onlyflags"> only chapters with notes</label>
+      <label><input type="checkbox" id="onlyunread"> only unread</label>
+      <button class="btn" id="nextflag" title="The next block with an open note (n)">Next note ›</button></div>
     <div class="toc" id="toc"></div>
   </nav>
   <main>
-    <p class="intro">Read, and correct what is wrong: <b>Edit</b> a paragraph, verse or footnote and save it, or <b>Flag</b> it with a note when you are not sure. Typing mistakes, broken or joined words, punctuation, footnotes (<code>[^1]</code> marks where a note belongs). Spelling conventions (ச/ஸ/ஶ, ப்ர/பிர) are decided on the <a id="tospell2" href="#">spelling page</a>, so leave those as they are; Sanskrit verses go into Devanagari in a later pass. Nothing changes in the edition until the edits are applied, and every change is logged.</p>
+    <p class="intro">Read, and correct what is wrong: <b>Edit</b> a paragraph, verse or footnote and save it, or <b>Flag</b> it with a note when you are not sure. Typing mistakes, broken or joined words, punctuation, footnotes (<code>[^1]</code> marks where a note belongs). Spelling conventions (ச/ஸ/ஶ, ப்ர/பிர) are decided on the <a id="tospell2" href="#">spelling page</a>, so leave those as they are; Sanskrit verses go into Devanagari: where a verse was found in the StotraSamhita texts the Devanagari is proposed below it. <b>Notes</b> under a block are the machine's questions (a word found only here, the other copy of the text, a verse quoted differently elsewhere): <b>Use this</b> opens the edit with the proposal in place, <b>Not a mistake</b> closes the note. When you have read a whole chapter, mark it <b>read</b> at the end. Nothing changes in the edition until the edits are applied, and every change is logged.</p>
     <div class="notice" id="notice" hidden></div>
     <div id="chapter"><div class="empty">Loading the text…</div></div>
+    <div id="progress" hidden></div>
   </main>
 </div>
 <aside id="drawer" hidden aria-label="All edits">
@@ -194,12 +255,65 @@ const BOOK = params.get('book') || 'deivattin-kural';
 const LANG = { 'sa-taml': 'Sanskrit, in Tamil script', ta: 'Tamil verse', sa: 'Sanskrit' };
 
 let api = null, user = null, bases = [], vols = [], volCache = {}, vol = null, chap = null, items = {}, editing = null;
+let flagIdx = null, flagCache = {}, kindLabel = {}, fromFlag = null;   // machine notes (flags/<vol>.json)
+const SUB = 12;                                                       // chapters per sub-section in a long section
 
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show');
   clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('show'), 3200); }
 const canWrite = () => !!(user && user.role);
 const keyOf = (c, b) => `${c.id}.${b === 't' ? 't' : 'b' + (b + 1)}`;
 const textItems = () => Object.entries(items).filter(([k, d]) => d && d.kind === 'text');
+const me = () => user ? user.name.toLowerCase() : '';
+const readKey = (cid, who) => `${cid}.read.${who}`;
+const readers = cid => Object.entries(items).filter(([k, d]) => d && d.kind === 'read' && d.chapter === cid).map(([, d]) => d.who || '?');
+
+// ---------------------------------------------------------------- machine notes
+// A flag {id, key, kind, old, new, why}: old is text in block `key`. Its decision '<key>.x<id>' is
+// {kind: "flag", flag, chapter, status: "ok" (not a mistake) | "used" (the proposal went into an edit)}.
+const flagDecKey = f => `${f.key}.x${f.id}`;
+function blockSrc(c, key) {
+  const m = key.match(/\.(t|b(\d+))$/);
+  return m[1] === 't' ? c.title : c.blocks[+m[2] - 1];
+}
+function flagState(f, c) {               // 'open' | 'ok' | 'used' | 'fixed' | 'gone'
+  const src = blockSrc(c, f.key);
+  if (src == null || !src.includes(f.old)) return 'gone';     // the text has moved on since the checks ran
+  const d = items[flagDecKey(f)];
+  if (d) return d.status === 'used' ? 'used' : 'ok';
+  const t = items[f.key];
+  if (t && t.kind === 'text' && t.status === 'fix' && t.new != null && !t.new.includes(f.old)) return 'fixed';
+  return 'open';
+}
+const chapFlags = (v, cid) => (flagCache[v] || []).filter(f => f.key.startsWith(cid + '.'));
+const openFlags = (v, c) => chapFlags(v, c.id).filter(f => flagState(f, c) === 'open');
+function proposal(f, src) {             // the block with the flag's proposal in place, or null
+  if (f.new == null) return null;
+  if (f.old === src) return f.new;
+  const i = src.indexOf(f.old);
+  if (i < 0 || src.indexOf(f.old, i + 1) >= 0) return null;   // not found, or not once: the reviewer places it
+  return src.slice(0, i) + f.new + src.slice(i + f.old.length);
+}
+function flagsHTML(c, b) {
+  const key = keyOf(c, b), src = b === 't' ? c.title : c.blocks[b];
+  const fl = chapFlags(vol, c.id).filter(f => f.key === key);
+  if (!fl.length) return '';
+  return '<div class="flags">' + fl.map(f => {
+    const st = flagState(f, c); if (st === 'gone') return '';
+    const d = items[flagDecKey(f)], done = st !== 'open';
+    const sv = f.new != null ? textbookVerse(f.new) : null;
+    const sug = f.new == null || done ? '' : sv
+      ? `<div class="sug"><pre lang="sa">${esc(sv)}</pre></div>`
+      : `<div class="sug">${f.old.length < 300 ? diffHTML(f.old, f.new) : esc(f.new)}</div>`;
+    const state = st === 'ok' ? `checked by @${esc(d.who || '?')}: not a mistake` : st === 'used' ? `used by @${esc(d.who || '?')}` : st === 'fixed' ? 'fixed in the edit above' : '';
+    const acts = done
+      ? `<span class="muted">${state}</span>${d ? '<button class="btn" data-do="flagundo">Undo</button>' : ''}`
+      : `${f.new != null ? '<button class="btn primary" data-do="flaguse">Use this</button>' : '<button class="btn" data-do="flagedit">Edit the block</button>'}
+         <button class="btn" data-do="flagok">Not a mistake</button>`;
+    return `<div class="flag ${done ? 'done' : ''}" data-f="${esc(f.id)}" id="f-${esc(f.id)}"><div class="fh"><span class="kind">${esc(kindLabel[f.kind] || f.kind)}</span>
+      <span class="why">${esc(f.why).replace(/“([^”]*)”/g, '<q lang="ta">“$1”</q>')}</span></div>${sug}<div class="acts">${acts}</div></div>`;
+  }).join('') + '</div>';
+}
+function textbookVerse(s) { const v = s.match(/^```verse ?(\S*)\n([\s\S]*?)\n?```$/); return v ? v[2] : null; }
 
 // ---------------------------------------------------------------- word diff
 function diffHTML(a, b) {
@@ -236,7 +350,7 @@ function blockView(c, b) {
   const cls = d ? d.status : '';
   let body;
   if (editing === key) {
-    const cur = d && d.new != null ? d.new : src;
+    const cur = fromFlag && fromFlag.key === key ? fromFlag.text : d && d.new != null ? d.new : src;
     body = `<div class="ed"><textarea id="ta" lang="ta" spellcheck="false" aria-label="Corrected text">${esc(cur)}</textarea>
       <input id="tnote" value="${esc(d && d.note || '')}" placeholder="Note for the other reviewers (optional; say what is doubtful when flagging)" aria-label="Note">
       <div class="row"><button class="btn primary" data-do="save">Save edit</button><button class="btn doubt" data-do="flag">Flag as doubtful</button>
@@ -251,6 +365,7 @@ function blockView(c, b) {
         ${d.note ? `<span class="note">“${esc(d.note)}”</span>` : ''}${stale ? '<span class="stale">made on an earlier version of this text</span>' : ''}</div>`;
     }
   }
+  if (editing !== key) body += flagsHTML(c, b);
   const tools = `<div class="tools"><button class="btn" data-do="edit">Edit</button><button class="btn doubt" data-do="flagnow">Flag</button>${d ? '<button class="btn" data-do="undo">Undo</button>' : ''}</div>`;
   return `<div class="blk ${cls}${editing === key ? ' editing' : ''}" data-b="${b}" id="k-${esc(key)}">${tools}${body}</div>`;
 }
@@ -260,23 +375,55 @@ function renderChapter() {
   const all = V.chapters, i = all.indexOf(c);
   $('#chapter').innerHTML = `<div class="chead"><span class="num">${esc(c.id)}</span><span class="sec">${esc(si ? si.title : '')}</span>
       <span class="pager"><button class="btn" data-go="${i - 1}" ${i > 0 ? '' : 'disabled'}>‹ Previous</button><button class="btn" data-go="${i + 1}" ${i < all.length - 1 ? '' : 'disabled'}>Next ›</button></span></div>
-    <article lang="ta">${blockView(c, 't')}${c.blocks.map((_, b) => blockView(c, b)).join('')}</article>`;
+    <article lang="ta">${blockView(c, 't')}${c.blocks.map((_, b) => blockView(c, b)).join('')}</article>${readBox(c)}`;
   const ta = $('#ta');
   if (ta) { ta.style.height = Math.min(600, ta.scrollHeight + 4) + 'px'; ta.focus(); }
 }
-function renderToc() {
-  const V = volCache[vol]; if (!V) return;
-  const q = $('#find').value.trim();
+function readBox(c) {
+  const rs = readers(c.id), mine = rs.some(r => r.toLowerCase() === me()), n = openFlags(vol, c).length;
+  const who = rs.length ? `Read by ${rs.map(r => '@' + esc(r)).join(', ')}.` : 'Nobody has marked this chapter read yet.';
+  return `<div class="readbox ${rs.length ? 'read' : ''}"><span class="who">${who}${n ? ` ${n} note${n > 1 ? 's' : ''} still open above.` : ''}</span>
+    ${mine ? '<button class="btn" data-do="unread">Not read after all</button>' : '<button class="btn primary" data-do="read">I have read this chapter</button>'}
+    ${(() => { const all = volCache[vol].chapters, i = all.indexOf(c); return i < all.length - 1 ? `<button class="btn" data-go="${i + 1}">Next chapter ›</button>` : ''; })()}</div>`;
+}
+function chapMarks() {
   const marks = {};
   textItems().forEach(([k, d]) => { const id = k.replace(/\.(t|b\d+)$/, ''); marks[id] = marks[id] || { n: 0, d: 0 }; marks[id][d.status === 'doubt' ? 'd' : 'n']++; });
+  return marks;
+}
+// Sections from the text; a long section (more than 2 * SUB chapters) is split into runs of SUB chapters,
+// named by their first chapter: a way through the book, not an editorial division.
+function groups(V, s) {
+  const chs = V.chapters.filter(c => c.sec === s.n);
+  if (chs.length <= 2 * SUB) return [{ chs }];
+  const out = [];
+  for (let i = 0; i < chs.length; i += SUB) out.push({ label: `${chs[i].ch}–${chs[Math.min(i + SUB, chs.length) - 1].ch}`, first: chs[i].title, chs: chs.slice(i, i + SUB) });
+  return out;
+}
+function renderToc() {
+  const V = volCache[vol]; if (!V) return;
+  const q = $('#find').value.trim(), onlyF = $('#onlyflags').checked, onlyU = $('#onlyunread').checked;
+  const marks = chapMarks();
+  const keep = c => (!q || c.title.includes(q) || c.id.includes(q)) && (!onlyF || openFlags(vol, c).length) && (!onlyU || !readers(c.id).length);
+  const filtering = q || onlyF || onlyU;
+  const row = c => {
+    const mk = marks[c.id], nf = openFlags(vol, c).length, nr = readers(c.id).length;
+    return `<a href="?book=${encodeURIComponent(BOOK)}&ch=${c.id}" data-ch="${c.id}" class="${chap === c ? 'cur' : ''}${nr ? ' done' : ''}"><small>${c.ch}</small><span>${esc(c.title)}</span>${nf ? `<span class="dot f" title="open notes">${nf}●</span>` : ''}${mk && mk.n ? `<span class="dot">${mk.n}✎</span>` : ''}${mk && mk.d ? `<span class="dot d">${mk.d}?</span>` : ''}${nr ? `<span class="dot r" title="read">✓${nr > 1 ? nr : ''}</span>` : ''}</a>`;
+  };
+  const tally = chs => { const r = chs.filter(c => readers(c.id).length).length, f = chs.reduce((n, c) => n + openFlags(vol, c).length, 0); return { r, f, n: chs.length }; };
+  const meta = t => `<span class="meta">${t.r}/${t.n} read${t.f ? ` · ${t.f}●` : ''}</span>`;
+  const bar = t => `<div class="bar"><i style="width:${t.n ? Math.round(100 * t.r / t.n) : 0}%"></i></div>`;
   $('#toc').innerHTML = V.sections.map(s => {
-    const chs = V.chapters.filter(c => c.sec === s.n && (!q || c.title.includes(q) || c.id.includes(q)));
-    if (!chs.length) return '';
-    return `<h3>${s.n} · <span>${esc(s.title)}</span></h3>` + chs.map(c => {
-      const mk = marks[c.id];
-      return `<a href="?book=${encodeURIComponent(BOOK)}&ch=${c.id}" data-ch="${c.id}" class="${chap === c ? 'cur' : ''}"><small>${c.ch}</small><span>${esc(c.title)}</span>${mk ? `${mk.n ? `<span class="dot">${mk.n}✎</span>` : ''}${mk.d ? `<span class="dot d">${mk.d}?</span>` : ''}` : ''}</a>`;
+    const gs = groups(V, s), all = gs.flatMap(g => g.chs), shown = all.filter(keep);
+    if (!shown.length) return '';
+    const t = tally(all), here = chap && all.includes(chap);
+    const inner = gs.length === 1 ? shown.map(row).join('') : gs.map(g => {
+      const gs_ = g.chs.filter(keep); if (!gs_.length) return '';
+      const gt = tally(g.chs), gh = chap && g.chs.includes(chap);
+      return `<details ${gh || filtering ? 'open' : ''}><summary><span class="sub-h">${g.label} · ${esc(g.first)}</span>${meta(gt)}</summary>${gs_.map(row).join('')}</details>`;
     }).join('');
-  }).join('');
+    return `<details data-sec="${s.n}" ${here || filtering ? 'open' : ''}><summary><span class="sec-h"><small>${s.n}</small>${esc(s.title)}</span>${meta(t)}</summary>${bar(t)}${inner}</details>`;
+  }).join('') || '<p class="empty">No chapter matches.</p>';
 }
 function renderCount() {
   const t = textItems(), d = t.filter(([, x]) => x.status === 'doubt').length;
@@ -306,6 +453,7 @@ async function loadVol(v) {
     }
     if (!volCache[v]) throw new Error(`volume ${v} did not load (${err && err.message})`);
   }
+  if (!flagCache[v] && flagIdx) await loadFlags(v);
   vol = v; $('#vol').value = String(v);
 }
 async function openChapter(id, push) {
@@ -314,6 +462,7 @@ async function openChapter(id, push) {
   editing = null;
   $('#chapter').innerHTML = '<div class="empty">Loading…</div>';
   try { await loadVol(v); } catch (e) { $('#chapter').innerHTML = `<div class="empty">${esc(e.message)}</div>`; return; }
+  showProgress(false);
   chap = volCache[v].chapters.find(c => c.id === id) || volCache[v].chapters[0];
   ls.set('tx-ch:' + BOOK, chap.id);
   const url = `?book=${encodeURIComponent(BOOK)}&ch=${chap.id}`;
@@ -335,6 +484,70 @@ function confirmLeave() {
 function blockOfKey(key) {
   const m = key.match(/\.(t|b(\d+))$/), b = m[1] === 't' ? 't' : +m[2] - 1;
   return { b, src: b === 't' ? chap.title : chap.blocks[b] };
+}
+
+// ---------------------------------------------------------------- progress
+function showProgress(on) {
+  $('#progress').hidden = !on; $('#chapter').hidden = on; $('.intro').hidden = on;
+  $('#toprog').style.fontWeight = on ? '600' : '';
+}
+function renderProgress() {
+  if (!flagIdx || !flagIdx.outline) { $('#progress').innerHTML = '<p class="empty">No outline for this book yet (flags/index.json).</p>'; return; }
+  const dec = Object.values(items);
+  const readSet = new Set(dec.filter(d => d && d.kind === 'read').map(d => d.chapter));
+  const edits = {}; textItems().forEach(([k]) => { const c = k.replace(/\.(t|b\d+)$/, ''); edits[c] = (edits[c] || 0) + 1; });
+  const closed = new Set(Object.entries(items).filter(([k, d]) => d && d.kind === 'flag').map(([k]) => k));
+  const nflags = {}; (flagIdx.volumes || []).forEach(v => { nflags[v.vol] = v.flags; });
+  const fcount = (v, chs) => {                          // open notes, from the loaded volume if there, else from the decisions
+    const set = new Set(chs), fl = (flagCache[v] || []).filter(f => set.has(f.key.replace(/\.(t|b\d+)$/, '')));
+    if (volCache[v]) return chs.reduce((n, id) => { const c = volCache[v].chapters.find(x => x.id === id); return n + (c ? openFlags(v, c).length : 0); }, 0);
+    return flagCache[v] ? fl.filter(f => !closed.has(flagDecKey(f))).length : null;
+  };
+  const pb = (r, n) => `<div class="pbar" title="${r} of ${n}"><i style="width:${n ? Math.round(100 * r / n) : 0}%"></i></div>`;
+  let rows = '', T = { n: 0, r: 0 };
+  for (const V of flagIdx.outline) {
+    const all = V.sections.flatMap(s => s.chapters), r = all.filter(c => readSet.has(c)).length, e = all.reduce((n, c) => n + (edits[c] || 0), 0);
+    const f = fcount(V.vol, all); T.n += all.length; T.r += r;
+    rows += `<tr class="vol"><td class="n">${V.vol}</td><td>Volume ${V.vol}</td><td class="n">${r}/${all.length}</td><td>${pb(r, all.length)}</td><td class="n">${e || ''}</td><td class="n">${f == null ? (nflags[V.vol] || 0) + ' (all)' : f || ''}</td></tr>`;
+    for (const sec of V.sections) {
+      const rr = sec.chapters.filter(c => readSet.has(c)).length, ee = sec.chapters.reduce((n, c) => n + (edits[c] || 0), 0), ff = fcount(V.vol, sec.chapters);
+      const next = sec.chapters.find(c => !readSet.has(c)) || sec.chapters[0];
+      rows += `<tr><td class="n">${V.vol}.${sec.n}</td><td class="t"><a href="?book=${encodeURIComponent(BOOK)}&ch=${next}" data-ch="${next}">${esc(sec.title)}</a></td><td class="n">${rr}/${sec.chapters.length}</td><td>${pb(rr, sec.chapters.length)}</td><td class="n">${ee || ''}</td><td class="n">${ff || ''}</td></tr>`;
+    }
+  }
+  const legend = (flagIdx.kinds || []).map(k => `<span><b>${esc(k.label)}</b> ${esc(k.about)}</span>`).join('');
+  $('#progress').innerHTML = `<h2>Progress</h2><p class="intro"><b>${T.r}</b> of ${T.n} chapters read. A section's link opens its first unread chapter. Open notes are counted exactly for volumes you have opened, otherwise from the notes closed so far.</p>
+    <div class="legend">${legend}</div>
+    <div class="tablewrap"><table><thead><tr><th></th><th>Section</th><th>Read</th><th></th><th>Edits</th><th>Open notes</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="intro">Notes made ${esc(flagIdx.made || '')}${flagIdx.witness && flagIdx.witness.length ? `; volume ${flagIdx.witness.join(', ')} compared with a second copy of the text` : ''}.</p>`;
+}
+async function openProgress() {
+  if (editing && !confirmLeave()) return;
+  editing = null;
+  for (const v of vols.map(v => v.vol)) if (!flagCache[v]) { await loadFlags(v); }
+  showProgress(true); renderProgress(); window.scrollTo(0, 0);
+}
+async function loadFlags(v) {
+  for (const b of bases) {
+    try { const r = await fetch(b + 'flags/' + v + '.json', { cache: 'no-store' }); if (r.ok) { flagCache[v] = (await r.json()).flags || []; return; } } catch (e) {}
+  }
+  flagCache[v] = [];
+}
+async function nextFlag() {                // the next open note after the current position, across chapters
+  const order = volCache[vol].chapters, here = chap ? order.indexOf(chap) : 0;
+  const cur = document.querySelector('.flag.cur'), curId = cur && cur.dataset.f;
+  const inChap = c => chapFlags(vol, c.id).filter(f => flagState(f, c) === 'open');
+  let list = inChap(chap), i = curId ? list.findIndex(f => f.id === curId) + 1 : 0;
+  if (i < list.length) return focusFlag(list[i]);
+  for (let k = here + 1; k < order.length; k++) {
+    const l = inChap(order[k]); if (l.length) { await openChapter(order[k].id, true); return focusFlag(l[0]); }
+  }
+  toast('No more open notes in this volume');
+}
+function focusFlag(f) {
+  document.querySelectorAll('.flag.cur').forEach(e => e.classList.remove('cur'));
+  const el = document.getElementById('f-' + f.id); if (!el) return;
+  el.classList.add('cur'); el.scrollIntoView({ block: 'center' });
 }
 
 // ---------------------------------------------------------------- decisions
@@ -360,28 +573,35 @@ function guard() {
   toast(!api ? 'The shared database is unavailable' : user ? `@${user.name} is not on the reviewers list: ask the editor to add you` : 'Sign in with GitHub to edit');
   return false;
 }
-async function put(key, doc) {
-  const prev = items[key];
-  if (doc) items[key] = { ...doc, who: user.name }; else delete items[key];
-  editing = null; renderChapter(); renderToc(); renderCount();
+const put = (key, doc) => putMany({ [key]: doc });
+async function putMany(docs) {             // {key: doc, or null to undo}
+  const prev = {};
+  for (const [k, d] of Object.entries(docs)) { prev[k] = items[k]; if (d) items[k] = { ...d, who: user.name }; else delete items[k]; }
+  editing = null; fromFlag = null; rerender();
+  const up = Object.fromEntries(Object.entries(docs).filter(([, d]) => d)), del = Object.keys(docs).filter(k => !docs[k]);
   try {
-    if (doc) await api.upsert(BOOK, { [key]: doc }); else await api.remove(BOOK, [key]);
+    if (Object.keys(up).length) await api.upsert(BOOK, up);
+    if (del.length) await api.remove(BOOK, del);
     showStore(true, `saved ${new Date().toTimeString().slice(0, 5)}`);
   } catch (e) {
-    if (prev) items[key] = prev; else delete items[key];
-    renderChapter(); renderToc(); renderCount();
+    for (const [k, d] of Object.entries(prev)) { if (d) items[k] = d; else delete items[k]; }
+    rerender();
     showStore(false, e.message); toast('Not saved: ' + e.message);
   }
 }
+function rerender() { if (!$('#progress').hidden) renderProgress(); else renderChapter(); renderToc(); renderCount(); }
 function save(status) {
   const key = editing, { b, src } = blockOfKey(key), ta = $('#ta'), note = $('#tnote').value.trim();
   let text = ta.value.replace(/\r/g, '');
   text = b === 't' ? text.replace(/\s+/g, ' ').trim() : text.replace(/\n{2,}/g, '\n').trim();
   if (!text && status === 'fix') { toast('An empty block would delete it: flag it with a note instead'); return; }
-  if (status === 'fix' && text === src) { const d = items[key]; if (d) return put(key, null); editing = null; renderChapter(); return; }
+  if (status === 'fix' && text === src) { const d = items[key]; if (d) return put(key, null); editing = null; fromFlag = null; renderChapter(); return; }
   if (status === 'doubt' && !note) { toast('Say what is doubtful in the note'); $('#tnote').focus(); return; }
-  put(key, { kind: 'text', chapter: chap.id, block: b === 't' ? 't' : b + 1, old: src, new: text === src ? null : text,
-             status, note, at: new Date().toISOString() });
+  const docs = { [key]: { kind: 'text', chapter: chap.id, block: b === 't' ? 't' : b + 1, old: src, new: text === src ? null : text,
+                          status, note, at: new Date().toISOString() } };
+  if (fromFlag && fromFlag.key === key && status === 'fix')
+    docs[flagDecKey(fromFlag.f)] = { kind: 'flag', flag: fromFlag.f.id, flagkind: fromFlag.f.kind, chapter: chap.id, status: 'used', at: new Date().toISOString() };
+  putMany(docs);
 }
 
 document.addEventListener('click', e => {
@@ -391,21 +611,43 @@ document.addEventListener('click', e => {
   const k = t.closest('#edlist a'); if (k) { e.preventDefault(); $('#drawer').hidden = true; const key = k.dataset.key;
     openChapter(items[key].chapter, true).then(() => { const el = document.getElementById('k-' + key); if (el) el.scrollIntoView({ block: 'center' }); }); return; }
   const btn = t.closest('[data-do]'); if (!btn) return;
-  const blk = btn.closest('.blk'), b = blk.dataset.b === 't' ? 't' : +blk.dataset.b, key = keyOf(chap, b);
   const act = btn.dataset.do;
+  if (act === 'read' || act === 'unread') {
+    if (!guard()) return;
+    return put(readKey(chap.id, me()), act === 'read' ? { kind: 'read', chapter: chap.id, at: new Date().toISOString() } : null);
+  }
+  const blk = btn.closest('.blk'), b = blk.dataset.b === 't' ? 't' : +blk.dataset.b, key = keyOf(chap, b);
+  const fe = btn.closest('.flag'), f = fe && chapFlags(vol, chap.id).find(x => x.id === fe.dataset.f);
+  if (f && (act === 'flaguse' || act === 'flagedit')) {
+    if (!guard() || (editing && editing !== key && !confirmLeave())) return;
+    const src = b === 't' ? chap.title : chap.blocks[b], d = items[key], base = d && d.new != null ? d.new : src;
+    const p = act === 'flaguse' ? proposal(f, base) : null;
+    if (act === 'flaguse' && p == null) toast('Place the change by hand: the words occur more than once here');
+    fromFlag = { key, f, text: p != null ? p : base };
+    editing = key; renderChapter();
+    const n = $('#tnote'); if (n && !n.value) n.value = `${kindLabel[f.kind] || f.kind}: ${f.why}`.slice(0, 300);
+    return;
+  }
+  if (f && act === 'flagok') { if (guard()) put(flagDecKey(f), { kind: 'flag', flag: f.id, flagkind: f.kind, chapter: chap.id, status: 'ok', at: new Date().toISOString() }); return; }
+  if (f && act === 'flagundo') { if (guard()) put(flagDecKey(f), null); return; }
   if (act === 'edit' || act === 'flagnow') { if (!guard() || (editing && editing !== key && !confirmLeave())) return; editing = key; renderChapter(); if (act === 'flagnow') $('#tnote').focus(); }
-  else if (act === 'cancel') { editing = null; renderChapter(); }
+  else if (act === 'cancel') { editing = null; fromFlag = null; renderChapter(); }
   else if (act === 'save') save('fix');
   else if (act === 'flag') save('doubt');
   else if (act === 'undo') { if (guard()) put(key, null); }
 });
 document.addEventListener('keydown', e => {
+  if (!editing && e.key === 'n' && !e.ctrlKey && !e.metaKey && !e.altKey && !document.activeElement.matches('textarea, select, input:not([type=checkbox])')) { e.preventDefault(); nextFlag(); return; }
   if (!editing) return;
-  if (e.key === 'Escape') { editing = null; renderChapter(); }
+  if (e.key === 'Escape') { editing = null; fromFlag = null; renderChapter(); }
   else if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); save('fix'); }
 });
 $('#vol').addEventListener('change', async () => { const v = +$('#vol').value; await loadVol(v); openChapter(volCache[v].chapters[0].id, true); });
 $('#find').addEventListener('input', renderToc);
+$('#onlyflags').addEventListener('change', renderToc);
+$('#onlyunread').addEventListener('change', renderToc);
+$('#nextflag').addEventListener('click', nextFlag);
+$('#toprog').addEventListener('click', openProgress);
 $('#navtoggle').addEventListener('click', () => $('#nav').classList.toggle('closed'));
 $('#openlist').addEventListener('click', () => { renderList(); $('#drawer').hidden = false; });
 $('#closelist').addEventListener('click', () => { $('#drawer').hidden = true; });
@@ -419,10 +661,13 @@ function onRow(row) {
   if (row.deleted) { if (!was) return; delete items[row.key]; }
   else items[row.key] = { ...row.doc, who: row.updated_by, whoAt: row.updated_at };
   const d = items[row.key] || was;
-  if (!d || d.kind !== 'text') return;
-  if (editing !== row.key) renderChapter();
-  renderToc(); renderCount(); if (!$('#drawer').hidden) renderList();
-  toast(`@${row.updated_by || 'someone'} ${row.deleted ? 'undid an edit in' : d.status === 'doubt' ? 'flagged a block in' : 'edited'} ${d.chapter}`);
+  if (!d || !['text', 'flag', 'read'].includes(d.kind)) return;
+  if (!editing) rerender(); else { renderToc(); renderCount(); }
+  if (!$('#drawer').hidden) renderList();
+  const who = `@${row.updated_by || 'someone'}`;
+  toast(d.kind === 'read' ? `${who} ${row.deleted ? 'unmarked' : 'finished reading'} ${d.chapter}`
+      : d.kind === 'flag' ? `${who} ${row.deleted ? 'reopened' : 'closed'} a note in ${d.chapter}`
+      : `${who} ${row.deleted ? 'undid an edit in' : d.status === 'doubt' ? 'flagged a block in' : 'edited'} ${d.chapter}`);
 }
 
 async function start() {
@@ -448,6 +693,11 @@ async function start() {
   }
   if (!idx) { $('#chapter').innerHTML = `<div class="empty">No text found for “${esc(BOOK)}”.</div>`; return; }
   vols = idx.volumes;
+  try {
+    const r = await fetch(bases[0] + 'flags/index.json', { cache: 'no-store' });
+    if (r.ok) { flagIdx = await r.json(); (flagIdx.kinds || []).forEach(k => { kindLabel[k.kind] = k.label; }); }
+  } catch (e) {}
+  if (!flagIdx) { $('#nextflag').hidden = true; $('#onlyflags').parentNode.hidden = true; $('#toprog').hidden = true; }
   $('#vol').innerHTML = vols.map(v => `<option value="${v.vol}">Volume ${v.vol} · ${v.chapters} chapters</option>`).join('');
   if (api) {
     try {
@@ -459,6 +709,7 @@ async function start() {
   }
   renderCount();
   await openChapter(params.get('ch') || ls.get('tx-ch:' + BOOK, `${vols[0].vol}.01.001`), false);
+  if (params.get('view') === 'progress') openProgress();
 }
 start();
 </script>

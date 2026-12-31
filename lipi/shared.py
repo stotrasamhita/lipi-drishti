@@ -186,6 +186,11 @@ def _publish_rounds(book, client, bid, decisions, log):
         client.upload(f"{bid}/text/{f.name}", f.read_bytes(), _ctype(f))
     if text:
         log(f"text uploaded ({len(text)} files)")
+    flags = sorted((book.root / "flags").glob("*.json")) if (book.root / "flags").exists() else []
+    for f in flags:
+        client.upload(f"{bid}/flags/{f.name}", f.read_bytes(), "application/json")
+    if flags:
+        log(f"flags uploaded ({len(flags)} files)")
     if decisions and book.decisions_path.exists():
         dec = read_json(book.decisions_path)
         on_server = {r["key"] for r in client.select("decisions", {"book": f"eq.{bid}", "select": "key"})}
