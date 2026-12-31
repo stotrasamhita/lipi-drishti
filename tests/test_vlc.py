@@ -51,6 +51,13 @@ def test_a_ligature_that_takes_two_codes():
     assert d("mhˇÊvm(") == "महत्तत्त्वम्"      # the same first code, alone
 
 
+def test_the_half_gha_has_a_slot_of_its_own():
+    """`~` is घ्, not the conjunct घ्य: it is drawn only before य and व."""
+    assert d("a~y|") == "अर्घ्यं"          # p. 49, read off the page
+    assert d("l~v;h;ro") == "लघ्वाहारो"   # p. 291
+    assert d("Xl;~y\"") == "श्लाघ्यः"      # p. 570
+
+
 def test_a_mark_may_stand_inside_that_pair():
     assert d("xiˇ'_") == "शक्तिं"
 

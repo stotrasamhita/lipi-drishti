@@ -146,6 +146,41 @@ def check_confidence(page, col, word_min=0.60, sym_min=0.40):
             col.add(page, [i], "conf", 1 + len(weak), f"weak character(s): {chars}")
 
 
+def check_second_choice(page, col, alt_min=0.10, miss_min=0.15):
+    """The reader's own other choices (Kraken only): a letter it nearly read instead, or half saw and left out.
+    No suggestion here: `lipi proof` weighs the choices together against gold."""
+    for i, w in enumerate(page["words"]):
+        sy, found = [s[0] for s in w.get("sy") or []], []
+        found += [(p, k, k + 1, a) for k, a, p in w.get("alt") or [] if p >= alt_min]
+        found += [(p, k, k, a) for k, a, p in w.get("miss") or [] if p >= miss_min and a.strip()]
+        for p, a, b, new in sorted(found, reverse=True)[:3]:
+            t = "".join(sy[:a]) + new + "".join(sy[b:])
+            if not t.strip():
+                continue
+            what = f"{''.join(sy[a:b])} or {new or 'nothing'}" if b > a else f"perhaps a {new} was missed"
+            col.add(page, [i], "second", round(1 + 5 * p, 2), f"the reader hesitated: {what} ({p:.2f})")
+
+
+def check_differ(page, col, sure=0.9):
+    """Two readers (Kraken and Bodhan) disagree on a word's letters: the text is Bodhan's, Kraken's reading is the suggestion.
+    Where the page has svaras Kraken is too weak to argue, so there Bodhan must be unsure as well."""
+    words = page["words"]
+    vedic = sum(any(c in VEDIC_ACCENTS for c in w["t"]) for w in words) > 0.3 * len(words)
+    for i, w in enumerate(words):
+        if not w.get("k") or (vedic and w["c"] >= sure):
+            continue
+        k, p = w["k"]
+        svara = any(c in VEDIC_ACCENTS for c in w["t"])  # Kraken's reading would lose them
+        col.add(page, [i], "differ", round(2 + 2 * p + 2 * (1 - w["c"]), 2), f"the other reader has {k or 'nothing here'}",
+                [k] if k and not svara else [])
+    for line in page["lines"]:
+        if "b" in line:
+            a, b = line["w"]
+            t = line["b"] if len(line["b"]) <= 60 else line["b"][:60] + "…"
+            col.add(page, list(range(a, b + 1)), "differ", 6,
+                    f"the main reader lost its place on this line ({t or 'nothing read'}); this is the other reader's text")
+
+
 def check_confusions(page, col, rules, deva_page):
     for i, w in enumerate(page["words"]):
         t = w["t"]
@@ -274,6 +309,8 @@ def find(ocr, lang="sa", vedic=False, confusions=None, min_score=0.0, word_min=0
             continue
         deva = page_is_deva(p)
         check_confidence(p, col, word_min, sym_min)
+        check_second_choice(p, col)
+        check_differ(p, col)
         check_confusions(p, col, rules, deva)
         if deva:
             check_script(p, col, lang, vedic)

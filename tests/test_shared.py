@@ -160,11 +160,13 @@ def test_spelling_book(tmp_path):
     write_json(bk / "rounds" / "N1.json", {"round": "N1", "rows": [{"key": "சக்தி", "current": "சக்தி", "proposed": "ஶக்தி"}]})
     (bk / "text").mkdir()
     write_json(bk / "text" / "7.json.gz", {"vol": 7, "chapters": []})
+    (bk / "flags").mkdir()
+    write_json(bk / "flags" / "7.json", {"schema": "lipi-drishti/flags@1", "vol": 7, "flags": []})
     book = Book(bk)
     fake = FakeSupabase()
     c = shared.Client(url="https://x.supabase.co", key="service", session=fake)
     shared.publish(book, c, log=lambda *a: None)
-    assert {"dk/manifest.json", "dk/rounds/N1.json", "dk/rounds/index.json", "dk/text/7.json.gz"} <= set(fake.files)
+    assert {"dk/manifest.json", "dk/rounds/N1.json", "dk/rounds/index.json", "dk/text/7.json.gz", "dk/flags/7.json"} <= set(fake.files)
     assert json.loads(fake.files["dk/rounds/index.json"]) == {"rounds": ["N1"]}
     assert ("dk",) in fake.tables["books"] and not any(p.startswith("dk/pages/") for p in fake.files)
 

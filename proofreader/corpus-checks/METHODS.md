@@ -16,6 +16,7 @@ These are the ideas used to bring the gold corpus to a clean state (October 2026
 - **Question:** is this rare word one edit away from a common word? An edit is one letter changed, added, dropped, or two neighbours swapped.
 - **Counts come from every text in the repos, not just the target.** Gold has राघवौ only twice; the whole corpus has it 85 times.
 - **Leave out unproofread OCR copies** (`-orig.tex`) from the counts. They repeat the same errors and make a typo look attested: गोङ्गेयो only surfaced once the Virāṭa `-orig` file was excluded.
+- **Name the target file any way you like.** `corpus.targets()` puts it in the form the corpus uses. Before 2026-12-29 a full path was counted twice, as target and as reference, which hid most hits: 71 instead of 380 on the Gita Press Rāmāyaṇa.
 - **Require context support.** The common word should appear somewhere next to the same neighbour word (सह राघवौ). Without that, almost every hit is a real word one letter from another (रमया/मया, करालं/कालं).
 - **Ranking:** edits inside the word first, then edits in the last two letters. Those are mostly case endings (राघवं/राघवौ).
 - **Caught on gold:** 11 clear slips that every earlier round missed, including दुष्ट्वा, श्रूत्वा, माहामुनिः, सुग्रिवेण, विनिर्भुक्तो, गोङ्गेयो and कावरी.
@@ -169,6 +170,38 @@ These are the ideas used to bring the gold corpus to a clean state (October 2026
 - **Question:** which misspellings did gold carry often enough that the word check vouches for them? The leave-few-out test (`review/lfo/`, 2026-11-14) found three among the Virāṭa original's missed errors.
 - **Signal:** `tattva`: तत्व/सत्व where a word or compound member starts (word start, or after आत्म, परम, गुण, शुद्ध, महा, सर्व, ब्रह्म) → तत्त्व/सत्त्व; not the suffix -tva (प्रेतत्वं, अमृतत्व, दासत्वं), त्विष् or सत्वर. `nsta`: न्स्त → ंस्त, -n before a t-word (भवान्स्तथा → भवांस्तथा); not before an st- word (पुमान्स्त्री, ध्यायन्स्तुवन्, राजन्स्तूयमाना, स्तम्भ, स्तब्ध, स्तव, स्तन, स्तीर्ण, स्तोत्र). `natva`: प्रभावेन → प्रभावेण (the editor's house spelling, 2026-11-08). `drstum`: द्रुष्टु- → द्रष्टु-. None changes a syllable's weight. Usage: `rules.py OUT.tsv FILE...`.
 - **Found (2026-11-26, Phase B2 round 2):** gold 6 (तत्वतः, सत्वस्थं, सत्वगुणाश्रया, सत्वसन्निभम्, सत्ववाञ्, माननीयान्स्तान्); other texts 18 (12 द्रुष्टुं in the Mahābhārata, 3 न्स्त, 3 प्रभावेन). Outside gold तत्व is left alone: the editions print it often (Mahābhārata 394 तत्व to 726 तत्त्व).
+
+## Checks on text books (Tamil prose, not OCR)
+
+A *text book* in lipi-drishti (deivattin-kural) is existing typed text, exported block by block to `books/<id>/text/<vol>.json.gz` (`textbook.py` reads it). There is no print image to read against, so these checks turn the text against itself, against the Devanāgarī corpus, and against a second copy. Each reports flags `{key, kind, old, new, why}`, and `textflags.py BOOK [--witness VOL=COPY.txt]` collects them into `books/<id>/flags/<vol>.json`, which `text.html` shows under each block (a reviewer uses the proposal or closes the note). Counts below are for the Deivattin Kural text (2,235 chapters), 2026-12-30.
+
+### 27. One-letter slips in Tamil prose (`prose.py`, kind slip)
+- **Question:** is a word that occurs once in the whole book one edit from a word at least 20 times as common? Same idea as `neardup.py` (2), on a symmetric-delete index, so substitutions, insertions and deletions are all one lookup.
+- **Tamil needs three filters:** the edit must not be in the last three letters (case endings and sandhi consonants make ஆசைச்/ஆசைப், சேர்ந்துக்/சேர்த்துக் both right); not in the first letter unless only the vowel length differs (அலாபம்/லாபம், இவனோடு/அவனோடு are other words, அரம்பித்து/ஆரம்பித்து is a slip); not a ச/ஸ/ஶ/ஷ/ஜ or ்/ி difference (ப்ர/பிர: the spelling page decides those). And the common word must be seen beside the same neighbour (context support).
+- **Effect of the filters:** 6,593 hits without them, 623 with the ending and context rules, 446 with the first-letter rule. Real slips in a sample of 60: கீண்டு, எபப்டி, அர்த்த்த்தில், கொண்டருக்கிறோம், வேணடுமானாலும், சொல்லயிருக்கிறது, அநுக்ரஹித்திருக்கிரார். About half are still real words one letter from another (பெய்தால்/செய்தால், செல்கிறான்/செய்கிறான்): every hit is a question for a reader, not a fix.
+
+### 28. Leftovers and typing in Tamil prose (`prose.py`, kinds unicode, link, footnote, quote)
+- **unicode:** a word not in NFC, a vowel sign typed as two (ே + ா for ோ). It looks right and does not search. 10 words.
+- **link:** a Markdown link to the source web pages left in the text by the import; the link text is proposed. 121.
+- **footnote:** a marker with no note in its chapter, or a note no marker points to. 4.
+- **quote:** a paragraph whose “ and ” do not pair up, leaving out a quotation running over several paragraphs (each opens with “, only the last closes). ‘ ’ are not counted, since ’ is also the apostrophe. 152; real ones include a quotation opened with “ and closed with ’.
+- **Not checked: a word typed twice.** Tamil doubles words on purpose (பார்க்க பார்க்க, மெல்ல மெல்ல): 588 of 588 hits were meant.
+
+### 29. Sanskrit in Tamil script found in the Devanāgarī corpus (`goldverse.py`, kind sanskrit)
+- **Question:** can a Sanskrit verse the book quotes in Tamil script (```verse sa-taml) be put back into Devanāgarī from a StotraSamhita text, and does the book's quotation match it?
+- **Folding:** both sides become a spelling-blind key: Devanāgarī mapped to Tamil letters; ச/ஜ/ஶ/ஷ/ஸ one letter, every nasal one letter, ெ/ே and ொ/ோ one letter, ள as ல, no virama, a doubled consonant single (த்த்வ/த்வ), an independent vowel as its sign. The last one matters most: the Tamil splits words where the Devanāgarī joins them (யோகீந்த்ரம் அதாஸ்ய = योगीन्द्रमथास्य). ஸெள typed as two signs is read as ஸௌ.
+- **Matching:** a book line (often one pāda) matches when its key is inside a corpus half-line; a whole line also matches a half-line within similarity 0.9 (a near match). The text most of a block's lines are found in, gold first, is the source; a short line is looked for there within four lines of the rest. Word-split copies (`gita/words`) are left out: they undo the sandhi.
+- **Proposal:** when every line is found, the Devanāgarī block from the corpus words, | and || as । and ॥. A near match names the words that differ, after a second, sandhi-blind comparison (ர ச த ம ய வ and the vowel signs ா ி ு ோ ே left out) so that spelled-out sandhi (ஞானின: தத்வதர்சின: = ज्ञानिनस्तत्त्वदर्शिनः) is not reported.
+- **Found:** 406 blocks with a full proposal (18 of them naming a difference), 12 partly found. Among the differences: ஸ்பர்யா for सपर्या, ப்ருக்ருதே for प्रकृतेः, கஜகர்கண for गजकर्णकः, அப்யுக்தாநம் ஸ்ருஜாம்யாஹம் (Gītā 4.7), மதசாலிநி for मदशालिनी. Some differences may be the reading the speaker used; the reviewer keeps the book's then.
+
+### 30. The same verse quoted twice, read differently (`verses.py`, kind verse)
+- **Question:** the talks quote one verse many times across volumes; do the copies agree? Lines of ```verse blocks (Tamil and Sanskrit in Tamil script), folded as in 29, close (0.88) but not equal, in different chapters. A majority reading is proposed to the minority copies; one against one gets a question on both.
+- **Found:** 65 (செப்பரிதால்/செப்பரிதாம், ஒன்றீயில்/ஒன்றீயின்). False hits: Tamil verse split into words differently (வேள்வியோர்க்கும்மே / வேள்வி ஓர்க்கும் மே).
+
+### 31. A second copy of the text (`witness.py`, kind witness)
+- **Question:** where does a second, independent-looking copy of the same text differ in a way worth a reader's time? For Deivattin Kural volume 1 the copy is a 2019 calibre PDF, decoded exactly by `helper-scripts/glyphnames2unicode.py`; 96% of its words agree with the book.
+- **Two copies of one transcription share their ancestor's errors.** Neither outranks the other without the print, so of about 4,000 differences almost all are dropped: punctuation and ஶ/ஸ only; the witness's own slips (its word occurs nowhere in the book while the book's word is common: the book already corrected it); two ordinary words; joins and splits (style); passages only the book has; the witness's running heads (book, section and chapter titles stripped before judging); and sentences the witness says twice running, often with a variant (விதை / இடை). The last looked at first like lines the book had lost; they were the PDF's own doubling.
+- **Kept:** a book word that occurs nowhere else where the witness word is common (சொல்ல்யிருக்கிறது / சொல்லியிருக்கிறது, அசங்காத / அடங்காத): 22, some of them the witness's error after all (நன்மைப் / நம்மைப்). And four or more witness words found nowhere in the volume: a line the book may have lost by eye-skip. 1: காரியம், தியானம் இரண்டும் பரமாத்மாதான் (1.08.001).
 
 ## Checks for consistency (the same word written two ways)
 

@@ -3,7 +3,9 @@
     BOOK/
       manifest.json          what was OCR'd, how, when (and the PDF's sha256)
       raw/vision/0001.json.gz  the engine's response for each PDF page, exactly as returned  (frozen)
-      raw/SHA256SUMS         checksums of raw/vision/*, written when the run is complete  (frozen)
+      raw/kraken/0001.json.gz  the same for a book read with a Kraken model (`lipi read`), in place of raw/vision/
+      raw/bodhan/0001.json.gz  a second reading of the same lines with a Bodhan model (`lipi read --bodhan`)  (frozen)
+      raw/SHA256SUMS         checksums of the raw pages, written when the run is complete  (frozen)
       raw/ocr.txt            the engine's own page text, in the old `### 0001.json` format
       ocr.json.gz            normalised pages -> lines -> words with boxes and confidences
       suspects.json          flagged words (regenerable: `lipi suspects`)
@@ -75,8 +77,10 @@ class Book:
         return self.root / "manifest.json"
 
     @property
-    def vision_dir(self):
-        return self.root / "raw" / "vision"
+    def raw_dir(self):
+        """Where the engine's own pages are: raw/kraken for a book read with Kraken, else raw/vision."""
+        kraken = self.manifest_path.exists() and (self.manifest().get("engine") or {}).get("name") == "kraken"
+        return self.root / "raw" / ("kraken" if kraken else "vision")
 
     @property
     def sums_path(self):
@@ -119,7 +123,10 @@ class Book:
         return self.root / "pages"
 
     def raw_page_path(self, n):
-        return self.vision_dir / f"{n:04d}.json.gz"
+        return self.raw_dir / f"{n:04d}.json.gz"
+
+    def bodhan_page_path(self, n):
+        return self.root / "raw" / "bodhan" / f"{n:04d}.json.gz"
 
     # manifest
     def exists(self):
@@ -138,17 +145,23 @@ class Book:
     def raw_pages(self):
         """{page number: path} of the raw responses present."""
         out = {}
-        if self.vision_dir.exists():
-            for p in self.vision_dir.glob("*.json.gz"):
+        d = self.raw_dir
+        if d.exists():
+            for p in d.glob("*.json.gz"):
                 stem = p.name[: -len(".json.gz")]
                 if stem.isdigit():
                     out[int(stem)] = p
         return dict(sorted(out.items()))
 
+    def _all_raw(self):
+        """Every raw file, a second reading's included."""
+        second = self.root / "raw" / "bodhan"
+        return list(self.raw_pages().values()) + (sorted(second.glob("*.json.gz")) if second.exists() else [])
+
     def freeze(self):
         lines = []
-        for n, p in self.raw_pages().items():
-            lines.append(f"{sha256_file(p)}  vision/{p.name}")
+        for p in self._all_raw():
+            lines.append(f"{sha256_file(p)}  {p.parent.name}/{p.name}")
         self.sums_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
         m = self.manifest()
         m["frozen"] = now()
@@ -170,9 +183,9 @@ class Book:
                 problems.append(f"missing: raw/{rel}")
             elif sha256_file(p) != digest:
                 problems.append(f"changed: raw/{rel}")
-        for p in self.raw_pages().values():
-            if f"vision/{p.name}" not in listed:
-                problems.append(f"not in SHA256SUMS: raw/vision/{p.name}")
+        for p in self._all_raw():
+            if f"{p.parent.name}/{p.name}" not in listed:
+                problems.append(f"not in SHA256SUMS: raw/{p.parent.name}/{p.name}")
         return problems
 
 

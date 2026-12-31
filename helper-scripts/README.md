@@ -344,6 +344,9 @@ Three things are not in reading order, and the script puts them right:
 * **a half form followed by a vowel sign is a full consonant** — the sign supplies the stem,
   so `Xo` is शो, not श्ो. One ligature takes two codes (`ˇ_` is क्त, while `ˇ` alone is त्त),
   and a mark may stand between them (`xiˇ'_` is शक्तिं).
+* **`~` is the half घ्**, not the conjunct घ्य: it is drawn only before य and व (`a~y|` is
+  अर्घ्यं, `l~v;h;ro` is लघ्वाहारो). Read as घ्य it doubles the य and strands the repha
+  (*अघ्यर्यं*), which is how the slip was found — 97 words in the Agni Purāṇa.
 
 Four pieces are drawn rather than spelled, and are put together again:
 
@@ -373,7 +376,7 @@ Two things that only the page geometry can tell:
 
 ### How good it is
 
-The whole book decodes in three seconds to **932,421 Devanāgarī characters** over 25,784 lines.
+The whole book decodes in three seconds to **932,305 Devanāgarī characters** over 25,784 lines.
 
 * **No unresolved codes.** The first pass left three (`Ÿ`, `â`, `ã`, fifteen occurrences); each
   was read off the page and is now in the table — the wide ै, the second ्र, the jihvāmūlīya.
@@ -398,9 +401,33 @@ The whole book decodes in three seconds to **932,421 Devanāgarī characters** o
 * Verse-internal line breaks follow the printed line, as with the Gita Press books.
 * The text has had no proof-reading pass and none of the house conventions applied.
 
+## glyphnames2unicode.py — a Unicode font with a lossy ToUnicode map
+
+```
+python3 helper-scripts/glyphnames2unicode.py BOOK.pdf > book.txt
+python3 helper-scripts/glyphnames2unicode.py BOOK.pdf --pages 5-12
+```
+
+A different failure from the legacy fonts above: the font *is* Unicode, but the PDF's ToUnicode map
+covers only the base letters. Calibre 3.27 PDFs set in Lohit Tamil (CID, Identity-H, subset) map 42
+glyphs, so copying text drops every ligature: கி, க்ஷ, ஜு and the like come out as their base letter or
+nothing. The subset TrueType still carries its `post` glyph names, and Lohit names each ligature by
+its code points: `u0B95_u0BBF.abvs` (கி), `u0B95_u0BCD_u0BB7.akhn` (க்ஷ). CID = GID, so each glyph is
+read from its name, the `.suffix` dropped; glyphs with ordinary names (`period`, `quotedblleft`) and
+fonts without usable names fall back to ToUnicode. Two Lohit glyphs have no name (`glyph175` ஜு,
+`glyph194` ஜூ, read from their outlines, in `FIX`); anything else unknown prints as ⁇ and is counted,
+never guessed. The pre-base vowel signs ெ ே ை are drawn before their consonant (cluster), so they are
+moved after it, and ெ/ே + ா/ௗ composed into ொ ோ ௌ. Output: `### NNNN` per page, one text box per
+line. Needs pdfminer.six and fontTools.
+
+**Book tested:** தெய்வத்தின் குரல் volume 1, a calibre 3.27.1 PDF (2019), 572 A4 pages, about 122,000
+words, 49 s. **0 unknown glyphs.** Its use: a second copy of the Deivattin Kural text for
+`proofreader/corpus-checks/witness.py` (METHODS.md, 31). The PDF and its text are not in the repo.
+
 ## Files
 
-Everything lives in this directory; both scripts are self-contained (pypdf only) and depend on
+Everything lives in this directory; the scripts are self-contained (pypdf only, except
+`glyphnames2unicode.py`) and depend on
 nothing else in `lipi-drishti`.
 
 * `chanakya2unicode.py` — the decoder. Whole book with page markers:
@@ -410,7 +437,10 @@ nothing else in `lipi-drishti`.
 * `vlc2unicode.py` — the Vedic Literature Collection decoder:
   `python3 vlc2unicode.py BOOK.pdf > BOOK.txt`, `--pages 35` or `--pages 35-40` for part of
   it, `--report` for the fonts and every code the table does not cover.
+* `glyphnames2unicode.py` — Unicode fonts whose ToUnicode map is lossy (calibre, Lohit Tamil); needs
+  pdfminer.six and fontTools: `python3 glyphnames2unicode.py BOOK.pdf > BOOK.txt`.
 * `README.md` — this file.
+* `tests/test_textchecks.py::test_glyph_names` (repo root) — its name and reordering rules.
 * `tests/test_chanakya.py` and `tests/test_vlc.py` (repo root, not here) — the tests for the
   two decoders, `python3 -m pytest -q`. Every expected reading in them was taken off a printed
   page, never from the decoder's own output.

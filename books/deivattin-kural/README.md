@@ -14,7 +14,8 @@ shared site with a GitHub sign-in:
 | `rounds/<ROUND>.json` | `tools/spelling_rows.py` in deivattin-kural | one review round, about 100 word families |
 | `rounds/index.json` | by hand (`lipi publish` rewrites the shared copy) | the rounds, in order |
 | `text/<vol>.json.gz`, `text/index.json` | `tools/export_lipi.py` in deivattin-kural | the text: chapters split into blocks (paragraphs, verses, footnotes) as the edition's build splits them |
-| `decisions.json` | `lipi pull` | both kinds of decision: **the work** |
+| `flags/<vol>.json`, `flags/index.json` | `proofreader/corpus-checks/textflags.py` | the machine's notes, shown under each block on text.html; `index.json` also has the sections and their chapters, for the progress view |
+| `decisions.json` | `lipi pull` | every kind of decision below: **the work** |
 
 ## Spelling
 
@@ -45,10 +46,38 @@ A text decision is keyed `<v>.<ss>.<ccc>.b<N>` (block N of the chapter, from 1) 
 reading). `old` is the block as exported: when the text has changed since (a re-export after spelling changes),
 the page says so, and the apply step carries the edit over word by word or lists it for a hand check.
 
+## Notes and reading
+
+The notes (flags) are questions the checks ask of a block: a word found only here one letter from a common
+word, Sanskrit found in the Devanāgarī corpus (the Devanāgarī proposed), a verse quoted differently
+elsewhere, the second copy of volume 1 reading differently, quotation marks, footnotes, leftover links.
+`proofreader/corpus-checks/METHODS.md` (27–31) has how each is made and what it found. A flag is
+`{id, key, kind, old, new, why}`; it is hidden once `old` is no longer in the block (fixed, or re-exported).
+
+Two more kinds of decision, which the edition's apply step ignores (it applies only `text`):
+
+```json
+{"kind": "flag", "flag": "3fa2c1d0", "flagkind": "slip", "chapter": "1.04.001", "status": "ok", "at": "ISO"}
+{"kind": "read", "chapter": "1.04.001", "at": "ISO"}
+```
+
+A flag decision is keyed `<block key>.x<flag id>`: `ok` = not a mistake, `used` = its proposal went into the
+block's text decision (saved together). A read mark is keyed `<chapter>.read.<github name>`, one per reader;
+the page's sections, sub-sections (runs of 12 chapters in sections of more than 24) and the progress view
+count them.
+
+To remake the notes after re-exporting the text (needs the StotraSamhita text repos for `goldverse.py`; the
+second copy is the decoded calibre PDF of volume 1, not in the repo):
+
+```bash
+python3 helper-scripts/glyphnames2unicode.py DK-1.pdf > dk1.txt
+python3 proofreader/corpus-checks/textflags.py deivattin-kural --witness 1=dk1.txt
+```
+
 ## Commands
 
 ```bash
-lipi publish books/deivattin-kural     # after adding a round or re-exporting the text (needs the service key)
+lipi publish books/deivattin-kural     # after adding a round, re-exporting the text or remaking the notes (needs the service key)
 ```
 
 ```bash

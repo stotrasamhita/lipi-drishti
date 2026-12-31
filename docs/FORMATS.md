@@ -6,6 +6,8 @@ A book is a folder, normally `books/<id>/`:
 |---|---|---|---|
 | `manifest.json` | `ocr` / `import` | yes | while OCR runs; then fixed |
 | `raw/vision/NNNN.json.gz` | `ocr` / `import` | yes | **frozen** |
+| `raw/kraken/NNNN.json.gz` | `read` | yes | **frozen**; in place of `raw/vision/` for a book read with Kraken |
+| `raw/bodhan/NNNN.json.gz` | `read --bodhan` | yes | **frozen**; a second reading of the lines in `raw/kraken/` |
 | `raw/SHA256SUMS` | when every page is done | yes | **frozen**; `lipi verify` |
 | `raw/ocr.txt` | `normalize` | yes | derived; Vision's own page text in the old format |
 | `ocr.json.gz` | `normalize` | yes | derived from `raw/` (same input → same output) |
@@ -25,6 +27,44 @@ pages within its chunk; an import of a PDF split into parts keeps the part's num
 `manifest.json` → `pages` records how each page was obtained (`pdf:1-5` = chunk, `image:300dpi` =
 rasterised because it was too large or Vision could not decode its scan inside a PDF; never finer than the
 scan's own resolution, and `image:72dpi-png` for a 1-bit scan sent as a lossless grayscale PNG; `import`).
+
+## raw/kraken/NNNN.json.gz (`lipi-drishti/kraken@1`)
+
+A page of Grantha print read on this computer by `lipi read` (`lipi/kraken.py`). Text is in the script of the print; boxes are pixels
+of the page image at the manifest's `engine.dpi`, on the page as scanned (`angle` is how far it was turned to straighten it).
+
+```json
+{"schema": "lipi-drishti/kraken@1", "page": 8, "width": 1305, "height": 2130, "angle": -0.5, "pitch": 67.0,
+ "lines": [{"box": [x0, y0, x1, y1],
+            "words": [{"t": "𑌕𑍍𑌤", "box": [...], "sp": true,
+                       "ch": [["𑌕", 0.99], ["𑍍", 0.61, [["𑌰", 0.31], ["", 0.05]]], ["𑌤", 0.98]],
+                       "miss": [[1, "𑍍", 0.2]]}]}]}
+```
+
+- `ch`: each letter with its probability, then the model's other choices for that place (`""` = no letter there).
+- `miss`: letters it half saw and left out: `[place in the word, letter, probability]`.
+- `sp`: a space follows. Dandas are words of their own.
+- `manifest.json` → `engine` records the model's file name and sha256. Word ids belong to one reading: a better
+  model means a new book folder, or decisions would point at the wrong words. `lipi read` refuses to mix models.
+
+`normalize` turns it into the same `ocr.json.gz`, in Devanagari. There a word's `c` is its weakest letter's
+probability, and two fields are extra: `alt` (`[place, other letter, probability]`) and `miss`.
+
+## raw/bodhan/NNNN.json.gz (`lipi-drishti/bodhan@1`)
+
+The same lines read again by a Bodhan model (`lipi/bodhan.py`), one entry for each line of the page's `raw/kraken` file, in its order.
+The text is Devanagari, with svaras; `p` is the probability of each character of `t`.
+
+```json
+{"schema": "lipi-drishti/bodhan@1", "page": 8, "lines": [{"t": "रामः क्त॥", "p": [0.99, 0.98]}]}
+```
+
+- `manifest.json` → `engine` also records the Bodhan model's folder name (`bodhan`) and the sha256 of its weights.
+- With it, `normalize` makes the words from Bodhan's text and takes their boxes from Kraken. `c` and `sy` are Bodhan's probabilities;
+  `k` (`[reading, probability]`) is what Kraken read, where the letters differ. Svaras and spaces are not compared.
+- Where Bodhan's reading is less than 0.6 or more than 1.6 times as long as Kraken's, it has lost its place: the line keeps Kraken's
+  words, and Bodhan's text is the line's `b`.
+- It changes the word ids, so it can be added to an older reading only while that has no decisions.
 
 ## ocr.json.gz (`lipi-drishti/ocr@1`)
 

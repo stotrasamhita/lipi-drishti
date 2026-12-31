@@ -11,6 +11,7 @@ text closed by ॥ that splits at one । into two halves of verse length become
 so the metre checker sees it; everything else is prose, one OCR line per source line.
 """
 
+import math
 import os
 import re
 import sys
@@ -203,6 +204,61 @@ def build_tex(units):
     return "\n".join(lines) + "\n", tokmap, allids
 
 
+def second_readings(word, logprob, weight=0.5, keep=300):
+    """Other readings of one word built from the reader's own second choices (Kraken only), best first:
+    [(gain, reading)], gain = log-odds against the word as read, the reader's probabilities and gold's
+    letter model together. Only readings better than the word as read are returned."""
+    from .suspects import _script_issues
+
+    sy = word.get("sy") or []
+    alts, missed = {}, {}
+    for k, a, p in word.get("alt") or []:
+        if not a.isspace():
+            alts.setdefault(k, []).append((a, math.log(p / max(sy[k][1], 1e-3))))
+    for k, a, p in word.get("miss") or []:
+        if a.strip():
+            missed.setdefault(k, []).append((a, math.log(p / max(1 - p, 1e-3))))
+    if not alts and not missed:
+        return []
+    beam = [(0.0, "")]
+    for k in range(len(sy) + 1):
+        for options in ([("", 0.0)] + missed.get(k, []), [(sy[k][0], 0.0)] + alts.get(k, []) if k < len(sy) else [("", 0.0)]):
+            if len(options) > 1:
+                best = {}
+                for s, t in beam:
+                    for a, d in options:
+                        best[t + a] = max(best.get(t + a, -1e9), s + d)
+                beam = sorted(((s, t) for t, s in best.items()), reverse=True)[:keep]
+            else:
+                beam = [(s, t + options[0][0]) for s, t in beam]
+    base = weight * logprob(word["t"])
+    out = [(round(s + weight * logprob(t) - base, 2), t) for s, t in beam
+           if t and t != word["t"] and not _script_issues(t, "sa", True)]
+    return sorted((x for x in out if x[0] > 0), reverse=True)
+
+
+def letter_model(session):
+    """ln P of a text's words under gold's letter model."""
+    from proofreader.text import WORD_RE, key  # noqa: E402
+
+    return lambda t: math.log(2) * sum(session.idx.logprob(key(x)) for x in WORD_RE.findall(t))
+
+
+DVA_CHA = re.compile("(?<!्)(द्व|च)(?!्)")
+
+
+def dva_cha(text, logprob, margin=4.0):
+    """द्व and च look almost alike in Grantha print. [(gain, letter as read, text with the other one)] where
+    gold's letter model prefers the other by more than `margin`."""
+    out, base = [], logprob(text)
+    for m in DVA_CHA.finditer(text):
+        t = text[:m.start()] + ("द्व" if m[1] == "च" else "च") + text[m.end():]
+        gain = logprob(t) - base
+        if gain > margin:
+            out.append((round(gain, 1), m[1], t))
+    return sorted(out, reverse=True)
+
+
 def run(ocr, decisions, proofreader=None, threshold=None, meter=True, log=print):
     session = load_session(proofreader, meter=meter)
     from proofreader.checks import REPORT_THRESHOLD, check_file  # noqa: E402
@@ -251,6 +307,20 @@ def run(ocr, decisions, proofreader=None, threshold=None, meter=True, log=print)
         for s in suggest:
             if s and s not in it["suggest"] and s != it["text"]:
                 it["suggest"].append(s)
+
+    if (ocr.get("engine") or {}).get("name") == "kraken":
+        lm = letter_model(session)
+        decided = {i for d in decisions["items"].values() for i in d["words"]}
+        for w in words_by_id.values():
+            if w["id"] in decided:
+                continue
+            better = [r for r in second_readings(w, lm) if r[0] > 1][:3]
+            if better:
+                add([w["id"]], "second", min(6.0, 2 + better[0][0] / 2),
+                    ["the reader's second choices give a likelier word (often only part of the correction)"], [t for _, t in better])
+            if ocr["engine"].get("script") == "Grantha":
+                for gain, c, t in dva_cha(w["t"], lm)[:1]:
+                    add([w["id"]], "dva-cha", min(6.0, gain / 2), [f"{c} read, but gold favours {'च' if c == 'द्व' else 'द्व'} here (the two look alike)"], [t])
 
     unmapped = 0
     for f in findings:

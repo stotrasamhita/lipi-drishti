@@ -8,6 +8,8 @@ goes through suspects in page order, and the score only colours the boxes.
 |---|---|---|---|---|
 | `conf` | word confidence < 0.60 (`word_min`) | (0.60 − c)·25 + 1 | – | many: see the measurement below |
 | `conf` | some (not all) characters < 0.40 (`sym_min`) | 1 + number of weak characters | – | broken type, faint ink |
+| `second` | Kraken only: another letter had probability ≥ 0.10 in some place, or a letter ≥ 0.15 was left out | 1 + 5p | – (see `lipi proof`) | about half: see "Grantha print" below |
+| `differ` | read with Bodhan too: Kraken's letters for the word are not Bodhan's (on a page with svaras, only where Bodhan is also unsure, < 0.90); or Bodhan lost its place on the line | 2–6 | Kraken's reading (none if it would lose svaras) | see "Two readers" below |
 | `confusion` | a row of `data/confusions.tsv` matches the word | weight × 1.5 | the regex replacement | real words that look like the misreading (राशी, ताने): those rows have low weights |
 | `punct` | rows of confusions.tsv with kind `punct`: ASCII `\|`, `1`, `l` for । and `\|\|`, `11` for ॥ | weight × 1.5 | । / ॥ | a real number 1 or 11 (in Latin digits) |
 | `script` | Devanagari mixed with Latin or another Indic script; ASCII digits in a Devanagari word | 4–6 | – | transliterated names in Latin |
@@ -31,6 +33,9 @@ recurring misreading, then `lipi suspects BOOK` again.
 |---|---|---|---|
 | `word` | the proofreader's word score against gold (unknown word, unseen character trigram, a likelier near-spelling, one edit from a gold word) | the proofreader's suggestion | same threshold as `proof.py check` |
 | `metre` | a verse that does not scan (`\twolineshloka` built from the OCR: text closed by ॥ that splits at one । into two halves of 13–48 syllables, ratio ≤ 4:3) | – | the reasons mark the offending syllables («») and give the pattern; the span is the whole verse |
+
+| `second` | Kraken only: the reader's second choices, combined over the whole word and weighed with gold's letter model (`second_readings`), give a likelier word | up to 3 readings | nearly always a wrong word, but the suggestion is often only part of the correction |
+| `dva-cha` | Grantha only: द्व and च look alike in the print; gold's letter model prefers the other one by more than 4 (natural log) | the word with the other one | words cut at a line end |
 
 The input is the OCR with the current decisions applied (run `lipi auto` first, so ASCII dandas and running
 heads are gone) and words broken at a line end joined, also across a page
@@ -73,6 +78,38 @@ Not here, by design:
 - **The consonant-split and corpus checks**: run on the texts made from `clean.txt`, as for any text.
 - **A proofreading pass** reading the page images: it writes `suggestions/*.json`.
 
+## Grantha print, read with Kraken (measured 2026-12-30)
+
+Eight pages kept out of training (Gaṅgāvataraṇam PDF 8, 16, 24, 33, 40; Vratacūḍāmaṇi 80, 360, 364): 981 words, 220 with an
+error, 531 letters wrong. Judged against a reading not yet checked by the editor, so the numbers are approximate; the weight and margins
+were chosen on the same pages.
+
+| kind | words flagged | really wrong | share of wrong words | first suggestion exactly right |
+|---|---|---|---|---|
+| `conf` | 65 | 58 | 26% | – |
+| `second` | 287 | 161 | 73% | 22 |
+| `word` | 212 | 140 | 64% | 23 |
+| `dva-cha` | 8 | 7 | 3% | 3 |
+| all together | 363 | 190 | 86% | 31 |
+
+So the flags find most errors, but the reading must usually be typed: most wrong words have two or more wrong letters.
+`dva-cha` on gold left out of the index (862 letters): 5 false flags; it catches 88% of च swapped to द्व and 82% of the reverse.
+
+## Two readers: Kraken and Bodhan (measured 2026-12-31)
+
+Lines kept out of the training of both models. The text is Bodhan's; a word counts as wrong when a letter is (svaras and spaces are
+left out). The labels of the first two books are readings not yet checked by the editor, so those numbers are approximate.
+
+| lines from | words | wrong, Kraken | wrong, Bodhan | `differ` flags | share of Bodhan's wrong words flagged | Kraken's reading right |
+|---|---|---|---|---|---|---|
+| Gaṅgāvataraṇam, 120 lines | 685 | 7% | 2.6% | 54 | 89% | 10 |
+| Vratacūḍāmaṇi, 80 lines | 282 | 31% | 31% | 96 | 78% | 25 |
+| Taittirīya, 377 lines | 1,738 | 49% | 2.4% | 837 | 98% | 4 |
+
+On Vedic text Kraken is wrong too often to argue, hence the rule that Bodhan must be unsure as well: with it, `differ` and
+`conf` together mark 96 of those words and hold 55% of the wrong ones. When both readers make the same mistake nothing is flagged.
+Covers and tables of contents confuse both readers; leave them out with `--pages`.
+
 ## Measured on the Vrataratnakara (2026-11-28)
 
 The Phase G rows (proofreader findings in the texts made from this OCR; 258 of 363 located in the OCR)
@@ -82,3 +119,14 @@ better: < 0.5 flags 4% of words and catches 11% of the rows. Hence the low thres
 confidence is a weak signal for this kind of print. The known confusions, the proofreader checks and a
 reading against the page image matter more. Caveat: the rows are mostly word-check flags, not all
 confirmed errors.
+
+## Text books: notes on text.html (`proofreader/corpus-checks/textflags.py`, books/<id>/flags/)
+
+A text book (existing typed text, `kind: "spelling"`, deivattin-kural) has no OCR and so no suspects. Its
+checks are flags, shown under each block on `text.html`: one-letter slips and leftovers (`prose.py`),
+Sanskrit found in the Devanāgarī corpus (`goldverse.py`), a verse quoted differently elsewhere
+(`verses.py`), and a second copy of the text (`witness.py`). They are described, with what they found,
+in `proofreader/corpus-checks/METHODS.md` (27–31); tests in `tests/test_textchecks.py`. A flag never
+changes the text: "Use this" opens the reviewer's edit with the proposal in place, and the edit is a text
+decision like any other.
+
