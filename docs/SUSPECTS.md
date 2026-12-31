@@ -8,6 +8,7 @@ goes through suspects in page order, and the score only colours the boxes.
 |---|---|---|---|---|
 | `conf` | word confidence < 0.60 (`word_min`) | (0.60 − c)·25 + 1 | – | many: see the measurement below |
 | `conf` | some (not all) characters < 0.40 (`sym_min`) | 1 + number of weak characters | – | broken type, faint ink |
+| `second` | Kraken only: another letter had probability ≥ 0.10 in some place, or a letter ≥ 0.15 was left out | 1 + 5p | – (see `lipi proof`) | about half: see "Grantha print" below |
 | `confusion` | a row of `data/confusions.tsv` matches the word | weight × 1.5 | the regex replacement | real words that look like the misreading (राशी, ताने): those rows have low weights |
 | `punct` | rows of confusions.tsv with kind `punct`: ASCII `\|`, `1`, `l` for । and `\|\|`, `11` for ॥ | weight × 1.5 | । / ॥ | a real number 1 or 11 (in Latin digits) |
 | `script` | Devanagari mixed with Latin or another Indic script; ASCII digits in a Devanagari word | 4–6 | – | transliterated names in Latin |
@@ -31,6 +32,9 @@ recurring misreading, then `lipi suspects BOOK` again.
 |---|---|---|---|
 | `word` | the proofreader's word score against gold (unknown word, unseen character trigram, a likelier near-spelling, one edit from a gold word) | the proofreader's suggestion | same threshold as `proof.py check` |
 | `metre` | a verse that does not scan (`\twolineshloka` built from the OCR: text closed by ॥ that splits at one । into two halves of 13–48 syllables, ratio ≤ 4:3) | – | the reasons mark the offending syllables («») and give the pattern; the span is the whole verse |
+
+| `second` | Kraken only: the reader's second choices, combined over the whole word and weighed with gold's letter model (`second_readings`), give a likelier word | up to 3 readings | nearly always a wrong word, but the suggestion is often only part of the correction |
+| `dva-cha` | Grantha only: द्व and च look alike in the print; gold's letter model prefers the other one by more than 4 (natural log) | the word with the other one | words cut at a line end |
 
 The input is the OCR with the current decisions applied (run `lipi auto` first, so ASCII dandas and running
 heads are gone) and words broken at a line end joined, also across a page
@@ -72,6 +76,23 @@ pages done. Pilot, Vrataratnakara p.150: 9 differences, 7 of them flagged by no 
 Not here, by design:
 - **The consonant-split and corpus checks**: run on the texts made from `clean.txt`, as for any text.
 - **A proofreading pass** reading the page images: it writes `suggestions/*.json`.
+
+## Grantha print, read with Kraken (measured 2026-12-30)
+
+Eight pages kept out of training (Gaṅgāvataraṇam PDF 8, 16, 24, 33, 40; Vratacūḍāmaṇi 80, 360, 364): 981 words, 220 with an
+error, 531 letters wrong. Judged against a reading not yet checked by the editor, so the numbers are approximate; the weight and margins
+were chosen on the same pages.
+
+| kind | words flagged | really wrong | share of wrong words | first suggestion exactly right |
+|---|---|---|---|---|
+| `conf` | 65 | 58 | 26% | – |
+| `second` | 287 | 161 | 73% | 22 |
+| `word` | 212 | 140 | 64% | 23 |
+| `dva-cha` | 8 | 7 | 3% | 3 |
+| all together | 363 | 190 | 86% | 31 |
+
+So the flags find most errors, but the reading must usually be typed: most wrong words have two or more wrong letters.
+`dva-cha` on gold left out of the index (862 letters): 5 false flags; it catches 88% of च swapped to द्व and 82% of the reverse.
 
 ## Measured on the Vrataratnakara (2026-11-28)
 
