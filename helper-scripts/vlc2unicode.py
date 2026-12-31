@@ -135,7 +135,7 @@ def decode_roman(text):
 
 
 # अ followed by a vowel sign is one letter in Unicode.
-NORM = [("अा", "आ"), ("अै", "ऐ"), ("अौ", "औ"), ("अे", "ए"), ("अो", "ओ"),
+NORM = [("अा", "आ"), ("अै", "ऐ"), ("अौ", "औ"), ("अे", "ए"), ("अो", "ओ"), ("एे", "ऐ"),
         ("ाे", "ो"), ("ाै", "ौ"),       # the font writes ो as ा + े
         ("ुू", "ू"),                     # ू under a conjunct: hook plus tail
         ("ंं", "ं"),                     # the same mark struck twice, width 0
@@ -206,6 +206,10 @@ def decode(text, unknown=None):
         elif ch in POSTBASE:
             cluster.append(POSTBASE[ch])
         elif ch in POST or ch in MARK:
+            if MARK.get(ch) == "्" and pending:
+                cluster.append("्")      # षट्त्रिं: an explicit virama does not
+                placed = False          # end the ि's cluster, like a half form
+                continue
             flush()
             if ch in POST and cluster and cluster[-1].endswith("्"):
                 cluster[-1] = cluster[-1][:-1]   # the sign supplies the stem

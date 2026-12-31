@@ -188,3 +188,14 @@ def test_a_small_subset_is_told_by_its_metrics():
 def test_the_roman_face_is_a_transliteration_font():
     assert v.decode_roman("[Agni Pur\u0152na]") == "[Agni Pur\u0101na]"
     assert v.decode_roman("\u00cdr\u00a5 J\u00a5v\u00e5nanda") == "Śrī Jīvānanda"
+
+
+def test_an_explicit_virama_does_not_end_the_i_cluster():
+    """A virama drawn as a mark: the sign still waits for the last consonant."""
+    assert d("i$(t") == "ट्ति"
+    assert d("id(d") == "द्दि"
+
+
+def test_e_followed_by_a_vowel_sign_is_ai():
+    sign = [k for k, x in v.POST.items() if x == "े"][0]
+    assert d("E" + sign) == "ऐ"

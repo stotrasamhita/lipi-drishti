@@ -12,7 +12,7 @@ the book prints.
 | Source | `Agni_Puranam.pdf`, "Agni_Purana_proofed.qxd", Peter Freund, 17 Oct 2006 |
 | sha256 | `a57663589dd574fbf363f1a530fec86b5bc572d3df4e854a42b9f1a65adb08e6` |
 | Pages | 970 |
-| Output | 30,640 lines, of which 25,784 carry Devanāgarī; 932,305 Devanāgarī characters |
+| Output | 30,640 lines, of which 25,784 carry Devanāgarī; 932,225 Devanāgarī characters |
 
 The PDF itself is not in the repo. Ask the editor for it.
 
@@ -21,6 +21,10 @@ Regenerate with
     python3 helper-scripts/vlc2unicode.py Agni_Puranam.pdf > vlc/Agni_Puranam.txt
 
 which takes about three seconds and must give this file byte for byte.
+
+The last change to this file (the short ि and ऐ, below) was made in the text by script, because
+the PDF was not at hand. It is meant to equal what the corrected decoder writes, but the file has
+**not been regenerated since**: do that, and compare, when the PDF is next available.
 
 ### What the file looks like
 
@@ -33,7 +37,8 @@ running heads are in the file too, as the roman lines that open each page. There
 
 * **No unresolved codes.** Every byte the book draws is in the decoder's table; `--report`
   lists anything that is not.
-* **The structural audit is clean**: no virāma before a vowel sign, no doubled virāma or
+* **The structural audit is clean**: no virāma before or after a vowel sign, no vowel sign after
+  an independent vowel, no doubled virāma or
   anusvāra, no two vowel signs together, no line opening with a mātrā, and no stray Latin
   in any Devanāgarī line.
 * **Pages read against the rendered image**: 1, 35, 41, 49, 154 (line for line, including the
@@ -43,6 +48,9 @@ running heads are in the file too, as the roman lines that open each page. There
   `~` is the half घ्, not the conjunct घ्य, so अर्घ्यं had come out as अघ्यर्यं. 97 words changed;
   see the entry in `helper-scripts/README.md`. Anything taken from the earlier copy of this
   file should be checked for `घ्यर्य` and `घ्यव`.
+* **A second decoder slip was fixed the same day**: ि stood before a virāma that is drawn as a
+  mark (षट्त्रिंशत् had come out as `षटि्त्रंशत्`; 127 places), and ऐ was left as `ए` + `े` (80 places).
+  Anything taken from an earlier copy should be checked for `ि्` and `एे`.
 * The print's own slips are kept, not corrected — `सर्वतोऽनत` for `सर्वतोऽनन्त`,
   `इत्यदिमहापुराणे`, `त्रिभिर्वषैर्` on p430 where p441 has `त्रिभिर्वर्षैर्`, and the stray
   anusvāra of `विवर्जितम्ं` on p947.

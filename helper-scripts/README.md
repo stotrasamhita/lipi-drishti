@@ -339,6 +339,7 @@ Three things are not in reading order, and the script puts them right:
 
 * **ि is written before its consonant**, and the font carries *six* width-matched variants of
   it (`i … ≤ · æ Æ`). It has to be held until the whole cluster is written: `ip[y` is प्रिय.
+  A virāma drawn as a mark does not end the cluster either: षट्त्रिंशत् has one, and ि waits for the त्र.
 * **repha is written after the syllable it is read before** (`sg;Rid"` is सर्गादिः), in four
   variants, and `|` is repha and anusvāra in one glyph (`ikmq|` is किमर्थं).
 * **a half form followed by a vowel sign is a full consonant** — the sign supplies the stem,
@@ -348,10 +349,11 @@ Three things are not in reading order, and the script puts them right:
   अर्घ्यं, `l~v;h;ro` is लघ्वाहारो). Read as घ्य it doubles the य and strands the repha
   (*अघ्यर्यं*), which is how the slip was found — 97 words in the Agni Purāṇa.
 
-Four pieces are drawn rather than spelled, and are put together again:
+Five pieces are drawn rather than spelled, and are put together again:
 
 * **ई is इ plus the hook that elsewhere is repha** (`îRx;¥;n(` is ईशाद्यान्; र्इ is not a
   possible word), and **ू under a conjunct is ु plus a tail** (`ÓuU` is ह्लू).
+* **ऐ is ए plus the sign े**, and is written as the one letter.
 * **A mark drawn twice is one mark**: the anusvāra has width 0, so a second strike lands on
   the first (`ipilipÔ''` is पिलिपिञ्जं, with one dot on the page).
 * **A virāma written after an anusvāra belongs to the consonant** (`m'(` is म्ं).
@@ -376,7 +378,7 @@ Two things that only the page geometry can tell:
 
 ### How good it is
 
-The whole book decodes in three seconds to **932,305 Devanāgarī characters** over 25,784 lines.
+The whole book decodes in three seconds to **932,225 Devanāgarī characters** over 25,784 lines.
 
 * **No unresolved codes.** The first pass left three (`Ÿ`, `â`, `ã`, fifteen occurrences); each
   was read off the page and is now in the table — the wide ै, the second ्र, the jihvāmūlīya.
