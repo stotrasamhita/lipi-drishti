@@ -42,8 +42,8 @@ No unresolved glyph is left in `mulam/`; 24 are left in `full/`, in ornaments an
 guesses. What still looks wrong in `mulam/` is typed so in the print (भु्ङ्क्ते, Yuddha 92.43): `mulam.py --report`
 and `chanakya2unicode.py --report` list such places.
 
-This branch is text only; it is kept off `main` on purpose. The PDFs are not in the
-repo. sha256 of the sources:
+This folder is text only, merged into `main` on 2026-12-31 (it was the `gitapress-text`
+branch until then). The PDFs are not in the repo. sha256 of the sources:
 
 ```
     165e2e9dec55d2f2ec7b05efcb66cab8efc43aa86e82423537d24d8232e586ae  1-BalaKandam.pdf
