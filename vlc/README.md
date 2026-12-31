@@ -1,9 +1,9 @@
 # Vedic Literature Collection: decoded text
 
 Text decoded out of a Maharishi University of Management **Vedic Literature Collection**
-PDF by `helper-scripts/vlc2unicode.py`. This branch holds the text; `main` holds the
-decoder. Nothing here is proof-read, and none of the house conventions
-(avagraha, consonant-final words, ṇatva) has been applied: it is what the book prints.
+PDF by `helper-scripts/vlc2unicode.py`. Nothing here is proof-read, and none of the
+house conventions (avagraha, consonant-final words, ṇatva) has been applied: it is what
+the book prints.
 
 ## Agni_Puranam.txt
 
