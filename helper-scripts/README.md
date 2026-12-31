@@ -344,6 +344,9 @@ Three things are not in reading order, and the script puts them right:
 * **a half form followed by a vowel sign is a full consonant** — the sign supplies the stem,
   so `Xo` is शो, not श्ो. One ligature takes two codes (`ˇ_` is क्त, while `ˇ` alone is त्त),
   and a mark may stand between them (`xiˇ'_` is शक्तिं).
+* **`~` is the half घ्**, not the conjunct घ्य: it is drawn only before य and व (`a~y|` is
+  अर्घ्यं, `l~v;h;ro` is लघ्वाहारो). Read as घ्य it doubles the य and strands the repha
+  (*अघ्यर्यं*), which is how the slip was found — 97 words in the Agni Purāṇa.
 
 Four pieces are drawn rather than spelled, and are put together again:
 
@@ -373,7 +376,7 @@ Two things that only the page geometry can tell:
 
 ### How good it is
 
-The whole book decodes in three seconds to **932,421 Devanāgarī characters** over 25,784 lines.
+The whole book decodes in three seconds to **932,305 Devanāgarī characters** over 25,784 lines.
 
 * **No unresolved codes.** The first pass left three (`Ÿ`, `â`, `ã`, fifteen occurrences); each
   was read off the page and is now in the table — the wide ै, the second ्र, the jihvāmūlīya.
