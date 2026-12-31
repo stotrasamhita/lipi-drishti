@@ -12,7 +12,7 @@ the book prints.
 | Source | `Agni_Puranam.pdf`, "Agni_Purana_proofed.qxd", Peter Freund, 17 Oct 2006 |
 | sha256 | `a57663589dd574fbf363f1a530fec86b5bc572d3df4e854a42b9f1a65adb08e6` |
 | Pages | 970 |
-| Output | 30,640 lines, of which 25,784 carry Devanāgarī; 932,225 Devanāgarī characters |
+| Output | 30,640 lines, of which 25,784 carry Devanāgarī; 932,223 Devanāgarī characters |
 
 The PDF itself is not in the repo. Ask the editor for it.
 
@@ -22,9 +22,7 @@ Regenerate with
 
 which takes about three seconds and must give this file byte for byte.
 
-The last change to this file (the short ि and ऐ, below) was made in the text by script, because
-the PDF was not at hand. It is meant to equal what the corrected decoder writes, but the file has
-**not been regenerated since**: do that, and compare, when the PDF is next available.
+Last regenerated and compared on 2026-12-31, after the decoder fixes below.
 
 ### What the file looks like
 
@@ -50,10 +48,13 @@ running heads are in the file too, as the roman lines that open each page. There
   file should be checked for `घ्यर्य` and `घ्यव`.
 * **A second decoder slip was fixed the same day**: ि stood before a virāma that is drawn as a
   mark (षट्त्रिंशत् had come out as `षटि्त्रंशत्`; 127 places), and ऐ was left as `ए` + `े` (80 places).
-  Anything taken from an earlier copy should be checked for `ि्` and `एे`.
+  Then an anusvāra typed before its vowel sign (`शिशंु` for शिशुं; 15 places), and one repha drawn
+  twice (p351 गन्धर्वाः). Anything taken from an earlier copy should be checked for `ि्`, `एे` and `ं`
+  before a vowel sign.
 * The print's own slips are kept, not corrected — `सर्वतोऽनत` for `सर्वतोऽनन्त`,
   `इत्यदिमहापुराणे`, `त्रिभिर्वषैर्` on p430 where p441 has `त्रिभिर्वर्षैर्`, and the stray
-  anusvāra of `विवर्जितम्ं` on p947.
+  anusvāra of `विवर्जितम्ं` on p947. Also read on the page and kept: `सृप्टिर्` (p9), `संस्कृतश्चैतेइर्`
+  (p78), `मण्दले` (p144), `मदनद्वादशईव्रती` (p462), `भवेद्कीटो` (p943).
 
 ### What is in it
 

@@ -139,6 +139,7 @@ NORM = [("अा", "आ"), ("अै", "ऐ"), ("अौ", "औ"), ("अे", "ए
         ("ाे", "ो"), ("ाै", "ौ"),       # the font writes ो as ा + े
         ("ुू", "ू"),                     # ू under a conjunct: hook plus tail
         ("ंं", "ं"),                     # the same mark struck twice, width 0
+        ("र्र्", "र्"),                    # likewise the repha
         ("ं्", "्ं")]                    # the virama belongs to the consonant
 
 
@@ -247,7 +248,8 @@ def decode(text, unknown=None):
     s = "".join(out)
     for a, b in NORM:
         s = s.replace(a, b)
-    return s
+    # शिशुं may be typed with its dot first; Unicode wants the vowel sign first
+    return re.sub("([ंँ])([ािीुूृॄेैोौ])", r"\2\1", s)
 
 
 # ------------------------------------------------------- reading the PDF

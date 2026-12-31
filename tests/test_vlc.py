@@ -199,3 +199,13 @@ def test_an_explicit_virama_does_not_end_the_i_cluster():
 def test_e_followed_by_a_vowel_sign_is_ai():
     sign = [k for k, x in v.POST.items() if x == "े"][0]
     assert d("E" + sign) == "ऐ"
+
+
+def test_an_anusvara_typed_before_the_vowel_sign():
+    """p226 शिशुं, p341 सैंहिकः: the dot is written first."""
+    assert d("ixx'u") == "शिशुं"
+
+
+def test_a_repha_struck_twice_is_one_repha():
+    """p351 गन्धर्वा: the hook is drawn twice in one place."""
+    assert d("vRR;") == "र्वा"
