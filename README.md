@@ -159,5 +159,6 @@ data/           confusions.tsv: known misreadings, grown book by book
 books/<id>/     one folder per book (see docs/FORMATS.md)
 docs/           FORMATS.md (files and schemas), SUSPECTS.md (every check), PLAN.md
 helper-scripts/ standalone utilities, outside the pipeline (see its README)
+vlc/            text decoded out of Vedic Literature Collection PDFs (see its README)
 tests/          pytest; a fake Vision API; checks against the old concat_OCR_json_output.py
 ```
