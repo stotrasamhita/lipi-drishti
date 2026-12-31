@@ -12,7 +12,7 @@ decoder. Nothing here is proof-read, and none of the house conventions
 | Source | `Agni_Puranam.pdf`, "Agni_Purana_proofed.qxd", Peter Freund, 17 Oct 2006 |
 | sha256 | `a57663589dd574fbf363f1a530fec86b5bc572d3df4e854a42b9f1a65adb08e6` |
 | Pages | 970 |
-| Output | 30,640 lines, of which 25,784 carry Devanāgarī; 932,421 Devanāgarī characters |
+| Output | 30,640 lines, of which 25,784 carry Devanāgarī; 932,305 Devanāgarī characters |
 
 The PDF itself is not in the repo. Ask the editor for it.
 
@@ -36,12 +36,21 @@ running heads are in the file too, as the roman lines that open each page. There
 * **The structural audit is clean**: no virāma before a vowel sign, no doubled virāma or
   anusvāra, no two vowel signs together, no line opening with a mātrā, and no stray Latin
   in any Devanāgarī line.
-* **Pages read against the rendered image**: 1, 35, 41, 154 (line for line, including the
+* **Pages read against the rendered image**: 1, 35, 41, 49, 154 (line for line, including the
   Narasiṃha mantra's prose and the colophons), and 99, 107, 402, 430, 469, 798, 868, 947
-  for particular readings.
+  for particular readings, and 671-672 for the Viṣṇu-pañjara.
+* **One decoder slip was found and fixed after the first release of this file** (2026-12-31):
+  `~` is the half घ्, not the conjunct घ्य, so अर्घ्यं had come out as अघ्यर्यं. 97 words changed;
+  see the entry in `helper-scripts/README.md`. Anything taken from the earlier copy of this
+  file should be checked for `घ्यर्य` and `घ्यव`.
 * The print's own slips are kept, not corrected — `सर्वतोऽनत` for `सर्वतोऽनन्त`,
   `इत्यदिमहापुराणे`, `त्रिभिर्वषैर्` on p430 where p441 has `त्रिभिर्वर्षैर्`, and the stray
   anusvāra of `विवर्जितम्ं` on p947.
+
+### What is in it
+
+`Agni_Puranam-chapters.md` is a chapter-by-chapter map: pages, the printed heading of each
+of the 378 chapters, a subject tag, and the vrata block (pp. 443-489) listed in full.
 
 ### Known limits
 
