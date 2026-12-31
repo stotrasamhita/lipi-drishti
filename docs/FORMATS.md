@@ -7,6 +7,7 @@ A book is a folder, normally `books/<id>/`:
 | `manifest.json` | `ocr` / `import` | yes | while OCR runs; then fixed |
 | `raw/vision/NNNN.json.gz` | `ocr` / `import` | yes | **frozen** |
 | `raw/kraken/NNNN.json.gz` | `read` | yes | **frozen**; in place of `raw/vision/` for a book read with Kraken |
+| `raw/bodhan/NNNN.json.gz` | `read --bodhan` | yes | **frozen**; a second reading of the lines in `raw/kraken/` |
 | `raw/SHA256SUMS` | when every page is done | yes | **frozen**; `lipi verify` |
 | `raw/ocr.txt` | `normalize` | yes | derived; Vision's own page text in the old format |
 | `ocr.json.gz` | `normalize` | yes | derived from `raw/` (same input → same output) |
@@ -48,6 +49,22 @@ of the page image at the manifest's `engine.dpi`, on the page as scanned (`angle
 
 `normalize` turns it into the same `ocr.json.gz`, in Devanagari. There a word's `c` is its weakest letter's
 probability, and two fields are extra: `alt` (`[place, other letter, probability]`) and `miss`.
+
+## raw/bodhan/NNNN.json.gz (`lipi-drishti/bodhan@1`)
+
+The same lines read again by a Bodhan model (`lipi/bodhan.py`), one entry for each line of the page's `raw/kraken` file, in its order.
+The text is Devanagari, with svaras; `p` is the probability of each character of `t`.
+
+```json
+{"schema": "lipi-drishti/bodhan@1", "page": 8, "lines": [{"t": "रामः क्त॥", "p": [0.99, 0.98]}]}
+```
+
+- `manifest.json` → `engine` also records the Bodhan model's folder name (`bodhan`) and the sha256 of its weights.
+- With it, `normalize` makes the words from Bodhan's text and takes their boxes from Kraken. `c` and `sy` are Bodhan's probabilities;
+  `k` (`[reading, probability]`) is what Kraken read, where the letters differ. Svaras and spaces are not compared.
+- Where Bodhan's reading is less than 0.6 or more than 1.6 times as long as Kraken's, it has lost its place: the line keeps Kraken's
+  words, and Bodhan's text is the line's `b`.
+- It changes the word ids, so it can be added to an older reading only while that has no decisions.
 
 ## ocr.json.gz (`lipi-drishti/ocr@1`)
 

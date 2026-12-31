@@ -168,6 +168,36 @@ def _gap(blank, lo, hi):
     return best[1]
 
 
+def page_lines(gray, dpi=300):
+    """The page straightened and its lines cut out: (angle, pitch, back, [(line as ink, x0, y0)]).
+    `back` turns a box on the straightened page into one on the page as given."""
+    import numpy as np
+    from scipy import ndimage as nd
+
+    H, W = gray.shape
+    ink = binarise(gray)
+    angle = skew(ink)
+    if angle:
+        ink = nd.rotate(ink.astype(np.uint8) * 255, angle, reshape=False, order=1) > 128
+    c, s = np.cos(np.radians(angle)), np.sin(np.radians(angle))
+    cy, cx = (H - 1) / 2, (W - 1) / 2
+
+    def back(x0, y0, x1, y1):
+        pts = [(c * (y - cy) + s * (x - cx) + cy, -s * (y - cy) + c * (x - cx) + cx) for x in (x0, x1) for y in (y0, y1)]
+        # the mean of the slanted corners keeps a long line's box from growing tall
+        ys, xs = sorted(p[0] for p in pts), sorted(p[1] for p in pts)
+        box = (sum(xs[:2]) / 2, sum(ys[:2]) / 2, sum(xs[2:]) / 2, sum(ys[2:]) / 2)
+        return [int(round(min(max(v, 0), m))) for v, m in zip(box, (W, H, W, H))]
+
+    lines, lab, pitch = find_lines(ink, dpi)
+    cuts = [cut(lab, parts) for _, parts in lines]
+    return angle, pitch, back, [x for x in cuts if x[0].shape[1] >= 0.06 * dpi and x[0].shape[0] >= 0.04 * dpi]
+
+
+def line_box(back, img, x0, y0):
+    return back(x0 + 6, y0 + 6, x0 + img.shape[1] - 6, y0 + img.shape[0] - 6)
+
+
 class Reader:
     def __init__(self, model):
         try:
@@ -191,7 +221,7 @@ class Reader:
         rec = next(iter(self.model.predict(im, seg, self.config)))
         if rec.logits is None:
             return None, []
-        p = np.asarray(rec.logits, float)
+        p = np.asarray(rec.logits.cpu() if hasattr(rec.logits, "cpu") else rec.logits, float)  # on a GPU machine it is on the card
         p = p.reshape(p.shape[-2], p.shape[-1])
         if not (p.min() >= 0 and abs(p.sum(0).mean() - 1) < 0.01):
             p = np.exp(p - p.max(0))
@@ -200,30 +230,12 @@ class Reader:
 
     def page(self, n, gray, dpi=300):
         import numpy as np
-        from scipy import ndimage as nd
 
         H, W = gray.shape
-        ink = binarise(gray)
-        angle = skew(ink)
-        if angle:
-            ink = nd.rotate(ink.astype(np.uint8) * 255, angle, reshape=False, order=1) > 128
-        c, s = np.cos(np.radians(angle)), np.sin(np.radians(angle))
-        cy, cx = (H - 1) / 2, (W - 1) / 2
-
-        def back(x0, y0, x1, y1):  # a box on the straightened page, on the page as given
-            pts = [(c * (y - cy) + s * (x - cx) + cy, -s * (y - cy) + c * (x - cx) + cx) for x in (x0, x1) for y in (y0, y1)]
-            # the mean of the slanted corners keeps a long line's box from growing tall
-            ys, xs = sorted(p[0] for p in pts), sorted(p[1] for p in pts)
-            box = (sum(xs[:2]) / 2, sum(ys[:2]) / 2, sum(xs[2:]) / 2, sum(ys[2:]) / 2)
-            return [int(round(min(max(v, 0), m))) for v, m in zip(box, (W, H, W, H))]
-
-        lines, lab, pitch = find_lines(ink, dpi)
+        angle, pitch, back, lines = page_lines(gray, dpi)
         out = {"schema": RAW_SCHEMA, "page": n, "width": W, "height": H, "angle": round(angle, 2),
                "pitch": pitch and round(pitch, 1), "lines": []}
-        for _, parts in lines:
-            img, x0, y0 = cut(lab, parts)
-            if img.shape[1] < 0.06 * dpi or img.shape[0] < 0.04 * dpi:
-                continue
+        for img, x0, y0 in lines:
             probs, places = self.line(img)
             if probs is None:
                 continue
@@ -251,7 +263,7 @@ class Reader:
                 if miss:
                     w["miss"] = miss
                 words.append(w)
-            out["lines"].append({"box": back(x0 + 6, y0 + 6, x0 + img.shape[1] - 6, y0 + img.shape[0] - 6), "words": words})
+            out["lines"].append({"box": line_box(back, img, x0, y0), "words": words})
         return out
 
 

@@ -141,11 +141,18 @@ def to_devanagari(s):
     return s.translate(GRANTHA)
 
 
-def normalise_kraken_page(n, raw):
+def normalise_kraken_page(n, raw, second=None):
     """A page read by lipi/kraken.py in the same shape as one from Vision, in Devanagari.
 
     Two fields are its own: a word's `alt`, [place, other letter ("" = none), probability], and `miss`,
-    [place, letter the model half saw there, probability]. The word's confidence is its weakest letter's."""
+    [place, letter the model half saw there, probability]. The word's confidence is its weakest letter's.
+
+    With `second` (the page's raw/bodhan reading) the text is Bodhan's, at the places Kraken gives, and `k` is what Kraken read
+    where the letters differ: [reading, probability]. A line Bodhan lost keeps Kraken's words, and Bodhan's text as the line's `b`."""
+    from .bodhan import combine
+
+    if second and len(second["lines"]) != len(raw["lines"]):
+        raise ValueError(f"page {n}: the two readings do not have the same lines")
     out = {"n": n, "words": [], "lines": [], "blocks": []}
     W, H = raw["width"], raw["height"]
     out["width"], out["height"], out["lang"] = W, H, ["sa"]
@@ -153,9 +160,10 @@ def normalise_kraken_page(n, raw):
     def frac(b):
         return [round(b[0] / W, 5), round(b[1] / H, 5), round(b[2] / W, 5), round(b[3] / H, 5)]
 
-    for line in raw["lines"]:
+    for i, line in enumerate(raw["lines"]):
         first = len(out["words"])
-        for w in line["words"]:
+        both = combine(line, second["lines"][i]) if second else None
+        for w in both or line["words"]:
             o = {"id": f"p{n}.w{len(out['words']) + 1}", "t": to_devanagari(w["t"]), "c": min(c[1] for c in w["ch"]),
                  "box": frac(w["box"]), "brk": " " if w["sp"] else "", "sy": [[to_devanagari(c[0]), c[1]] for c in w["ch"]],
                  "line": len(out["lines"])}
@@ -164,10 +172,14 @@ def normalise_kraken_page(n, raw):
                 o["alt"] = alt
             if w.get("miss"):
                 o["miss"] = [[k, to_devanagari(a), p] for k, a, p in w["miss"]]
+            if w.get("k"):
+                o["k"] = w["k"]
             out["words"].append(o)
         out["words"][-1]["brk"] = "\n"
         out["lines"].append({"id": f"p{n}.l{len(out['lines']) + 1}", "box": frac(line["box"]),
                              "w": [first, len(out["words"]) - 1], "block": 0, "para": 0})
+        if second and both is None:
+            out["lines"][-1]["b"] = second["lines"][i]["t"]
     if out["words"]:
         out["words"][-1]["brk"] = ""
         out["blocks"].append({"box": _union(l["box"] for l in out["lines"]), "type": "TEXT", "c": None})
@@ -178,6 +190,13 @@ def words_text(page):
     return "".join(w["t"] + w["brk"] for w in page["words"])
 
 
+def _second(book, n):
+    from .book import read_json
+
+    path = book.bodhan_page_path(n)
+    return read_json(path) if path.exists() else None
+
+
 def normalise_book(book):
     from .book import now, read_json
 
@@ -186,7 +205,7 @@ def normalise_book(book):
     for n, path in book.raw_pages().items():
         raw = read_json(path)
         if str(raw.get("schema", "")).startswith("lipi-drishti/kraken"):
-            pages.append(normalise_kraken_page(n, raw))
+            pages.append(normalise_kraken_page(n, raw, _second(book, n)))
             continue
         resp = (raw.get("responses") or [{}])[0]
         p = normalise_page(n, resp)
@@ -218,7 +237,7 @@ def write_ocr_txt(book, path=None, digits=4):
     for n, p in book.raw_pages().items():
         raw = read_json(p)
         if str(raw.get("schema", "")).startswith("lipi-drishti/kraken"):
-            text = words_text(normalise_kraken_page(n, raw))
+            text = words_text(normalise_kraken_page(n, raw, _second(book, n)))
         else:
             text = page_text((raw.get("responses") or [{}])[0])
         parts.append(old_format_page(n, text, digits))

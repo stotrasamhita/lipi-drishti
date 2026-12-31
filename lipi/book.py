@@ -4,6 +4,7 @@
       manifest.json          what was OCR'd, how, when (and the PDF's sha256)
       raw/vision/0001.json.gz  the engine's response for each PDF page, exactly as returned  (frozen)
       raw/kraken/0001.json.gz  the same for a book read with a Kraken model (`lipi read`), in place of raw/vision/
+      raw/bodhan/0001.json.gz  a second reading of the same lines with a Bodhan model (`lipi read --bodhan`)  (frozen)
       raw/SHA256SUMS         checksums of the raw pages, written when the run is complete  (frozen)
       raw/ocr.txt            the engine's own page text, in the old `### 0001.json` format
       ocr.json.gz            normalised pages -> lines -> words with boxes and confidences
@@ -124,6 +125,9 @@ class Book:
     def raw_page_path(self, n):
         return self.raw_dir / f"{n:04d}.json.gz"
 
+    def bodhan_page_path(self, n):
+        return self.root / "raw" / "bodhan" / f"{n:04d}.json.gz"
+
     # manifest
     def exists(self):
         return self.manifest_path.exists()
@@ -149,9 +153,14 @@ class Book:
                     out[int(stem)] = p
         return dict(sorted(out.items()))
 
+    def _all_raw(self):
+        """Every raw file, a second reading's included."""
+        second = self.root / "raw" / "bodhan"
+        return list(self.raw_pages().values()) + (sorted(second.glob("*.json.gz")) if second.exists() else [])
+
     def freeze(self):
         lines = []
-        for n, p in self.raw_pages().items():
+        for p in self._all_raw():
             lines.append(f"{sha256_file(p)}  {p.parent.name}/{p.name}")
         self.sums_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
         m = self.manifest()
@@ -174,7 +183,7 @@ class Book:
                 problems.append(f"missing: raw/{rel}")
             elif sha256_file(p) != digest:
                 problems.append(f"changed: raw/{rel}")
-        for p in self.raw_pages().values():
+        for p in self._all_raw():
             if f"{p.parent.name}/{p.name}" not in listed:
                 problems.append(f"not in SHA256SUMS: raw/{p.parent.name}/{p.name}")
         return problems

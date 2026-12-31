@@ -9,6 +9,7 @@ goes through suspects in page order, and the score only colours the boxes.
 | `conf` | word confidence < 0.60 (`word_min`) | (0.60 − c)·25 + 1 | – | many: see the measurement below |
 | `conf` | some (not all) characters < 0.40 (`sym_min`) | 1 + number of weak characters | – | broken type, faint ink |
 | `second` | Kraken only: another letter had probability ≥ 0.10 in some place, or a letter ≥ 0.15 was left out | 1 + 5p | – (see `lipi proof`) | about half: see "Grantha print" below |
+| `differ` | read with Bodhan too: Kraken's letters for the word are not Bodhan's (on a page with svaras, only where Bodhan is also unsure, < 0.90); or Bodhan lost its place on the line | 2–6 | Kraken's reading (none if it would lose svaras) | see "Two readers" below |
 | `confusion` | a row of `data/confusions.tsv` matches the word | weight × 1.5 | the regex replacement | real words that look like the misreading (राशी, ताने): those rows have low weights |
 | `punct` | rows of confusions.tsv with kind `punct`: ASCII `\|`, `1`, `l` for । and `\|\|`, `11` for ॥ | weight × 1.5 | । / ॥ | a real number 1 or 11 (in Latin digits) |
 | `script` | Devanagari mixed with Latin or another Indic script; ASCII digits in a Devanagari word | 4–6 | – | transliterated names in Latin |
@@ -93,6 +94,21 @@ were chosen on the same pages.
 
 So the flags find most errors, but the reading must usually be typed: most wrong words have two or more wrong letters.
 `dva-cha` on gold left out of the index (862 letters): 5 false flags; it catches 88% of च swapped to द्व and 82% of the reverse.
+
+## Two readers: Kraken and Bodhan (measured 2026-12-31)
+
+Lines kept out of the training of both models. The text is Bodhan's; a word counts as wrong when a letter is (svaras and spaces are
+left out). The labels of the first two books are readings not yet checked by the editor, so those numbers are approximate.
+
+| lines from | words | wrong, Kraken | wrong, Bodhan | `differ` flags | share of Bodhan's wrong words flagged | Kraken's reading right |
+|---|---|---|---|---|---|---|
+| Gaṅgāvataraṇam, 120 lines | 685 | 7% | 2.6% | 54 | 89% | 10 |
+| Vratacūḍāmaṇi, 80 lines | 282 | 31% | 31% | 96 | 78% | 25 |
+| Taittirīya, 377 lines | 1,738 | 49% | 2.4% | 837 | 98% | 4 |
+
+On Vedic text Kraken is wrong too often to argue, hence the rule that Bodhan must be unsure as well: with it, `differ` and
+`conf` together mark 96 of those words and hold 55% of the wrong ones. When both readers make the same mistake nothing is flagged.
+Covers and tables of contents confuse both readers; leave them out with `--pages`.
 
 ## Measured on the Vrataratnakara (2026-11-28)
 

@@ -93,7 +93,7 @@ Other commands:
 
 | command | what it does |
 |---|---|
-| `lipi read book.pdf --model M.safetensors --out BOOK` | read Grantha print with a Kraken model on this computer, in place of `lipi ocr`; needs `kraken` (≥ 7.3), numpy and scipy |
+| `lipi read book.pdf --model M.safetensors --out BOOK` | read Grantha print with a Kraken model on this computer, in place of `lipi ocr`; needs `kraken` (≥ 7.3), numpy and scipy. `--bodhan FOLDER` reads every line again with a Bodhan model (also `transformers` 5, `torchvision`), takes its text and flags where the two differ. Works without a GPU, slowly |
 | `lipi import DIR... --out BOOK [--pdf X]` | bring in Vision JSON from an earlier run (`completed/<name>/json/`); several DIRs = one PDF split into parts, numbered on |
 | `lipi auto BOOK [--undo]` | auto-resolve dandas, page numbers, running heads (docs/SUSPECTS.md) |
 | `lipi proof BOOK [--proofreader P]` | proofreader word + metre checks onto the page |

@@ -123,11 +123,13 @@ def cmd_ocr(a):
 
 
 def cmd_read(a):
-    from . import kraken, vision
+    from . import bodhan, kraken, vision
 
-    pdf, model = Path(a.pdf), Path(a.model)
+    pdf, model, second = Path(a.pdf), Path(a.model), Path(a.bodhan) if a.bodhan else None
     if not model.exists():
         sys.exit(f"no such model: {model}")
+    if second and not (second / "model.safetensors").exists():
+        sys.exit(f"no Bodhan model in {second} (a folder with model.safetensors)")
     book = Book(a.out or pdf.with_suffix(""))
     sha = sha256_file(model)
     if book.exists():
@@ -139,18 +141,35 @@ def cmd_read(a):
         if m["engine"]["model_sha256"] != sha:
             sys.exit(f"{book.root} was read with another model ({m['engine']['model']}). Word ids, and so decisions, belong to "
                      "one reading: use another --out")
-        if book.frozen:
+        if book.frozen and (not second or len(book.raw_pages()) == sum(book.bodhan_page_path(n).exists() for n in book.raw_pages())):
             sys.exit(f"{book.root} is frozen (raw/SHA256SUMS). Its raw reading is final; nothing to do.")
     else:
         engine = {"name": "kraken", "model": model.name, "model_sha256": sha, "dpi": a.dpi, "script": "Grantha", "lipi": __version__}
         m = new_manifest(a.id or slug(pdf.stem), pdf, pages=vision.pdf_page_count(pdf), engine=engine, title=a.title)
         book.save_manifest(m)
+    if second:
+        sha2 = bodhan.model_id(second)
+        if m["engine"].get("bodhan_sha256", sha2) != sha2:
+            sys.exit(f"{book.root} has a second reading by another Bodhan model ({m['engine']['bodhan']}): use another --out")
+        if "bodhan" not in m["engine"] and book.decisions_path.exists() and read_json(book.decisions_path).get("items"):
+            sys.exit(f"{book.root} has decisions already. A second reading changes the word ids they refer to: use another --out")
+        if book.frozen and "bodhan" not in m["engine"] and book.verify():
+            sys.exit(f"{book.root}: raw files changed since they were frozen: {'; '.join(book.verify()[:3])}")
+    elif "bodhan" in m["engine"]:
+        sys.exit(f"{book.root} is read with Bodhan as well: give --bodhan again")
     total = m["pdf"]["pages"]
-    status = kraken.run(book, pdf, model, parse_pages(a.pages) or list(range(1, total + 1)), dpi=m["engine"]["dpi"])
+    status = {}
+    if not book.frozen:
+        status = kraken.run(book, pdf, model, parse_pages(a.pages) or list(range(1, total + 1)), dpi=m["engine"]["dpi"])
+    if second:
+        m = book.manifest()
+        m["engine"].update(bodhan=second.name, bodhan_sha256=sha2)
+        book.save_manifest(m)
+        status.update({n: s for n, s in bodhan.run(book, pdf, second).items() if s != "ok"})
     bad = [n for n, s in status.items() if s != "ok"]
     if bad:
         print(f"{len(bad)} page(s) not read: {_ranges(bad)}. Run the same command again to retry them.")
-    if len(book.raw_pages()) == total and not a.no_freeze:
+    if len(book.raw_pages()) == total and not bad and not a.no_freeze:
         book.freeze()
         print("all pages read: raw output frozen (raw/SHA256SUMS)")
     _derive(book, lang=a.lang, vedic=a.vedic)
@@ -545,6 +564,7 @@ def main(argv=None):
     p = sub.add_parser("read", help="read a PDF in Grantha print with a Kraken model, on this computer (resumable)")
     p.add_argument("pdf")
     p.add_argument("--model", required=True, help="Kraken model file (.safetensors)")
+    p.add_argument("--bodhan", help="folder of a Bodhan model: read every line again with it, and flag where the two differ")
     p.add_argument("--out", help="book folder (default: the PDF's name)")
     p.add_argument("--id")
     p.add_argument("--title")
