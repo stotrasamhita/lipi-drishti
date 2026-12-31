@@ -130,6 +130,11 @@ python3 helper-scripts/mulam.py BOOK.pdf --keep-plates    # keep plate captions
 The root text alone: no translation, no commentary, no running heads, no page
 numbers. It decides from the typesetting rather than from the words:
 
+* **a raised word space** goes back on its line. Where a footnote mark stands (or once stood) over a
+  line, the space between the two words is often set at the mark's height, as a run of its own
+  (मुख्यैः | | परिसेवितं). `raised_spaces` gives it to the word before; a mark that holds no space
+  gives none, since it may stand inside a word (गृ|२|णन्ति). 382 lines of the Bhāgavata; none in the
+  Rāmāyaṇa or Stotraratnāvalī. `chanakya2unicode.py` alone (the whole-page text) does not do this.
 * **family** separates scripts — keeping Devanagari drops an English
   translation. Per glyph, since one line carries a verse *and* its translation.
 * **style and size** separate the text from the apparatus. The mulam is bold at

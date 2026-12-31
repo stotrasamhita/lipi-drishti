@@ -542,3 +542,28 @@ def test_a_letter_in_the_wrong_weight_keeps_its_sign(c2u, mulam):
            ("/B+ChanakyaBold", "Egrave", 14.0)]
     kept, = mulam.verse_glyphs(c2u, [(0, 0, run)], "mulam", 14.0, None)
     assert c2u.decode_run([(f, g) for f, g, z in kept]) == "श्रु"
+
+
+# --- mulam.py: a word space set at the height of a footnote mark -------------
+
+def _run(x, y, names, size=16.0):
+    return (x, y, [("ABCDEF+ChanakyaBold", g, size) for g in names])
+
+
+def test_raised_space_goes_back_on_the_line(mulam):
+    # Bhāgavata 2.9.14, "मुख्यैः परिसेवितं": the space is a run of its own, 6pt up
+    runs = [_run(38, 91, ["U", "emdash"]), _run(105.2, 97, ["space"], 14.0), _run(108.8, 91, ["U"])]
+    out = mulam.raised_spaces(runs)
+    assert [g for f, g, z in out[0][2]] == ["U", "emdash", "space"] and out[0][2][-1][2] == 16.0
+    assert out[1:] == runs[1:]
+    runs[1] = _run(105.2, 97, ["one", "space"], 12.0)      # the mark and its space
+    assert mulam.raised_spaces(runs)[0][2][-1][1] == "space"
+
+
+def test_a_mark_inside_a_word_gives_no_space(mulam):
+    runs = [_run(38, 91, ["U"]), _run(92.5, 97, ["two"], 12.0), _run(97.6, 91, ["U"])]      # गृ|२|णन्ति
+    assert mulam.raised_spaces(runs) == runs
+    runs = [_run(38, 91, ["U"]), _run(155, 97, ["space"], 9.3), _run(187, 91, ["H"])]       # before a danda
+    assert mulam.raised_spaces(runs) == runs
+    runs = [_run(38, 91, ["U"]), _run(40, 65, ["space"]), _run(60, 65, ["U"])]              # another line
+    assert mulam.raised_spaces(runs) == runs

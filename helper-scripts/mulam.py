@@ -156,7 +156,26 @@ def placed_runs(c2u, pg):
                 del merged[-1], names[-1]
         else:
             merged.append((x, y, run)); names.append(here)
-    return merged
+    return raised_spaces(merged)
+
+
+def raised_spaces(runs):
+    """runs, with a word space that was set at the height of a footnote mark put
+    back on the line.
+
+    A footnote mark over a line (or the empty place of one that was taken out)
+    is a run of its own, set smaller and higher, and the space between the two
+    words is often typed there: "मुख्यैः", raised " ", "परिसेवितं".  That run is not
+    text, so the space went with it.  A mark without a space may stand inside a
+    word (गृ|२|णन्ति), and gives none."""
+    out = list(runs)
+    for (i, (x0, y0, a)), (x1, y1, mark), (x2, y2, b) in zip(enumerate(runs), runs[1:], runs[2:]):
+        up = (y1 - y0) / (a[-1][2] or 1)
+        if abs(y0 - y2) <= 0.2 and 0.05 < up < 0.75 and x0 < x1 < x2 \
+                and any(g == "space" for f, g, z in mark) \
+                and a[-1][1] != "space" and b[0][1] not in ("space", "H", "endash"):
+            out[i] = (x0, y0, a + [(a[-1][0], "space", a[-1][2])])
+    return out
 
 
 def style(basefont):
