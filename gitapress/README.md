@@ -35,6 +35,9 @@ The two Bhāgavata files again 2026-12-30, with the decoder at commit 5b0e158: a
 syllable has its nasal already is dropped, since the page does not show it (किञ्चित्, not किञ्चिंत्): 40 lines of `mulam/`, 46 of
 `full/`. The `mulam/` files of the other books come out the same with it.
 
+Their `mulam/` files once more 2026-12-31, with `mulam.py` at commit 35473a2: a word space set at the height of a footnote
+mark was lost (मुख्यैःपरिसेवितं); 382 lines have it back, and nothing else changes. The other books come out the same.
+
 No unresolved glyph is left in `mulam/`; 24 are left in `full/`, in ornaments and the English layer, as markers rather than
 guesses. What still looks wrong in `mulam/` is typed so in the print (भु्ङ्क्ते, Yuddha 92.43): `mulam.py --report`
 and `chanakya2unicode.py --report` list such places.
