@@ -1,0 +1,7 @@
+#title: Unclear places, mostly without a proposal
+#about: Places where something looks wrong but the right reading is not known. Most need the print, another edition, or your memory of the recited text.
+verse	kind	old	new	why
+stotras/nadi/KaveriPrarthana.tex	question	स्नास्थितां	स्नास्यतां	स्नास्यताम्, “of those about to bathe”, would fit; स्नास्थितां gives no sense. A guess; the source was not looked at.
+stotras/shakti/GayatriKavacham.tex	question	रक्षेत्तु कारकः		The letters of the mantra are being named, so तुकारकः (the तु of सवितुः) seems meant. Should it be रक्षेत् तुकारकः?
+stotras/shakti/IndrakshiStotram.tex	question	क्ॡम्		The sign after क् is not clear in the print; it may be क्लूम्. Which bīja do you know here?
+stotras/navagraha/SuryaStotram(Saptashvam).tex	question	गयापिण्डः परं दाने पितॄणां च समुद्धरम्		As printed, but it does not construe. Do you know another reading?

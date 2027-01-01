@@ -1,0 +1,9 @@
+#title: Odd readings kept as printed (Bṛhat-stotra-ratnākara)
+#about: Places in the stotras taken from vol. 2 of the Nirnaya Sagara print where the text follows the print but the grammar or a parallel wants something else. A proposal is a correction of the print, so Keep is a fair answer.
+verse	kind	old	new	why
+stotras/navagraha/YudhishthiraKrtaSuryaStuti.tex	slip	त्वनादिरन्तश्च	त्वमादिरन्तश्च	Mahābhārata 3.3.36 (Kumbhakonam) has त्वमादिरन्तश्च, “you are its beginning and end”, which the sense wants.
+stotras/shakti/GayatriKavacham.tex	slip	युक्तिश्च	शक्तिश्च	The verse names the bīja, śakti and kīlaka; later verses of the same kavaca have शक्ति.
+stotras/shakti/IndrakshiStotram.tex	slip	महिषासुरसंहत्रीं	महिषासुरसंहर्त्री	संहर्त्री, “slayer”, has a repha, and the names around it are nominative, without an anusvāra.
+stotras/saraswati/SaraswatiStotram(Shvetapadmasana).tex	slip	श्वेतपद्मासना देवि	श्वेतपद्मासना देवी	The words around it are nominative, and other texts that begin like this have देवी.
+stotras/navagraha/SuryaStotram(Saptashvam).tex	sandhi	अग्र्येश्वरसमोपेतो सोमनाथस्तथैव	अग्र्येश्वरसमोपेतः सोमनाथस्तथैव	Before स the ending is ः, not ओ.
+stotras/navagraha/SuryaStotram(Saptashvam).tex	slip	जगत्कर्ता जगद्धर्तस्त्वां	जगत्कर्तर्जगद्धर्तस्त्वां	The next word, जगद्धर्तः, is a vocative; this would make the first one a vocative too. A guess.
