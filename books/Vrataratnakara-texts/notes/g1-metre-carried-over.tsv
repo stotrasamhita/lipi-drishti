@@ -1,0 +1,5 @@
+#title: Round G1: two metre questions carried over
+#about: Two G1 metre questions (rows 23 and 37) that were never answered. Each verse had a correction in its other line on 2027-01-01, so the round's row no longer matches the text; the question is asked again here, unchanged. The syllable counts come from the metre checker and are reliable; the fix needs the print.
+verse	kind	old	new	why
+kathas/amavasya-somavara-vratam/amavasya-somavara-vrata-katha.tex	meter	कृत्यमिदं हि नः		The first line of this anuṣṭup has 15 syllables, one short (G1 row 23; printed verse ६५); check the print.
+pujas/akhanda-deepa-puja.tex	meter	अर्घ्यं देहि मे पदम्		The second line has 15 syllables, one short (G1 row 37); check the print.
