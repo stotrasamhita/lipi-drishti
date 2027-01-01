@@ -349,7 +349,7 @@ def cmd_sections(a):
     if a.draft or not book.sections_path.exists():
         doc = sections.draft(ocr)
         if not doc["sections"]:
-            sys.exit("no numbered headings found: write sections.json by hand (docs/FORMATS.md)")
+            sys.exit("no numbered headings or chapter headings (अथ … ऽध्यायः) found: write sections.json by hand (docs/FORMATS.md)")
         out = book.sections_path if not book.sections_path.exists() else book.root / "sections.draft.json"
         write_json(out, doc)
         print(f"drafted {len(doc['sections'])} sections from the printed headings: {out}. Check it by eye.")

@@ -18,7 +18,8 @@ from .apply import _index, check, page_clean_text
 SECTIONS_SCHEMA = "lipi-drishti/sections@1"
 DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 HEADING = re.compile(r"^[^\w०-९]*([०-९](?:\s?[०-९]){0,3})\s*[.,]\s*([^\d०-९।॥|]{4,70}?)[\s.।॥|]*$")
-
+CHAPTER = re.compile(r"^([^\d०-९\[\]।॥|]{0,80}ध्याय[ः:])[\s।॥|]*$")                          # अथ विंशोऽध्यायः ।
+COLOPHON = re.compile(r"ध्याय[ः:]\s*[।॥|]+\s*([०-९](?:\s?[०-९]){0,3})\s*[।॥|]")              # ... विंशोऽध्यायः ॥ २० ॥
 
 # ---------------------------------------------------------------- draft from the printed headings
 
@@ -49,24 +50,18 @@ def _increasing(nums):
     return out[::-1]
 
 
-def draft(ocr):
-    """Sections from numbered headings (`४१०. आदित्यहृदयम् ।`), whose numbers must run upwards. A number that
-    breaks the run by one digit is taken as misread, and noted."""
-    from .auto import _line_text, top_band
+def _int(digits):
+    return int(re.sub(r"\s", "", digits).translate(DIGITS))
 
-    pages = [p for p in ocr["pages"] if p["words"]]
-    band = top_band(pages)
-    skip = repeated_pages(pages)
+
+def _numbered(lines):
+    """[(id, title, page, first word index, note)] from numbered headings (`४१०. आदित्यहृदयम् ।`), whose numbers
+    must run upwards. A number that breaks the run by one digit is taken as misread, and noted."""
     cand = []
-    for p in pages:
-        if p["n"] in skip:
-            continue
-        for line in p["lines"]:
-            if line.get("box") and line["box"][3] <= band:
-                continue
-            m = HEADING.match(_line_text(p, line))
-            if m:
-                cand.append((int(re.sub(r"\s", "", m[1]).translate(DIGITS)), re.sub(r"\s+", " ", m[2]).strip(), p["n"], line["w"][0]))
+    for n, k, text in lines:
+        m = HEADING.match(text)
+        if m:
+            cand.append((_int(m[1]), re.sub(r"\s+", " ", m[2]).strip(), n, k))
     run = set(_increasing([c[0] for c in cand]))
     found, last = [], None
     for i, (num, title, n, k) in enumerate(cand):
@@ -81,7 +76,65 @@ def draft(ocr):
             note = f"number read as {num}; {fits[0]} by its place" + (f" (or {', '.join(map(str, fits[1:]))})" if fits[1:] else "")
             num = fits[0]
         last = num
-        found.append({"id": str(num), "title": title, "from": f"p{n}.w{k + 1}", **({"note": note} if note else {})})
+        found.append((num, title, n, k, note))
+    return found
+
+
+def _chapter_title(text):
+    """The heading without its opening अथ (अथैकविंशो → एकविंशो, अथाष्टमो → अष्टमो)."""
+    t = re.sub(r"\s+", " ", text).strip()
+    for head, back in (("अथै", "ए"), ("अथा", "अ"), ("अथ", "")):
+        if t.startswith(head):
+            return (back + t[len(head):]).strip()
+    return t
+
+
+def _chapters(lines):
+    """The same from chapter headings (`अथ विंशोऽध्यायः ।`), numbered by the colophon that closes each chapter
+    (`... विंशोऽध्यायः ॥ २० ॥`). A number missing or breaking the run is filled from its neighbours, and noted."""
+    heads, nums = [], []
+    for i, (n, k, text) in enumerate(lines):
+        c = COLOPHON.search(text)
+        if c:
+            if heads and nums[-1] is None:
+                nums[-1] = _int(c[1])
+            continue
+        m = CHAPTER.match(text)
+        if not m or re.search(r"(^|\s)(इति|नाम)", text):
+            continue
+        # without अथ (misread, or not printed) it may be the last line of an unnumbered colophon
+        if not text.startswith("अथ") and any(t.startswith("इति") for _, _, t in lines[max(0, i - 2):i]):
+            continue
+        heads.append((_chapter_title(m[1]), n, k))
+        nums.append(None)
+    known = [i for i, v in enumerate(nums) if v is not None]
+    if len(known) > 2:      # chapters are consecutive: a number no near one agrees with is misread
+        known = [i for i in known if any(j != i and abs(j - i) <= 3 and nums[j] - j == nums[i] - i for j in known)]
+    run = {known[j] for j in _increasing([nums[i] for i in known])}
+    found = []
+    for i, (title, n, k) in enumerate(heads):
+        num, note = nums[i], None
+        if i not in run:
+            after = next((j for j in range(i + 1, len(heads)) if j in run), None)
+            num = found[-1][0] + 1 if found else max(1, nums[after] - after) if after is not None else 1
+            note = (f"number read as {nums[i]}; " if nums[i] is not None else "no number read at its end; ") + f"{num} by its place"
+        found.append((num, title, n, k, note))
+    return found
+
+
+def draft(ocr):
+    """Sections from the printed headings: numbered ones (_numbered) or chapters (_chapters), whichever the book
+    has more of."""
+    from .auto import _line_text, top_band
+
+    pages = [p for p in ocr["pages"] if p["words"]]
+    band = top_band(pages)
+    skip = repeated_pages(pages)
+    lines = [(p["n"], line["w"][0], _line_text(p, line).strip()) for p in pages if p["n"] not in skip for line in p["lines"]
+             if not (line.get("box") and line["box"][3] <= band)]
+    numbered, chapters = _numbered(lines), _chapters(lines)
+    found = [{"id": str(num), "title": title, "from": f"p{n}.w{k + 1}", **({"note": note} if note else {})}
+             for num, title, n, k, note in (chapters if len(chapters) > len(numbered) else numbered)]
     order = [w["id"] for p in pages if p["n"] not in skip for w in p["words"]]
     at = {w: i for i, w in enumerate(order)}
     for s, nxt in zip(found, found[1:] + [None]):
