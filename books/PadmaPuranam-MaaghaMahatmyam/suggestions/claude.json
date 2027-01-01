@@ -1,0 +1,8063 @@
+{
+ "schema": "lipi-drishti/suspects@1",
+ "book": "padmapuranam-maaghamahatmyam",
+ "source": "claude",
+ "items": [
+  {
+   "id": "p1.w177",
+   "page": 1,
+   "words": [
+    "p1.w177"
+   ],
+   "text": "कङ्कणः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: कङ्कण)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p1.w244",
+   "page": 1,
+   "words": [
+    "p1.w244"
+   ],
+   "text": "यत्पृच्छय",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "यत्पृच्छथ"
+   ]
+  },
+  {
+   "id": "p1.w256",
+   "page": 1,
+   "words": [
+    "p1.w256"
+   ],
+   "text": "पापन्नं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "पापघ्नं"
+   ]
+  },
+  {
+   "id": "p1.w288",
+   "page": 1,
+   "words": [
+    "p1.w288"
+   ],
+   "text": "धर्मास्वत्तः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "धर्मास्त्वत्तः"
+   ]
+  },
+  {
+   "id": "p1.w302",
+   "page": 1,
+   "words": [
+    "p1.w302"
+   ],
+   "text": "चीर्णे",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "चीर्णं"
+   ]
+  },
+  {
+   "id": "p3.w88",
+   "page": 3,
+   "words": [
+    "p3.w88"
+   ],
+   "text": "वस्मै",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as the proofreader suggests"
+   ],
+   "suggest": [
+    "तस्मै"
+   ]
+  },
+  {
+   "id": "p3.w181",
+   "page": 3,
+   "words": [
+    "p3.w181"
+   ],
+   "text": "वहिः",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; the proofreader reads बहिः"
+   ],
+   "suggest": [
+    "बहिः"
+   ]
+  },
+  {
+   "id": "p3.w205",
+   "page": 3,
+   "words": [
+    "p3.w205"
+   ],
+   "text": "उल्लङ्घितमहास्रोतो",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: उल्लङ्घितमहास्रोता)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p3.w224",
+   "page": 3,
+   "words": [
+    "p3.w224"
+   ],
+   "text": "स्वयमुत्पत्य",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: स्वयमुत्पत्त्य)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p3.w230",
+   "page": 3,
+   "words": [
+    "p3.w230"
+   ],
+   "text": "कचित्पश्यन्वनस्थलीम्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "क्वचित्पश्यन्वनस्थलीम्"
+   ]
+  },
+  {
+   "id": "p3.w242",
+   "page": 3,
+   "words": [
+    "p3.w242"
+   ],
+   "text": "कचिल्लक्ष्मी",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "क्वचिल्लक्ष्मीं"
+   ]
+  },
+  {
+   "id": "p3.w253",
+   "page": 3,
+   "words": [
+    "p3.w253"
+   ],
+   "text": "कचित्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचिन्"
+   ]
+  },
+  {
+   "id": "p4.w24",
+   "page": 4,
+   "words": [
+    "p4.w24"
+   ],
+   "text": "सूचयन्तीं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: सूचयन्ती)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p4.w28",
+   "page": 4,
+   "words": [
+    "p4.w28"
+   ],
+   "text": "कचिद्वृक्षघनच्छायां",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचिद्वृक्षघनच्छायां"
+   ]
+  },
+  {
+   "id": "p4.w29",
+   "page": 4,
+   "words": [
+    "p4.w29"
+   ],
+   "text": "कचित्पुष्पसुगन्धिनीम्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचित्पुष्पसुगन्धिनीम्"
+   ]
+  },
+  {
+   "id": "p4.w31",
+   "page": 4,
+   "words": [
+    "p4.w31"
+   ],
+   "text": "कचिल्लतागृहद्वारां",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "क्वचिल्लतागृहद्वारां"
+   ]
+  },
+  {
+   "id": "p4.w37",
+   "page": 4,
+   "words": [
+    "p4.w37"
+   ],
+   "text": "कचिन्निर्मुक्त्तसर्पिणीम्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचिन्निर्मुक्तसर्पिणीम्"
+   ]
+  },
+  {
+   "id": "p4.w41",
+   "page": 4,
+   "words": [
+    "p4.w41"
+   ],
+   "text": "कचित्कुंजविनिर्गच्छन्मृगव्याघ्रत्रसद्भटाम्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचित्कुंजविनिर्गच्छन्मृगव्याघ्रत्रसद्भटाम्"
+   ]
+  },
+  {
+   "id": "p4.w48",
+   "page": 4,
+   "words": [
+    "p4.w48"
+   ],
+   "text": "क्वचित्कचित्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "क्वचित्क्वचित्"
+   ]
+  },
+  {
+   "id": "p4.w65",
+   "page": 4,
+   "words": [
+    "p4.w65"
+   ],
+   "text": "कौऽपि",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as the proofreader suggests"
+   ],
+   "suggest": [
+    "कोऽपि"
+   ]
+  },
+  {
+   "id": "p4.w86",
+   "page": 4,
+   "words": [
+    "p4.w86"
+   ],
+   "text": "कचिद्दृष्टिपथं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचिद्दृष्टिपथं"
+   ]
+  },
+  {
+   "id": "p4.w147",
+   "page": 4,
+   "words": [
+    "p4.w147"
+   ],
+   "text": "तृपार्तो",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads तृषार्तो"
+   ],
+   "suggest": [
+    "तृषार्तो"
+   ]
+  },
+  {
+   "id": "p4.w179",
+   "page": 4,
+   "words": [
+    "p4.w179"
+   ],
+   "text": "कृपणस्येव",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: कृपणस्यैव)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p4.w219",
+   "page": 4,
+   "words": [
+    "p4.w219"
+   ],
+   "text": "कथयन्कथाः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: कथयन्कथाम्)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p4.w223",
+   "page": 4,
+   "words": [
+    "p4.w223"
+   ],
+   "text": "वाणं",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads बाणं"
+   ],
+   "suggest": [
+    "बाणं"
+   ]
+  },
+  {
+   "id": "p4.w240",
+   "page": 4,
+   "words": [
+    "p4.w240"
+   ],
+   "text": "वागुराः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: वागुराम्)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p4.w256",
+   "page": 4,
+   "words": [
+    "p4.w256"
+   ],
+   "text": "राझा",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "राज्ञा"
+   ]
+  },
+  {
+   "id": "p4.w289",
+   "page": 4,
+   "words": [
+    "p4.w289"
+   ],
+   "text": "शकला",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: सकला)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p4.w299",
+   "page": 4,
+   "words": [
+    "p4.w299"
+   ],
+   "text": "व्याधाच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "व्याधाश्च"
+   ]
+  },
+  {
+   "id": "p5.w11",
+   "page": 5,
+   "words": [
+    "p5.w11"
+   ],
+   "text": "नियमैर्दुष्करैरुयैः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "नियमैर्दुष्करैरुग्रैः"
+   ]
+  },
+  {
+   "id": "p5.w34",
+   "page": 5,
+   "words": [
+    "p5.w34"
+   ],
+   "text": "ससंभ्रमम्",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: ससंभ्रमः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p5.w98",
+   "page": 5,
+   "words": [
+    "p5.w98"
+   ],
+   "text": "भगवान्धुमणिः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "भगवान्द्युमणिः"
+   ]
+  },
+  {
+   "id": "p5.w153",
+   "page": 5,
+   "words": [
+    "p5.w153"
+   ],
+   "text": "श्वेताश्वं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: श्वेताश्व)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p5.w158",
+   "page": 5,
+   "words": [
+    "p5.w158"
+   ],
+   "text": "सुवासाच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "सुवासाश्च"
+   ]
+  },
+  {
+   "id": "p5.w164",
+   "page": 5,
+   "words": [
+    "p5.w164"
+   ],
+   "text": "जयशब्दान्पुरः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: जयशब्दान्पुनः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p5.w166",
+   "page": 5,
+   "words": [
+    "p5.w166"
+   ],
+   "text": "मागधवन्दिभिः",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads मागधबन्दिभिः"
+   ],
+   "suggest": [
+    "मागधबन्दिभिः"
+   ]
+  },
+  {
+   "id": "p5.w203",
+   "page": 5,
+   "words": [
+    "p5.w203"
+   ],
+   "text": "श्रुतो",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: श्रुता)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p5.w271",
+   "page": 5,
+   "words": [
+    "p5.w271"
+   ],
+   "text": "स्नान्तु",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: स्नातु)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p5.w277",
+   "page": 5,
+   "words": [
+    "p5.w277"
+   ],
+   "text": "यज्ञमिष्टापूर्ते",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "यज्ञमिष्टापूर्तं"
+   ]
+  },
+  {
+   "id": "p5.w278",
+   "page": 5,
+   "words": [
+    "p5.w278"
+   ],
+   "text": "विनाऽपि",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: विनाऽप्रि)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p5.w284",
+   "page": 5,
+   "words": [
+    "p5.w284"
+   ],
+   "text": "स्नान्तु",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: स्नातुं)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p5.w321",
+   "page": 5,
+   "words": [
+    "p5.w321"
+   ],
+   "text": "मंवृतो",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; the proofreader reads संवृतो"
+   ],
+   "suggest": [
+    "संवृतो"
+   ]
+  },
+  {
+   "id": "p6.w18",
+   "page": 6,
+   "words": [
+    "p6.w18"
+   ],
+   "text": "कृच्छ्रेः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "कृच्छ्रैः"
+   ]
+  },
+  {
+   "id": "p6.w86",
+   "page": 6,
+   "words": [
+    "p6.w86"
+   ],
+   "text": "सस्त्रौ",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "सस्नौ"
+   ]
+  },
+  {
+   "id": "p6.w121",
+   "page": 6,
+   "words": [
+    "p6.w121"
+   ],
+   "text": "सदाऽतिथिनिपेविते",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads सदाऽतिथिनिषेविते"
+   ],
+   "suggest": [
+    "सदाऽतिथिनिषेविते"
+   ]
+  },
+  {
+   "id": "p6.w123",
+   "page": 6,
+   "words": [
+    "p6.w123"
+   ],
+   "text": "मुदितास्ते",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: मुदितांस्ते)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p6.w126",
+   "page": 6,
+   "words": [
+    "p6.w126"
+   ],
+   "text": "स्नातं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: स्नानं)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p6.w145",
+   "page": 6,
+   "words": [
+    "p6.w145"
+   ],
+   "text": "काममूलफलद्वारो",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: काममूलःफलद्वारा)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p6.w290",
+   "page": 6,
+   "words": [
+    "p6.w290"
+   ],
+   "text": "फलमूलानपानीयशून्ये",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "फलमूलान्नपानीयशून्ये"
+   ]
+  },
+  {
+   "id": "p7.w10",
+   "page": 7,
+   "words": [
+    "p7.w10"
+   ],
+   "text": "अधोर्ध्वस्फटिकश्वेतो",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: अधोधस्फटिकश्वेतो)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p7.w21",
+   "page": 7,
+   "words": [
+    "p7.w21"
+   ],
+   "text": "वभौ",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads बभौ"
+   ],
+   "suggest": [
+    "बभौ"
+   ]
+  },
+  {
+   "id": "p7.w72",
+   "page": 7,
+   "words": [
+    "p7.w72"
+   ],
+   "text": "हरितोपलवैदूर्यपद्मरागसिताश्मनाम्",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: हरितोपलवैदूर्यपद्मरागशिताश्मनाम्)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p7.w144",
+   "page": 7,
+   "words": [
+    "p7.w144"
+   ],
+   "text": "नदत्पारावतैः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: नदत्पारावतै)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p7.w193",
+   "page": 7,
+   "words": [
+    "p7.w193"
+   ],
+   "text": "देवदारुदुमाकीर्णः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "देवदारुद्रुमाकीर्णः"
+   ]
+  },
+  {
+   "id": "p8.w38",
+   "page": 8,
+   "words": [
+    "p8.w38"
+   ],
+   "text": "मुरूपिणी",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "सुरूपिणी"
+   ]
+  },
+  {
+   "id": "p8.w51",
+   "page": 8,
+   "words": [
+    "p8.w51"
+   ],
+   "text": "तत्रीभिः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "तन्त्रीभिः"
+   ]
+  },
+  {
+   "id": "p8.w71",
+   "page": 8,
+   "words": [
+    "p8.w71"
+   ],
+   "text": "कौतुकभिन्नाङ्गया",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this; Wikisource suggested ःकौतुकभिन्नाङ्ग्या"
+   ],
+   "suggest": [
+    "कौतुकभिन्नाङ्ग्या"
+   ]
+  },
+  {
+   "id": "p8.w96",
+   "page": 8,
+   "words": [
+    "p8.w96"
+   ],
+   "text": "काहं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "क्वाहं"
+   ]
+  },
+  {
+   "id": "p8.w243",
+   "page": 8,
+   "words": [
+    "p8.w243"
+   ],
+   "text": "सप्तजन्मकृतार्चनम्",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: सप्तजन्मकृतार्चनः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p8.w312",
+   "page": 8,
+   "words": [
+    "p8.w312"
+   ],
+   "text": "भाग्यवशात्माघो",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "भाग्यवशान्माघो"
+   ]
+  },
+  {
+   "id": "p9.w13",
+   "page": 9,
+   "words": [
+    "p9.w13"
+   ],
+   "text": "शिवैस्तायैर्मन्त्रपूतैरहं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "शिवैस्तोयैर्मन्त्रपूतैरहं"
+   ]
+  },
+  {
+   "id": "p9.w113",
+   "page": 9,
+   "words": [
+    "p9.w113"
+   ],
+   "text": "त्र्यहस्तानान्न",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "त्र्यहस्नानान्न"
+   ]
+  },
+  {
+   "id": "p9.w186",
+   "page": 9,
+   "words": [
+    "p9.w186"
+   ],
+   "text": "वहिर्जले",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads बहिर्जले"
+   ],
+   "suggest": [
+    "बहिर्जले"
+   ]
+  },
+  {
+   "id": "p9.w225",
+   "page": 9,
+   "words": [
+    "p9.w225"
+   ],
+   "text": "माघस्त्रानं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "माघस्नानं"
+   ]
+  },
+  {
+   "id": "p9.w277",
+   "page": 9,
+   "words": [
+    "p9.w277"
+   ],
+   "text": "गिरिनिर्झरिणीहदे",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "गिरिनिर्झरिणीह्रदे"
+   ]
+  },
+  {
+   "id": "p9.w294",
+   "page": 9,
+   "words": [
+    "p9.w294"
+   ],
+   "text": "भृगुर्विन्ध्यं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: भृगुर्विध्यं)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p10.w11-12",
+   "page": 10,
+   "words": [
+    "p10.w11",
+    "p10.w12"
+   ],
+   "text": "माघमाहात्म्यमेत-\nद्विजवरभृगुणोक्तं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: माघमाहात्म्यमेतद्द्विजवरभृगुणोक्तं)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p10.w251",
+   "page": 10,
+   "words": [
+    "p10.w251"
+   ],
+   "text": "त्रिपवणस्त्रानं",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn here; this is the likely word"
+   ],
+   "suggest": [
+    "त्रिषवणस्नानं"
+   ]
+  },
+  {
+   "id": "p11.w30",
+   "page": 11,
+   "words": [
+    "p11.w30"
+   ],
+   "text": "सानुभिश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "सानुभिश्च"
+   ]
+  },
+  {
+   "id": "p11.w33",
+   "page": 11,
+   "words": [
+    "p11.w33"
+   ],
+   "text": "दुमैः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "द्रुमैः"
+   ]
+  },
+  {
+   "id": "p11.w47",
+   "page": 11,
+   "words": [
+    "p11.w47"
+   ],
+   "text": "पिवद्भिः",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn here; this is the likely word"
+   ],
+   "suggest": [
+    "पिबद्भिः"
+   ]
+  },
+  {
+   "id": "p11.w68",
+   "page": 11,
+   "words": [
+    "p11.w68"
+   ],
+   "text": "अश्वत्थवृक्षविल्वैश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "अश्वत्थवृक्षबिल्वैश्च"
+   ]
+  },
+  {
+   "id": "p12.w231",
+   "page": 12,
+   "words": [
+    "p12.w231"
+   ],
+   "text": "ऋपयो",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as the proofreader suggests"
+   ],
+   "suggest": [
+    "ऋषयो"
+   ]
+  },
+  {
+   "id": "p13.w146",
+   "page": 13,
+   "words": [
+    "p13.w146"
+   ],
+   "text": "पिवन्ति",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; the proofreader reads पिबन्ति"
+   ],
+   "suggest": [
+    "पिबन्ति"
+   ]
+  },
+  {
+   "id": "p13.w277",
+   "page": 13,
+   "words": [
+    "p13.w277"
+   ],
+   "text": "संभवे",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: शम्भवे)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p15.w186",
+   "page": 15,
+   "words": [
+    "p15.w186"
+   ],
+   "text": "उचध्यकन्यामुपमानहीनामुद्दोदुमेनां",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "उचथ्यकन्यामुपमानहीनामुद्वोढुमेनां"
+   ]
+  },
+  {
+   "id": "p15.w261",
+   "page": 15,
+   "words": [
+    "p15.w261"
+   ],
+   "text": "कचित्कचित्परिभ्रष्टवत्राण्याभरणानि",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचित्क्वचित्परिभ्रष्टवस्त्राण्याभरणानि"
+   ]
+  },
+  {
+   "id": "p16.w97",
+   "page": 16,
+   "words": [
+    "p16.w97"
+   ],
+   "text": "तानाह",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: तामाह)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p17.w85",
+   "page": 17,
+   "words": [
+    "p17.w85"
+   ],
+   "text": "धातूनिक्षुविकारांश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "धातूनिक्षुविकारांश्च"
+   ]
+  },
+  {
+   "id": "p17.w269",
+   "page": 17,
+   "words": [
+    "p17.w269"
+   ],
+   "text": "भ्रामितश्विरम्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "भ्रामिताश्चिरम्"
+   ]
+  },
+  {
+   "id": "p18.w161",
+   "page": 18,
+   "words": [
+    "p18.w161"
+   ],
+   "text": "मार्या",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; the proofreader reads भार्या"
+   ],
+   "suggest": [
+    "भार्या"
+   ]
+  },
+  {
+   "id": "p19.w131",
+   "page": 19,
+   "words": [
+    "p19.w131"
+   ],
+   "text": "सुवेशैश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "सुवेशैश्च"
+   ]
+  },
+  {
+   "id": "p20.w81",
+   "page": 20,
+   "words": [
+    "p20.w81"
+   ],
+   "text": "भूयात्स",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: भूयास)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p20.w213",
+   "page": 20,
+   "words": [
+    "p20.w213"
+   ],
+   "text": "माघस्त्रानं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "माघस्नानं"
+   ]
+  },
+  {
+   "id": "p20.w227",
+   "page": 20,
+   "words": [
+    "p20.w227"
+   ],
+   "text": "स्ववन्धुभ्यस्तत्र",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "स्वबन्धुभ्यस्तत्र"
+   ]
+  },
+  {
+   "id": "p20.w232",
+   "page": 20,
+   "words": [
+    "p20.w232"
+   ],
+   "text": "यातनाचापि",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "यातनाश्चापि"
+   ]
+  },
+  {
+   "id": "p21.w127",
+   "page": 21,
+   "words": [
+    "p21.w127"
+   ],
+   "text": "सत्फलं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: सफलं)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p21.w313",
+   "page": 21,
+   "words": [
+    "p21.w313"
+   ],
+   "text": "सुगन्धवदनाथ",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "सुगन्धवदनाश्च"
+   ]
+  },
+  {
+   "id": "p22.w277",
+   "page": 22,
+   "words": [
+    "p22.w277"
+   ],
+   "text": "कचित्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचित्"
+   ]
+  },
+  {
+   "id": "p22.w287",
+   "page": 22,
+   "words": [
+    "p22.w287"
+   ],
+   "text": "कचिद्विषमगर्तेश्च",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचिद्विषमगर्तैश्च"
+   ]
+  },
+  {
+   "id": "p22.w288",
+   "page": 22,
+   "words": [
+    "p22.w288"
+   ],
+   "text": "कचिल्लोष्टैश्च",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचिल्लोष्टैश्च"
+   ]
+  },
+  {
+   "id": "p22.w308",
+   "page": 22,
+   "words": [
+    "p22.w308"
+   ],
+   "text": "कचित्तप्तशिलाभिश्च",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचित्तप्तशिलाभिश्च"
+   ]
+  },
+  {
+   "id": "p22.w309",
+   "page": 22,
+   "words": [
+    "p22.w309"
+   ],
+   "text": "कचिद्र्याप्तं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचिद्व्याप्तं"
+   ]
+  },
+  {
+   "id": "p22.w314",
+   "page": 22,
+   "words": [
+    "p22.w314"
+   ],
+   "text": "कचिद्वालुकया",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचिद्वालुकया"
+   ]
+  },
+  {
+   "id": "p22.w317",
+   "page": 22,
+   "words": [
+    "p22.w317"
+   ],
+   "text": "कचिदुष्णाम्बुना",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचिदुष्णाम्बुना"
+   ]
+  },
+  {
+   "id": "p22.w319",
+   "page": 22,
+   "words": [
+    "p22.w319"
+   ],
+   "text": "कचित्कारीषवह्निना",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचित्कारीषवह्निना"
+   ]
+  },
+  {
+   "id": "p22.w322",
+   "page": 22,
+   "words": [
+    "p22.w322"
+   ],
+   "text": "शार्दूलैर्देशग्रीवैश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "शार्दूलैर्दशग्रीवैश्च"
+   ]
+  },
+  {
+   "id": "p22.w326",
+   "page": 22,
+   "words": [
+    "p22.w326"
+   ],
+   "text": "कचिच्चाजगरैः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचिच्चाजगरैः"
+   ]
+  },
+  {
+   "id": "p22.w331",
+   "page": 22,
+   "words": [
+    "p22.w331"
+   ],
+   "text": "कचित्सपैर्विपोल्वणैः",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn here; this is the likely word"
+   ],
+   "suggest": [
+    "क्वचित्सर्पैर्विषोल्बणैः"
+   ]
+  },
+  {
+   "id": "p23.w20",
+   "page": 23,
+   "words": [
+    "p23.w20"
+   ],
+   "text": "महागृङ्गैश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "महाशृङ्गैश्च"
+   ]
+  },
+  {
+   "id": "p23.w21",
+   "page": 23,
+   "words": [
+    "p23.w21"
+   ],
+   "text": "महिषैरुप्रैर्मत्तैश्व",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn here; this is the likely word"
+   ],
+   "suggest": [
+    "महिषैरुष्ट्रैर्मत्तैश्च"
+   ]
+  },
+  {
+   "id": "p23.w152",
+   "page": 23,
+   "words": [
+    "p23.w152"
+   ],
+   "text": "कचिदङ्गारवर्त्मना",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचिदङ्गारवर्त्मना"
+   ]
+  },
+  {
+   "id": "p23.w187",
+   "page": 23,
+   "words": [
+    "p23.w187"
+   ],
+   "text": "निवध्य",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; the proofreader reads निबध्य"
+   ],
+   "suggest": [
+    "निबध्य"
+   ]
+  },
+  {
+   "id": "p23.w282",
+   "page": 23,
+   "words": [
+    "p23.w282"
+   ],
+   "text": "यमाग्रतः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: ममाग्रतः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p23.w314",
+   "page": 23,
+   "words": [
+    "p23.w314"
+   ],
+   "text": "पिवन्तमित्र",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn here; this is the likely word"
+   ],
+   "suggest": [
+    "पिबन्तमिव"
+   ]
+  },
+  {
+   "id": "p25.w38",
+   "page": 25,
+   "words": [
+    "p25.w38"
+   ],
+   "text": "सुनेमिश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "सुनेमिश्च"
+   ]
+  },
+  {
+   "id": "p25.w82",
+   "page": 25,
+   "words": [
+    "p25.w82"
+   ],
+   "text": "गृध्रोलूकजलुकाच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "गृध्रोलूकजलूकाश्च"
+   ]
+  },
+  {
+   "id": "p25.w246",
+   "page": 25,
+   "words": [
+    "p25.w246"
+   ],
+   "text": "इनि",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; the proofreader reads इति"
+   ],
+   "suggest": [
+    "इति"
+   ]
+  },
+  {
+   "id": "p26.w323",
+   "page": 26,
+   "words": [
+    "p26.w323"
+   ],
+   "text": "भोजनाद्यैश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "भोजनाद्यैश्च"
+   ]
+  },
+  {
+   "id": "p27.w63",
+   "page": 27,
+   "words": [
+    "p27.w63"
+   ],
+   "text": "दुर्लभाचैव",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "दुर्लभाश्चैव"
+   ]
+  },
+  {
+   "id": "p27.w140",
+   "page": 27,
+   "words": [
+    "p27.w140"
+   ],
+   "text": "गृहक्षेत्रवान्धवैः",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn here; this is the likely word"
+   ],
+   "suggest": [
+    "गृहक्षेत्रबान्धवैः"
+   ]
+  },
+  {
+   "id": "p28.w224",
+   "page": 28,
+   "words": [
+    "p28.w224"
+   ],
+   "text": "सर्वपापन्नं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "सर्वपापघ्नं"
+   ]
+  },
+  {
+   "id": "p28.w351",
+   "page": 28,
+   "words": [
+    "p28.w351"
+   ],
+   "text": "प्रेतराजस्तमत्रवीत्",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn here; this is the likely word"
+   ],
+   "suggest": [
+    "प्रेतराजस्तमब्रवीत्"
+   ]
+  },
+  {
+   "id": "p31.w187",
+   "page": 31,
+   "words": [
+    "p31.w187"
+   ],
+   "text": "वामदेवश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "वामदेवश्च"
+   ]
+  },
+  {
+   "id": "p31.w205",
+   "page": 31,
+   "words": [
+    "p31.w205"
+   ],
+   "text": "रायवः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as the proofreader suggests"
+   ],
+   "suggest": [
+    "राघवः"
+   ]
+  },
+  {
+   "id": "p31.w346",
+   "page": 31,
+   "words": [
+    "p31.w346"
+   ],
+   "text": "धर्मवृद्धिश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "धर्मवृद्धिश्च"
+   ]
+  },
+  {
+   "id": "p32.w256",
+   "page": 32,
+   "words": [
+    "p32.w256"
+   ],
+   "text": "जीवतु",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: जीवंतु)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p33.w150",
+   "page": 33,
+   "words": [
+    "p33.w150"
+   ],
+   "text": "वेदशास्त्रार्थतत्त्वज्ञैर्महद्भिश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "वेदशास्त्रार्थतत्त्वज्ञैर्महद्भिश्च"
+   ]
+  },
+  {
+   "id": "p34.w154",
+   "page": 34,
+   "words": [
+    "p34.w154"
+   ],
+   "text": "प्रभवौ",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: प्रभवो)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p36.w39",
+   "page": 36,
+   "words": [
+    "p36.w39"
+   ],
+   "text": "उद्वोदुमैच्छन्मृगगृङ्गनामा",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "उद्वोढुमैच्छन्मृगशृङ्गनामा"
+   ]
+  },
+  {
+   "id": "p36.w121",
+   "page": 36,
+   "words": [
+    "p36.w121"
+   ],
+   "text": "सुने",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this; the proofreader suggested मुने"
+   ],
+   "suggest": [
+    "सुलग्ने"
+   ]
+  },
+  {
+   "id": "p39.w59",
+   "page": 39,
+   "words": [
+    "p39.w59"
+   ],
+   "text": "तयाऽपि",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: तथाऽपि)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p40.w115",
+   "page": 40,
+   "words": [
+    "p40.w115"
+   ],
+   "text": "द्वादशाङ्गुलमत्रणम्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "द्वादशाङ्गुलमव्रणम्"
+   ]
+  },
+  {
+   "id": "p40.w180",
+   "page": 40,
+   "words": [
+    "p40.w180"
+   ],
+   "text": "मत्रेण",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "मन्त्रेण"
+   ]
+  },
+  {
+   "id": "p40.w324",
+   "page": 40,
+   "words": [
+    "p40.w324"
+   ],
+   "text": "मत्रेण",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "मन्त्रेण"
+   ]
+  },
+  {
+   "id": "p40.w325",
+   "page": 40,
+   "words": [
+    "p40.w325"
+   ],
+   "text": "मत्रितं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this; the proofreader suggested मंत्रितं"
+   ],
+   "suggest": [
+    "मन्त्रितं"
+   ]
+  },
+  {
+   "id": "p40.w382",
+   "page": 40,
+   "words": [
+    "p40.w382"
+   ],
+   "text": "दद्यान्मत्रं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "दद्यान्मन्त्रं"
+   ]
+  },
+  {
+   "id": "p41.w277",
+   "page": 41,
+   "words": [
+    "p41.w277"
+   ],
+   "text": "वहिःसंध्यामुपासीत",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "बहिःसंध्यामुपासीत"
+   ]
+  },
+  {
+   "id": "p42.w328",
+   "page": 42,
+   "words": [
+    "p42.w328"
+   ],
+   "text": "कुर्यात्पत्युचापि",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "कुर्यात्पत्युश्चापि"
+   ]
+  },
+  {
+   "id": "p43.w233",
+   "page": 43,
+   "words": [
+    "p43.w233"
+   ],
+   "text": "पिवेत",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "पिबेत"
+   ]
+  },
+  {
+   "id": "p45.w212",
+   "page": 45,
+   "words": [
+    "p45.w212"
+   ],
+   "text": "चरंश्विरं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "चरंश्चिरं"
+   ]
+  },
+  {
+   "id": "p47.w28",
+   "page": 47,
+   "words": [
+    "p47.w28"
+   ],
+   "text": "माध्यंदिनस्त्रानविधिं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "माध्यंदिनस्नानविधिं"
+   ]
+  },
+  {
+   "id": "p49.w90",
+   "page": 49,
+   "words": [
+    "p49.w90"
+   ],
+   "text": "कचिच्च",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचिच्च"
+   ]
+  },
+  {
+   "id": "p49.w278",
+   "page": 49,
+   "words": [
+    "p49.w278"
+   ],
+   "text": "शैलानुदधीन्पिवन्ति",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "शैलानुदधीन्पिबन्ति"
+   ]
+  },
+  {
+   "id": "p49.w313",
+   "page": 49,
+   "words": [
+    "p49.w313"
+   ],
+   "text": "कचित्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचित्"
+   ]
+  },
+  {
+   "id": "p49.w333",
+   "page": 49,
+   "words": [
+    "p49.w333"
+   ],
+   "text": "जगत्रयम्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "जगत्त्रयम्"
+   ]
+  },
+  {
+   "id": "p51.w31",
+   "page": 51,
+   "words": [
+    "p51.w31"
+   ],
+   "text": "प्रपञ्चमशेपलोकनिवासिनम्",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; the proofreader reads प्रपञ्चमशेषलोकनिवासिनम्"
+   ],
+   "suggest": [
+    "प्रपञ्चमशेषलोकनिवासिनम्"
+   ]
+  },
+  {
+   "id": "p52.w24",
+   "page": 52,
+   "words": [
+    "p52.w24"
+   ],
+   "text": "वहिर्जलम्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "बहिर्जलम्"
+   ]
+  },
+  {
+   "id": "p52.w143",
+   "page": 52,
+   "words": [
+    "p52.w143"
+   ],
+   "text": "मत्राणां",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "मन्त्राणां"
+   ]
+  },
+  {
+   "id": "p53.w260",
+   "page": 53,
+   "words": [
+    "p53.w260"
+   ],
+   "text": "जातीफललवङ्गैश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "जातीफललवङ्गैश्च"
+   ]
+  },
+  {
+   "id": "p53.w271",
+   "page": 53,
+   "words": [
+    "p53.w271"
+   ],
+   "text": "पादरक्षाच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "पादरक्षाश्च"
+   ]
+  },
+  {
+   "id": "p54.w13",
+   "page": 54,
+   "words": [
+    "p54.w13"
+   ],
+   "text": "कचिद्विजो",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "कश्चिद्द्विजो"
+   ]
+  },
+  {
+   "id": "p54.w25",
+   "page": 54,
+   "words": [
+    "p54.w25"
+   ],
+   "text": "दशाहस्त्रानमात्रतः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "दशाहस्नानमात्रतः"
+   ]
+  },
+  {
+   "id": "p54.w270",
+   "page": 54,
+   "words": [
+    "p54.w270"
+   ],
+   "text": "कचिदुद्धभौ",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "कश्चिदुद्बभौ"
+   ]
+  },
+  {
+   "id": "p55.w222",
+   "page": 55,
+   "words": [
+    "p55.w222"
+   ],
+   "text": "किंनु",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: किंतु)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p55.w249",
+   "page": 55,
+   "words": [
+    "p55.w249"
+   ],
+   "text": "कचित्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचित्"
+   ]
+  },
+  {
+   "id": "p55.w260",
+   "page": 55,
+   "words": [
+    "p55.w260"
+   ],
+   "text": "अमत्रं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "अमन्त्रं"
+   ]
+  },
+  {
+   "id": "p55.w262",
+   "page": 55,
+   "words": [
+    "p55.w262"
+   ],
+   "text": "समत्रं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "समन्त्रं"
+   ]
+  },
+  {
+   "id": "p55.w279",
+   "page": 55,
+   "words": [
+    "p55.w279"
+   ],
+   "text": "सर्वपापप्रणाशतः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: सर्वपापप्रणाशनः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p55.w340",
+   "page": 55,
+   "words": [
+    "p55.w340"
+   ],
+   "text": "यतिथ",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "यतिश्च"
+   ]
+  },
+  {
+   "id": "p55.w362",
+   "page": 55,
+   "words": [
+    "p55.w362"
+   ],
+   "text": "तिलाच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "तिलाश्च"
+   ]
+  },
+  {
+   "id": "p56.w107",
+   "page": 56,
+   "words": [
+    "p56.w107"
+   ],
+   "text": "कचिन्मया",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचिन्मया"
+   ]
+  },
+  {
+   "id": "p58.w181",
+   "page": 58,
+   "words": [
+    "p58.w181"
+   ],
+   "text": "कचित्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचित्"
+   ]
+  },
+  {
+   "id": "p58.w190",
+   "page": 58,
+   "words": [
+    "p58.w190"
+   ],
+   "text": "कचित्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचित्"
+   ]
+  },
+  {
+   "id": "p58.w378",
+   "page": 58,
+   "words": [
+    "p58.w378"
+   ],
+   "text": "पश्वात्तु",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "पश्चात्तु"
+   ]
+  },
+  {
+   "id": "p59.w163",
+   "page": 59,
+   "words": [
+    "p59.w163"
+   ],
+   "text": "मत्राणां",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "मन्त्राणां"
+   ]
+  },
+  {
+   "id": "p59.w227",
+   "page": 59,
+   "words": [
+    "p59.w227"
+   ],
+   "text": "मनुष्याथ",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "मनुष्याश्च"
+   ]
+  },
+  {
+   "id": "p59.w233",
+   "page": 59,
+   "words": [
+    "p59.w233"
+   ],
+   "text": "अनयाः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: अनया)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p59.w240",
+   "page": 59,
+   "words": [
+    "p59.w240"
+   ],
+   "text": "मनुष्याच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "मनुष्याश्च"
+   ]
+  },
+  {
+   "id": "p60.w278",
+   "page": 60,
+   "words": [
+    "p60.w278"
+   ],
+   "text": "व्रतानामुतमं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as the proofreader suggests"
+   ],
+   "suggest": [
+    "व्रतानामुत्तमं"
+   ]
+  },
+  {
+   "id": "p61.w111",
+   "page": 61,
+   "words": [
+    "p61.w111"
+   ],
+   "text": "कचिदासीत्पुराकाले",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "कश्चिदासीत्पुराकाले"
+   ]
+  },
+  {
+   "id": "p61.w324",
+   "page": 61,
+   "words": [
+    "p61.w324"
+   ],
+   "text": "किल्विषं",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; the proofreader reads किल्बिषं"
+   ],
+   "suggest": [
+    "किल्बिषं"
+   ]
+  },
+  {
+   "id": "p62.w70",
+   "page": 62,
+   "words": [
+    "p62.w70"
+   ],
+   "text": "जर्जरीकृतदेहाथ",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "जर्जरीकृतदेहाश्च"
+   ]
+  },
+  {
+   "id": "p62.w168",
+   "page": 62,
+   "words": [
+    "p62.w168"
+   ],
+   "text": "सहस्रहस्ताच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "सहस्रहस्ताश्च"
+   ]
+  },
+  {
+   "id": "p62.w214",
+   "page": 62,
+   "words": [
+    "p62.w214"
+   ],
+   "text": "यमाज्ञया",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: ममाऽऽज्ञया)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p63.w140",
+   "page": 63,
+   "words": [
+    "p63.w140"
+   ],
+   "text": "सर्वकर्मवहिष्कृतः",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn here; this is the likely word"
+   ],
+   "suggest": [
+    "सर्वकर्मबहिष्कृतः"
+   ]
+  },
+  {
+   "id": "p64.w112",
+   "page": 64,
+   "words": [
+    "p64.w112"
+   ],
+   "text": "अवुद्धिपूर्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "अबुद्धिपूर्वं"
+   ]
+  },
+  {
+   "id": "p64.w176",
+   "page": 64,
+   "words": [
+    "p64.w176"
+   ],
+   "text": "सहस्राद्यैश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "सहस्राद्यैश्च"
+   ]
+  },
+  {
+   "id": "p64.w182",
+   "page": 64,
+   "words": [
+    "p64.w182"
+   ],
+   "text": "गन्धतोयैश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "गन्धतोयैश्च"
+   ]
+  },
+  {
+   "id": "p65.w99",
+   "page": 65,
+   "words": [
+    "p65.w99"
+   ],
+   "text": "गेयनृत्योपहारैश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "गेयनृत्योपहारैश्च"
+   ]
+  },
+  {
+   "id": "p65.w225",
+   "page": 65,
+   "words": [
+    "p65.w225"
+   ],
+   "text": "कृतन्नोऽपि",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "कृतघ्नोऽपि"
+   ]
+  },
+  {
+   "id": "p65.w271",
+   "page": 65,
+   "words": [
+    "p65.w271"
+   ],
+   "text": "पिवेत्",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; the proofreader reads पिबेत्"
+   ],
+   "suggest": [
+    "पिबेत्"
+   ]
+  },
+  {
+   "id": "p65.w333",
+   "page": 65,
+   "words": [
+    "p65.w333"
+   ],
+   "text": "तेपां",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; the proofreader reads तेषां"
+   ],
+   "suggest": [
+    "तेषां"
+   ]
+  },
+  {
+   "id": "p66.w35",
+   "page": 66,
+   "words": [
+    "p66.w35"
+   ],
+   "text": "शिवरात्र्याच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "शिवरात्र्याश्च"
+   ]
+  },
+  {
+   "id": "p67.w85",
+   "page": 67,
+   "words": [
+    "p67.w85"
+   ],
+   "text": "तैर्दानैस्तपोभिच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "व्रतैर्दानैस्तपोभिश्च"
+   ]
+  },
+  {
+   "id": "p67.w181",
+   "page": 67,
+   "words": [
+    "p67.w181"
+   ],
+   "text": "तृष्णाशनसमाकुलम्",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads तृष्णाशतसमाकुलम्"
+   ],
+   "suggest": [
+    "तृष्णाशतसमाकुलम्"
+   ]
+  },
+  {
+   "id": "p67.w198",
+   "page": 67,
+   "words": [
+    "p67.w198"
+   ],
+   "text": "पृतिका",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads पूतिका"
+   ],
+   "suggest": [
+    "पूतिका"
+   ]
+  },
+  {
+   "id": "p67.w244",
+   "page": 67,
+   "words": [
+    "p67.w244"
+   ],
+   "text": "भुक्तिरसाक्षिका",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: भुङ्क्तिरसाक्षिका)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p67.w254",
+   "page": 67,
+   "words": [
+    "p67.w254"
+   ],
+   "text": "शूद्रभिक्षाहतो",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: शूद्रभिक्षोहतो)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p67.w282",
+   "page": 67,
+   "words": [
+    "p67.w282"
+   ],
+   "text": "मत्रो",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "मन्त्रो"
+   ]
+  },
+  {
+   "id": "p67.w285",
+   "page": 67,
+   "words": [
+    "p67.w285"
+   ],
+   "text": "जयः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "जपः"
+   ]
+  },
+  {
+   "id": "p67.w287",
+   "page": 67,
+   "words": [
+    "p67.w287"
+   ],
+   "text": "हतमश्रोत्रियं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: हतमश्रोत्रिये)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p67.w290",
+   "page": 67,
+   "words": [
+    "p67.w290"
+   ],
+   "text": "लोकच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "लोकश्च"
+   ]
+  },
+  {
+   "id": "p67.w350",
+   "page": 67,
+   "words": [
+    "p67.w350"
+   ],
+   "text": "ब्रह्मन्नं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "ब्रह्मघ्नं"
+   ]
+  },
+  {
+   "id": "p67.w355",
+   "page": 67,
+   "words": [
+    "p67.w355"
+   ],
+   "text": "पतन्तं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: पन्तन्तं)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p67.w358",
+   "page": 67,
+   "words": [
+    "p67.w358"
+   ],
+   "text": "उपपातकसंघाच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "उपपातकसंघाश्च"
+   ]
+  },
+  {
+   "id": "p68.w62",
+   "page": 68,
+   "words": [
+    "p68.w62"
+   ],
+   "text": "मत्रो",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "मन्त्रो"
+   ]
+  },
+  {
+   "id": "p68.w72",
+   "page": 68,
+   "words": [
+    "p68.w72"
+   ],
+   "text": "जन्मान्तराभ्यासान्माघस्त्राने",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "जन्मान्तराभ्यासान्माघस्नाने"
+   ]
+  },
+  {
+   "id": "p68.w84",
+   "page": 68,
+   "words": [
+    "p68.w84"
+   ],
+   "text": "माघस्नानं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: माघस्नान)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p68.w238",
+   "page": 68,
+   "words": [
+    "p68.w238"
+   ],
+   "text": "अयोनिजाऽवलारत्नं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "अयोनिजाऽबलारत्नं"
+   ]
+  },
+  {
+   "id": "p68.w336",
+   "page": 68,
+   "words": [
+    "p68.w336"
+   ],
+   "text": "कंकेलिविटपे",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: कंकेलीविटपे)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p69.w22",
+   "page": 69,
+   "words": [
+    "p69.w22"
+   ],
+   "text": "दृष्टा",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: दृष्ट्वा)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p69.w98",
+   "page": 69,
+   "words": [
+    "p69.w98"
+   ],
+   "text": "मीधुनस्त्यक्त्वा",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads सीधुनस्त्यक्त्वा"
+   ],
+   "suggest": [
+    "सीधुनस्त्यक्त्वा"
+   ]
+  },
+  {
+   "id": "p69.w113",
+   "page": 69,
+   "words": [
+    "p69.w113"
+   ],
+   "text": "भिन्नां",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: भिन्ना)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p69.w150",
+   "page": 69,
+   "words": [
+    "p69.w150"
+   ],
+   "text": "त्वमेवाऽऽयं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "त्वमेवाऽऽर्य"
+   ]
+  },
+  {
+   "id": "p69.w192",
+   "page": 69,
+   "words": [
+    "p69.w192"
+   ],
+   "text": "दैत्यो",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "दैत्यौ"
+   ]
+  },
+  {
+   "id": "p69.w198",
+   "page": 69,
+   "words": [
+    "p69.w198"
+   ],
+   "text": "हादिनीव",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this; Wikisource suggested ह्रादिनीवत्"
+   ],
+   "suggest": [
+    "ह्रादिनीव"
+   ]
+  },
+  {
+   "id": "p70.w140",
+   "page": 70,
+   "words": [
+    "p70.w140"
+   ],
+   "text": "पुष्करिण्यश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "पुष्करिण्यश्च"
+   ]
+  },
+  {
+   "id": "p71.w11",
+   "page": 71,
+   "words": [
+    "p71.w11"
+   ],
+   "text": "नयोस्तु",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this; the proofreader suggested नमोऽस्तु"
+   ],
+   "suggest": [
+    "तयोस्तु"
+   ]
+  },
+  {
+   "id": "p71.w18",
+   "page": 71,
+   "words": [
+    "p71.w18"
+   ],
+   "text": "स्वजनैर्वान्धवैः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "स्वजनैर्बान्धवैः"
+   ]
+  },
+  {
+   "id": "p71.w37",
+   "page": 71,
+   "words": [
+    "p71.w37"
+   ],
+   "text": "भीतौ",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: भीतो)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p71.w141",
+   "page": 71,
+   "words": [
+    "p71.w141"
+   ],
+   "text": "दूतैश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "दूतैश्च"
+   ]
+  },
+  {
+   "id": "p71.w295",
+   "page": 71,
+   "words": [
+    "p71.w295"
+   ],
+   "text": "भवनि",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as the proofreader suggests"
+   ],
+   "suggest": [
+    "भवति"
+   ]
+  },
+  {
+   "id": "p72.w108",
+   "page": 72,
+   "words": [
+    "p72.w108"
+   ],
+   "text": "सहतां",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: महतां)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p72.w151",
+   "page": 72,
+   "words": [
+    "p72.w151"
+   ],
+   "text": "सत्फला",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: सफला)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p72.w324",
+   "page": 72,
+   "words": [
+    "p72.w324"
+   ],
+   "text": "कुब्जाश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "कुब्जाश्च"
+   ]
+  },
+  {
+   "id": "p72.w328",
+   "page": 72,
+   "words": [
+    "p72.w328"
+   ],
+   "text": "अङ्गहीनाथ",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "अङ्गहीनाश्च"
+   ]
+  },
+  {
+   "id": "p73.w60",
+   "page": 73,
+   "words": [
+    "p73.w60"
+   ],
+   "text": "पञ्चयज्ञरनाथ",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "पञ्चयज्ञरताश्च"
+   ]
+  },
+  {
+   "id": "p73.w63",
+   "page": 73,
+   "words": [
+    "p73.w63"
+   ],
+   "text": "दयान्विताथ",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "दयान्विताश्च"
+   ]
+  },
+  {
+   "id": "p73.w109",
+   "page": 73,
+   "words": [
+    "p73.w109"
+   ],
+   "text": "पङ्ग्वन्धबालवृद्धांश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "पङ्ग्वन्धबालवृद्धांश्च"
+   ]
+  },
+  {
+   "id": "p73.w197",
+   "page": 73,
+   "words": [
+    "p73.w197"
+   ],
+   "text": "पिवन्ति",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; the proofreader reads पिबन्ति"
+   ],
+   "suggest": [
+    "पिबन्ति"
+   ]
+  },
+  {
+   "id": "p74.w69",
+   "page": 74,
+   "words": [
+    "p74.w69"
+   ],
+   "text": "धुवं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this; the proofreader suggested भुवं"
+   ],
+   "suggest": [
+    "ध्रुवं"
+   ]
+  },
+  {
+   "id": "p74.w128",
+   "page": 74,
+   "words": [
+    "p74.w128"
+   ],
+   "text": "कचिद्वैश्य",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचिद्वैश्य"
+   ]
+  },
+  {
+   "id": "p74.w136",
+   "page": 74,
+   "words": [
+    "p74.w136"
+   ],
+   "text": "मत्रेण",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "मन्त्रेण"
+   ]
+  },
+  {
+   "id": "p74.w159",
+   "page": 74,
+   "words": [
+    "p74.w159"
+   ],
+   "text": "शैलानुदधीन्पिवन्ति",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn here; this is the likely word"
+   ],
+   "suggest": [
+    "शैलानुदधीन्पिबन्ति"
+   ]
+  },
+  {
+   "id": "p74.w180",
+   "page": 74,
+   "words": [
+    "p74.w180"
+   ],
+   "text": "कान्तिमत्रं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "कान्तिमद्रूपं"
+   ]
+  },
+  {
+   "id": "p74.w258",
+   "page": 74,
+   "words": [
+    "p74.w258"
+   ],
+   "text": "लोभतः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: लोमतः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p74.w276",
+   "page": 74,
+   "words": [
+    "p74.w276"
+   ],
+   "text": "किंचिज्जगत्रये",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "किंचिज्जगत्त्रये"
+   ]
+  },
+  {
+   "id": "p74.w307",
+   "page": 74,
+   "words": [
+    "p74.w307"
+   ],
+   "text": "स्पृशेत्कचित्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "स्पृशेत्क्वचित्"
+   ]
+  },
+  {
+   "id": "p74.w328",
+   "page": 74,
+   "words": [
+    "p74.w328"
+   ],
+   "text": "कामैश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "काष्ठैश्च"
+   ]
+  },
+  {
+   "id": "p74.w341",
+   "page": 74,
+   "words": [
+    "p74.w341"
+   ],
+   "text": "ममेव",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this; the proofreader suggested तमेव"
+   ],
+   "suggest": [
+    "मठमेव"
+   ]
+  },
+  {
+   "id": "p75.w37",
+   "page": 75,
+   "words": [
+    "p75.w37"
+   ],
+   "text": "कुर्यात्सर्वकर्मवहिष्कृतः",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn here; this is the likely word"
+   ],
+   "suggest": [
+    "कुर्यात्सर्वकर्मबहिष्कृतः"
+   ]
+  },
+  {
+   "id": "p75.w60",
+   "page": 75,
+   "words": [
+    "p75.w60"
+   ],
+   "text": "सपुत्रपशुवान्धवम्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as the proofreader suggests"
+   ],
+   "suggest": [
+    "सपुत्रपशुबान्धवम्"
+   ]
+  },
+  {
+   "id": "p76.w67",
+   "page": 76,
+   "words": [
+    "p76.w67"
+   ],
+   "text": "कचित्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचित्"
+   ]
+  },
+  {
+   "id": "p76.w353",
+   "page": 76,
+   "words": [
+    "p76.w353"
+   ],
+   "text": "तैश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "तैश्च"
+   ]
+  },
+  {
+   "id": "p77.w63",
+   "page": 77,
+   "words": [
+    "p77.w63"
+   ],
+   "text": "पिवेत्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as the proofreader suggests"
+   ],
+   "suggest": [
+    "पिबेत्"
+   ]
+  },
+  {
+   "id": "p77.w241",
+   "page": 77,
+   "words": [
+    "p77.w241"
+   ],
+   "text": "वेदाभ्यासरताच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "वेदाभ्यासरताश्च"
+   ]
+  },
+  {
+   "id": "p77.w397",
+   "page": 77,
+   "words": [
+    "p77.w397"
+   ],
+   "text": "संतर्नु",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this; the proofreader suggested संतनु"
+   ],
+   "suggest": [
+    "संतर्तुं"
+   ]
+  },
+  {
+   "id": "p79.w83",
+   "page": 79,
+   "words": [
+    "p79.w83"
+   ],
+   "text": "पिवते",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "पिबते"
+   ]
+  },
+  {
+   "id": "p79.w150",
+   "page": 79,
+   "words": [
+    "p79.w150"
+   ],
+   "text": "पिवेद्विन्दुमात्रकम्",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn here; this is the likely word"
+   ],
+   "suggest": [
+    "पिबेद्बिन्दुमात्रकम्"
+   ]
+  },
+  {
+   "id": "p79.w154",
+   "page": 79,
+   "words": [
+    "p79.w154"
+   ],
+   "text": "पिवेन्नैव",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "पिबेन्नैव"
+   ]
+  },
+  {
+   "id": "p79.w306",
+   "page": 79,
+   "words": [
+    "p79.w306"
+   ],
+   "text": "अश्वमेधसहस्राणिं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as the proofreader suggests"
+   ],
+   "suggest": [
+    "अश्वमेधसहस्राणि"
+   ]
+  },
+  {
+   "id": "p81.w18",
+   "page": 81,
+   "words": [
+    "p81.w18"
+   ],
+   "text": "असंदेहाश्विद्विचारविशारदाः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "असंदेहाश्चिद्विचारविशारदाः"
+   ]
+  },
+  {
+   "id": "p81.w198",
+   "page": 81,
+   "words": [
+    "p81.w198"
+   ],
+   "text": "जगत्रये",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "जगत्त्रये"
+   ]
+  },
+  {
+   "id": "p82.w15",
+   "page": 82,
+   "words": [
+    "p82.w15"
+   ],
+   "text": "माघस्त्राने",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "माघस्नाने"
+   ]
+  },
+  {
+   "id": "p82.w138",
+   "page": 82,
+   "words": [
+    "p82.w138"
+   ],
+   "text": "ह्यक्षय्यं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: ह्यक्षयं)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p82.w190",
+   "page": 82,
+   "words": [
+    "p82.w190"
+   ],
+   "text": "तैलकार्पासकोष्ठं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: तैलङ्कार्पासकोष्ठं)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p82.w197",
+   "page": 82,
+   "words": [
+    "p82.w197"
+   ],
+   "text": "अनं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "अन्नं"
+   ]
+  },
+  {
+   "id": "p82.w257",
+   "page": 82,
+   "words": [
+    "p82.w257"
+   ],
+   "text": "मत्रं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "मन्त्रं"
+   ]
+  },
+  {
+   "id": "p82.w304",
+   "page": 82,
+   "words": [
+    "p82.w304"
+   ],
+   "text": "यगृहे",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "यद्गृहे"
+   ]
+  },
+  {
+   "id": "p82.w308",
+   "page": 82,
+   "words": [
+    "p82.w308"
+   ],
+   "text": "पडब्दफलदं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "षडब्दफलदं"
+   ]
+  },
+  {
+   "id": "p82.w328",
+   "page": 82,
+   "words": [
+    "p82.w328"
+   ],
+   "text": "राजन्नयां",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "राजन्नद्यां"
+   ]
+  },
+  {
+   "id": "p82.w404",
+   "page": 82,
+   "words": [
+    "p82.w404"
+   ],
+   "text": "सुत्रत",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; the proofreader reads सुव्रत"
+   ],
+   "suggest": [
+    "सुव्रत"
+   ]
+  },
+  {
+   "id": "p83.w327",
+   "page": 83,
+   "words": [
+    "p83.w327"
+   ],
+   "text": "त्र्यहस्त्रानेन",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "त्र्यहस्नानेन"
+   ]
+  },
+  {
+   "id": "p83.w349",
+   "page": 83,
+   "words": [
+    "p83.w349"
+   ],
+   "text": "तस्मादशगुणा",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads तस्माद्दशगुणा"
+   ],
+   "suggest": [
+    "तस्माद्दशगुणा"
+   ]
+  },
+  {
+   "id": "p84.w41",
+   "page": 84,
+   "words": [
+    "p84.w41"
+   ],
+   "text": "दुर्लभः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: दुर्लभम्)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p84.w111",
+   "page": 84,
+   "words": [
+    "p84.w111"
+   ],
+   "text": "त्र्यहस्त्रानफलं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "त्र्यहस्नानफलं"
+   ]
+  },
+  {
+   "id": "p84.w163",
+   "page": 84,
+   "words": [
+    "p84.w163"
+   ],
+   "text": "श्रवणमात्रेणं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as the proofreader suggests"
+   ],
+   "suggest": [
+    "श्रवणमात्रेण"
+   ]
+  },
+  {
+   "id": "p84.w176",
+   "page": 84,
+   "words": [
+    "p84.w176"
+   ],
+   "text": "यान्ती",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: याति)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p84.w190",
+   "page": 84,
+   "words": [
+    "p84.w190"
+   ],
+   "text": "तद्वत्रविन्दुपातेन",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn here; this is the likely word"
+   ],
+   "suggest": [
+    "तद्वस्त्रबिन्दुपातेन"
+   ]
+  },
+  {
+   "id": "p84.w201",
+   "page": 84,
+   "words": [
+    "p84.w201"
+   ],
+   "text": "सुहेमाभां",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: सुहेमाभा)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p84.w203",
+   "page": 84,
+   "words": [
+    "p84.w203"
+   ],
+   "text": "दीर्घलोचनाम्",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: दीर्घलोचना)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p84.w238",
+   "page": 84,
+   "words": [
+    "p84.w238"
+   ],
+   "text": "कवरी",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "कबरी"
+   ]
+  },
+  {
+   "id": "p84.w246",
+   "page": 84,
+   "words": [
+    "p84.w246"
+   ],
+   "text": "कुनस्ते",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads कुतस्ते"
+   ],
+   "suggest": [
+    "कुतस्ते"
+   ]
+  },
+  {
+   "id": "p84.w261",
+   "page": 84,
+   "words": [
+    "p84.w261"
+   ],
+   "text": "त्वद्वस्त्रविन्दुपातेन",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads त्वद्वस्त्रबिन्दुपातेन"
+   ],
+   "suggest": [
+    "त्वद्वस्त्रबिन्दुपातेन"
+   ]
+  },
+  {
+   "id": "p84.w301",
+   "page": 84,
+   "words": [
+    "p84.w301"
+   ],
+   "text": "श्रूयतामप्मराश्चाहं",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads श्रूयतामप्सराश्चाहं"
+   ],
+   "suggest": [
+    "श्रूयतामप्सराश्चाहं"
+   ]
+  },
+  {
+   "id": "p85.w17",
+   "page": 85,
+   "words": [
+    "p85.w17"
+   ],
+   "text": "सौभाग्यमद्गर्विता",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "सौभाग्यमदगर्विता"
+   ]
+  },
+  {
+   "id": "p85.w28",
+   "page": 85,
+   "words": [
+    "p85.w28"
+   ],
+   "text": "भुक्ता",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads भुक्त्वा"
+   ],
+   "suggest": [
+    "भुक्त्वा"
+   ]
+  },
+  {
+   "id": "p85.w34",
+   "page": 85,
+   "words": [
+    "p85.w34"
+   ],
+   "text": "सर्वे",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "सर्वं"
+   ]
+  },
+  {
+   "id": "p85.w200",
+   "page": 85,
+   "words": [
+    "p85.w200"
+   ],
+   "text": "पापपङ्कनिमनां",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "पापपङ्कनिमग्नां"
+   ]
+  },
+  {
+   "id": "p85.w206",
+   "page": 85,
+   "words": [
+    "p85.w206"
+   ],
+   "text": "कारुण्यजं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: कारुण्यञ्जं)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p85.w309",
+   "page": 85,
+   "words": [
+    "p85.w309"
+   ],
+   "text": "दृष्ट्रा",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "दृष्ट्वा"
+   ]
+  },
+  {
+   "id": "p85.w321",
+   "page": 85,
+   "words": [
+    "p85.w321"
+   ],
+   "text": "ऋपिस्त्रीगन्तुरिन्द्रस्य",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "ऋषिस्त्रीगन्तुरिन्द्रस्य"
+   ]
+  },
+  {
+   "id": "p85.w339",
+   "page": 85,
+   "words": [
+    "p85.w339"
+   ],
+   "text": "विनिन्दन्स्वकृतं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: निनिन्दस्वकृतं)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p86.w157",
+   "page": 86,
+   "words": [
+    "p86.w157"
+   ],
+   "text": "स्वर्णपङ्कजकानने",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: स्वर्णपङ्कजकाननम्)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p86.w225",
+   "page": 86,
+   "words": [
+    "p86.w225"
+   ],
+   "text": "अयो",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as the proofreader suggests"
+   ],
+   "suggest": [
+    "अथो"
+   ]
+  },
+  {
+   "id": "p86.w230",
+   "page": 86,
+   "words": [
+    "p86.w230"
+   ],
+   "text": "सस्त्रौ",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "सस्नौ"
+   ]
+  },
+  {
+   "id": "p86.w253",
+   "page": 86,
+   "words": [
+    "p86.w253"
+   ],
+   "text": "स्यादृशां",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "स्याद्दृशां"
+   ]
+  },
+  {
+   "id": "p87.w143",
+   "page": 87,
+   "words": [
+    "p87.w143"
+   ],
+   "text": "गिरिगहरे",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "गिरिगह्वरे"
+   ]
+  },
+  {
+   "id": "p87.w199",
+   "page": 87,
+   "words": [
+    "p87.w199"
+   ],
+   "text": "बचो",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this; the proofreader suggested वचो"
+   ],
+   "suggest": [
+    "बह्वृचो"
+   ]
+  },
+  {
+   "id": "p87.w204",
+   "page": 87,
+   "words": [
+    "p87.w204"
+   ],
+   "text": "द्विजश्रेष्ठः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: द्विजःश्रेष्ठः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p87.w283",
+   "page": 87,
+   "words": [
+    "p87.w283"
+   ],
+   "text": "कचित्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचित्"
+   ]
+  },
+  {
+   "id": "p87.w290",
+   "page": 87,
+   "words": [
+    "p87.w290"
+   ],
+   "text": "भवेदृढम्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "भवेद्दृढम्"
+   ]
+  },
+  {
+   "id": "p87.w306",
+   "page": 87,
+   "words": [
+    "p87.w306"
+   ],
+   "text": "गृधयोनौ",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "गृध्रयोनौ"
+   ]
+  },
+  {
+   "id": "p87.w307",
+   "page": 87,
+   "words": [
+    "p87.w307"
+   ],
+   "text": "प्रात्रिर्व्याघ्रो",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "प्राक्त्रिर्व्याघ्रो"
+   ]
+  },
+  {
+   "id": "p87.w353",
+   "page": 87,
+   "words": [
+    "p87.w353"
+   ],
+   "text": "सुभ्रूर्दद्यते",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "सुभ्रूर्दह्यते"
+   ]
+  },
+  {
+   "id": "p88.w12",
+   "page": 88,
+   "words": [
+    "p88.w12"
+   ],
+   "text": "वच्यतः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "वच्म्यतः"
+   ]
+  },
+  {
+   "id": "p88.w192",
+   "page": 88,
+   "words": [
+    "p88.w192"
+   ],
+   "text": "ततोऽभिवन्दयामास",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: ततोऽभिनन्दयामास)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p88.w262",
+   "page": 88,
+   "words": [
+    "p88.w262"
+   ],
+   "text": "सेवस्त्र",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "सेवस्व"
+   ]
+  },
+  {
+   "id": "p88.w270",
+   "page": 88,
+   "words": [
+    "p88.w270"
+   ],
+   "text": "वदार्चर्य",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "वदार्चय"
+   ]
+  },
+  {
+   "id": "p88.w291",
+   "page": 88,
+   "words": [
+    "p88.w291"
+   ],
+   "text": "मीत्या",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this; the proofreader suggested भीत्या"
+   ],
+   "suggest": [
+    "प्रीत्या"
+   ]
+  },
+  {
+   "id": "p89.w187",
+   "page": 89,
+   "words": [
+    "p89.w187"
+   ],
+   "text": "माघस्त्रानं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "माघस्नानं"
+   ]
+  },
+  {
+   "id": "p89.w202",
+   "page": 89,
+   "words": [
+    "p89.w202"
+   ],
+   "text": "रुचिरैश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "रुचिरैश्च"
+   ]
+  },
+  {
+   "id": "p89.w234",
+   "page": 89,
+   "words": [
+    "p89.w234"
+   ],
+   "text": "स्त्रानैः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "स्नानैः"
+   ]
+  },
+  {
+   "id": "p90.w27",
+   "page": 90,
+   "words": [
+    "p90.w27"
+   ],
+   "text": "दीपानिवासांसि",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "दीपाग्निवासांसि"
+   ]
+  },
+  {
+   "id": "p90.w128",
+   "page": 90,
+   "words": [
+    "p90.w128"
+   ],
+   "text": "गन्धर्वकन्याः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: गन्धर्वङ्कन्याः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p90.w203",
+   "page": 90,
+   "words": [
+    "p90.w203"
+   ],
+   "text": "प्रमोहिनी",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: प्रमोदिनी)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p91.w25",
+   "page": 91,
+   "words": [
+    "p91.w25"
+   ],
+   "text": "तालदानविनादेषु",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "तालदानविनोदेषु"
+   ]
+  },
+  {
+   "id": "p91.w39",
+   "page": 91,
+   "words": [
+    "p91.w39"
+   ],
+   "text": "एवंभूताच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "एवंभूताश्च"
+   ]
+  },
+  {
+   "id": "p91.w47",
+   "page": 91,
+   "words": [
+    "p91.w47"
+   ],
+   "text": "सत्यश्वेरुश्च",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "सत्यश्चेरुश्च"
+   ]
+  },
+  {
+   "id": "p91.w54",
+   "page": 91,
+   "words": [
+    "p91.w54"
+   ],
+   "text": "मिलिता",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: मिलित्वा)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p91.w60",
+   "page": 91,
+   "words": [
+    "p91.w60"
+   ],
+   "text": "विचिन्वत्यो",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: विचिन्वन्त्यो)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p91.w93",
+   "page": 91,
+   "words": [
+    "p91.w93"
+   ],
+   "text": "गौरीवरपङ्कजादिभिः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: गौरींवरपङ्कजादिभिः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p91.w112",
+   "page": 91,
+   "words": [
+    "p91.w112"
+   ],
+   "text": "गतिभिश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "गतिभिश्च"
+   ]
+  },
+  {
+   "id": "p91.w115",
+   "page": 91,
+   "words": [
+    "p91.w115"
+   ],
+   "text": "तस्मिन्सुतारे",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: तस्मिन्सुनादे)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p91.w152",
+   "page": 91,
+   "words": [
+    "p91.w152"
+   ],
+   "text": "धनुषेव",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: धनुषैव)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p91.w230",
+   "page": 91,
+   "words": [
+    "p91.w230"
+   ],
+   "text": "कश्विदेवायं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "कश्चिदेवायं"
+   ]
+  },
+  {
+   "id": "p91.w248",
+   "page": 91,
+   "words": [
+    "p91.w248"
+   ],
+   "text": "करुणाजलकल्लोलप्लवाद्रीकृतचित्तया",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "करुणाजलकल्लोलप्लवार्द्रीकृतचित्तया"
+   ]
+  },
+  {
+   "id": "p91.w293",
+   "page": 91,
+   "words": [
+    "p91.w293"
+   ],
+   "text": "योगवलिनो",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads योगबलिनो"
+   ],
+   "suggest": [
+    "योगबलिनो"
+   ]
+  },
+  {
+   "id": "p92.w16",
+   "page": 92,
+   "words": [
+    "p92.w16"
+   ],
+   "text": "नयधीविराजते",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "नयधीर्विराजते"
+   ]
+  },
+  {
+   "id": "p92.w118",
+   "page": 92,
+   "words": [
+    "p92.w118"
+   ],
+   "text": "कुरङ्गय",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "कुरङ्ग्य"
+   ]
+  },
+  {
+   "id": "p92.w137",
+   "page": 92,
+   "words": [
+    "p92.w137"
+   ],
+   "text": "दृष्टोऽप्यदृष्टरूपोऽभूदित्यूचुच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "दृष्टोऽप्यदृष्टरूपोऽभूदित्यूचुश्च"
+   ]
+  },
+  {
+   "id": "p92.w216",
+   "page": 92,
+   "words": [
+    "p92.w216"
+   ],
+   "text": "कच्चिद्रिनापराधं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this; Wikisource suggested कच्चिद्विनापराधं"
+   ],
+   "suggest": [
+    "कच्चिद्विनाऽपराधं"
+   ]
+  },
+  {
+   "id": "p92.w228",
+   "page": 92,
+   "words": [
+    "p92.w228"
+   ],
+   "text": "त्वदर्शनं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "त्वद्दर्शनं"
+   ]
+  },
+  {
+   "id": "p92.w244",
+   "page": 92,
+   "words": [
+    "p92.w244"
+   ],
+   "text": "नीयन्तां",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: नीयतां)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p92.w251",
+   "page": 92,
+   "words": [
+    "p92.w251"
+   ],
+   "text": "त्वदर्शनहरो",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "त्वद्दर्शनहरो"
+   ]
+  },
+  {
+   "id": "p93.w59",
+   "page": 93,
+   "words": [
+    "p93.w59"
+   ],
+   "text": "मुद्रा",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "मुदा"
+   ]
+  },
+  {
+   "id": "p93.w133",
+   "page": 93,
+   "words": [
+    "p93.w133"
+   ],
+   "text": "वीज्यमानाः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: वीज्यमाना)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p93.w237",
+   "page": 93,
+   "words": [
+    "p93.w237"
+   ],
+   "text": "पूर्वेद्युर्गन्तुमय",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "पूर्वेद्युर्गन्तुमद्य"
+   ]
+  },
+  {
+   "id": "p94.w30",
+   "page": 94,
+   "words": [
+    "p94.w30"
+   ],
+   "text": "शास्त्रे",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: शास्त्रं)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p94.w79",
+   "page": 94,
+   "words": [
+    "p94.w79"
+   ],
+   "text": "इत्युक्ताः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: इत्युक्त्वा)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p94.w247",
+   "page": 94,
+   "words": [
+    "p94.w247"
+   ],
+   "text": "जग्राहाङ्घ्रि",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this; Wikisource suggested जग्राहाङ्घ्री"
+   ],
+   "suggest": [
+    "जग्राहाङ्घ्रिं"
+   ]
+  },
+  {
+   "id": "p94.w248",
+   "page": 94,
+   "words": [
+    "p94.w248"
+   ],
+   "text": "प्रमोहिनी",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: प्रमोदिनी)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p95.w29",
+   "page": 95,
+   "words": [
+    "p95.w29"
+   ],
+   "text": "धिक्तां",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: धिक्ता)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p95.w62",
+   "page": 95,
+   "words": [
+    "p95.w62"
+   ],
+   "text": "निश्वसत्यः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: निःश्वसन्त्यः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p95.w132",
+   "page": 95,
+   "words": [
+    "p95.w132"
+   ],
+   "text": "स्त्रातुमागतः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "स्नातुमागतः"
+   ]
+  },
+  {
+   "id": "p95.w146",
+   "page": 95,
+   "words": [
+    "p95.w146"
+   ],
+   "text": "दह्यमानाः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: दह्यमाना)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p95.w256",
+   "page": 95,
+   "words": [
+    "p95.w256"
+   ],
+   "text": "तमस्तोमः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: तमःस्तोमः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p95.w260",
+   "page": 95,
+   "words": [
+    "p95.w260"
+   ],
+   "text": "गहरे",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "गह्वरे"
+   ]
+  },
+  {
+   "id": "p95.w283",
+   "page": 95,
+   "words": [
+    "p95.w283"
+   ],
+   "text": "धर्मे",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "धर्मं"
+   ]
+  },
+  {
+   "id": "p96.w19",
+   "page": 96,
+   "words": [
+    "p96.w19"
+   ],
+   "text": "भवेनृणाम्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "भवेन्नृणाम्"
+   ]
+  },
+  {
+   "id": "p96.w99",
+   "page": 96,
+   "words": [
+    "p96.w99"
+   ],
+   "text": "शरयूर्गण्डकी",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: शरयूगण्डकी)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p96.w100",
+   "page": 96,
+   "words": [
+    "p96.w100"
+   ],
+   "text": "सिंधुचन्द्रभागा",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "सिंधुश्चन्द्रभागा"
+   ]
+  },
+  {
+   "id": "p96.w118",
+   "page": 96,
+   "words": [
+    "p96.w118"
+   ],
+   "text": "आसु",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: आशु)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p96.w137",
+   "page": 96,
+   "words": [
+    "p96.w137"
+   ],
+   "text": "देवहदे",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "देवह्रदे"
+   ]
+  },
+  {
+   "id": "p96.w225",
+   "page": 96,
+   "words": [
+    "p96.w225"
+   ],
+   "text": "तीर्थेर्वतैर्दानतपोभिरध्वरैः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "तीर्थैर्व्रतैर्दानतपोभिरध्वरैः"
+   ]
+  },
+  {
+   "id": "p96.w239",
+   "page": 96,
+   "words": [
+    "p96.w239"
+   ],
+   "text": "वाताम्बुपणीशनदेहशोषणैस्तपोभिरुग्रैश्विरकालसंचितैः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "वाताम्बुपर्णाशनदेहशोषणैस्तपोभिरुग्रैश्चिरकालसंचितैः"
+   ]
+  },
+  {
+   "id": "p96.w250",
+   "page": 96,
+   "words": [
+    "p96.w250"
+   ],
+   "text": "योगेर्न",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this; the proofreader suggested योगेन"
+   ],
+   "suggest": [
+    "योगैर्न"
+   ]
+  },
+  {
+   "id": "p97.w45",
+   "page": 97,
+   "words": [
+    "p97.w45"
+   ],
+   "text": "पोडशैरश्वमेधैश्च",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "षोडशैरश्वमेधैश्च"
+   ]
+  },
+  {
+   "id": "p97.w73",
+   "page": 97,
+   "words": [
+    "p97.w73"
+   ],
+   "text": "सर्वधर्मवहिष्कृतः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "सर्वधर्मबहिष्कृतः"
+   ]
+  },
+  {
+   "id": "p97.w92",
+   "page": 97,
+   "words": [
+    "p97.w92"
+   ],
+   "text": "सस्त्रौ",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "सस्नौ"
+   ]
+  },
+  {
+   "id": "p97.w113",
+   "page": 97,
+   "words": [
+    "p97.w113"
+   ],
+   "text": "तयोर्गतिं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: तयोर्गतिः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p97.w115",
+   "page": 97,
+   "words": [
+    "p97.w115"
+   ],
+   "text": "दृष्ट्वा",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: दृष्टा)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p97.w126",
+   "page": 97,
+   "words": [
+    "p97.w126"
+   ],
+   "text": "विभूपणम्",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads विभूषणम्"
+   ],
+   "suggest": [
+    "विभूषणम्"
+   ]
+  },
+  {
+   "id": "p97.w158",
+   "page": 97,
+   "words": [
+    "p97.w158"
+   ],
+   "text": "पतेत्",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: पते)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p97.w206",
+   "page": 97,
+   "words": [
+    "p97.w206"
+   ],
+   "text": "मत्प्रसादात्स्मृतिर्लब्धा",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: मत्प्रसादात्स्मृतिर्लब्ध्वा)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p97.w209",
+   "page": 97,
+   "words": [
+    "p97.w209"
+   ],
+   "text": "देवयुतिर्विप्रो",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "देवद्युतिर्विप्रो"
+   ]
+  },
+  {
+   "id": "p97.w265",
+   "page": 97,
+   "words": [
+    "p97.w265"
+   ],
+   "text": "करजैः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "करञ्जैः"
+   ]
+  },
+  {
+   "id": "p97.w267",
+   "page": 97,
+   "words": [
+    "p97.w267"
+   ],
+   "text": "केशरैः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: केसरैः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p97.w276",
+   "page": 97,
+   "words": [
+    "p97.w276"
+   ],
+   "text": "पीलुदुम्बर",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "पीलूदुम्बर"
+   ]
+  },
+  {
+   "id": "p97.w282",
+   "page": 97,
+   "words": [
+    "p97.w282"
+   ],
+   "text": "वीजपूरैः",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads बीजपूरैः"
+   ],
+   "suggest": [
+    "बीजपूरैः"
+   ]
+  },
+  {
+   "id": "p97.w287",
+   "page": 97,
+   "words": [
+    "p97.w287"
+   ],
+   "text": "रसवद्भिश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "रसवद्भिश्च"
+   ]
+  },
+  {
+   "id": "p97.w291",
+   "page": 97,
+   "words": [
+    "p97.w291"
+   ],
+   "text": "सप्तच्छदैस्त्रिपणैथ",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "सप्तच्छदैस्त्रिपर्णैश्च"
+   ]
+  },
+  {
+   "id": "p97.w292",
+   "page": 97,
+   "words": [
+    "p97.w292"
+   ],
+   "text": "शिरीपामलकैः",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads शिरीषामलकैः"
+   ],
+   "suggest": [
+    "शिरीषामलकैः"
+   ]
+  },
+  {
+   "id": "p97.w299",
+   "page": 97,
+   "words": [
+    "p97.w299"
+   ],
+   "text": "सिन्धुवारैश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "सिन्धुवारैश्च"
+   ]
+  },
+  {
+   "id": "p97.w312",
+   "page": 97,
+   "words": [
+    "p97.w312"
+   ],
+   "text": "ववरीतुलसीदुमैः",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn here; this is the likely word"
+   ],
+   "suggest": [
+    "बर्बरीतुलसीद्रुमैः"
+   ]
+  },
+  {
+   "id": "p98.w18",
+   "page": 98,
+   "words": [
+    "p98.w18"
+   ],
+   "text": "दुमैर्नानाविधैर्द्विज",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "द्रुमैर्नानाविधैर्द्विज"
+   ]
+  },
+  {
+   "id": "p98.w40",
+   "page": 98,
+   "words": [
+    "p98.w40"
+   ],
+   "text": "विम",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this; the proofreader suggested विद्म"
+   ],
+   "suggest": [
+    "विप्र"
+   ]
+  },
+  {
+   "id": "p98.w92",
+   "page": 98,
+   "words": [
+    "p98.w92"
+   ],
+   "text": "देवयुतिर्द्विजोत्तमः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "देवद्युतिर्द्विजोत्तमः"
+   ]
+  },
+  {
+   "id": "p98.w126",
+   "page": 98,
+   "words": [
+    "p98.w126"
+   ],
+   "text": "हदे",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "ह्रदे"
+   ]
+  },
+  {
+   "id": "p98.w197",
+   "page": 98,
+   "words": [
+    "p98.w197"
+   ],
+   "text": "द्विजः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: द्विज)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p99.w8",
+   "page": 99,
+   "words": [
+    "p99.w8"
+   ],
+   "text": "देवघुतिरुवाच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "देवद्युतिरुवाच"
+   ]
+  },
+  {
+   "id": "p99.w15",
+   "page": 99,
+   "words": [
+    "p99.w15"
+   ],
+   "text": "त्वदर्शनात्सदा",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "त्वद्दर्शनात्सदा"
+   ]
+  },
+  {
+   "id": "p99.w29",
+   "page": 99,
+   "words": [
+    "p99.w29"
+   ],
+   "text": "सिद्धाश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "सिद्धाश्च"
+   ]
+  },
+  {
+   "id": "p99.w125",
+   "page": 99,
+   "words": [
+    "p99.w125"
+   ],
+   "text": "धर्मकार्ये",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "धर्मकार्यं"
+   ]
+  },
+  {
+   "id": "p99.w127",
+   "page": 99,
+   "words": [
+    "p99.w127"
+   ],
+   "text": "यत्किचित्साङ्गं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this; Wikisource suggested यत्किञ्चित्साङ्गं"
+   ],
+   "suggest": [
+    "यत्किंचित्साङ्गं"
+   ]
+  },
+  {
+   "id": "p99.w242",
+   "page": 99,
+   "words": [
+    "p99.w242"
+   ],
+   "text": "निश्वासो",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: निःश्वासो)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p99.w280",
+   "page": 99,
+   "words": [
+    "p99.w280"
+   ],
+   "text": "शुद्धब्रह्म",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: शुद्धम्ब्रह्म)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p100.w158",
+   "page": 100,
+   "words": [
+    "p100.w158"
+   ],
+   "text": "जगव्यापी",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "जगद्व्यापी"
+   ]
+  },
+  {
+   "id": "p100.w180",
+   "page": 100,
+   "words": [
+    "p100.w180"
+   ],
+   "text": "शितविद्यासिना",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: सितविद्यासिना)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p100.w200",
+   "page": 100,
+   "words": [
+    "p100.w200"
+   ],
+   "text": "दशभेदावतीर्णो",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: दशधेहावतीर्णो)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p100.w354",
+   "page": 100,
+   "words": [
+    "p100.w354"
+   ],
+   "text": "जन्मादिरहितं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: जन्मादिरहितः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p100.w371",
+   "page": 100,
+   "words": [
+    "p100.w371"
+   ],
+   "text": "नान्यत्वत्तोऽस्ति",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "नान्यत्त्वत्तोऽस्ति"
+   ]
+  },
+  {
+   "id": "p101.w20",
+   "page": 101,
+   "words": [
+    "p101.w20"
+   ],
+   "text": "गतसङ्गमोहास्तस्यै",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "गतसङ्गमोहास्तस्मै"
+   ]
+  },
+  {
+   "id": "p101.w40",
+   "page": 101,
+   "words": [
+    "p101.w40"
+   ],
+   "text": "षडूर्मिवर्गम्",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: षडूर्मिवर्गः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p101.w284",
+   "page": 101,
+   "words": [
+    "p101.w284"
+   ],
+   "text": "प्रज्ञालक्ष्मीयशःकीर्तिज्ञानधर्मविवर्धनम्",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: प्रज्ञालक्ष्मीर्यशःकीर्तिज्ञानधर्मविवर्धनम्)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p101.w308",
+   "page": 101,
+   "words": [
+    "p101.w308"
+   ],
+   "text": "अग्निचौरनिपातेषु",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: अग्निचोरनिपातेषु)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p101.w326",
+   "page": 101,
+   "words": [
+    "p101.w326"
+   ],
+   "text": "कचिद्भयं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "क्वचिद्भयं"
+   ]
+  },
+  {
+   "id": "p102.w62",
+   "page": 102,
+   "words": [
+    "p102.w62"
+   ],
+   "text": "दुःस्वनं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "दुःस्वप्नं"
+   ]
+  },
+  {
+   "id": "p102.w240",
+   "page": 102,
+   "words": [
+    "p102.w240"
+   ],
+   "text": "वेदांश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "वेदांश्च"
+   ]
+  },
+  {
+   "id": "p102.w347",
+   "page": 102,
+   "words": [
+    "p102.w347"
+   ],
+   "text": "पुनचैवान्धतामिस्त्रे",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "पुनश्चैवान्धतामिस्रे"
+   ]
+  },
+  {
+   "id": "p103.w16",
+   "page": 103,
+   "words": [
+    "p103.w16"
+   ],
+   "text": "पश्चान्मनः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "पश्चान्मग्नः"
+   ]
+  },
+  {
+   "id": "p103.w126",
+   "page": 103,
+   "words": [
+    "p103.w126"
+   ],
+   "text": "पापसमुद्रेऽस्मिन्दुःखकल्लोलमालिनि",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: पापसमुद्रेऽस्मिन्दुःखकल्लोलमालिनी)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p103.w186",
+   "page": 103,
+   "words": [
+    "p103.w186"
+   ],
+   "text": "किंवाऽहं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: किंचाऽहं)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p103.w215",
+   "page": 103,
+   "words": [
+    "p103.w215"
+   ],
+   "text": "प्राप्तेऽर्थे",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: प्राप्तेऽथे)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p103.w292",
+   "page": 103,
+   "words": [
+    "p103.w292"
+   ],
+   "text": "द्वेषोऽभवद्विज",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "द्वेषोऽभवद्द्विज"
+   ]
+  },
+  {
+   "id": "p103.w299",
+   "page": 103,
+   "words": [
+    "p103.w299"
+   ],
+   "text": "जगत्रये",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "जगत्त्रये"
+   ]
+  },
+  {
+   "id": "p103.w341",
+   "page": 103,
+   "words": [
+    "p103.w341"
+   ],
+   "text": "विष्णुद्वेषितो",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "विष्णुर्द्वेषितो"
+   ]
+  },
+  {
+   "id": "p104.w44",
+   "page": 104,
+   "words": [
+    "p104.w44"
+   ],
+   "text": "भुक्ता",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads भुक्त्वा"
+   ],
+   "suggest": [
+    "भुक्त्वा"
+   ]
+  },
+  {
+   "id": "p104.w61",
+   "page": 104,
+   "words": [
+    "p104.w61"
+   ],
+   "text": "त्वदर्शनान्मे",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "त्वद्दर्शनार्कान्मे"
+   ]
+  },
+  {
+   "id": "p104.w152",
+   "page": 104,
+   "words": [
+    "p104.w152"
+   ],
+   "text": "याति",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: यान्ति)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p104.w199",
+   "page": 104,
+   "words": [
+    "p104.w199"
+   ],
+   "text": "तस्माद्वेषं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "तस्माद्द्वेषं"
+   ]
+  },
+  {
+   "id": "p104.w272",
+   "page": 104,
+   "words": [
+    "p104.w272"
+   ],
+   "text": "तत्पृथिव्यामपानृतम्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "तत्पृथिव्यामपावृतम्"
+   ]
+  },
+  {
+   "id": "p104.w356",
+   "page": 104,
+   "words": [
+    "p104.w356"
+   ],
+   "text": "देवधुतिरुवाच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "देवद्युतिरुवाच"
+   ]
+  },
+  {
+   "id": "p105.w25",
+   "page": 105,
+   "words": [
+    "p105.w25"
+   ],
+   "text": "देशादेशं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "देशाद्देशं"
+   ]
+  },
+  {
+   "id": "p105.w51",
+   "page": 105,
+   "words": [
+    "p105.w51"
+   ],
+   "text": "गिरिगहरे",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "गिरिगह्वरे"
+   ]
+  },
+  {
+   "id": "p105.w61",
+   "page": 105,
+   "words": [
+    "p105.w61"
+   ],
+   "text": "निरुदकः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: निरूदकः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p105.w92",
+   "page": 105,
+   "words": [
+    "p105.w92"
+   ],
+   "text": "स्वकर्मणः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: स्वङ्कर्मणः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p105.w97",
+   "page": 105,
+   "words": [
+    "p105.w97"
+   ],
+   "text": "नानौ",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "नाग्नौ"
+   ]
+  },
+  {
+   "id": "p105.w278",
+   "page": 105,
+   "words": [
+    "p105.w278"
+   ],
+   "text": "गिरौं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "गिरौ"
+   ]
+  },
+  {
+   "id": "p105.w353",
+   "page": 105,
+   "words": [
+    "p105.w353"
+   ],
+   "text": "निर्मासोदरबाहुकः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "निर्मांसोदरबाहुकः"
+   ]
+  },
+  {
+   "id": "p106.w42",
+   "page": 106,
+   "words": [
+    "p106.w42"
+   ],
+   "text": "बहिर्बलिः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: बहिर्बलि)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p106.w200",
+   "page": 106,
+   "words": [
+    "p106.w200"
+   ],
+   "text": "बन्दिगृहान्मया",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: बन्दीगृहान्मया)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p106.w204",
+   "page": 106,
+   "words": [
+    "p106.w204"
+   ],
+   "text": "कचित्",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "क्वचित्"
+   ]
+  },
+  {
+   "id": "p106.w335",
+   "page": 106,
+   "words": [
+    "p106.w335"
+   ],
+   "text": "मत्र",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "मन्त्र"
+   ]
+  },
+  {
+   "id": "p106.w379",
+   "page": 106,
+   "words": [
+    "p106.w379"
+   ],
+   "text": "यैर्दत्ताश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "यैर्दत्ताश्च"
+   ]
+  },
+  {
+   "id": "p106.w426",
+   "page": 106,
+   "words": [
+    "p106.w426"
+   ],
+   "text": "कचित्पाठः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "क्वचित्पाठः"
+   ]
+  },
+  {
+   "id": "p107.w81",
+   "page": 107,
+   "words": [
+    "p107.w81"
+   ],
+   "text": "ग्रहाचान्ये",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "ग्रहाश्चान्ये"
+   ]
+  },
+  {
+   "id": "p107.w87",
+   "page": 107,
+   "words": [
+    "p107.w87"
+   ],
+   "text": "कुष्माण्डा",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "कूष्माण्डा"
+   ]
+  },
+  {
+   "id": "p107.w228",
+   "page": 107,
+   "words": [
+    "p107.w228"
+   ],
+   "text": "पक्षपुढे",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "पक्षपुटे"
+   ]
+  },
+  {
+   "id": "p107.w339",
+   "page": 107,
+   "words": [
+    "p107.w339"
+   ],
+   "text": "द्विजान्न",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: द्विजान्)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p108.w102",
+   "page": 108,
+   "words": [
+    "p108.w102"
+   ],
+   "text": "ह्यनुभूताच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "ह्यनुभूताश्च"
+   ]
+  },
+  {
+   "id": "p108.w120",
+   "page": 108,
+   "words": [
+    "p108.w120"
+   ],
+   "text": "पकरम्भाफलानि",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "पक्वरम्भाफलानि"
+   ]
+  },
+  {
+   "id": "p108.w135",
+   "page": 108,
+   "words": [
+    "p108.w135"
+   ],
+   "text": "वानरत्वं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: वानरस्त्वं)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p108.w160",
+   "page": 108,
+   "words": [
+    "p108.w160"
+   ],
+   "text": "प्राप्तसारसदेहोऽपि",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: प्राप्तःसारसदेहोऽपि)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p108.w185",
+   "page": 108,
+   "words": [
+    "p108.w185"
+   ],
+   "text": "कययिष्यामि",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads कथयिष्यामि"
+   ],
+   "suggest": [
+    "कथयिष्यामि"
+   ]
+  },
+  {
+   "id": "p108.w198",
+   "page": 108,
+   "words": [
+    "p108.w198"
+   ],
+   "text": "धान्यखारिशतं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: धान्यङ्खारिशतं)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p108.w211",
+   "page": 108,
+   "words": [
+    "p108.w211"
+   ],
+   "text": "भादञ्चयित्वा",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "भाद्वञ्चयित्वा"
+   ]
+  },
+  {
+   "id": "p108.w215",
+   "page": 108,
+   "words": [
+    "p108.w215"
+   ],
+   "text": "किंचिद्दत्वा",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: किंचिद्दत्त्वा)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p108.w246",
+   "page": 108,
+   "words": [
+    "p108.w246"
+   ],
+   "text": "निरुच्छ्रासोऽभवं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "निरुच्छ्वासोऽभवं"
+   ]
+  },
+  {
+   "id": "p108.w256",
+   "page": 108,
+   "words": [
+    "p108.w256"
+   ],
+   "text": "यातनात्रानुभूताच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "यातनाश्चानुभूताश्च"
+   ]
+  },
+  {
+   "id": "p108.w306",
+   "page": 108,
+   "words": [
+    "p108.w306"
+   ],
+   "text": "पुरोधाच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "पुरोधाश्च"
+   ]
+  },
+  {
+   "id": "p108.w308",
+   "page": 108,
+   "words": [
+    "p108.w308"
+   ],
+   "text": "तत्त्वदर्शिभिः",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: तत्वदर्शिभिः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p108.w345",
+   "page": 108,
+   "words": [
+    "p108.w345"
+   ],
+   "text": "कांस्यचौरी",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: ङ्कांस्यचोरी)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p109.w28",
+   "page": 109,
+   "words": [
+    "p109.w28"
+   ],
+   "text": "प्राप्स्यामो",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: प्राप्यामो)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p109.w97",
+   "page": 109,
+   "words": [
+    "p109.w97"
+   ],
+   "text": "ददावीह",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "ददातीह"
+   ]
+  },
+  {
+   "id": "p109.w100",
+   "page": 109,
+   "words": [
+    "p109.w100"
+   ],
+   "text": "देशकालं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: देशङ्कालं)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p109.w161",
+   "page": 109,
+   "words": [
+    "p109.w161"
+   ],
+   "text": "अहमप्येवमीशानमायावद्धो",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads अहमप्येवमीशानमायाबद्धो"
+   ],
+   "suggest": [
+    "अहमप्येवमीशानमायाबद्धो"
+   ]
+  },
+  {
+   "id": "p109.w185",
+   "page": 109,
+   "words": [
+    "p109.w185"
+   ],
+   "text": "जातिस्रोऽसि",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "जातिस्मरोऽसि"
+   ]
+  },
+  {
+   "id": "p109.w215",
+   "page": 109,
+   "words": [
+    "p109.w215"
+   ],
+   "text": "पक्षिवानरसंवादे",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: पक्षिवानरसंवादं)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p109.w231",
+   "page": 109,
+   "words": [
+    "p109.w231"
+   ],
+   "text": "ब्राह्मणश्रेष्ठं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: ब्राह्मणश्रेष्ठ)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p109.w243",
+   "page": 109,
+   "words": [
+    "p109.w243"
+   ],
+   "text": "मयाऽऽश्वर्यं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "मयाऽऽश्चर्यं"
+   ]
+  },
+  {
+   "id": "p109.w303",
+   "page": 109,
+   "words": [
+    "p109.w303"
+   ],
+   "text": "सुप्रतीकारस्तस्य",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: स्तुप्रतीकारस्तस्य)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p109.w355",
+   "page": 109,
+   "words": [
+    "p109.w355"
+   ],
+   "text": "देवयुतिरुवाच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "देवद्युतिरुवाच"
+   ]
+  },
+  {
+   "id": "p109.w363",
+   "page": 109,
+   "words": [
+    "p109.w363"
+   ],
+   "text": "पथिकचिन्तयामास",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "पथिकश्चिन्तयामास"
+   ]
+  },
+  {
+   "id": "p110.w33",
+   "page": 110,
+   "words": [
+    "p110.w33"
+   ],
+   "text": "ऐश्वर्ये",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "ऐश्वर्यं"
+   ]
+  },
+  {
+   "id": "p110.w54",
+   "page": 110,
+   "words": [
+    "p110.w54"
+   ],
+   "text": "सत्पात्रेम्यः",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads सत्पात्रेभ्यः"
+   ],
+   "suggest": [
+    "सत्पात्रेभ्यः"
+   ]
+  },
+  {
+   "id": "p110.w100",
+   "page": 110,
+   "words": [
+    "p110.w100"
+   ],
+   "text": "रत्नभूषणमुक्ताच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "रत्नभूषणमुक्ताश्च"
+   ]
+  },
+  {
+   "id": "p110.w120",
+   "page": 110,
+   "words": [
+    "p110.w120"
+   ],
+   "text": "देवयुतिरुवाच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "देवद्युतिरुवाच"
+   ]
+  },
+  {
+   "id": "p110.w200",
+   "page": 110,
+   "words": [
+    "p110.w200"
+   ],
+   "text": "धर्मसंदेहं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: धर्मसंदेहः)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p110.w208",
+   "page": 110,
+   "words": [
+    "p110.w208"
+   ],
+   "text": "प्रवलं",
+   "kinds": [
+    "claude",
+    "claude-doubt"
+   ],
+   "score": 3.0,
+   "reasons": [
+    "claude, reading the print: the type is worn or looks like the OCR's reading here; Wikisource reads प्रबलं"
+   ],
+   "suggest": [
+    "प्रबलं"
+   ]
+  },
+  {
+   "id": "p110.w294",
+   "page": 110,
+   "words": [
+    "p110.w294"
+   ],
+   "text": "देवतिरुवाच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "देवद्युतिरुवाच"
+   ]
+  },
+  {
+   "id": "p111.w33",
+   "page": 111,
+   "words": [
+    "p111.w33"
+   ],
+   "text": "प्रेतत्वाद्वेणीपानीयविन्दुभिः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "प्रेतत्वाद्वेणीपानीयबिन्दुभिः"
+   ]
+  },
+  {
+   "id": "p111.w77",
+   "page": 111,
+   "words": [
+    "p111.w77"
+   ],
+   "text": "गङ्गास्त्रातो",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "गङ्गास्नातो"
+   ]
+  },
+  {
+   "id": "p111.w179",
+   "page": 111,
+   "words": [
+    "p111.w179"
+   ],
+   "text": "देवतिरुवाच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "देवद्युतिरुवाच"
+   ]
+  },
+  {
+   "id": "p111.w292",
+   "page": 111,
+   "words": [
+    "p111.w292"
+   ],
+   "text": "मायस्नानं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "माघस्नानं"
+   ]
+  },
+  {
+   "id": "p112.w108",
+   "page": 112,
+   "words": [
+    "p112.w108"
+   ],
+   "text": "पुण्यनद्योच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "पुण्यनद्योश्च"
+   ]
+  },
+  {
+   "id": "p112.w120",
+   "page": 112,
+   "words": [
+    "p112.w120"
+   ],
+   "text": "विमुच्यन्ते",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (the proofreader: विमुच्यते)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p112.w172",
+   "page": 112,
+   "words": [
+    "p112.w172"
+   ],
+   "text": "सस्त्रौ",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "सस्नौ"
+   ]
+  },
+  {
+   "id": "p112.w180",
+   "page": 112,
+   "words": [
+    "p112.w180"
+   ],
+   "text": "ययातिं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: ययातिर्)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p113.w51",
+   "page": 113,
+   "words": [
+    "p113.w51"
+   ],
+   "text": "शुभैर्द्रव्यैश्व",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "शुभैर्द्रव्यैश्च"
+   ]
+  },
+  {
+   "id": "p113.w52",
+   "page": 113,
+   "words": [
+    "p113.w52"
+   ],
+   "text": "मत्रैश्च",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "मन्त्रैश्च"
+   ]
+  },
+  {
+   "id": "p113.w73",
+   "page": 113,
+   "words": [
+    "p113.w73"
+   ],
+   "text": "कुमारच",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "कुमारश्च"
+   ]
+  },
+  {
+   "id": "p113.w95",
+   "page": 113,
+   "words": [
+    "p113.w95"
+   ],
+   "text": "राजन्नुषाः",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "राजन्स्नुषाः"
+   ]
+  },
+  {
+   "id": "p113.w139",
+   "page": 113,
+   "words": [
+    "p113.w139"
+   ],
+   "text": "सुरलोकं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: सुरलोके)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p113.w163",
+   "page": 113,
+   "words": [
+    "p113.w163"
+   ],
+   "text": "यदिच्छेत्सफ",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: यदीच्छेत्सफ)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p113.w175",
+   "page": 113,
+   "words": [
+    "p113.w175"
+   ],
+   "text": "माघमाहात्म्यै",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "माघमाहात्म्ये"
+   ]
+  },
+  {
+   "id": "p113.w216",
+   "page": 113,
+   "words": [
+    "p113.w216"
+   ],
+   "text": "भवनिस्तारं",
+   "kinds": [
+    "claude",
+    "claude-ok"
+   ],
+   "score": 0.5,
+   "reasons": [
+    "claude, reading the print: the print has what the OCR read (Wikisource: भवनिस्तार)"
+   ],
+   "suggest": []
+  },
+  {
+   "id": "p113.w221",
+   "page": 113,
+   "words": [
+    "p113.w221"
+   ],
+   "text": "मत्ररत्नं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "मन्त्ररत्नं"
+   ]
+  },
+  {
+   "id": "p113.w233",
+   "page": 113,
+   "words": [
+    "p113.w233"
+   ],
+   "text": "मत्ररत्नं",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this, as Wikisource suggests"
+   ],
+   "suggest": [
+    "मन्त्ररत्नं"
+   ]
+  },
+  {
+   "id": "p113.w263",
+   "page": 113,
+   "words": [
+    "p113.w263"
+   ],
+   "text": "नित्यनैमित्तिकाथ",
+   "kinds": [
+    "claude"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "claude, reading the print: the print has this"
+   ],
+   "suggest": [
+    "नित्यनैमित्तिकाश्च"
+   ]
+  }
+ ],
+ "counts": {
+  "claude": 451,
+  "claude-ok": 117,
+  "claude-doubt": 48
+ },
+ "pages_read": []
+}

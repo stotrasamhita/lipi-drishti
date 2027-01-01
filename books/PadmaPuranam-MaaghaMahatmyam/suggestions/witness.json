@@ -1,0 +1,8316 @@
+{
+ "schema": "lipi-drishti/suspects@1",
+ "book": "padmapuranam-maaghamahatmyam",
+ "source": "Wikisource",
+ "counts": {
+  "witness": 262,
+  "witness-variant": 199
+ },
+ "settings": {
+  "letters": 218125,
+  "aligned": 66470,
+  "variants": 950,
+  "agree": 7274
+ },
+ "items": [
+  {
+   "id": "p1.w244",
+   "page": 1,
+   "words": [
+    "p1.w244"
+   ],
+   "text": "यत्पृच्छय",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads यत्पृच्छथ"
+   ],
+   "suggest": [
+    "यत्पृच्छथ"
+   ]
+  },
+  {
+   "id": "p1.w256",
+   "page": 1,
+   "words": [
+    "p1.w256"
+   ],
+   "text": "पापन्नं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads पापघ्नं; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "पापघ्नं"
+   ]
+  },
+  {
+   "id": "p1.w288",
+   "page": 1,
+   "words": [
+    "p1.w288"
+   ],
+   "text": "धर्मास्वत्तः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads धर्मास्त्वत्तः"
+   ],
+   "suggest": [
+    "धर्मास्त्वत्तः"
+   ]
+  },
+  {
+   "id": "p1.w302",
+   "page": 1,
+   "words": [
+    "p1.w302"
+   ],
+   "text": "चीर्णे",
+   "kinds": [
+    "witness"
+   ],
+   "score": 2.0,
+   "reasons": [
+    "Wikisource reads चीर्णं"
+   ],
+   "suggest": [
+    "चीर्णं"
+   ]
+  },
+  {
+   "id": "p3.w186",
+   "page": 3,
+   "words": [
+    "p3.w186"
+   ],
+   "text": "उपानद्भूढपादश्च",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads उपानद्रूढपादस्तु: perhaps its own variant"
+   ],
+   "suggest": [
+    "उपानद्रूढपादस्तु"
+   ]
+  },
+  {
+   "id": "p3.w195",
+   "page": 3,
+   "words": [
+    "p3.w195"
+   ],
+   "text": "वद्धक्षुद्रासिधनुश्च",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads बद्धक्षुद्रासिधानुष्कैस्: perhaps its own variant"
+   ],
+   "suggest": [
+    "बद्धक्षुद्रासिधानुष्कैस्"
+   ]
+  },
+  {
+   "id": "p3.w205",
+   "page": 3,
+   "words": [
+    "p3.w205"
+   ],
+   "text": "उल्लङ्घितमहास्रोतो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads उल्लङ्घितमहास्रोता"
+   ],
+   "suggest": [
+    "उल्लङ्घितमहास्रोता"
+   ]
+  },
+  {
+   "id": "p3.w224",
+   "page": 3,
+   "words": [
+    "p3.w224"
+   ],
+   "text": "स्वयमुत्पत्य",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads स्वयमुत्पत्त्य"
+   ],
+   "suggest": [
+    "स्वयमुत्पत्त्य"
+   ]
+  },
+  {
+   "id": "p3.w230",
+   "page": 3,
+   "words": [
+    "p3.w230"
+   ],
+   "text": "कचित्पश्यन्वनस्थलीम्",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads क्वचित्पश्यन्वनस्थलीम्"
+   ],
+   "suggest": [
+    "क्वचित्पश्यन्वनस्थलीम्"
+   ]
+  },
+  {
+   "id": "p3.w236",
+   "page": 3,
+   "words": [
+    "p3.w236"
+   ],
+   "text": "द्रवच्छ्रापददिङ्मुखाम्",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads धावच्छावकदिङ्मुखाम्: perhaps its own variant"
+   ],
+   "suggest": [
+    "धावच्छावकदिङ्मुखाम्"
+   ]
+  },
+  {
+   "id": "p3.w241",
+   "page": 3,
+   "words": [
+    "p3.w241"
+   ],
+   "text": "खगयूथैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads खड्गयूथैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "खड्गयूथैः"
+   ]
+  },
+  {
+   "id": "p3.w242",
+   "page": 3,
+   "words": [
+    "p3.w242"
+   ],
+   "text": "कचिल्लक्ष्मी",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads क्वचिल्लक्ष्मीं"
+   ],
+   "suggest": [
+    "क्वचिल्लक्ष्मीं"
+   ]
+  },
+  {
+   "id": "p4.w21",
+   "page": 4,
+   "words": [
+    "p4.w21"
+   ],
+   "text": "पीवरस्तनभारार्ततप्तकिंनरभामिनीम्",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads पीवरस्तनभारार्तसुस्निग्धमहिषीगणैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "पीवरस्तनभारार्तसुस्निग्धमहिषीगणैः"
+   ]
+  },
+  {
+   "id": "p4.w24",
+   "page": 4,
+   "words": [
+    "p4.w24"
+   ],
+   "text": "सूचयन्तीं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सूचयन्ती"
+   ],
+   "suggest": [
+    "सूचयन्ती"
+   ]
+  },
+  {
+   "id": "p4.w28",
+   "page": 4,
+   "words": [
+    "p4.w28"
+   ],
+   "text": "कचिद्वृक्षघनच्छायां",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads क्वचिद्वृक्षघनच्छन्नां: perhaps its own variant"
+   ],
+   "suggest": [
+    "क्वचिद्वृक्षघनच्छन्नां"
+   ]
+  },
+  {
+   "id": "p4.w31",
+   "page": 4,
+   "words": [
+    "p4.w31"
+   ],
+   "text": "कचिल्लतागृहद्वारां",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads क्वचिल्लतागृहद्वारां"
+   ],
+   "suggest": [
+    "क्वचिल्लतागृहद्वारां"
+   ]
+  },
+  {
+   "id": "p4.w39",
+   "page": 4,
+   "words": [
+    "p4.w39"
+   ],
+   "text": "क्वचिद्दावानलज्वालाशिखाव्याप्तमहीरुहाम्",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads क्वचिद्दावानलज्वालांशिलाज्योतिःसुशोभनाम्: perhaps its own variant"
+   ],
+   "suggest": [
+    "क्वचिद्दावानलज्वालांशिलाज्योतिःसुशोभनाम्"
+   ]
+  },
+  {
+   "id": "p4.w48",
+   "page": 4,
+   "words": [
+    "p4.w48"
+   ],
+   "text": "क्वचित्कचित्",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads क्वचित्क्वचित्"
+   ],
+   "suggest": [
+    "क्वचित्क्वचित्"
+   ]
+  },
+  {
+   "id": "p4.w106",
+   "page": 4,
+   "words": [
+    "p4.w106"
+   ],
+   "text": "कण्टकिद्रुमसंकुलम्",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads कण्टकद्रुमसंकुलम्: perhaps its own variant"
+   ],
+   "suggest": [
+    "कण्टकद्रुमसंकुलम्"
+   ]
+  },
+  {
+   "id": "p4.w140",
+   "page": 4,
+   "words": [
+    "p4.w140"
+   ],
+   "text": "ताम्यत्तालुमुखव्याधः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads ताम्रतालुमुखःस्विन्नः: perhaps its own variant"
+   ],
+   "suggest": [
+    "ताम्रतालुमुखःस्विन्नः"
+   ]
+  },
+  {
+   "id": "p4.w147",
+   "page": 4,
+   "words": [
+    "p4.w147"
+   ],
+   "text": "तृपार्तो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads तृषार्तो"
+   ],
+   "suggest": [
+    "तृषार्तो"
+   ]
+  },
+  {
+   "id": "p4.w172",
+   "page": 4,
+   "words": [
+    "p4.w172"
+   ],
+   "text": "चलज्जलचरोद्भिन्नवीचीझंकारनादितम्",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads चलज्जलचरैर्मिश्रंवीचिराजिविराजितम्: perhaps its own variant"
+   ],
+   "suggest": [
+    "चलज्जलचरैर्मिश्रंवीचिराजिविराजितम्"
+   ]
+  },
+  {
+   "id": "p4.w174",
+   "page": 4,
+   "words": [
+    "p4.w174"
+   ],
+   "text": "अन्तग्रहगणक्रूरं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads अन्तर्ग्राहगणक्रूरं: perhaps its own variant"
+   ],
+   "suggest": [
+    "अन्तर्ग्राहगणक्रूरं"
+   ]
+  },
+  {
+   "id": "p4.w179",
+   "page": 4,
+   "words": [
+    "p4.w179"
+   ],
+   "text": "कृपणस्येव",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads कृपणस्यैव"
+   ],
+   "suggest": [
+    "कृपणस्यैव"
+   ]
+  },
+  {
+   "id": "p4.w192",
+   "page": 4,
+   "words": [
+    "p4.w192"
+   ],
+   "text": "हिमाम्भोमिः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads निजाम्भोभिः: perhaps its own variant"
+   ],
+   "suggest": [
+    "निजाम्भोभिः"
+   ]
+  },
+  {
+   "id": "p4.w210",
+   "page": 4,
+   "words": [
+    "p4.w210"
+   ],
+   "text": "भुक्त्वाऽऽखेटकं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads भुक्त्वाऽऽखेटकमां: perhaps its own variant"
+   ],
+   "suggest": [
+    "भुक्त्वाऽऽखेटकमां"
+   ]
+  },
+  {
+   "id": "p4.w219",
+   "page": 4,
+   "words": [
+    "p4.w219"
+   ],
+   "text": "कथयन्कथाः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads कथयन्कथाम्"
+   ],
+   "suggest": [
+    "कथयन्कथाम्"
+   ]
+  },
+  {
+   "id": "p4.w223",
+   "page": 4,
+   "words": [
+    "p4.w223"
+   ],
+   "text": "वाणं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads बाणं; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "बाणं"
+   ]
+  },
+  {
+   "id": "p4.w240",
+   "page": 4,
+   "words": [
+    "p4.w240"
+   ],
+   "text": "वागुराः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads वागुराम्"
+   ],
+   "suggest": [
+    "वागुराम्"
+   ]
+  },
+  {
+   "id": "p4.w256",
+   "page": 4,
+   "words": [
+    "p4.w256"
+   ],
+   "text": "राझा",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads राज्ञा; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "राज्ञा"
+   ]
+  },
+  {
+   "id": "p4.w318",
+   "page": 4,
+   "words": [
+    "p4.w318"
+   ],
+   "text": "भटैर्भूपो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads भटैर्भूयो"
+   ],
+   "suggest": [
+    "भटैर्भूयो"
+   ]
+  },
+  {
+   "id": "p5.w11",
+   "page": 5,
+   "words": [
+    "p5.w11"
+   ],
+   "text": "नियमैर्दुष्करैरुयैः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads नियमैर्दुष्करैरुग्रैः"
+   ],
+   "suggest": [
+    "नियमैर्दुष्करैरुग्रैः"
+   ]
+  },
+  {
+   "id": "p5.w34",
+   "page": 5,
+   "words": [
+    "p5.w34"
+   ],
+   "text": "ससंभ्रमम्",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads ससंभ्रमः; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "ससंभ्रमः"
+   ]
+  },
+  {
+   "id": "p5.w98",
+   "page": 5,
+   "words": [
+    "p5.w98"
+   ],
+   "text": "भगवान्धुमणिः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads भगवान्द्युमणिः"
+   ],
+   "suggest": [
+    "भगवान्द्युमणिः"
+   ]
+  },
+  {
+   "id": "p5.w153",
+   "page": 5,
+   "words": [
+    "p5.w153"
+   ],
+   "text": "श्वेताश्वं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads श्वेताश्व; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "श्वेताश्व"
+   ]
+  },
+  {
+   "id": "p5.w158",
+   "page": 5,
+   "words": [
+    "p5.w158"
+   ],
+   "text": "सुवासाच",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सुवासाश्च"
+   ],
+   "suggest": [
+    "सुवासाश्च"
+   ]
+  },
+  {
+   "id": "p5.w164",
+   "page": 5,
+   "words": [
+    "p5.w164"
+   ],
+   "text": "जयशब्दान्पुरः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads जयशब्दान्पुनः"
+   ],
+   "suggest": [
+    "जयशब्दान्पुनः"
+   ]
+  },
+  {
+   "id": "p5.w166",
+   "page": 5,
+   "words": [
+    "p5.w166"
+   ],
+   "text": "मागधवन्दिभिः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads मागधबन्दिभिः"
+   ],
+   "suggest": [
+    "मागधबन्दिभिः"
+   ]
+  },
+  {
+   "id": "p5.w174",
+   "page": 5,
+   "words": [
+    "p5.w174"
+   ],
+   "text": "ब्रह्मऋषिं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads ब्रह्मर्षिं: perhaps its own variant"
+   ],
+   "suggest": [
+    "ब्रह्मर्षिं"
+   ]
+  },
+  {
+   "id": "p5.w203",
+   "page": 5,
+   "words": [
+    "p5.w203"
+   ],
+   "text": "श्रुतो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 2.0,
+   "reasons": [
+    "Wikisource reads श्रुता"
+   ],
+   "suggest": [
+    "श्रुता"
+   ]
+  },
+  {
+   "id": "p5.w224",
+   "page": 5,
+   "words": [
+    "p5.w224"
+   ],
+   "text": "तत्प्रतिष्ठाश्च",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads तत्प्रदिष्टानि: perhaps its own variant"
+   ],
+   "suggest": [
+    "तत्प्रदिष्टानि"
+   ]
+  },
+  {
+   "id": "p5.w271",
+   "page": 5,
+   "words": [
+    "p5.w271"
+   ],
+   "text": "स्नान्तु",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads स्नातु"
+   ],
+   "suggest": [
+    "स्नातु"
+   ]
+  },
+  {
+   "id": "p5.w277",
+   "page": 5,
+   "words": [
+    "p5.w277"
+   ],
+   "text": "यज्ञमिष्टापूर्ते",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads यज्ञमिष्टापूर्तं"
+   ],
+   "suggest": [
+    "यज्ञमिष्टापूर्तं"
+   ]
+  },
+  {
+   "id": "p5.w278",
+   "page": 5,
+   "words": [
+    "p5.w278"
+   ],
+   "text": "विनाऽपि",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads विनाऽप्रि"
+   ],
+   "suggest": [
+    "विनाऽप्रि"
+   ]
+  },
+  {
+   "id": "p5.w284",
+   "page": 5,
+   "words": [
+    "p5.w284"
+   ],
+   "text": "स्नान्तु",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads स्नातुं; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "स्नातुं"
+   ]
+  },
+  {
+   "id": "p6.w18",
+   "page": 6,
+   "words": [
+    "p6.w18"
+   ],
+   "text": "कृच्छ्रेः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads कृच्छ्रैः"
+   ],
+   "suggest": [
+    "कृच्छ्रैः"
+   ]
+  },
+  {
+   "id": "p6.w86",
+   "page": 6,
+   "words": [
+    "p6.w86"
+   ],
+   "text": "सस्त्रौ",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सस्नौ"
+   ],
+   "suggest": [
+    "सस्नौ"
+   ]
+  },
+  {
+   "id": "p6.w92",
+   "page": 6,
+   "words": [
+    "p6.w92"
+   ],
+   "text": "इन्द्रादीन्द्वादशाऽऽदित्याँल्लेभे",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads पुत्रान्श्चद्वादशाऽऽदित्यान्लभे: perhaps its own variant"
+   ],
+   "suggest": [
+    "पुत्रान्श्चद्वादशाऽऽदित्यान्लभे"
+   ]
+  },
+  {
+   "id": "p6.w104",
+   "page": 6,
+   "words": [
+    "p6.w104"
+   ],
+   "text": "साप्तभूमिके",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads सप्तभूमिके: perhaps its own variant"
+   ],
+   "suggest": [
+    "सप्तभूमिके"
+   ]
+  },
+  {
+   "id": "p6.w106",
+   "page": 6,
+   "words": [
+    "p6.w106"
+   ],
+   "text": "विमलीकृतशोभाढ्ये",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads विमलीकृतशोभाढ्यो: perhaps its own variant"
+   ],
+   "suggest": [
+    "विमलीकृतशोभाढ्यो"
+   ]
+  },
+  {
+   "id": "p6.w119",
+   "page": 6,
+   "words": [
+    "p6.w119"
+   ],
+   "text": "द्विजार्चनरते",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads सुरार्चनरते: perhaps its own variant"
+   ],
+   "suggest": [
+    "सुरार्चनरते"
+   ]
+  },
+  {
+   "id": "p6.w121",
+   "page": 6,
+   "words": [
+    "p6.w121"
+   ],
+   "text": "सदाऽतिथिनिपेविते",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सदाऽतिथिनिषेविते"
+   ],
+   "suggest": [
+    "सदाऽतिथिनिषेविते"
+   ]
+  },
+  {
+   "id": "p6.w123",
+   "page": 6,
+   "words": [
+    "p6.w123"
+   ],
+   "text": "मुदितास्ते",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads मुदितांस्ते"
+   ],
+   "suggest": [
+    "मुदितांस्ते"
+   ]
+  },
+  {
+   "id": "p6.w126",
+   "page": 6,
+   "words": [
+    "p6.w126"
+   ],
+   "text": "स्नातं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads स्नानं; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "स्नानं"
+   ]
+  },
+  {
+   "id": "p6.w133",
+   "page": 6,
+   "words": [
+    "p6.w133"
+   ],
+   "text": "मुरारिश्र",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads चमुरारिश्चार: perhaps its own variant"
+   ],
+   "suggest": [
+    "चमुरारिश्चार"
+   ]
+  },
+  {
+   "id": "p6.w142",
+   "page": 6,
+   "words": [
+    "p6.w142"
+   ],
+   "text": "माघोऽधर्ममूलं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads माघःपापमूलं: perhaps its own variant"
+   ],
+   "suggest": [
+    "माघःपापमूलं"
+   ]
+  },
+  {
+   "id": "p6.w145",
+   "page": 6,
+   "words": [
+    "p6.w145"
+   ],
+   "text": "काममूलफलद्वारो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads काममूलःफलद्वारा"
+   ],
+   "suggest": [
+    "काममूलःफलद्वारा"
+   ]
+  },
+  {
+   "id": "p6.w248",
+   "page": 6,
+   "words": [
+    "p6.w248"
+   ],
+   "text": "भृगुर्विमो",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads भृगुर्विप्रो: perhaps its own variant"
+   ],
+   "suggest": [
+    "भृगुर्विप्रो"
+   ]
+  },
+  {
+   "id": "p6.w288",
+   "page": 6,
+   "words": [
+    "p6.w288"
+   ],
+   "text": "निष्पजे",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads निष्प्रभे: perhaps its own variant"
+   ],
+   "suggest": [
+    "निष्प्रभे"
+   ]
+  },
+  {
+   "id": "p6.w290",
+   "page": 6,
+   "words": [
+    "p6.w290"
+   ],
+   "text": "फलमूलानपानीयशून्ये",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads फलमूलान्नपानीयशून्ये"
+   ],
+   "suggest": [
+    "फलमूलान्नपानीयशून्ये"
+   ]
+  },
+  {
+   "id": "p7.w10",
+   "page": 7,
+   "words": [
+    "p7.w10"
+   ],
+   "text": "अधोर्ध्वस्फटिकश्वेतो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads अधोधस्फटिकश्वेतो"
+   ],
+   "suggest": [
+    "अधोधस्फटिकश्वेतो"
+   ]
+  },
+  {
+   "id": "p7.w17",
+   "page": 7,
+   "words": [
+    "p7.w17"
+   ],
+   "text": "शुभ्रो",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads शुक्लो: perhaps its own variant"
+   ],
+   "suggest": [
+    "शुक्लो"
+   ]
+  },
+  {
+   "id": "p7.w21",
+   "page": 7,
+   "words": [
+    "p7.w21"
+   ],
+   "text": "वभौ",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads बभौ; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "बभौ"
+   ]
+  },
+  {
+   "id": "p7.w33",
+   "page": 7,
+   "words": [
+    "p7.w33"
+   ],
+   "text": "शैलः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads शैलअधः: perhaps its own variant"
+   ],
+   "suggest": [
+    "शैलअधः"
+   ]
+  },
+  {
+   "id": "p7.w34",
+   "page": 7,
+   "words": [
+    "p7.w34"
+   ],
+   "text": "सौधकाञ्चनमेखलः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads काञ्चनमेखलः: perhaps its own variant"
+   ],
+   "suggest": [
+    "काञ्चनमेखलः"
+   ]
+  },
+  {
+   "id": "p7.w55",
+   "page": 7,
+   "words": [
+    "p7.w55"
+   ],
+   "text": "विदुद्योतकरो",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads बहुद्योतकरो: perhaps its own variant"
+   ],
+   "suggest": [
+    "बहुद्योतकरो"
+   ]
+  },
+  {
+   "id": "p7.w72",
+   "page": 7,
+   "words": [
+    "p7.w72"
+   ],
+   "text": "हरितोपलवैदूर्यपद्मरागसिताश्मनाम्",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads हरितोपलवैदूर्यपद्मरागशिताश्मनाम्"
+   ],
+   "suggest": [
+    "हरितोपलवैदूर्यपद्मरागशिताश्मनाम्"
+   ]
+  },
+  {
+   "id": "p7.w82",
+   "page": 7,
+   "words": [
+    "p7.w82"
+   ],
+   "text": "सर्वधातुमये",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads सर्वधातुमयैर्हे: perhaps its own variant"
+   ],
+   "suggest": [
+    "सर्वधातुमयैर्हे"
+   ]
+  },
+  {
+   "id": "p7.w84",
+   "page": 7,
+   "words": [
+    "p7.w84"
+   ],
+   "text": "मैर्नानारत्नप्रभासितैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads मैर्नानारत्नैःप्रशोभितः: perhaps its own variant"
+   ],
+   "suggest": [
+    "मैर्नानारत्नैःप्रशोभितः"
+   ]
+  },
+  {
+   "id": "p7.w87",
+   "page": 7,
+   "words": [
+    "p7.w87"
+   ],
+   "text": "सञ्शृङ्गैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads शृङ्गैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "शृङ्गैः"
+   ]
+  },
+  {
+   "id": "p7.w100",
+   "page": 7,
+   "words": [
+    "p7.w100"
+   ],
+   "text": "प्रसेवन्ते",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads प्रदेवन्ते: perhaps its own variant"
+   ],
+   "suggest": [
+    "प्रदेवन्ते"
+   ]
+  },
+  {
+   "id": "p7.w129",
+   "page": 7,
+   "words": [
+    "p7.w129"
+   ],
+   "text": "पतन्निर्झरिणीवारिझंकार",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads एषनिर्झरिणीवारिझंकार: perhaps its own variant"
+   ],
+   "suggest": [
+    "एषनिर्झरिणीवारिझंकार"
+   ]
+  },
+  {
+   "id": "p7.w134",
+   "page": 7,
+   "words": [
+    "p7.w134"
+   ],
+   "text": "खेलद्भिर्वनाश्वैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads खेलद्भिर्वनस्थैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "खेलद्भिर्वनस्थैः"
+   ]
+  },
+  {
+   "id": "p7.w144",
+   "page": 7,
+   "words": [
+    "p7.w144"
+   ],
+   "text": "नदत्पारावतैः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads नदत्पारावतै"
+   ],
+   "suggest": [
+    "नदत्पारावतै"
+   ]
+  },
+  {
+   "id": "p7.w193",
+   "page": 7,
+   "words": [
+    "p7.w193"
+   ],
+   "text": "देवदारुदुमाकीर्णः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads देवदारुद्रुमाकीर्णः"
+   ],
+   "suggest": [
+    "देवदारुद्रुमाकीर्णः"
+   ]
+  },
+  {
+   "id": "p7.w196",
+   "page": 7,
+   "words": [
+    "p7.w196"
+   ],
+   "text": "कालागरुलवङ्गैलानिकुंजैश्च",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads कालागरुलवङ्गैश्चनिकुंजैश्च: perhaps its own variant"
+   ],
+   "suggest": [
+    "कालागरुलवङ्गैश्चनिकुंजैश्च"
+   ]
+  },
+  {
+   "id": "p7.w233",
+   "page": 7,
+   "words": [
+    "p7.w233"
+   ],
+   "text": "शैलात्सुविद्याधरदंपती",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads ौशैलाद्द्वौविद्याधरदंपती: perhaps its own variant"
+   ],
+   "suggest": [
+    "ौशैलाद्द्वौविद्याधरदंपती"
+   ]
+  },
+  {
+   "id": "p7.w273",
+   "page": 7,
+   "words": [
+    "p7.w273"
+   ],
+   "text": "तद्विजश्रेष्ठ",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads तापसश्रेष्ठ: perhaps its own variant"
+   ],
+   "suggest": [
+    "तापसश्रेष्ठ"
+   ]
+  },
+  {
+   "id": "p8.w38",
+   "page": 8,
+   "words": [
+    "p8.w38"
+   ],
+   "text": "मुरूपिणी",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads सुरूपिणी; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "सुरूपिणी"
+   ]
+  },
+  {
+   "id": "p8.w49",
+   "page": 8,
+   "words": [
+    "p8.w49"
+   ],
+   "text": "विपश्वीं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads विपञ्चीं: perhaps its own variant"
+   ],
+   "suggest": [
+    "विपञ्चीं"
+   ]
+  },
+  {
+   "id": "p8.w51",
+   "page": 8,
+   "words": [
+    "p8.w51"
+   ],
+   "text": "तत्रीभिः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads तन्त्रीभिः"
+   ],
+   "suggest": [
+    "तन्त्रीभिः"
+   ]
+  },
+  {
+   "id": "p8.w71",
+   "page": 8,
+   "words": [
+    "p8.w71"
+   ],
+   "text": "कौतुकभिन्नाङ्गया",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads ःकौतुकभिन्नाङ्ग्या"
+   ],
+   "suggest": [
+    "ःकौतुकभिन्नाङ्ग्या"
+   ]
+  },
+  {
+   "id": "p8.w96",
+   "page": 8,
+   "words": [
+    "p8.w96"
+   ],
+   "text": "काहं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads क्वाहं; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "क्वाहं"
+   ]
+  },
+  {
+   "id": "p8.w243",
+   "page": 8,
+   "words": [
+    "p8.w243"
+   ],
+   "text": "सप्तजन्मकृतार्चनम्",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सप्तजन्मकृतार्चनः"
+   ],
+   "suggest": [
+    "सप्तजन्मकृतार्चनः"
+   ]
+  },
+  {
+   "id": "p8.w312",
+   "page": 8,
+   "words": [
+    "p8.w312"
+   ],
+   "text": "भाग्यवशात्माघो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads भाग्यवशान्माघो"
+   ],
+   "suggest": [
+    "भाग्यवशान्माघो"
+   ]
+  },
+  {
+   "id": "p9.w7",
+   "page": 9,
+   "words": [
+    "p9.w7"
+   ],
+   "text": "निर्दग्पापं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads निर्दग्धपापं: perhaps its own variant"
+   ],
+   "suggest": [
+    "निर्दग्धपापं"
+   ]
+  },
+  {
+   "id": "p9.w13",
+   "page": 9,
+   "words": [
+    "p9.w13"
+   ],
+   "text": "शिवैस्तायैर्मन्त्रपूतैरहं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads शिवैस्तोयैर्मन्त्रपूतैरहं"
+   ],
+   "suggest": [
+    "शिवैस्तोयैर्मन्त्रपूतैरहं"
+   ]
+  },
+  {
+   "id": "p9.w113",
+   "page": 9,
+   "words": [
+    "p9.w113"
+   ],
+   "text": "त्र्यहस्तानान्न",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads त्र्यहस्नानान्न"
+   ],
+   "suggest": [
+    "त्र्यहस्नानान्न"
+   ]
+  },
+  {
+   "id": "p9.w186",
+   "page": 9,
+   "words": [
+    "p9.w186"
+   ],
+   "text": "वहिर्जले",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads बहिर्जले"
+   ],
+   "suggest": [
+    "बहिर्जले"
+   ]
+  },
+  {
+   "id": "p9.w225",
+   "page": 9,
+   "words": [
+    "p9.w225"
+   ],
+   "text": "माघस्त्रानं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads माघस्नानं"
+   ],
+   "suggest": [
+    "माघस्नानं"
+   ]
+  },
+  {
+   "id": "p9.w277",
+   "page": 9,
+   "words": [
+    "p9.w277"
+   ],
+   "text": "गिरिनिर्झरिणीहदे",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads गिरौनिर्झरिणीतटे: perhaps its own variant"
+   ],
+   "suggest": [
+    "गिरौनिर्झरिणीतटे"
+   ]
+  },
+  {
+   "id": "p9.w294",
+   "page": 9,
+   "words": [
+    "p9.w294"
+   ],
+   "text": "भृगुर्विन्ध्यं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads भृगुर्विध्यं"
+   ],
+   "suggest": [
+    "भृगुर्विध्यं"
+   ]
+  },
+  {
+   "id": "p10.w11-12",
+   "page": 10,
+   "words": [
+    "p10.w11",
+    "p10.w12"
+   ],
+   "text": "माघमाहात्म्यमेत-\nद्विजवरभृगुणोक्तं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads माघमाहात्म्यमेतद्द्विजवरभृगुणोक्तं"
+   ],
+   "suggest": [
+    "माघमाहात्म्यमेतद्द्विजवरभृगुणोक्तं"
+   ]
+  },
+  {
+   "id": "p10.w20",
+   "page": 10,
+   "words": [
+    "p10.w20"
+   ],
+   "text": "रुचिरसकलकामान्देववत्मानुयात्सः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads रुचिरसकलकामान्देववत्प्राप्नुयात्सः: perhaps its own variant"
+   ],
+   "suggest": [
+    "रुचिरसकलकामान्देववत्प्राप्नुयात्सः"
+   ]
+  },
+  {
+   "id": "p67.w53",
+   "page": 67,
+   "words": [
+    "p67.w53"
+   ],
+   "text": "माघत्नानफलं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads माघस्नानफलं: perhaps its own variant"
+   ],
+   "suggest": [
+    "माघस्नानफलं"
+   ]
+  },
+  {
+   "id": "p67.w76",
+   "page": 67,
+   "words": [
+    "p67.w76"
+   ],
+   "text": "यद्वचन्द्रमुडुमण्डलम्",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads यद्वदचन्द्रमुडुमण्डलम्: perhaps its own variant"
+   ],
+   "suggest": [
+    "यद्वदचन्द्रमुडुमण्डलम्"
+   ]
+  },
+  {
+   "id": "p67.w174",
+   "page": 67,
+   "words": [
+    "p67.w174"
+   ],
+   "text": "दोषत्रयविदृषितम्",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads दोषत्रयसमन्वितम्: perhaps its own variant"
+   ],
+   "suggest": [
+    "दोषत्रयसमन्वितम्"
+   ]
+  },
+  {
+   "id": "p67.w181",
+   "page": 67,
+   "words": [
+    "p67.w181"
+   ],
+   "text": "तृष्णाशनसमाकुलम्",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads तृष्णाशतसमाकुलम्"
+   ],
+   "suggest": [
+    "तृष्णाशतसमाकुलम्"
+   ]
+  },
+  {
+   "id": "p67.w186",
+   "page": 67,
+   "words": [
+    "p67.w186"
+   ],
+   "text": "क्रिमिवर्चस्कभूयिष्ठं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads क्रिमिविड्भस्मभवति: perhaps its own variant"
+   ],
+   "suggest": [
+    "क्रिमिविड्भस्मभवति"
+   ]
+  },
+  {
+   "id": "p67.w188",
+   "page": 67,
+   "words": [
+    "p67.w188"
+   ],
+   "text": "गुनां",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads शुनां: perhaps its own variant"
+   ],
+   "suggest": [
+    "शुनां"
+   ]
+  },
+  {
+   "id": "p67.w191",
+   "page": 67,
+   "words": [
+    "p67.w191"
+   ],
+   "text": "ईदृक्शरीरकं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads ईदृक्शरीरं: perhaps its own variant"
+   ],
+   "suggest": [
+    "ईदृक्शरीरं"
+   ]
+  },
+  {
+   "id": "p67.w198",
+   "page": 67,
+   "words": [
+    "p67.w198"
+   ],
+   "text": "पृतिका",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads पूतिका"
+   ],
+   "suggest": [
+    "पूतिका"
+   ]
+  },
+  {
+   "id": "p67.w244",
+   "page": 67,
+   "words": [
+    "p67.w244"
+   ],
+   "text": "भुक्तिरसाक्षिका",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads भुङ्क्तिरसाक्षिका"
+   ],
+   "suggest": [
+    "भुङ्क्तिरसाक्षिका"
+   ]
+  },
+  {
+   "id": "p67.w254",
+   "page": 67,
+   "words": [
+    "p67.w254"
+   ],
+   "text": "शूद्रभिक्षाहतो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads शूद्रभिक्षोहतो"
+   ],
+   "suggest": [
+    "शूद्रभिक्षोहतो"
+   ]
+  },
+  {
+   "id": "p67.w282",
+   "page": 67,
+   "words": [
+    "p67.w282"
+   ],
+   "text": "मत्रो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads मन्त्रो; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "मन्त्रो"
+   ]
+  },
+  {
+   "id": "p67.w285",
+   "page": 67,
+   "words": [
+    "p67.w285"
+   ],
+   "text": "जयः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 2.0,
+   "reasons": [
+    "Wikisource reads जपः"
+   ],
+   "suggest": [
+    "जपः"
+   ]
+  },
+  {
+   "id": "p67.w287",
+   "page": 67,
+   "words": [
+    "p67.w287"
+   ],
+   "text": "हतमश्रोत्रियं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads हतमश्रोत्रिये"
+   ],
+   "suggest": [
+    "हतमश्रोत्रिये"
+   ]
+  },
+  {
+   "id": "p67.w290",
+   "page": 67,
+   "words": [
+    "p67.w290"
+   ],
+   "text": "लोकच",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads लोकश्च"
+   ],
+   "suggest": [
+    "लोकश्च"
+   ]
+  },
+  {
+   "id": "p67.w303",
+   "page": 67,
+   "words": [
+    "p67.w303"
+   ],
+   "text": "दारिद्र्येण",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads दरिद्राणां: perhaps its own variant; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "दरिद्राणां"
+   ]
+  },
+  {
+   "id": "p67.w350",
+   "page": 67,
+   "words": [
+    "p67.w350"
+   ],
+   "text": "ब्रह्मन्नं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads ब्रह्मघ्नं"
+   ],
+   "suggest": [
+    "ब्रह्मघ्नं"
+   ]
+  },
+  {
+   "id": "p67.w355",
+   "page": 67,
+   "words": [
+    "p67.w355"
+   ],
+   "text": "पतन्तं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads पन्तन्तं"
+   ],
+   "suggest": [
+    "पन्तन्तं"
+   ]
+  },
+  {
+   "id": "p68.w62",
+   "page": 68,
+   "words": [
+    "p68.w62"
+   ],
+   "text": "मत्रो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads मन्त्रो; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "मन्त्रो"
+   ]
+  },
+  {
+   "id": "p68.w72",
+   "page": 68,
+   "words": [
+    "p68.w72"
+   ],
+   "text": "जन्मान्तराभ्यासान्माघस्त्राने",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads जन्मान्तराभ्यासान्माघस्नाने"
+   ],
+   "suggest": [
+    "जन्मान्तराभ्यासान्माघस्नाने"
+   ]
+  },
+  {
+   "id": "p68.w84",
+   "page": 68,
+   "words": [
+    "p68.w84"
+   ],
+   "text": "माघस्नानं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads माघस्नान"
+   ],
+   "suggest": [
+    "माघस्नान"
+   ]
+  },
+  {
+   "id": "p68.w141",
+   "page": 68,
+   "words": [
+    "p68.w141"
+   ],
+   "text": "देहशोषणतत्परा",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads देहशोषणशालिनी: perhaps its own variant"
+   ],
+   "suggest": [
+    "देहशोषणशालिनी"
+   ]
+  },
+  {
+   "id": "p68.w156",
+   "page": 68,
+   "words": [
+    "p68.w156"
+   ],
+   "text": "ह्युञ्छवृत्तिः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads ह्युञ्च्छवृत्तिः: perhaps its own variant"
+   ],
+   "suggest": [
+    "ह्युञ्च्छवृत्तिः"
+   ]
+  },
+  {
+   "id": "p68.w160",
+   "page": 68,
+   "words": [
+    "p68.w160"
+   ],
+   "text": "कृच्छ्रातिकृच्छ्रपाराकतप्तकृच्छ्रादिकैर्वतैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads कृच्छ्रातिकृच्छ्रपाराकतप्तकृच्छ्रादिभिर्व्रतैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "कृच्छ्रातिकृच्छ्रपाराकतप्तकृच्छ्रादिभिर्व्रतैः"
+   ]
+  },
+  {
+   "id": "p68.w238",
+   "page": 68,
+   "words": [
+    "p68.w238"
+   ],
+   "text": "अयोनिजाऽवलारत्नं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads अयोनिजाऽबलारत्नं"
+   ],
+   "suggest": [
+    "अयोनिजाऽबलारत्नं"
+   ]
+  },
+  {
+   "id": "p68.w242",
+   "page": 68,
+   "words": [
+    "p68.w242"
+   ],
+   "text": "लावण्यहदिनी",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads लावण्यहृदनी: perhaps its own variant"
+   ],
+   "suggest": [
+    "लावण्यहृदनी"
+   ]
+  },
+  {
+   "id": "p68.w336",
+   "page": 68,
+   "words": [
+    "p68.w336"
+   ],
+   "text": "कंकेलिविटपे",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads कंकेलीविटपे"
+   ],
+   "suggest": [
+    "कंकेलीविटपे"
+   ]
+  },
+  {
+   "id": "p69.w10",
+   "page": 69,
+   "words": [
+    "p69.w10"
+   ],
+   "text": "मूर्छयन्ती",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads मूर्च्छयन्ती: perhaps its own variant"
+   ],
+   "suggest": [
+    "मूर्च्छयन्ती"
+   ]
+  },
+  {
+   "id": "p69.w22",
+   "page": 69,
+   "words": [
+    "p69.w22"
+   ],
+   "text": "दृष्टा",
+   "kinds": [
+    "witness"
+   ],
+   "score": 2.0,
+   "reasons": [
+    "Wikisource reads दृष्ट्वा"
+   ],
+   "suggest": [
+    "दृष्ट्वा"
+   ]
+  },
+  {
+   "id": "p69.w23",
+   "page": 69,
+   "words": [
+    "p69.w23"
+   ],
+   "text": "दैत्यभरिन्दोः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads दैत्यभटैरिन्दोः: perhaps its own variant"
+   ],
+   "suggest": [
+    "दैत्यभटैरिन्दोः"
+   ]
+  },
+  {
+   "id": "p69.w30",
+   "page": 69,
+   "words": [
+    "p69.w30"
+   ],
+   "text": "राजन्समेतैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads राजन्सानन्दैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "राजन्सानन्दैः"
+   ]
+  },
+  {
+   "id": "p69.w34",
+   "page": 69,
+   "words": [
+    "p69.w34"
+   ],
+   "text": "त्वरमाणैश्च",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads त्वरमाणैर: perhaps its own variant"
+   ],
+   "suggest": [
+    "त्वरमाणैर"
+   ]
+  },
+  {
+   "id": "p69.w98",
+   "page": 69,
+   "words": [
+    "p69.w98"
+   ],
+   "text": "मीधुनस्त्यक्त्वा",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सीधुनस्त्यक्त्वा"
+   ],
+   "suggest": [
+    "सीधुनस्त्यक्त्वा"
+   ]
+  },
+  {
+   "id": "p69.w113",
+   "page": 69,
+   "words": [
+    "p69.w113"
+   ],
+   "text": "भिन्नां",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads भिन्ना; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "भिन्ना"
+   ]
+  },
+  {
+   "id": "p69.w117",
+   "page": 69,
+   "words": [
+    "p69.w117"
+   ],
+   "text": "जवेनातिप्लुतं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads जवेनाभिप्लुतं: perhaps its own variant"
+   ],
+   "suggest": [
+    "जवेनाभिप्लुतं"
+   ]
+  },
+  {
+   "id": "p69.w134",
+   "page": 69,
+   "words": [
+    "p69.w134"
+   ],
+   "text": "तद्रूपेणातिमोहितौ",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads तद्रूपेणविमोहितौ: perhaps its own variant"
+   ],
+   "suggest": [
+    "तद्रूपेणविमोहितौ"
+   ]
+  },
+  {
+   "id": "p69.w150",
+   "page": 69,
+   "words": [
+    "p69.w150"
+   ],
+   "text": "त्वमेवाऽऽयं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads त्वमेवाऽऽर्य"
+   ],
+   "suggest": [
+    "त्वमेवाऽऽर्य"
+   ]
+  },
+  {
+   "id": "p69.w192",
+   "page": 69,
+   "words": [
+    "p69.w192"
+   ],
+   "text": "दैत्यो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 2.0,
+   "reasons": [
+    "Wikisource reads दैत्यौ"
+   ],
+   "suggest": [
+    "दैत्यौ"
+   ]
+  },
+  {
+   "id": "p69.w198",
+   "page": 69,
+   "words": [
+    "p69.w198"
+   ],
+   "text": "हादिनीव",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads ह्रादिनीवत्"
+   ],
+   "suggest": [
+    "ह्रादिनीवत्"
+   ]
+  },
+  {
+   "id": "p69.w243",
+   "page": 69,
+   "words": [
+    "p69.w243"
+   ],
+   "text": "खेर्लोके",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads रवेर्लोके: perhaps its own variant"
+   ],
+   "suggest": [
+    "रवेर्लोके"
+   ]
+  },
+  {
+   "id": "p69.w256",
+   "page": 69,
+   "words": [
+    "p69.w256"
+   ],
+   "text": "वाञ्छद्भिः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads वाञ्च्छद्भिः: perhaps its own variant"
+   ],
+   "suggest": [
+    "वाञ्च्छद्भिः"
+   ]
+  },
+  {
+   "id": "p82.w15",
+   "page": 82,
+   "words": [
+    "p82.w15"
+   ],
+   "text": "माघस्त्राने",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads माघस्नाने"
+   ],
+   "suggest": [
+    "माघस्नाने"
+   ]
+  },
+  {
+   "id": "p82.w32",
+   "page": 82,
+   "words": [
+    "p82.w32"
+   ],
+   "text": "माघजपुण्येन",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads सौमाघपुण्येन: perhaps its own variant"
+   ],
+   "suggest": [
+    "सौमाघपुण्येन"
+   ]
+  },
+  {
+   "id": "p82.w48",
+   "page": 82,
+   "words": [
+    "p82.w48"
+   ],
+   "text": "पाण्डरम्",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads पाण्डुरम्: perhaps its own variant; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "पाण्डुरम्"
+   ]
+  },
+  {
+   "id": "p82.w50",
+   "page": 82,
+   "words": [
+    "p82.w50"
+   ],
+   "text": "मैलहं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads मलहं: perhaps its own variant"
+   ],
+   "suggest": [
+    "मलहं"
+   ]
+  },
+  {
+   "id": "p82.w110",
+   "page": 82,
+   "words": [
+    "p82.w110"
+   ],
+   "text": "दारिद्र्याभावमिच्छता",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads दरिद्राभाववाञ्च्छया: perhaps its own variant"
+   ],
+   "suggest": [
+    "दरिद्राभाववाञ्च्छया"
+   ]
+  },
+  {
+   "id": "p82.w138",
+   "page": 82,
+   "words": [
+    "p82.w138"
+   ],
+   "text": "ह्यक्षय्यं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads ह्यक्षयं; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "ह्यक्षयं"
+   ]
+  },
+  {
+   "id": "p82.w190",
+   "page": 82,
+   "words": [
+    "p82.w190"
+   ],
+   "text": "तैलकार्पासकोष्ठं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads तैलङ्कार्पासकोष्ठं"
+   ],
+   "suggest": [
+    "तैलङ्कार्पासकोष्ठं"
+   ]
+  },
+  {
+   "id": "p82.w197",
+   "page": 82,
+   "words": [
+    "p82.w197"
+   ],
+   "text": "अनं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads अन्नं; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "अन्नं"
+   ]
+  },
+  {
+   "id": "p82.w257",
+   "page": 82,
+   "words": [
+    "p82.w257"
+   ],
+   "text": "मत्रं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads मन्त्रं; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "मन्त्रं"
+   ]
+  },
+  {
+   "id": "p82.w304",
+   "page": 82,
+   "words": [
+    "p82.w304"
+   ],
+   "text": "यगृहे",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads यद्गृहे"
+   ],
+   "suggest": [
+    "यद्गृहे"
+   ]
+  },
+  {
+   "id": "p82.w308",
+   "page": 82,
+   "words": [
+    "p82.w308"
+   ],
+   "text": "पडब्दफलदं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads षडब्दफलदं"
+   ],
+   "suggest": [
+    "षडब्दफलदं"
+   ]
+  },
+  {
+   "id": "p82.w324",
+   "page": 82,
+   "words": [
+    "p82.w324"
+   ],
+   "text": "द्वादशाब्दफलप्रदम्",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads द्वादशाब्दफलंस्मृतम्: perhaps its own variant"
+   ],
+   "suggest": [
+    "द्वादशाब्दफलंस्मृतम्"
+   ]
+  },
+  {
+   "id": "p82.w328",
+   "page": 82,
+   "words": [
+    "p82.w328"
+   ],
+   "text": "राजन्नयां",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads राजन्नद्यां"
+   ],
+   "suggest": [
+    "राजन्नद्यां"
+   ]
+  },
+  {
+   "id": "p83.w188",
+   "page": 83,
+   "words": [
+    "p83.w188"
+   ],
+   "text": "दाते",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads दह्यते: perhaps its own variant"
+   ],
+   "suggest": [
+    "दह्यते"
+   ]
+  },
+  {
+   "id": "p83.w349",
+   "page": 83,
+   "words": [
+    "p83.w349"
+   ],
+   "text": "तस्मादशगुणा",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads तस्माद्दशगुणा"
+   ],
+   "suggest": [
+    "तस्माद्दशगुणा"
+   ]
+  },
+  {
+   "id": "p84.w41",
+   "page": 84,
+   "words": [
+    "p84.w41"
+   ],
+   "text": "दुर्लभः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 2.0,
+   "reasons": [
+    "Wikisource reads दुर्लभम्"
+   ],
+   "suggest": [
+    "दुर्लभम्"
+   ]
+  },
+  {
+   "id": "p84.w79",
+   "page": 84,
+   "words": [
+    "p84.w79"
+   ],
+   "text": "गणाचाप्सरसां",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads गणाह्यप्सरसां: perhaps its own variant"
+   ],
+   "suggest": [
+    "गणाह्यप्सरसां"
+   ]
+  },
+  {
+   "id": "p84.w111",
+   "page": 84,
+   "words": [
+    "p84.w111"
+   ],
+   "text": "त्र्यहस्त्रानफलं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads त्र्यहस्नानफलं"
+   ],
+   "suggest": [
+    "त्र्यहस्नानफलं"
+   ]
+  },
+  {
+   "id": "p84.w163",
+   "page": 84,
+   "words": [
+    "p84.w163"
+   ],
+   "text": "श्रवणमात्रेणं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads स्मरणमात्रेण: perhaps its own variant; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "स्मरणमात्रेण"
+   ]
+  },
+  {
+   "id": "p84.w176",
+   "page": 84,
+   "words": [
+    "p84.w176"
+   ],
+   "text": "यान्ती",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads याति; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "याति"
+   ]
+  },
+  {
+   "id": "p84.w201",
+   "page": 84,
+   "words": [
+    "p84.w201"
+   ],
+   "text": "सुहेमाभां",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सुहेमाभा"
+   ],
+   "suggest": [
+    "सुहेमाभा"
+   ]
+  },
+  {
+   "id": "p84.w203",
+   "page": 84,
+   "words": [
+    "p84.w203"
+   ],
+   "text": "दीर्घलोचनाम्",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads दीर्घलोचना"
+   ],
+   "suggest": [
+    "दीर्घलोचना"
+   ]
+  },
+  {
+   "id": "p84.w238",
+   "page": 84,
+   "words": [
+    "p84.w238"
+   ],
+   "text": "कवरी",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads कबरी"
+   ],
+   "suggest": [
+    "कबरी"
+   ]
+  },
+  {
+   "id": "p84.w246",
+   "page": 84,
+   "words": [
+    "p84.w246"
+   ],
+   "text": "कुनस्ते",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads कुतस्ते; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "कुतस्ते"
+   ]
+  },
+  {
+   "id": "p84.w261",
+   "page": 84,
+   "words": [
+    "p84.w261"
+   ],
+   "text": "त्वद्वस्त्रविन्दुपातेन",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads त्वद्वस्त्रबिन्दुपातेन"
+   ],
+   "suggest": [
+    "त्वद्वस्त्रबिन्दुपातेन"
+   ]
+  },
+  {
+   "id": "p84.w274",
+   "page": 84,
+   "words": [
+    "p84.w274"
+   ],
+   "text": "कोऽयमेतद्व्याचष्टुमर्हसि",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads कोऽयमेतद्व्याख्यातुमर्हसि: perhaps its own variant"
+   ],
+   "suggest": [
+    "कोऽयमेतद्व्याख्यातुमर्हसि"
+   ]
+  },
+  {
+   "id": "p84.w301",
+   "page": 84,
+   "words": [
+    "p84.w301"
+   ],
+   "text": "श्रूयतामप्मराश्चाहं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads श्रूयतामप्सराश्चाहं"
+   ],
+   "suggest": [
+    "श्रूयतामप्सराश्चाहं"
+   ]
+  },
+  {
+   "id": "p85.w17",
+   "page": 85,
+   "words": [
+    "p85.w17"
+   ],
+   "text": "सौभाग्यमद्गर्विता",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सौभाग्यमदगर्विता"
+   ],
+   "suggest": [
+    "सौभाग्यमदगर्विता"
+   ]
+  },
+  {
+   "id": "p85.w28",
+   "page": 85,
+   "words": [
+    "p85.w28"
+   ],
+   "text": "भुक्ता",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads भुक्त्वा; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "भुक्त्वा"
+   ]
+  },
+  {
+   "id": "p85.w34",
+   "page": 85,
+   "words": [
+    "p85.w34"
+   ],
+   "text": "सर्वे",
+   "kinds": [
+    "witness"
+   ],
+   "score": 2.0,
+   "reasons": [
+    "Wikisource reads सर्वं"
+   ],
+   "suggest": [
+    "सर्वं"
+   ]
+  },
+  {
+   "id": "p85.w127",
+   "page": 85,
+   "words": [
+    "p85.w127"
+   ],
+   "text": "भोगलया",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads भोगलुब्धया: perhaps its own variant"
+   ],
+   "suggest": [
+    "भोगलुब्धया"
+   ]
+  },
+  {
+   "id": "p85.w200",
+   "page": 85,
+   "words": [
+    "p85.w200"
+   ],
+   "text": "पापपङ्कनिमनां",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads पापपङ्कनिमग्नां"
+   ],
+   "suggest": [
+    "पापपङ्कनिमग्नां"
+   ]
+  },
+  {
+   "id": "p85.w206",
+   "page": 85,
+   "words": [
+    "p85.w206"
+   ],
+   "text": "कारुण्यजं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads कारुण्यञ्जं"
+   ],
+   "suggest": [
+    "कारुण्यञ्जं"
+   ]
+  },
+  {
+   "id": "p85.w309",
+   "page": 85,
+   "words": [
+    "p85.w309"
+   ],
+   "text": "दृष्ट्रा",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads दृष्ट्वा; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "दृष्ट्वा"
+   ]
+  },
+  {
+   "id": "p85.w321",
+   "page": 85,
+   "words": [
+    "p85.w321"
+   ],
+   "text": "ऋपिस्त्रीगन्तुरिन्द्रस्य",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads ऋषिस्त्रीगन्तुरिन्द्रस्य"
+   ],
+   "suggest": [
+    "ऋषिस्त्रीगन्तुरिन्द्रस्य"
+   ]
+  },
+  {
+   "id": "p85.w339",
+   "page": 85,
+   "words": [
+    "p85.w339"
+   ],
+   "text": "विनिन्दन्स्वकृतं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads निनिन्दस्वकृतं"
+   ],
+   "suggest": [
+    "निनिन्दस्वकृतं"
+   ]
+  },
+  {
+   "id": "p85.w354",
+   "page": 85,
+   "words": [
+    "p85.w354"
+   ],
+   "text": "हेमाम्बुरुहकुमले",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads हेमाम्भोरुहकोरके: perhaps its own variant"
+   ],
+   "suggest": [
+    "हेमाम्भोरुहकोरके"
+   ]
+  },
+  {
+   "id": "p86.w100",
+   "page": 86,
+   "words": [
+    "p86.w100"
+   ],
+   "text": "रभसाऽऽरन्धकार्यस्य",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads रभसाऽऽलब्धकार्यस्य: perhaps its own variant"
+   ],
+   "suggest": [
+    "रभसाऽऽलब्धकार्यस्य"
+   ]
+  },
+  {
+   "id": "p86.w101",
+   "page": 86,
+   "words": [
+    "p86.w101"
+   ],
+   "text": "भुङ्क्तेऽसौ",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads भुङ्क्तेऽस: perhaps its own variant"
+   ],
+   "suggest": [
+    "भुङ्क्तेऽस"
+   ]
+  },
+  {
+   "id": "p86.w115",
+   "page": 86,
+   "words": [
+    "p86.w115"
+   ],
+   "text": "कृतवानिन्द्यमानोऽसौ",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads कृतवान्निन्द्यमानंहि: perhaps its own variant"
+   ],
+   "suggest": [
+    "कृतवान्निन्द्यमानंहि"
+   ]
+  },
+  {
+   "id": "p86.w157",
+   "page": 86,
+   "words": [
+    "p86.w157"
+   ],
+   "text": "स्वर्णपङ्कजकानने",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads स्वर्णपङ्कजकाननम्"
+   ],
+   "suggest": [
+    "स्वर्णपङ्कजकाननम्"
+   ]
+  },
+  {
+   "id": "p86.w172",
+   "page": 86,
+   "words": [
+    "p86.w172"
+   ],
+   "text": "विरूपोऽसौ",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads विरूपस्तु: perhaps its own variant"
+   ],
+   "suggest": [
+    "विरूपस्तु"
+   ]
+  },
+  {
+   "id": "p86.w230",
+   "page": 86,
+   "words": [
+    "p86.w230"
+   ],
+   "text": "सस्त्रौ",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सस्नौ"
+   ],
+   "suggest": [
+    "सस्नौ"
+   ]
+  },
+  {
+   "id": "p86.w253",
+   "page": 86,
+   "words": [
+    "p86.w253"
+   ],
+   "text": "स्यादृशां",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads स्याद्दृशां"
+   ],
+   "suggest": [
+    "स्याद्दृशां"
+   ]
+  },
+  {
+   "id": "p87.w64",
+   "page": 87,
+   "words": [
+    "p87.w64"
+   ],
+   "text": "कौणपव्याघ्र",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads कुणपव्याघ्र: perhaps its own variant"
+   ],
+   "suggest": [
+    "कुणपव्याघ्र"
+   ]
+  },
+  {
+   "id": "p87.w141",
+   "page": 87,
+   "words": [
+    "p87.w141"
+   ],
+   "text": "दीर्घदंष्ट्रय",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads दीर्घदंष्ट्रंश्च: perhaps its own variant"
+   ],
+   "suggest": [
+    "दीर्घदंष्ट्रंश्च"
+   ]
+  },
+  {
+   "id": "p87.w143",
+   "page": 87,
+   "words": [
+    "p87.w143"
+   ],
+   "text": "गिरिगहरे",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads गिरिगह्वरे"
+   ],
+   "suggest": [
+    "गिरिगह्वरे"
+   ]
+  },
+  {
+   "id": "p87.w199",
+   "page": 87,
+   "words": [
+    "p87.w199"
+   ],
+   "text": "बचो",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads बह्वृचो: perhaps its own variant"
+   ],
+   "suggest": [
+    "बह्वृचो"
+   ]
+  },
+  {
+   "id": "p87.w204",
+   "page": 87,
+   "words": [
+    "p87.w204"
+   ],
+   "text": "द्विजश्रेष्ठः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads द्विजःश्रेष्ठः"
+   ],
+   "suggest": [
+    "द्विजःश्रेष्ठः"
+   ]
+  },
+  {
+   "id": "p87.w290",
+   "page": 87,
+   "words": [
+    "p87.w290"
+   ],
+   "text": "भवेदृढम्",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads भवेद्दृढम्"
+   ],
+   "suggest": [
+    "भवेद्दृढम्"
+   ]
+  },
+  {
+   "id": "p87.w306",
+   "page": 87,
+   "words": [
+    "p87.w306"
+   ],
+   "text": "गृधयोनौ",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads गृध्रयोनौ"
+   ],
+   "suggest": [
+    "गृध्रयोनौ"
+   ]
+  },
+  {
+   "id": "p87.w307",
+   "page": 87,
+   "words": [
+    "p87.w307"
+   ],
+   "text": "प्रात्रिर्व्याघ्रो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads प्राक्त्रिर्व्याघ्रो"
+   ],
+   "suggest": [
+    "प्राक्त्रिर्व्याघ्रो"
+   ]
+  },
+  {
+   "id": "p87.w312",
+   "page": 87,
+   "words": [
+    "p87.w312"
+   ],
+   "text": "विराहस्ततः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads विड्वराहस्ततः: perhaps its own variant"
+   ],
+   "suggest": [
+    "विड्वराहस्ततः"
+   ]
+  },
+  {
+   "id": "p87.w353",
+   "page": 87,
+   "words": [
+    "p87.w353"
+   ],
+   "text": "सुभ्रूर्दद्यते",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सुभ्रूर्दह्यते"
+   ],
+   "suggest": [
+    "सुभ्रूर्दह्यते"
+   ]
+  },
+  {
+   "id": "p88.w12",
+   "page": 88,
+   "words": [
+    "p88.w12"
+   ],
+   "text": "वच्यतः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads वच्म्यतः"
+   ],
+   "suggest": [
+    "वच्म्यतः"
+   ]
+  },
+  {
+   "id": "p88.w47",
+   "page": 88,
+   "words": [
+    "p88.w47"
+   ],
+   "text": "काश्चनमालिनी",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads काञ्चनमालिनी: perhaps its own variant"
+   ],
+   "suggest": [
+    "काञ्चनमालिनी"
+   ]
+  },
+  {
+   "id": "p88.w192",
+   "page": 88,
+   "words": [
+    "p88.w192"
+   ],
+   "text": "ततोऽभिवन्दयामास",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads ततोऽभिनन्दयामास"
+   ],
+   "suggest": [
+    "ततोऽभिनन्दयामास"
+   ]
+  },
+  {
+   "id": "p88.w250",
+   "page": 88,
+   "words": [
+    "p88.w250"
+   ],
+   "text": "अतिप्रीताऽब्रवीद्राजन्धर्म",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads अतिप्रीत्याऽब्रवीद्धर्मंराजन्: perhaps its own variant"
+   ],
+   "suggest": [
+    "अतिप्रीत्याऽब्रवीद्धर्मंराजन्"
+   ]
+  },
+  {
+   "id": "p88.w270",
+   "page": 88,
+   "words": [
+    "p88.w270"
+   ],
+   "text": "वदार्चर्य",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads वदार्चय"
+   ],
+   "suggest": [
+    "वदार्चय"
+   ]
+  },
+  {
+   "id": "p88.w291",
+   "page": 88,
+   "words": [
+    "p88.w291"
+   ],
+   "text": "मीत्या",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads प्रीत्या: perhaps its own variant; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "प्रीत्या"
+   ]
+  },
+  {
+   "id": "p89.w68",
+   "page": 89,
+   "words": [
+    "p89.w68"
+   ],
+   "text": "तामालिङ्गच",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads तामालिङ्ग्य: perhaps its own variant; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "तामालिङ्ग्य"
+   ]
+  },
+  {
+   "id": "p89.w187",
+   "page": 89,
+   "words": [
+    "p89.w187"
+   ],
+   "text": "माघस्त्रानं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads माघस्नानं"
+   ],
+   "suggest": [
+    "माघस्नानं"
+   ]
+  },
+  {
+   "id": "p89.w202",
+   "page": 89,
+   "words": [
+    "p89.w202"
+   ],
+   "text": "रुचिरैश्व",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads रुचिरैश्च"
+   ],
+   "suggest": [
+    "रुचिरैश्च"
+   ]
+  },
+  {
+   "id": "p89.w203",
+   "page": 89,
+   "words": [
+    "p89.w203"
+   ],
+   "text": "काञ्चनैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads कामगैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "कामगैः"
+   ]
+  },
+  {
+   "id": "p89.w230",
+   "page": 89,
+   "words": [
+    "p89.w230"
+   ],
+   "text": "दम्भकास्तेऽपि",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads दाम्भिकास्तेऽपि: perhaps its own variant"
+   ],
+   "suggest": [
+    "दाम्भिकास्तेऽपि"
+   ]
+  },
+  {
+   "id": "p89.w234",
+   "page": 89,
+   "words": [
+    "p89.w234"
+   ],
+   "text": "स्त्रानैः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads स्नानैः; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "स्नानैः"
+   ]
+  },
+  {
+   "id": "p90.w27",
+   "page": 90,
+   "words": [
+    "p90.w27"
+   ],
+   "text": "दीपानिवासांसि",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads दीपाग्निवासांसि"
+   ],
+   "suggest": [
+    "दीपाग्निवासांसि"
+   ]
+  },
+  {
+   "id": "p90.w33",
+   "page": 90,
+   "words": [
+    "p90.w33"
+   ],
+   "text": "प्रभामेयः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads प्रभामयः: perhaps its own variant; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "प्रभामयः"
+   ]
+  },
+  {
+   "id": "p90.w79",
+   "page": 90,
+   "words": [
+    "p90.w79"
+   ],
+   "text": "दीप्तेनले",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads दीप्तानले: perhaps its own variant"
+   ],
+   "suggest": [
+    "दीप्तानले"
+   ]
+  },
+  {
+   "id": "p90.w91",
+   "page": 90,
+   "words": [
+    "p90.w91"
+   ],
+   "text": "पापौघमहाद्रिसंचयः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads पापौघमहाघसंचयः: perhaps its own variant"
+   ],
+   "suggest": [
+    "पापौघमहाघसंचयः"
+   ]
+  },
+  {
+   "id": "p90.w128",
+   "page": 90,
+   "words": [
+    "p90.w128"
+   ],
+   "text": "गन्धर्वकन्याः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads गन्धर्वङ्कन्याः"
+   ],
+   "suggest": [
+    "गन्धर्वङ्कन्याः"
+   ]
+  },
+  {
+   "id": "p90.w138",
+   "page": 90,
+   "words": [
+    "p90.w138"
+   ],
+   "text": "लोमशजात्तदद्भुतम्",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads लोमशजातमद्भुतम्: perhaps its own variant"
+   ],
+   "suggest": [
+    "लोमशजातमद्भुतम्"
+   ]
+  },
+  {
+   "id": "p90.w183",
+   "page": 90,
+   "words": [
+    "p90.w183"
+   ],
+   "text": "सख्नुर्माघं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads सस्नुर्मासं: perhaps its own variant"
+   ],
+   "suggest": [
+    "सस्नुर्मासं"
+   ]
+  },
+  {
+   "id": "p90.w198",
+   "page": 90,
+   "words": [
+    "p90.w198"
+   ],
+   "text": "धर्मसूर्वह्निरिव",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads धर्मसूर्वह्निसूरिव: perhaps its own variant"
+   ],
+   "suggest": [
+    "धर्मसूर्वह्निसूरिव"
+   ]
+  },
+  {
+   "id": "p90.w203",
+   "page": 90,
+   "words": [
+    "p90.w203"
+   ],
+   "text": "प्रमोहिनी",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads प्रमोदिनी"
+   ],
+   "suggest": [
+    "प्रमोदिनी"
+   ]
+  },
+  {
+   "id": "p90.w261",
+   "page": 90,
+   "words": [
+    "p90.w261"
+   ],
+   "text": "उन्मीलयौवनैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads उन्मील्ययौवनं: perhaps its own variant"
+   ],
+   "suggest": [
+    "उन्मील्ययौवनं"
+   ]
+  },
+  {
+   "id": "p91.w25",
+   "page": 91,
+   "words": [
+    "p91.w25"
+   ],
+   "text": "तालदानविनादेषु",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads तालदानविनोदेषु"
+   ],
+   "suggest": [
+    "तालदानविनोदेषु"
+   ]
+  },
+  {
+   "id": "p91.w43",
+   "page": 91,
+   "words": [
+    "p91.w43"
+   ],
+   "text": "क्रीडनैर्वरैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads क्रीडनेवने: perhaps its own variant"
+   ],
+   "suggest": [
+    "क्रीडनेवने"
+   ]
+  },
+  {
+   "id": "p91.w47",
+   "page": 91,
+   "words": [
+    "p91.w47"
+   ],
+   "text": "सत्यश्वेरुश्च",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सत्यश्चेरुश्च"
+   ],
+   "suggest": [
+    "सत्यश्चेरुश्च"
+   ]
+  },
+  {
+   "id": "p91.w54",
+   "page": 91,
+   "words": [
+    "p91.w54"
+   ],
+   "text": "मिलिता",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads मिलित्वा"
+   ],
+   "suggest": [
+    "मिलित्वा"
+   ]
+  },
+  {
+   "id": "p91.w60",
+   "page": 91,
+   "words": [
+    "p91.w60"
+   ],
+   "text": "विचिन्वत्यो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads विचिन्वन्त्यो"
+   ],
+   "suggest": [
+    "विचिन्वन्त्यो"
+   ]
+  },
+  {
+   "id": "p91.w92",
+   "page": 91,
+   "words": [
+    "p91.w92"
+   ],
+   "text": "कुङ्कमपङ्कचन्दनैरभ्यर्च्य",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads चन्दनचन्द्रकुङ्कुमैरभ्यर्च्य: perhaps its own variant"
+   ],
+   "suggest": [
+    "चन्दनचन्द्रकुङ्कुमैरभ्यर्च्य"
+   ]
+  },
+  {
+   "id": "p91.w93",
+   "page": 91,
+   "words": [
+    "p91.w93"
+   ],
+   "text": "गौरीवरपङ्कजादिभिः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads गौरींवरपङ्कजादिभिः"
+   ],
+   "suggest": [
+    "गौरींवरपङ्कजादिभिः"
+   ]
+  },
+  {
+   "id": "p91.w115",
+   "page": 91,
+   "words": [
+    "p91.w115"
+   ],
+   "text": "तस्मिन्सुतारे",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads तस्मिन्सुनादे"
+   ],
+   "suggest": [
+    "तस्मिन्सुनादे"
+   ]
+  },
+  {
+   "id": "p91.w118",
+   "page": 91,
+   "words": [
+    "p91.w118"
+   ],
+   "text": "निर्भरचित्तवृत्तिषु",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads निर्भरनृत्यवृत्तिषु: perhaps its own variant"
+   ],
+   "suggest": [
+    "निर्भरनृत्यवृत्तिषु"
+   ]
+  },
+  {
+   "id": "p91.w124",
+   "page": 91,
+   "words": [
+    "p91.w124"
+   ],
+   "text": "सुतोऽग्निः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads सुताग्निपः: perhaps its own variant"
+   ],
+   "suggest": [
+    "सुताग्निपः"
+   ]
+  },
+  {
+   "id": "p91.w152",
+   "page": 91,
+   "words": [
+    "p91.w152"
+   ],
+   "text": "धनुषेव",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads धनुषैव"
+   ],
+   "suggest": [
+    "धनुषैव"
+   ]
+  },
+  {
+   "id": "p91.w156",
+   "page": 91,
+   "words": [
+    "p91.w156"
+   ],
+   "text": "सुसूत्रधुग्देमाभमौञ्जीकटिसूत्रमेखलः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads सुसूत्रधृग्घेमाभमौञ्जीकटिसूत्रमेखलःतं: perhaps its own variant"
+   ],
+   "suggest": [
+    "सुसूत्रधृग्घेमाभमौञ्जीकटिसूत्रमेखलःतं"
+   ]
+  },
+  {
+   "id": "p91.w172",
+   "page": 91,
+   "words": [
+    "p91.w172"
+   ],
+   "text": "संत्यक्तनृत्यगीतास्तास्तस्याऽऽलोकनलालसाः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads संत्यक्तनृत्यगीतास्तास्तस्याऽऽलोकनतत्पराः: perhaps its own variant"
+   ],
+   "suggest": [
+    "संत्यक्तनृत्यगीतास्तास्तस्याऽऽलोकनतत्पराः"
+   ]
+  },
+  {
+   "id": "p91.w230",
+   "page": 91,
+   "words": [
+    "p91.w230"
+   ],
+   "text": "कश्विदेवायं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads कश्चिदेवायं"
+   ],
+   "suggest": [
+    "कश्चिदेवायं"
+   ]
+  },
+  {
+   "id": "p91.w248",
+   "page": 91,
+   "words": [
+    "p91.w248"
+   ],
+   "text": "करुणाजलकल्लोलप्लवाद्रीकृतचित्तया",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads करुणाजलकल्लोलप्लवार्द्रीकृतचित्तया"
+   ],
+   "suggest": [
+    "करुणाजलकल्लोलप्लवार्द्रीकृतचित्तया"
+   ]
+  },
+  {
+   "id": "p91.w293",
+   "page": 91,
+   "words": [
+    "p91.w293"
+   ],
+   "text": "योगवलिनो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads योगबलिनो"
+   ],
+   "suggest": [
+    "योगबलिनो"
+   ]
+  },
+  {
+   "id": "p92.w4",
+   "page": 92,
+   "words": [
+    "p92.w4"
+   ],
+   "text": "नयनतीक्ष्णसायकैर्भूलताकुटिलचापनिर्गतैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads नयनतीक्ष्णसायकैर्भ्रूलतासुदृढचापनिर्गतैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "नयनतीक्ष्णसायकैर्भ्रूलतासुदृढचापनिर्गतैः"
+   ]
+  },
+  {
+   "id": "p92.w16",
+   "page": 92,
+   "words": [
+    "p92.w16"
+   ],
+   "text": "नयधीविराजते",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads नयधीर्विराजते"
+   ],
+   "suggest": [
+    "नयधीर्विराजते"
+   ]
+  },
+  {
+   "id": "p92.w21",
+   "page": 92,
+   "words": [
+    "p92.w21"
+   ],
+   "text": "सावदेव",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads तावदेव: perhaps its own variant; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "तावदेव"
+   ]
+  },
+  {
+   "id": "p92.w37",
+   "page": 92,
+   "words": [
+    "p92.w37"
+   ],
+   "text": "वनितेक्षणासवैर्माद्यतेऽद्भुतमदैर्न",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads वनितेक्षणबाणैर्मोहयन्त्युरुमदैर्न: perhaps its own variant"
+   ],
+   "suggest": [
+    "वनितेक्षणबाणैर्मोहयन्त्युरुमदैर्न"
+   ]
+  },
+  {
+   "id": "p92.w57",
+   "page": 92,
+   "words": [
+    "p92.w57"
+   ],
+   "text": "निर्गुणेऽशुचौ",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads निर्घृणेऽशुचौ: perhaps its own variant"
+   ],
+   "suggest": [
+    "निर्घृणेऽशुचौ"
+   ]
+  },
+  {
+   "id": "p92.w68",
+   "page": 92,
+   "words": [
+    "p92.w68"
+   ],
+   "text": "परिकीर्तितोऽङ्गनासंनिधिर्विमलबुद्धिभिर्नरैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads परिकीर्तितोऽङ्गनासन्निधिर्विमलबुद्धिभिर्बुधैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "परिकीर्तितोऽङ्गनासन्निधिर्विमलबुद्धिभिर्बुधैः"
+   ]
+  },
+  {
+   "id": "p92.w118",
+   "page": 92,
+   "words": [
+    "p92.w118"
+   ],
+   "text": "कुरङ्गय",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads कुरङ्ग्य"
+   ],
+   "suggest": [
+    "कुरङ्ग्य"
+   ]
+  },
+  {
+   "id": "p92.w137",
+   "page": 92,
+   "words": [
+    "p92.w137"
+   ],
+   "text": "दृष्टोऽप्यदृष्टरूपोऽभूदित्यूचुच",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads दृष्टोऽप्यदृष्टरूपोऽभूदित्यूचुश्च"
+   ],
+   "suggest": [
+    "दृष्टोऽप्यदृष्टरूपोऽभूदित्यूचुश्च"
+   ]
+  },
+  {
+   "id": "p92.w149",
+   "page": 92,
+   "words": [
+    "p92.w149"
+   ],
+   "text": "सुदग्धं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads सुस्निग्धं: perhaps its own variant"
+   ],
+   "suggest": [
+    "सुस्निग्धं"
+   ]
+  },
+  {
+   "id": "p92.w174",
+   "page": 92,
+   "words": [
+    "p92.w174"
+   ],
+   "text": "कुनः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads पुनः: perhaps its own variant; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "पुनः"
+   ]
+  },
+  {
+   "id": "p92.w216",
+   "page": 92,
+   "words": [
+    "p92.w216"
+   ],
+   "text": "कच्चिद्रिनापराधं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads कच्चिद्विनापराधं"
+   ],
+   "suggest": [
+    "कच्चिद्विनापराधं"
+   ]
+  },
+  {
+   "id": "p92.w228",
+   "page": 92,
+   "words": [
+    "p92.w228"
+   ],
+   "text": "त्वदर्शनं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads त्वद्दर्शनं"
+   ],
+   "suggest": [
+    "त्वद्दर्शनं"
+   ]
+  },
+  {
+   "id": "p92.w244",
+   "page": 92,
+   "words": [
+    "p92.w244"
+   ],
+   "text": "नीयन्तां",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads नीयतां"
+   ],
+   "suggest": [
+    "नीयतां"
+   ]
+  },
+  {
+   "id": "p92.w251",
+   "page": 92,
+   "words": [
+    "p92.w251"
+   ],
+   "text": "त्वदर्शनहरो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads त्वद्दर्शनहरो"
+   ],
+   "suggest": [
+    "त्वद्दर्शनहरो"
+   ]
+  },
+  {
+   "id": "p92.w279",
+   "page": 92,
+   "words": [
+    "p92.w279"
+   ],
+   "text": "पितुर्भयाद्गृहं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads पितृर्भियागृहं: perhaps its own variant"
+   ],
+   "suggest": [
+    "पितृर्भियागृहं"
+   ]
+  },
+  {
+   "id": "p92.w286",
+   "page": 92,
+   "words": [
+    "p92.w286"
+   ],
+   "text": "तत्प्रेमनिगडैर्वद्धन",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads तत्प्रेमनिगडैर्बद्धा: perhaps its own variant"
+   ],
+   "suggest": [
+    "तत्प्रेमनिगडैर्बद्धा"
+   ]
+  },
+  {
+   "id": "p93.w46",
+   "page": 93,
+   "words": [
+    "p93.w46"
+   ],
+   "text": "लुलुतुस्तत्र",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads लुलुठुस्तत्र: perhaps its own variant"
+   ],
+   "suggest": [
+    "लुलुठुस्तत्र"
+   ]
+  },
+  {
+   "id": "p93.w59",
+   "page": 93,
+   "words": [
+    "p93.w59"
+   ],
+   "text": "मुद्रा",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads मुदा; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "मुदा"
+   ]
+  },
+  {
+   "id": "p93.w133",
+   "page": 93,
+   "words": [
+    "p93.w133"
+   ],
+   "text": "वीज्यमानाः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads वीज्यमाना"
+   ],
+   "suggest": [
+    "वीज्यमाना"
+   ]
+  },
+  {
+   "id": "p93.w174",
+   "page": 93,
+   "words": [
+    "p93.w174"
+   ],
+   "text": "प्रातव्यममणि",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads प्रातर्व्योममणिं: perhaps its own variant"
+   ],
+   "suggest": [
+    "प्रातर्व्योममणिं"
+   ]
+  },
+  {
+   "id": "p93.w237",
+   "page": 93,
+   "words": [
+    "p93.w237"
+   ],
+   "text": "पूर्वेद्युर्गन्तुमय",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads पूर्वेद्युर्गन्तुमद्य"
+   ],
+   "suggest": [
+    "पूर्वेद्युर्गन्तुमद्य"
+   ]
+  },
+  {
+   "id": "p93.w251",
+   "page": 93,
+   "words": [
+    "p93.w251"
+   ],
+   "text": "प्रहसन्बाहुपाशगः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads प्रसन्बाहुपाशगः: perhaps its own variant"
+   ],
+   "suggest": [
+    "प्रसन्बाहुपाशगः"
+   ]
+  },
+  {
+   "id": "p94.w30",
+   "page": 94,
+   "words": [
+    "p94.w30"
+   ],
+   "text": "शास्त्रे",
+   "kinds": [
+    "witness"
+   ],
+   "score": 2.0,
+   "reasons": [
+    "Wikisource reads शास्त्रं"
+   ],
+   "suggest": [
+    "शास्त्रं"
+   ]
+  },
+  {
+   "id": "p94.w36",
+   "page": 94,
+   "words": [
+    "p94.w36"
+   ],
+   "text": "धर्मबाहुल्यात्पुरतस्ते",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads धर्मबाहुल्यात्पुरस्ते: perhaps its own variant"
+   ],
+   "suggest": [
+    "धर्मबाहुल्यात्पुरस्ते"
+   ]
+  },
+  {
+   "id": "p94.w79",
+   "page": 94,
+   "words": [
+    "p94.w79"
+   ],
+   "text": "इत्युक्ताः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads इत्युक्त्वा; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "इत्युक्त्वा"
+   ]
+  },
+  {
+   "id": "p94.w82",
+   "page": 94,
+   "words": [
+    "p94.w82"
+   ],
+   "text": "मूर्खोऽसि",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads मूढोऽसि: perhaps its own variant"
+   ],
+   "suggest": [
+    "मूढोऽसि"
+   ]
+  },
+  {
+   "id": "p94.w85",
+   "page": 94,
+   "words": [
+    "p94.w85"
+   ],
+   "text": "सिद्धौषधं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads ःदिव्यौषधं: perhaps its own variant"
+   ],
+   "suggest": [
+    "ःदिव्यौषधं"
+   ]
+  },
+  {
+   "id": "p94.w109",
+   "page": 94,
+   "words": [
+    "p94.w109"
+   ],
+   "text": "नीतिगाः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads नीतिगः: perhaps its own variant"
+   ],
+   "suggest": [
+    "नीतिगः"
+   ]
+  },
+  {
+   "id": "p94.w240",
+   "page": 94,
+   "words": [
+    "p94.w240"
+   ],
+   "text": "श्रुत्वाऽऽशयं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads ज्ञात्वाऽऽशयं: perhaps its own variant"
+   ],
+   "suggest": [
+    "ज्ञात्वाऽऽशयं"
+   ]
+  },
+  {
+   "id": "p94.w247",
+   "page": 94,
+   "words": [
+    "p94.w247"
+   ],
+   "text": "जग्राहाङ्घ्रि",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads जग्राहाङ्घ्री"
+   ],
+   "suggest": [
+    "जग्राहाङ्घ्री"
+   ]
+  },
+  {
+   "id": "p94.w248",
+   "page": 94,
+   "words": [
+    "p94.w248"
+   ],
+   "text": "प्रमोहिनी",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads प्रमोदिनी"
+   ],
+   "suggest": [
+    "प्रमोदिनी"
+   ]
+  },
+  {
+   "id": "p94.w272",
+   "page": 94,
+   "words": [
+    "p94.w272"
+   ],
+   "text": "कोपेनात्यन्तमूर्च्छितः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads क्रोधेनात्यन्तमूर्च्छितः: perhaps its own variant"
+   ],
+   "suggest": [
+    "क्रोधेनात्यन्तमूर्च्छितः"
+   ]
+  },
+  {
+   "id": "p95.w29",
+   "page": 95,
+   "words": [
+    "p95.w29"
+   ],
+   "text": "धिक्तां",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads धिक्ता"
+   ],
+   "suggest": [
+    "धिक्ता"
+   ]
+  },
+  {
+   "id": "p95.w62",
+   "page": 95,
+   "words": [
+    "p95.w62"
+   ],
+   "text": "निश्वसत्यः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads निःश्वसन्त्यः"
+   ],
+   "suggest": [
+    "निःश्वसन्त्यः"
+   ]
+  },
+  {
+   "id": "p95.w65",
+   "page": 95,
+   "words": [
+    "p95.w65"
+   ],
+   "text": "तदैवान्योन्यसंरम्भात्तस्मिन्सरसि",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads तदाचान्योन्यसंरम्भात्तस्मिन्सरसि: perhaps its own variant"
+   ],
+   "suggest": [
+    "तदाचान्योन्यसंरम्भात्तस्मिन्सरसि"
+   ]
+  },
+  {
+   "id": "p95.w132",
+   "page": 95,
+   "words": [
+    "p95.w132"
+   ],
+   "text": "स्त्रातुमागतः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads स्नातुमागतः"
+   ],
+   "suggest": [
+    "स्नातुमागतः"
+   ]
+  },
+  {
+   "id": "p95.w146",
+   "page": 95,
+   "words": [
+    "p95.w146"
+   ],
+   "text": "दह्यमानाः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads दह्यमाना"
+   ],
+   "suggest": [
+    "दह्यमाना"
+   ]
+  },
+  {
+   "id": "p95.w256",
+   "page": 95,
+   "words": [
+    "p95.w256"
+   ],
+   "text": "तमस्तोमः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads तमःस्तोमः"
+   ],
+   "suggest": [
+    "तमःस्तोमः"
+   ]
+  },
+  {
+   "id": "p95.w260",
+   "page": 95,
+   "words": [
+    "p95.w260"
+   ],
+   "text": "गहरे",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads गह्वरे"
+   ],
+   "suggest": [
+    "गह्वरे"
+   ]
+  },
+  {
+   "id": "p95.w283",
+   "page": 95,
+   "words": [
+    "p95.w283"
+   ],
+   "text": "धर्मे",
+   "kinds": [
+    "witness"
+   ],
+   "score": 2.0,
+   "reasons": [
+    "Wikisource reads धर्मं"
+   ],
+   "suggest": [
+    "धर्मं"
+   ]
+  },
+  {
+   "id": "p96.w19",
+   "page": 96,
+   "words": [
+    "p96.w19"
+   ],
+   "text": "भवेनृणाम्",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads भवेन्नृणाम्; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "भवेन्नृणाम्"
+   ]
+  },
+  {
+   "id": "p96.w51",
+   "page": 96,
+   "words": [
+    "p96.w51"
+   ],
+   "text": "माघस्तस्मान्मोक्षफलमदः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads माघस्तस्मान्मोक्षफलप्रदः: perhaps its own variant"
+   ],
+   "suggest": [
+    "माघस्तस्मान्मोक्षफलप्रदः"
+   ]
+  },
+  {
+   "id": "p96.w64",
+   "page": 96,
+   "words": [
+    "p96.w64"
+   ],
+   "text": "मोक्षकद्धदरीवने",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads मोक्षदोबदरीवने: perhaps its own variant"
+   ],
+   "suggest": [
+    "मोक्षदोबदरीवने"
+   ]
+  },
+  {
+   "id": "p96.w75",
+   "page": 96,
+   "words": [
+    "p96.w75"
+   ],
+   "text": "नार्मदः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads नार्मदे: perhaps its own variant"
+   ],
+   "suggest": [
+    "नार्मदे"
+   ]
+  },
+  {
+   "id": "p96.w99",
+   "page": 96,
+   "words": [
+    "p96.w99"
+   ],
+   "text": "शरयूर्गण्डकी",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads शरयूगण्डकी"
+   ],
+   "suggest": [
+    "शरयूगण्डकी"
+   ]
+  },
+  {
+   "id": "p96.w100",
+   "page": 96,
+   "words": [
+    "p96.w100"
+   ],
+   "text": "सिंधुचन्द्रभागा",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सिंधुश्चन्द्रभागा"
+   ],
+   "suggest": [
+    "सिंधुश्चन्द्रभागा"
+   ]
+  },
+  {
+   "id": "p96.w118",
+   "page": 96,
+   "words": [
+    "p96.w118"
+   ],
+   "text": "आसु",
+   "kinds": [
+    "witness"
+   ],
+   "score": 2.0,
+   "reasons": [
+    "Wikisource reads आशु"
+   ],
+   "suggest": [
+    "आशु"
+   ]
+  },
+  {
+   "id": "p96.w137",
+   "page": 96,
+   "words": [
+    "p96.w137"
+   ],
+   "text": "देवहदे",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads देवह्रदे"
+   ],
+   "suggest": [
+    "देवह्रदे"
+   ]
+  },
+  {
+   "id": "p96.w172",
+   "page": 96,
+   "words": [
+    "p96.w172"
+   ],
+   "text": "रखौ",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads रवौ: perhaps its own variant; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "रवौ"
+   ]
+  },
+  {
+   "id": "p96.w225",
+   "page": 96,
+   "words": [
+    "p96.w225"
+   ],
+   "text": "तीर्थेर्वतैर्दानतपोभिरध्वरैः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads तीर्थैर्व्रतैर्दानतपोभिरध्वरैः"
+   ],
+   "suggest": [
+    "तीर्थैर्व्रतैर्दानतपोभिरध्वरैः"
+   ]
+  },
+  {
+   "id": "p96.w232",
+   "page": 96,
+   "words": [
+    "p96.w232"
+   ],
+   "text": "माघः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads माघे: perhaps its own variant; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "माघे"
+   ]
+  },
+  {
+   "id": "p96.w239",
+   "page": 96,
+   "words": [
+    "p96.w239"
+   ],
+   "text": "वाताम्बुपणीशनदेहशोषणैस्तपोभिरुग्रैश्विरकालसंचितैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads वाताम्बुपर्णाशनदेहशोषणैस्तपोभिरुग्रैश्चिरकालसंचितैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "वाताम्बुपर्णाशनदेहशोषणैस्तपोभिरुग्रैश्चिरकालसंचितैः"
+   ]
+  },
+  {
+   "id": "p97.w45",
+   "page": 97,
+   "words": [
+    "p97.w45"
+   ],
+   "text": "पोडशैरश्वमेधैश्च",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads षोडशैरश्वमेधैश्च"
+   ],
+   "suggest": [
+    "षोडशैरश्वमेधैश्च"
+   ]
+  },
+  {
+   "id": "p97.w54",
+   "page": 97,
+   "words": [
+    "p97.w54"
+   ],
+   "text": "धनराशींश्च",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads धान्यराशींश्च: perhaps its own variant"
+   ],
+   "suggest": [
+    "धान्यराशींश्च"
+   ]
+  },
+  {
+   "id": "p97.w73",
+   "page": 97,
+   "words": [
+    "p97.w73"
+   ],
+   "text": "सर्वधर्मवहिष्कृतः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सर्वधर्मबहिष्कृतः"
+   ],
+   "suggest": [
+    "सर्वधर्मबहिष्कृतः"
+   ]
+  },
+  {
+   "id": "p97.w75",
+   "page": 97,
+   "words": [
+    "p97.w75"
+   ],
+   "text": "सीकर्मसमुद्विनो",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads कृषिकर्मसमुद्विग्नो: perhaps its own variant"
+   ],
+   "suggest": [
+    "कृषिकर्मसमुद्विग्नो"
+   ]
+  },
+  {
+   "id": "p97.w92",
+   "page": 97,
+   "words": [
+    "p97.w92"
+   ],
+   "text": "सस्त्रौ",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सस्नौ"
+   ],
+   "suggest": [
+    "सस्नौ"
+   ]
+  },
+  {
+   "id": "p97.w113",
+   "page": 97,
+   "words": [
+    "p97.w113"
+   ],
+   "text": "तयोर्गतिं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads तयोर्गतिः"
+   ],
+   "suggest": [
+    "तयोर्गतिः"
+   ]
+  },
+  {
+   "id": "p97.w115",
+   "page": 97,
+   "words": [
+    "p97.w115"
+   ],
+   "text": "दृष्ट्वा",
+   "kinds": [
+    "witness"
+   ],
+   "score": 2.0,
+   "reasons": [
+    "Wikisource reads दृष्टा"
+   ],
+   "suggest": [
+    "दृष्टा"
+   ]
+  },
+  {
+   "id": "p97.w126",
+   "page": 97,
+   "words": [
+    "p97.w126"
+   ],
+   "text": "विभूपणम्",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads विभूषणम्; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "विभूषणम्"
+   ]
+  },
+  {
+   "id": "p97.w201",
+   "page": 97,
+   "words": [
+    "p97.w201"
+   ],
+   "text": "शृण्वन्त्वप्सरसो",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads शृण्वन्त्यप्सरसो: perhaps its own variant"
+   ],
+   "suggest": [
+    "शृण्वन्त्यप्सरसो"
+   ]
+  },
+  {
+   "id": "p97.w206",
+   "page": 97,
+   "words": [
+    "p97.w206"
+   ],
+   "text": "मत्प्रसादात्स्मृतिर्लब्धा",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads मत्प्रसादात्स्मृतिर्लब्ध्वा"
+   ],
+   "suggest": [
+    "मत्प्रसादात्स्मृतिर्लब्ध्वा"
+   ]
+  },
+  {
+   "id": "p97.w209",
+   "page": 97,
+   "words": [
+    "p97.w209"
+   ],
+   "text": "देवयुतिर्विप्रो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads देवद्युतिर्विप्रो"
+   ],
+   "suggest": [
+    "देवद्युतिर्विप्रो"
+   ]
+  },
+  {
+   "id": "p97.w263",
+   "page": 97,
+   "words": [
+    "p97.w263"
+   ],
+   "text": "चूतचम्पककाननैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads चूतचम्पककाञ्चनैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "चूतचम्पककाञ्चनैः"
+   ]
+  },
+  {
+   "id": "p97.w265",
+   "page": 97,
+   "words": [
+    "p97.w265"
+   ],
+   "text": "करजैः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads करञ्जैः"
+   ],
+   "suggest": [
+    "करञ्जैः"
+   ]
+  },
+  {
+   "id": "p97.w267",
+   "page": 97,
+   "words": [
+    "p97.w267"
+   ],
+   "text": "केशरैः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads केसरैः"
+   ],
+   "suggest": [
+    "केसरैः"
+   ]
+  },
+  {
+   "id": "p97.w272",
+   "page": 97,
+   "words": [
+    "p97.w272"
+   ],
+   "text": "कुम्भीखदिरतिन्दुकैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads कुम्भैःखादिरतिन्दुकैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "कुम्भैःखादिरतिन्दुकैः"
+   ]
+  },
+  {
+   "id": "p97.w275",
+   "page": 97,
+   "words": [
+    "p97.w275"
+   ],
+   "text": "शेलुजम्बीरैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads साल्वजम्बीरैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "साल्वजम्बीरैः"
+   ]
+  },
+  {
+   "id": "p97.w276",
+   "page": 97,
+   "words": [
+    "p97.w276"
+   ],
+   "text": "पीलुदुम्बर",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads पीलूदुम्बर"
+   ],
+   "suggest": [
+    "पीलूदुम्बर"
+   ]
+  },
+  {
+   "id": "p97.w282",
+   "page": 97,
+   "words": [
+    "p97.w282"
+   ],
+   "text": "वीजपूरैः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads बीजपूरैः"
+   ],
+   "suggest": [
+    "बीजपूरैः"
+   ]
+  },
+  {
+   "id": "p97.w283",
+   "page": 97,
+   "words": [
+    "p97.w283"
+   ],
+   "text": "सनारङ्गै",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads सनारिङ्गै: perhaps its own variant"
+   ],
+   "suggest": [
+    "सनारिङ्गै"
+   ]
+  },
+  {
+   "id": "p97.w287",
+   "page": 97,
+   "words": [
+    "p97.w287"
+   ],
+   "text": "रसवद्भिश्व",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads रसवद्भिश्च"
+   ],
+   "suggest": [
+    "रसवद्भिश्च"
+   ]
+  },
+  {
+   "id": "p97.w291",
+   "page": 97,
+   "words": [
+    "p97.w291"
+   ],
+   "text": "सप्तच्छदैस्त्रिपणैथ",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads सप्तच्छदैस्त्रिपत्रैश्च: perhaps its own variant"
+   ],
+   "suggest": [
+    "सप्तच्छदैस्त्रिपत्रैश्च"
+   ]
+  },
+  {
+   "id": "p97.w292",
+   "page": 97,
+   "words": [
+    "p97.w292"
+   ],
+   "text": "शिरीपामलकैः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads शिरीषामलकैः"
+   ],
+   "suggest": [
+    "शिरीषामलकैः"
+   ]
+  },
+  {
+   "id": "p97.w299",
+   "page": 97,
+   "words": [
+    "p97.w299"
+   ],
+   "text": "सिन्धुवारैश्व",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads सिन्दुवारैश्च: perhaps its own variant"
+   ],
+   "suggest": [
+    "सिन्दुवारैश्च"
+   ]
+  },
+  {
+   "id": "p97.w301",
+   "page": 97,
+   "words": [
+    "p97.w301"
+   ],
+   "text": "कुन्दमलकैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads कुन्दमल्लिकैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "कुन्दमल्लिकैः"
+   ]
+  },
+  {
+   "id": "p97.w303",
+   "page": 97,
+   "words": [
+    "p97.w303"
+   ],
+   "text": "पद्मेन्दीवरकहारैर्मालती",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads पद्मेन्दीवरकह्लारमालती: perhaps its own variant"
+   ],
+   "suggest": [
+    "पद्मेन्दीवरकह्लारमालती"
+   ]
+  },
+  {
+   "id": "p97.w312",
+   "page": 97,
+   "words": [
+    "p97.w312"
+   ],
+   "text": "ववरीतुलसीदुमैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads बर्बरीतुलसीद्रुमैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "बर्बरीतुलसीद्रुमैः"
+   ]
+  },
+  {
+   "id": "p98.w20",
+   "page": 98,
+   "words": [
+    "p98.w20"
+   ],
+   "text": "मध्येवनं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads मध्ये: perhaps its own variant; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "मध्ये"
+   ]
+  },
+  {
+   "id": "p98.w59",
+   "page": 98,
+   "words": [
+    "p98.w59"
+   ],
+   "text": "नवपल्लवसंजातमञ्जरीवरवल्लिभिः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads नवपल्लवसंजातमञ्जरीभरवल्लिभिः: perhaps its own variant"
+   ],
+   "suggest": [
+    "नवपल्लवसंजातमञ्जरीभरवल्लिभिः"
+   ]
+  },
+  {
+   "id": "p98.w92",
+   "page": 98,
+   "words": [
+    "p98.w92"
+   ],
+   "text": "देवयुतिर्द्विजोत्तमः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads देवद्युतिर्द्विजोत्तमः"
+   ],
+   "suggest": [
+    "देवद्युतिर्द्विजोत्तमः"
+   ]
+  },
+  {
+   "id": "p98.w113",
+   "page": 98,
+   "words": [
+    "p98.w113"
+   ],
+   "text": "वर्षाकादम्बिनी",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads वर्षत्कादम्बिनी: perhaps its own variant"
+   ],
+   "suggest": [
+    "वर्षत्कादम्बिनी"
+   ]
+  },
+  {
+   "id": "p98.w114",
+   "page": 98,
+   "words": [
+    "p98.w114"
+   ],
+   "text": "यावद्वर्षास्वभ्रावकाशकः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads यावद्वर्षास्वभ्रावकाशगः: perhaps its own variant"
+   ],
+   "suggest": [
+    "यावद्वर्षास्वभ्रावकाशगः"
+   ]
+  },
+  {
+   "id": "p98.w117",
+   "page": 98,
+   "words": [
+    "p98.w117"
+   ],
+   "text": "प्रवाति",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads प्रवाते: perhaps its own variant"
+   ],
+   "suggest": [
+    "प्रवाते"
+   ]
+  },
+  {
+   "id": "p98.w126",
+   "page": 98,
+   "words": [
+    "p98.w126"
+   ],
+   "text": "हदे",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads ह्रदे"
+   ],
+   "suggest": [
+    "ह्रदे"
+   ]
+  },
+  {
+   "id": "p98.w197",
+   "page": 98,
+   "words": [
+    "p98.w197"
+   ],
+   "text": "द्विजः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 2.0,
+   "reasons": [
+    "Wikisource reads द्विज"
+   ],
+   "suggest": [
+    "द्विज"
+   ]
+  },
+  {
+   "id": "p99.w15",
+   "page": 99,
+   "words": [
+    "p99.w15"
+   ],
+   "text": "त्वदर्शनात्सदा",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads त्वद्दर्शनात्सदा"
+   ],
+   "suggest": [
+    "त्वद्दर्शनात्सदा"
+   ]
+  },
+  {
+   "id": "p99.w29",
+   "page": 99,
+   "words": [
+    "p99.w29"
+   ],
+   "text": "सिद्धाश्व",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads सिद्धाश्च; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "सिद्धाश्च"
+   ]
+  },
+  {
+   "id": "p99.w125",
+   "page": 99,
+   "words": [
+    "p99.w125"
+   ],
+   "text": "धर्मकार्ये",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads धर्मकार्यं"
+   ],
+   "suggest": [
+    "धर्मकार्यं"
+   ]
+  },
+  {
+   "id": "p99.w127",
+   "page": 99,
+   "words": [
+    "p99.w127"
+   ],
+   "text": "यत्किचित्साङ्गं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads यत्किञ्चित्साङ्गं"
+   ],
+   "suggest": [
+    "यत्किञ्चित्साङ्गं"
+   ]
+  },
+  {
+   "id": "p99.w242",
+   "page": 99,
+   "words": [
+    "p99.w242"
+   ],
+   "text": "निश्वासो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads निःश्वासो; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "निःश्वासो"
+   ]
+  },
+  {
+   "id": "p99.w280",
+   "page": 99,
+   "words": [
+    "p99.w280"
+   ],
+   "text": "शुद्धब्रह्म",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads शुद्धम्ब्रह्म"
+   ],
+   "suggest": [
+    "शुद्धम्ब्रह्म"
+   ]
+  },
+  {
+   "id": "p100.w15",
+   "page": 100,
+   "words": [
+    "p100.w15"
+   ],
+   "text": "केवीनां",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads कवीनां: perhaps its own variant; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "कवीनां"
+   ]
+  },
+  {
+   "id": "p100.w54",
+   "page": 100,
+   "words": [
+    "p100.w54"
+   ],
+   "text": "यत्मवोधादुपासते",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads यत्प्रबोधादुपासते: perhaps its own variant"
+   ],
+   "suggest": [
+    "यत्प्रबोधादुपासते"
+   ]
+  },
+  {
+   "id": "p100.w89",
+   "page": 100,
+   "words": [
+    "p100.w89"
+   ],
+   "text": "मोहानललसज्ज्वालाज्वललोकेषु",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads मोहानललसज्ज्वालाज्वलल्लोकेषु: perhaps its own variant"
+   ],
+   "suggest": [
+    "मोहानललसज्ज्वालाज्वलल्लोकेषु"
+   ]
+  },
+  {
+   "id": "p100.w92",
+   "page": 100,
+   "words": [
+    "p100.w92"
+   ],
+   "text": "यन्नामाम्भोधरच्छायां",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads यत्पादाम्भोरुहच्छायां: perhaps its own variant"
+   ],
+   "suggest": [
+    "यत्पादाम्भोरुहच्छायां"
+   ]
+  },
+  {
+   "id": "p100.w137",
+   "page": 100,
+   "words": [
+    "p100.w137"
+   ],
+   "text": "बुद्ध्यैकचरा",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads बुद्ध्वैकचरा: perhaps its own variant"
+   ],
+   "suggest": [
+    "बुद्ध्वैकचरा"
+   ]
+  },
+  {
+   "id": "p100.w142",
+   "page": 100,
+   "words": [
+    "p100.w142"
+   ],
+   "text": "संविदश्च",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads ःसंविदर्थश्च: perhaps its own variant"
+   ],
+   "suggest": [
+    "ःसंविदर्थश्च"
+   ]
+  },
+  {
+   "id": "p100.w158",
+   "page": 100,
+   "words": [
+    "p100.w158"
+   ],
+   "text": "जगव्यापी",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads जगद्व्यापी; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "जगद्व्यापी"
+   ]
+  },
+  {
+   "id": "p100.w170",
+   "page": 100,
+   "words": [
+    "p100.w170"
+   ],
+   "text": "योनिवीजं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads योनबीजं: perhaps its own variant"
+   ],
+   "suggest": [
+    "योनबीजं"
+   ]
+  },
+  {
+   "id": "p100.w180",
+   "page": 100,
+   "words": [
+    "p100.w180"
+   ],
+   "text": "शितविद्यासिना",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सितविद्यासिना"
+   ],
+   "suggest": [
+    "सितविद्यासिना"
+   ]
+  },
+  {
+   "id": "p100.w185",
+   "page": 100,
+   "words": [
+    "p100.w185"
+   ],
+   "text": "त्रितनुर्नविद्यस्तु",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads त्रितनुर्नटवद्यस्तु: perhaps its own variant"
+   ],
+   "suggest": [
+    "त्रितनुर्नटवद्यस्तु"
+   ]
+  },
+  {
+   "id": "p100.w200",
+   "page": 100,
+   "words": [
+    "p100.w200"
+   ],
+   "text": "दशभेदावतीर्णो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads दशधेहावतीर्णो"
+   ],
+   "suggest": [
+    "दशधेहावतीर्णो"
+   ]
+  },
+  {
+   "id": "p100.w354",
+   "page": 100,
+   "words": [
+    "p100.w354"
+   ],
+   "text": "जन्मादिरहितं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads जन्मादिरहितः"
+   ],
+   "suggest": [
+    "जन्मादिरहितः"
+   ]
+  },
+  {
+   "id": "p100.w371",
+   "page": 100,
+   "words": [
+    "p100.w371"
+   ],
+   "text": "नान्यत्वत्तोऽस्ति",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads नान्यत्त्वत्तोऽस्ति"
+   ],
+   "suggest": [
+    "नान्यत्त्वत्तोऽस्ति"
+   ]
+  },
+  {
+   "id": "p101.w20",
+   "page": 101,
+   "words": [
+    "p101.w20"
+   ],
+   "text": "गतसङ्गमोहास्तस्यै",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads गतसङ्गमोहास्तस्मै"
+   ],
+   "suggest": [
+    "गतसङ्गमोहास्तस्मै"
+   ]
+  },
+  {
+   "id": "p101.w40",
+   "page": 101,
+   "words": [
+    "p101.w40"
+   ],
+   "text": "षडूर्मिवर्गम्",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads षडूर्मिवर्गः"
+   ],
+   "suggest": [
+    "षडूर्मिवर्गः"
+   ]
+  },
+  {
+   "id": "p101.w90",
+   "page": 101,
+   "words": [
+    "p101.w90"
+   ],
+   "text": "विशदबोधघनं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads विशदिबोधघनं: perhaps its own variant"
+   ],
+   "suggest": [
+    "विशदिबोधघनं"
+   ]
+  },
+  {
+   "id": "p101.w102",
+   "page": 101,
+   "words": [
+    "p101.w102"
+   ],
+   "text": "पुरस्तिष्ठति",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads पुरस्तिष्ठ: perhaps its own variant"
+   ],
+   "suggest": [
+    "पुरस्तिष्ठ"
+   ]
+  },
+  {
+   "id": "p101.w284",
+   "page": 101,
+   "words": [
+    "p101.w284"
+   ],
+   "text": "प्रज्ञालक्ष्मीयशःकीर्तिज्ञानधर्मविवर्धनम्",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads प्रज्ञालक्ष्मीर्यशःकीर्तिज्ञानधर्मविवर्धनम्"
+   ],
+   "suggest": [
+    "प्रज्ञालक्ष्मीर्यशःकीर्तिज्ञानधर्मविवर्धनम्"
+   ]
+  },
+  {
+   "id": "p101.w305",
+   "page": 101,
+   "words": [
+    "p101.w305"
+   ],
+   "text": "राजदैवभयेषु",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads राजचोरभयेषु: perhaps its own variant"
+   ],
+   "suggest": [
+    "राजचोरभयेषु"
+   ]
+  },
+  {
+   "id": "p101.w308",
+   "page": 101,
+   "words": [
+    "p101.w308"
+   ],
+   "text": "अग्निचौरनिपातेषु",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads अग्निचोरनिपातेषु"
+   ],
+   "suggest": [
+    "अग्निचोरनिपातेषु"
+   ]
+  },
+  {
+   "id": "p101.w326",
+   "page": 101,
+   "words": [
+    "p101.w326"
+   ],
+   "text": "कचिद्भयं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads क्वचिद्भयं"
+   ],
+   "suggest": [
+    "क्वचिद्भयं"
+   ]
+  },
+  {
+   "id": "p101.w347",
+   "page": 101,
+   "words": [
+    "p101.w347"
+   ],
+   "text": "स्नानेनाऽऽप्यते",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads स्नानैर्नाऽऽप्यते: perhaps its own variant"
+   ],
+   "suggest": [
+    "स्नानैर्नाऽऽप्यते"
+   ]
+  },
+  {
+   "id": "p102.w41",
+   "page": 102,
+   "words": [
+    "p102.w41"
+   ],
+   "text": "लोकेऽस्मिञ्श्रद्धया",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads लोकेऽस्मिच्छ्रद्धया: perhaps its own variant"
+   ],
+   "suggest": [
+    "लोकेऽस्मिच्छ्रद्धया"
+   ]
+  },
+  {
+   "id": "p102.w62",
+   "page": 102,
+   "words": [
+    "p102.w62"
+   ],
+   "text": "दुःस्वनं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads दुःस्वप्नं; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "दुःस्वप्नं"
+   ]
+  },
+  {
+   "id": "p102.w240",
+   "page": 102,
+   "words": [
+    "p102.w240"
+   ],
+   "text": "वेदांश्व",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads वेदांश्च"
+   ],
+   "suggest": [
+    "वेदांश्च"
+   ]
+  },
+  {
+   "id": "p102.w253",
+   "page": 102,
+   "words": [
+    "p102.w253"
+   ],
+   "text": "अऩीत्या",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads अनीत्या: perhaps its own variant"
+   ],
+   "suggest": [
+    "अनीत्या"
+   ]
+  },
+  {
+   "id": "p102.w343",
+   "page": 102,
+   "words": [
+    "p102.w343"
+   ],
+   "text": "तामित्रे",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads स्तामिस्रे: perhaps its own variant"
+   ],
+   "suggest": [
+    "स्तामिस्रे"
+   ]
+  },
+  {
+   "id": "p102.w347",
+   "page": 102,
+   "words": [
+    "p102.w347"
+   ],
+   "text": "पुनचैवान्धतामिस्त्रे",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads पुनश्चैवान्धतामिस्रे"
+   ],
+   "suggest": [
+    "पुनश्चैवान्धतामिस्रे"
+   ]
+  },
+  {
+   "id": "p103.w16",
+   "page": 103,
+   "words": [
+    "p103.w16"
+   ],
+   "text": "पश्चान्मनः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads पश्चान्मग्नः"
+   ],
+   "suggest": [
+    "पश्चान्मग्नः"
+   ]
+  },
+  {
+   "id": "p103.w20",
+   "page": 103,
+   "words": [
+    "p103.w20"
+   ],
+   "text": "दुःखमूर्च्छितः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads दुःखमूर्छितः: perhaps its own variant"
+   ],
+   "suggest": [
+    "दुःखमूर्छितः"
+   ]
+  },
+  {
+   "id": "p103.w37",
+   "page": 103,
+   "words": [
+    "p103.w37"
+   ],
+   "text": "लोहशङ्कं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads लोहशङ्कुं: perhaps its own variant"
+   ],
+   "suggest": [
+    "लोहशङ्कुं"
+   ]
+  },
+  {
+   "id": "p103.w38",
+   "page": 103,
+   "words": [
+    "p103.w38"
+   ],
+   "text": "मृगयत्रपन्थानं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads मृगीयन्त्रम्पन्थानं: perhaps its own variant"
+   ],
+   "suggest": [
+    "मृगीयन्त्रम्पन्थानं"
+   ]
+  },
+  {
+   "id": "p103.w50",
+   "page": 103,
+   "words": [
+    "p103.w50"
+   ],
+   "text": "लोहेचारकमेव",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads लोहचारकमेव: perhaps its own variant"
+   ],
+   "suggest": [
+    "लोहचारकमेव"
+   ]
+  },
+  {
+   "id": "p103.w63",
+   "page": 103,
+   "words": [
+    "p103.w63"
+   ],
+   "text": "विष्णुप्रद्वेषदोषेण",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads विष्णुप्रद्वेषघोषेण: perhaps its own variant"
+   ],
+   "suggest": [
+    "विष्णुप्रद्वेषघोषेण"
+   ]
+  },
+  {
+   "id": "p103.w99",
+   "page": 103,
+   "words": [
+    "p103.w99"
+   ],
+   "text": "लक्षमस्रवणेऽरण्ये",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads प्लक्षप्रस्रवणारण्यं: perhaps its own variant"
+   ],
+   "suggest": [
+    "प्लक्षप्रस्रवणारण्यं"
+   ]
+  },
+  {
+   "id": "p103.w111",
+   "page": 103,
+   "words": [
+    "p103.w111"
+   ],
+   "text": "चाऽऽक्रन्दन्घोरमुच्चैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads चाऽऽक्रन्दद्घोरमुच्चैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "चाऽऽक्रन्दद्घोरमुच्चैः"
+   ]
+  },
+  {
+   "id": "p103.w115",
+   "page": 103,
+   "words": [
+    "p103.w115"
+   ],
+   "text": "क्षुत्तृभ्यां",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads क्ष्रुत्तृड्भ्यां: perhaps its own variant"
+   ],
+   "suggest": [
+    "क्ष्रुत्तृड्भ्यां"
+   ]
+  },
+  {
+   "id": "p103.w126",
+   "page": 103,
+   "words": [
+    "p103.w126"
+   ],
+   "text": "पापसमुद्रेऽस्मिन्दुःखकल्लोलमालिनि",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads पापसमुद्रेऽस्मिन्दुःखकल्लोलमालिनी"
+   ],
+   "suggest": [
+    "पापसमुद्रेऽस्मिन्दुःखकल्लोलमालिनी"
+   ]
+  },
+  {
+   "id": "p103.w159",
+   "page": 103,
+   "words": [
+    "p103.w159"
+   ],
+   "text": "लोलजिह्वं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads ललज्जिह्वं: perhaps its own variant"
+   ],
+   "suggest": [
+    "ललज्जिह्वं"
+   ]
+  },
+  {
+   "id": "p103.w186",
+   "page": 103,
+   "words": [
+    "p103.w186"
+   ],
+   "text": "किंवाऽहं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads किंचाऽहं"
+   ],
+   "suggest": [
+    "किंचाऽहं"
+   ]
+  },
+  {
+   "id": "p103.w215",
+   "page": 103,
+   "words": [
+    "p103.w215"
+   ],
+   "text": "प्राप्तेऽर्थे",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads प्राप्तेऽथे"
+   ],
+   "suggest": [
+    "प्राप्तेऽथे"
+   ]
+  },
+  {
+   "id": "p103.w292",
+   "page": 103,
+   "words": [
+    "p103.w292"
+   ],
+   "text": "द्वेषोऽभवद्विज",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads द्वेषोऽभवद्द्विज"
+   ],
+   "suggest": [
+    "द्वेषोऽभवद्द्विज"
+   ]
+  },
+  {
+   "id": "p103.w299",
+   "page": 103,
+   "words": [
+    "p103.w299"
+   ],
+   "text": "जगत्रये",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads जगत्त्रये; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "जगत्त्रये"
+   ]
+  },
+  {
+   "id": "p103.w316",
+   "page": 103,
+   "words": [
+    "p103.w316"
+   ],
+   "text": "मद्वेषपदं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads मद्वेषवशं: perhaps its own variant"
+   ],
+   "suggest": [
+    "मद्वेषवशं"
+   ]
+  },
+  {
+   "id": "p103.w341",
+   "page": 103,
+   "words": [
+    "p103.w341"
+   ],
+   "text": "विष्णुद्वेषितो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads विष्णुर्द्वेषितो"
+   ],
+   "suggest": [
+    "विष्णुर्द्वेषितो"
+   ]
+  },
+  {
+   "id": "p104.w16",
+   "page": 104,
+   "words": [
+    "p104.w16"
+   ],
+   "text": "द्वेषपथं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads द्वेषपदं: perhaps its own variant"
+   ],
+   "suggest": [
+    "द्वेषपदं"
+   ]
+  },
+  {
+   "id": "p104.w44",
+   "page": 104,
+   "words": [
+    "p104.w44"
+   ],
+   "text": "भुक्ता",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads भुक्त्वा; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "भुक्त्वा"
+   ]
+  },
+  {
+   "id": "p104.w55",
+   "page": 104,
+   "words": [
+    "p104.w55"
+   ],
+   "text": "कर्मवातैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads कर्ममन्त्रैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "कर्ममन्त्रैः"
+   ]
+  },
+  {
+   "id": "p104.w152",
+   "page": 104,
+   "words": [
+    "p104.w152"
+   ],
+   "text": "याति",
+   "kinds": [
+    "witness"
+   ],
+   "score": 2.0,
+   "reasons": [
+    "Wikisource reads यान्ति"
+   ],
+   "suggest": [
+    "यान्ति"
+   ]
+  },
+  {
+   "id": "p104.w199",
+   "page": 104,
+   "words": [
+    "p104.w199"
+   ],
+   "text": "तस्माद्वेषं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads तस्माद्द्वेषं"
+   ],
+   "suggest": [
+    "तस्माद्द्वेषं"
+   ]
+  },
+  {
+   "id": "p104.w272",
+   "page": 104,
+   "words": [
+    "p104.w272"
+   ],
+   "text": "तत्पृथिव्यामपानृतम्",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads तत्पृथिव्यामपावृतम्"
+   ],
+   "suggest": [
+    "तत्पृथिव्यामपावृतम्"
+   ]
+  },
+  {
+   "id": "p104.w291",
+   "page": 104,
+   "words": [
+    "p104.w291"
+   ],
+   "text": "सूर्यतेजोऽग्निर्गङ्गायमुनसंगमः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads सूर्यतेजोऽग्निर्गङ्गायामुनसंगमः: perhaps its own variant"
+   ],
+   "suggest": [
+    "सूर्यतेजोऽग्निर्गङ्गायामुनसंगमः"
+   ]
+  },
+  {
+   "id": "p104.w300",
+   "page": 104,
+   "words": [
+    "p104.w300"
+   ],
+   "text": "मलीमसघमध्वंसी",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads मलीमसघनध्वंसे: perhaps its own variant"
+   ],
+   "suggest": [
+    "मलीमसघनध्वंसे"
+   ]
+  },
+  {
+   "id": "p104.w356",
+   "page": 104,
+   "words": [
+    "p104.w356"
+   ],
+   "text": "देवधुतिरुवाच",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads देवद्युतिरुवाच"
+   ],
+   "suggest": [
+    "देवद्युतिरुवाच"
+   ]
+  },
+  {
+   "id": "p105.w14",
+   "page": 105,
+   "words": [
+    "p105.w14"
+   ],
+   "text": "दायादैर्हृतभूमिस्तु",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads दायादैर्हृतवित्तस्तु: perhaps its own variant"
+   ],
+   "suggest": [
+    "दायादैर्हृतवित्तस्तु"
+   ]
+  },
+  {
+   "id": "p105.w25",
+   "page": 105,
+   "words": [
+    "p105.w25"
+   ],
+   "text": "देशादेशं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads देशाद्देशं"
+   ],
+   "suggest": [
+    "देशाद्देशं"
+   ]
+  },
+  {
+   "id": "p105.w51",
+   "page": 105,
+   "words": [
+    "p105.w51"
+   ],
+   "text": "गिरिगहरे",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads गिरिगह्वरे"
+   ],
+   "suggest": [
+    "गिरिगह्वरे"
+   ]
+  },
+  {
+   "id": "p105.w61",
+   "page": 105,
+   "words": [
+    "p105.w61"
+   ],
+   "text": "निरुदकः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads निरूदकः"
+   ],
+   "suggest": [
+    "निरूदकः"
+   ]
+  },
+  {
+   "id": "p105.w92",
+   "page": 105,
+   "words": [
+    "p105.w92"
+   ],
+   "text": "स्वकर्मणः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads स्वङ्कर्मणः"
+   ],
+   "suggest": [
+    "स्वङ्कर्मणः"
+   ]
+  },
+  {
+   "id": "p105.w97",
+   "page": 105,
+   "words": [
+    "p105.w97"
+   ],
+   "text": "नानौ",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads नाग्नौ; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "नाग्नौ"
+   ]
+  },
+  {
+   "id": "p105.w137",
+   "page": 105,
+   "words": [
+    "p105.w137"
+   ],
+   "text": "दाम्भिकाः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads दाम्भिकः: perhaps its own variant"
+   ],
+   "suggest": [
+    "दाम्भिकः"
+   ]
+  },
+  {
+   "id": "p105.w278",
+   "page": 105,
+   "words": [
+    "p105.w278"
+   ],
+   "text": "गिरौं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads गिरौ; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "गिरौ"
+   ]
+  },
+  {
+   "id": "p105.w350",
+   "page": 105,
+   "words": [
+    "p105.w350"
+   ],
+   "text": "नवधूममयाकारश्चञ्चलञ्चललोचनः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads नवधूममयाकारश्चञ्डश्चञ्चललोचनः: perhaps its own variant"
+   ],
+   "suggest": [
+    "नवधूममयाकारश्चञ्डश्चञ्चललोचनः"
+   ]
+  },
+  {
+   "id": "p105.w353",
+   "page": 105,
+   "words": [
+    "p105.w353"
+   ],
+   "text": "निर्मासोदरबाहुकः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads निर्मांसोदरबाहुकः"
+   ],
+   "suggest": [
+    "निर्मांसोदरबाहुकः"
+   ]
+  },
+  {
+   "id": "p106.w42",
+   "page": 106,
+   "words": [
+    "p106.w42"
+   ],
+   "text": "बहिर्बलिः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads बहिर्बलि"
+   ],
+   "suggest": [
+    "बहिर्बलि"
+   ]
+  },
+  {
+   "id": "p106.w177",
+   "page": 106,
+   "words": [
+    "p106.w177"
+   ],
+   "text": "माघपौषयोः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads पौषमाघयोः: perhaps its own variant"
+   ],
+   "suggest": [
+    "पौषमाघयोः"
+   ]
+  },
+  {
+   "id": "p106.w200",
+   "page": 106,
+   "words": [
+    "p106.w200"
+   ],
+   "text": "बन्दिगृहान्मया",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads बन्दीगृहान्मया"
+   ],
+   "suggest": [
+    "बन्दीगृहान्मया"
+   ]
+  },
+  {
+   "id": "p106.w204",
+   "page": 106,
+   "words": [
+    "p106.w204"
+   ],
+   "text": "कचित्",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads क्वचित्; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "क्वचित्"
+   ]
+  },
+  {
+   "id": "p106.w315",
+   "page": 106,
+   "words": [
+    "p106.w315"
+   ],
+   "text": "किंचिदैवेनापिहितं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads क्वापिदैवेनापिहतं: perhaps its own variant"
+   ],
+   "suggest": [
+    "क्वापिदैवेनापिहतं"
+   ]
+  },
+  {
+   "id": "p106.w334",
+   "page": 106,
+   "words": [
+    "p106.w334"
+   ],
+   "text": "नीत्या",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads नित्यं: perhaps its own variant; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "नित्यं"
+   ]
+  },
+  {
+   "id": "p106.w335",
+   "page": 106,
+   "words": [
+    "p106.w335"
+   ],
+   "text": "मत्र",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads मन्त्र; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "मन्त्र"
+   ]
+  },
+  {
+   "id": "p106.w379",
+   "page": 106,
+   "words": [
+    "p106.w379"
+   ],
+   "text": "यैर्दत्ताश्व",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads यैर्दत्ताश्च"
+   ],
+   "suggest": [
+    "यैर्दत्ताश्च"
+   ]
+  },
+  {
+   "id": "p107.w75",
+   "page": 107,
+   "words": [
+    "p107.w75"
+   ],
+   "text": "दुष्टवृद्धग्रहाश्च",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads दुष्टावृद्धग्रहाश्च: perhaps its own variant"
+   ],
+   "suggest": [
+    "दुष्टावृद्धग्रहाश्च"
+   ]
+  },
+  {
+   "id": "p107.w81",
+   "page": 107,
+   "words": [
+    "p107.w81"
+   ],
+   "text": "ग्रहाचान्ये",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads ग्रहाश्चान्ये"
+   ],
+   "suggest": [
+    "ग्रहाश्चान्ये"
+   ]
+  },
+  {
+   "id": "p107.w87",
+   "page": 107,
+   "words": [
+    "p107.w87"
+   ],
+   "text": "कुष्माण्डा",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads कूष्माण्डा; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "कूष्माण्डा"
+   ]
+  },
+  {
+   "id": "p107.w122",
+   "page": 107,
+   "words": [
+    "p107.w122"
+   ],
+   "text": "स्नानशीलच",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads दानशीलश्च: perhaps its own variant"
+   ],
+   "suggest": [
+    "दानशीलश्च"
+   ]
+  },
+  {
+   "id": "p107.w200",
+   "page": 107,
+   "words": [
+    "p107.w200"
+   ],
+   "text": "घनं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads वनं: perhaps its own variant; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "वनं"
+   ]
+  },
+  {
+   "id": "p107.w217",
+   "page": 107,
+   "words": [
+    "p107.w217"
+   ],
+   "text": "बहुपत्रिभिः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads बहुपक्षिभिः: perhaps its own variant"
+   ],
+   "suggest": [
+    "बहुपक्षिभिः"
+   ]
+  },
+  {
+   "id": "p107.w228",
+   "page": 107,
+   "words": [
+    "p107.w228"
+   ],
+   "text": "पक्षपुढे",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads पक्षपुटे"
+   ],
+   "suggest": [
+    "पक्षपुटे"
+   ]
+  },
+  {
+   "id": "p107.w247",
+   "page": 107,
+   "words": [
+    "p107.w247"
+   ],
+   "text": "दीर्घलाङ्गलश्चलच्चेष्टो",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads दीर्घलाङ्गूलश्चलचेष्टो: perhaps its own variant"
+   ],
+   "suggest": [
+    "दीर्घलाङ्गूलश्चलचेष्टो"
+   ]
+  },
+  {
+   "id": "p107.w339",
+   "page": 107,
+   "words": [
+    "p107.w339"
+   ],
+   "text": "द्विजान्न",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads द्विजान्; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "द्विजान्"
+   ]
+  },
+  {
+   "id": "p107.w340",
+   "page": 107,
+   "words": [
+    "p107.w340"
+   ],
+   "text": "परसेवकान्",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads परमसेवकान्: perhaps its own variant"
+   ],
+   "suggest": [
+    "परमसेवकान्"
+   ]
+  },
+  {
+   "id": "p108.w102",
+   "page": 108,
+   "words": [
+    "p108.w102"
+   ],
+   "text": "ह्यनुभूताच",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads ह्यनुभूताश्च"
+   ],
+   "suggest": [
+    "ह्यनुभूताश्च"
+   ]
+  },
+  {
+   "id": "p108.w120",
+   "page": 108,
+   "words": [
+    "p108.w120"
+   ],
+   "text": "पकरम्भाफलानि",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads पक्वरम्भाफलानि"
+   ],
+   "suggest": [
+    "पक्वरम्भाफलानि"
+   ]
+  },
+  {
+   "id": "p108.w135",
+   "page": 108,
+   "words": [
+    "p108.w135"
+   ],
+   "text": "वानरत्वं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads वानरस्त्वं"
+   ],
+   "suggest": [
+    "वानरस्त्वं"
+   ]
+  },
+  {
+   "id": "p108.w160",
+   "page": 108,
+   "words": [
+    "p108.w160"
+   ],
+   "text": "प्राप्तसारसदेहोऽपि",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads प्राप्तःसारसदेहोऽपि"
+   ],
+   "suggest": [
+    "प्राप्तःसारसदेहोऽपि"
+   ]
+  },
+  {
+   "id": "p108.w161",
+   "page": 108,
+   "words": [
+    "p108.w161"
+   ],
+   "text": "ज्ञानेनाऽऽपरितोषितः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads ज्ञानेनाऽऽपरिमोहितः: perhaps its own variant"
+   ],
+   "suggest": [
+    "ज्ञानेनाऽऽपरिमोहितः"
+   ]
+  },
+  {
+   "id": "p108.w185",
+   "page": 108,
+   "words": [
+    "p108.w185"
+   ],
+   "text": "कययिष्यामि",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads कथयिष्यामि; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "कथयिष्यामि"
+   ]
+  },
+  {
+   "id": "p108.w198",
+   "page": 108,
+   "words": [
+    "p108.w198"
+   ],
+   "text": "धान्यखारिशतं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads धान्यङ्खारिशतं"
+   ],
+   "suggest": [
+    "धान्यङ्खारिशतं"
+   ]
+  },
+  {
+   "id": "p108.w211",
+   "page": 108,
+   "words": [
+    "p108.w211"
+   ],
+   "text": "भादञ्चयित्वा",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads भाद्वञ्चयित्वा"
+   ],
+   "suggest": [
+    "भाद्वञ्चयित्वा"
+   ]
+  },
+  {
+   "id": "p108.w215",
+   "page": 108,
+   "words": [
+    "p108.w215"
+   ],
+   "text": "किंचिद्दत्वा",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads किंचिद्दत्त्वा"
+   ],
+   "suggest": [
+    "किंचिद्दत्त्वा"
+   ]
+  },
+  {
+   "id": "p108.w228",
+   "page": 108,
+   "words": [
+    "p108.w228"
+   ],
+   "text": "चलत्क्रिमिसंपूर्ण",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads चलत्क्रिमिसुसंपूर्णे: perhaps its own variant"
+   ],
+   "suggest": [
+    "चलत्क्रिमिसुसंपूर्णे"
+   ]
+  },
+  {
+   "id": "p108.w238",
+   "page": 108,
+   "words": [
+    "p108.w238"
+   ],
+   "text": "महागृधैर्भक्ष्यमाणञ्च",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads महागृध्रैर्भक्ष्यमाणस्तु: perhaps its own variant"
+   ],
+   "suggest": [
+    "महागृध्रैर्भक्ष्यमाणस्तु"
+   ]
+  },
+  {
+   "id": "p108.w245",
+   "page": 108,
+   "words": [
+    "p108.w245"
+   ],
+   "text": "तस्मिञ्शोणितपङ्केऽहं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads तस्मिञ्छोणितपङ्केऽहं: perhaps its own variant"
+   ],
+   "suggest": [
+    "तस्मिञ्छोणितपङ्केऽहं"
+   ]
+  },
+  {
+   "id": "p108.w246",
+   "page": 108,
+   "words": [
+    "p108.w246"
+   ],
+   "text": "निरुच्छ्रासोऽभवं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads निरुच्छ्वासोऽभवं"
+   ],
+   "suggest": [
+    "निरुच्छ्वासोऽभवं"
+   ]
+  },
+  {
+   "id": "p108.w256",
+   "page": 108,
+   "words": [
+    "p108.w256"
+   ],
+   "text": "यातनात्रानुभूताच",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads यातनाश्चानुभूताश्च: perhaps its own variant"
+   ],
+   "suggest": [
+    "यातनाश्चानुभूताश्च"
+   ]
+  },
+  {
+   "id": "p108.w285",
+   "page": 108,
+   "words": [
+    "p108.w285"
+   ],
+   "text": "हरेद्र",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads हरेद्"
+   ],
+   "suggest": [
+    "हरेद्"
+   ]
+  },
+  {
+   "id": "p108.w306",
+   "page": 108,
+   "words": [
+    "p108.w306"
+   ],
+   "text": "पुरोधाच",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads पुरोधाश्च"
+   ],
+   "suggest": [
+    "पुरोधाश्च"
+   ]
+  },
+  {
+   "id": "p108.w308",
+   "page": 108,
+   "words": [
+    "p108.w308"
+   ],
+   "text": "तत्त्वदर्शिभिः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads तत्वदर्शिभिः"
+   ],
+   "suggest": [
+    "तत्वदर्शिभिः"
+   ]
+  },
+  {
+   "id": "p108.w345",
+   "page": 108,
+   "words": [
+    "p108.w345"
+   ],
+   "text": "कांस्यचौरी",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads ङ्कांस्यचोरी"
+   ],
+   "suggest": [
+    "ङ्कांस्यचोरी"
+   ]
+  },
+  {
+   "id": "p109.w28",
+   "page": 109,
+   "words": [
+    "p109.w28"
+   ],
+   "text": "प्राप्स्यामो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads प्राप्यामो"
+   ],
+   "suggest": [
+    "प्राप्यामो"
+   ]
+  },
+  {
+   "id": "p109.w75",
+   "page": 109,
+   "words": [
+    "p109.w75"
+   ],
+   "text": "देवासुरनरव्याघ्रकृमिकीटकलेवरैः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads देवासुरनरव्याघ्रक्रिमिकीटजलेचरैः: perhaps its own variant"
+   ],
+   "suggest": [
+    "देवासुरनरव्याघ्रक्रिमिकीटजलेचरैः"
+   ]
+  },
+  {
+   "id": "p109.w97",
+   "page": 109,
+   "words": [
+    "p109.w97"
+   ],
+   "text": "ददावीह",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads ददातीह"
+   ],
+   "suggest": [
+    "ददातीह"
+   ]
+  },
+  {
+   "id": "p109.w100",
+   "page": 109,
+   "words": [
+    "p109.w100"
+   ],
+   "text": "देशकालं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads देशङ्कालं"
+   ],
+   "suggest": [
+    "देशङ्कालं"
+   ]
+  },
+  {
+   "id": "p109.w137",
+   "page": 109,
+   "words": [
+    "p109.w137"
+   ],
+   "text": "पञ्चाज्जातोऽसि",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads पश्चाज्जातोऽसि: perhaps its own variant"
+   ],
+   "suggest": [
+    "पश्चाज्जातोऽसि"
+   ]
+  },
+  {
+   "id": "p109.w161",
+   "page": 109,
+   "words": [
+    "p109.w161"
+   ],
+   "text": "अहमप्येवमीशानमायावद्धो",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads अहमप्येवमीशानमायाबद्धो"
+   ],
+   "suggest": [
+    "अहमप्येवमीशानमायाबद्धो"
+   ]
+  },
+  {
+   "id": "p109.w185",
+   "page": 109,
+   "words": [
+    "p109.w185"
+   ],
+   "text": "जातिस्रोऽसि",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads जातिस्मरोऽसि"
+   ],
+   "suggest": [
+    "जातिस्मरोऽसि"
+   ]
+  },
+  {
+   "id": "p109.w215",
+   "page": 109,
+   "words": [
+    "p109.w215"
+   ],
+   "text": "पक्षिवानरसंवादे",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads पक्षिवानरसंवादं"
+   ],
+   "suggest": [
+    "पक्षिवानरसंवादं"
+   ]
+  },
+  {
+   "id": "p109.w231",
+   "page": 109,
+   "words": [
+    "p109.w231"
+   ],
+   "text": "ब्राह्मणश्रेष्ठं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads ब्राह्मणश्रेष्ठ; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "ब्राह्मणश्रेष्ठ"
+   ]
+  },
+  {
+   "id": "p109.w236",
+   "page": 109,
+   "words": [
+    "p109.w236"
+   ],
+   "text": "प्रेतत्वात्चर्तुकामोऽहं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads प्रेतत्वात्तर्तुकामोऽहं: perhaps its own variant"
+   ],
+   "suggest": [
+    "प्रेतत्वात्तर्तुकामोऽहं"
+   ]
+  },
+  {
+   "id": "p109.w237",
+   "page": 109,
+   "words": [
+    "p109.w237"
+   ],
+   "text": "तीव्रतृष्णाप्रपीडितः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads तीव्रातृष्णाप्रपीडितः: perhaps its own variant"
+   ],
+   "suggest": [
+    "तीव्रातृष्णाप्रपीडितः"
+   ]
+  },
+  {
+   "id": "p109.w243",
+   "page": 109,
+   "words": [
+    "p109.w243"
+   ],
+   "text": "मयाऽऽश्वर्यं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads मयाऽऽश्चर्यं"
+   ],
+   "suggest": [
+    "मयाऽऽश्चर्यं"
+   ]
+  },
+  {
+   "id": "p109.w303",
+   "page": 109,
+   "words": [
+    "p109.w303"
+   ],
+   "text": "सुप्रतीकारस्तस्य",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads स्तुप्रतीकारस्तस्य"
+   ],
+   "suggest": [
+    "स्तुप्रतीकारस्तस्य"
+   ]
+  },
+  {
+   "id": "p109.w313",
+   "page": 109,
+   "words": [
+    "p109.w313"
+   ],
+   "text": "सहस्रत्रयमन्दानामतीतं",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads सहस्रंयत्रवर्षाणामतीतं: perhaps its own variant"
+   ],
+   "suggest": [
+    "सहस्रंयत्रवर्षाणामतीतं"
+   ]
+  },
+  {
+   "id": "p109.w355",
+   "page": 109,
+   "words": [
+    "p109.w355"
+   ],
+   "text": "देवयुतिरुवाच",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads देवद्युतिरुवाच"
+   ],
+   "suggest": [
+    "देवद्युतिरुवाच"
+   ]
+  },
+  {
+   "id": "p109.w363",
+   "page": 109,
+   "words": [
+    "p109.w363"
+   ],
+   "text": "पथिकचिन्तयामास",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads पथिकश्चिन्तयामास"
+   ],
+   "suggest": [
+    "पथिकश्चिन्तयामास"
+   ]
+  },
+  {
+   "id": "p109.w366",
+   "page": 109,
+   "words": [
+    "p109.w366"
+   ],
+   "text": "समुद्रइन्",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads समुद्वहन्: perhaps its own variant"
+   ],
+   "suggest": [
+    "समुद्वहन्"
+   ]
+  },
+  {
+   "id": "p110.w33",
+   "page": 110,
+   "words": [
+    "p110.w33"
+   ],
+   "text": "ऐश्वर्ये",
+   "kinds": [
+    "witness"
+   ],
+   "score": 6.0,
+   "reasons": [
+    "Wikisource reads ऐश्वर्यं; gold knows that word, not the OCR's"
+   ],
+   "suggest": [
+    "ऐश्वर्यं"
+   ]
+  },
+  {
+   "id": "p110.w54",
+   "page": 110,
+   "words": [
+    "p110.w54"
+   ],
+   "text": "सत्पात्रेम्यः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सत्पात्रेभ्यः"
+   ],
+   "suggest": [
+    "सत्पात्रेभ्यः"
+   ]
+  },
+  {
+   "id": "p110.w82",
+   "page": 110,
+   "words": [
+    "p110.w82"
+   ],
+   "text": "लोकद्वयजिगीषुभिः",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads लोकत्रयजिगीषुभिः: perhaps its own variant"
+   ],
+   "suggest": [
+    "लोकत्रयजिगीषुभिः"
+   ]
+  },
+  {
+   "id": "p110.w200",
+   "page": 110,
+   "words": [
+    "p110.w200"
+   ],
+   "text": "धर्मसंदेहं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads धर्मसंदेहः"
+   ],
+   "suggest": [
+    "धर्मसंदेहः"
+   ]
+  },
+  {
+   "id": "p110.w208",
+   "page": 110,
+   "words": [
+    "p110.w208"
+   ],
+   "text": "प्रवलं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads प्रबलं"
+   ],
+   "suggest": [
+    "प्रबलं"
+   ]
+  },
+  {
+   "id": "p111.w20",
+   "page": 111,
+   "words": [
+    "p111.w20"
+   ],
+   "text": "तदाश्रयै",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads तदाश्चर्यं: perhaps its own variant"
+   ],
+   "suggest": [
+    "तदाश्चर्यं"
+   ]
+  },
+  {
+   "id": "p111.w33",
+   "page": 111,
+   "words": [
+    "p111.w33"
+   ],
+   "text": "प्रेतत्वाद्वेणीपानीयविन्दुभिः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads प्रेतत्वाद्वेणीपानीयबिन्दुभिः"
+   ],
+   "suggest": [
+    "प्रेतत्वाद्वेणीपानीयबिन्दुभिः"
+   ]
+  },
+  {
+   "id": "p111.w292",
+   "page": 111,
+   "words": [
+    "p111.w292"
+   ],
+   "text": "मायस्नानं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads माघस्नानं"
+   ],
+   "suggest": [
+    "माघस्नानं"
+   ]
+  },
+  {
+   "id": "p111.w300",
+   "page": 111,
+   "words": [
+    "p111.w300"
+   ],
+   "text": "मिथःशापसमुद्भवम्",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads सद्यःपापसमुद्भवम्: perhaps its own variant"
+   ],
+   "suggest": [
+    "सद्यःपापसमुद्भवम्"
+   ]
+  },
+  {
+   "id": "p111.w308",
+   "page": 111,
+   "words": [
+    "p111.w308"
+   ],
+   "text": "लोमशवक्त्राजकथामधुसुधारसम्",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads वसिष्ठवक्त्राब्जकथामधुरसम्मुदा: perhaps its own variant"
+   ],
+   "suggest": [
+    "वसिष्ठवक्त्राब्जकथामधुरसम्मुदा"
+   ]
+  },
+  {
+   "id": "p112.w108",
+   "page": 112,
+   "words": [
+    "p112.w108"
+   ],
+   "text": "पुण्यनद्योच",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads पुण्यनद्योश्च"
+   ],
+   "suggest": [
+    "पुण्यनद्योश्च"
+   ]
+  },
+  {
+   "id": "p112.w166",
+   "page": 112,
+   "words": [
+    "p112.w166"
+   ],
+   "text": "स्वर्गाद्धष्टा",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads स्वर्गाद्भ्रष्टा: perhaps its own variant"
+   ],
+   "suggest": [
+    "स्वर्गाद्भ्रष्टा"
+   ]
+  },
+  {
+   "id": "p112.w172",
+   "page": 112,
+   "words": [
+    "p112.w172"
+   ],
+   "text": "सस्त्रौ",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सस्नौ"
+   ],
+   "suggest": [
+    "सस्नौ"
+   ]
+  },
+  {
+   "id": "p112.w180",
+   "page": 112,
+   "words": [
+    "p112.w180"
+   ],
+   "text": "ययातिं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads ययातिर्"
+   ],
+   "suggest": [
+    "ययातिर्"
+   ]
+  },
+  {
+   "id": "p112.w313",
+   "page": 112,
+   "words": [
+    "p112.w313"
+   ],
+   "text": "सोत्कण्ठचित्तास्ते",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads चोत्कण्ठचित्तास्ते: perhaps its own variant"
+   ],
+   "suggest": [
+    "चोत्कण्ठचित्तास्ते"
+   ]
+  },
+  {
+   "id": "p113.w51",
+   "page": 113,
+   "words": [
+    "p113.w51"
+   ],
+   "text": "शुभैर्द्रव्यैश्व",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads शुभद्रव्यैश्च: perhaps its own variant"
+   ],
+   "suggest": [
+    "शुभद्रव्यैश्च"
+   ]
+  },
+  {
+   "id": "p113.w52",
+   "page": 113,
+   "words": [
+    "p113.w52"
+   ],
+   "text": "मत्रैश्च",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads मन्त्रैश्च"
+   ],
+   "suggest": [
+    "मन्त्रैश्च"
+   ]
+  },
+  {
+   "id": "p113.w73",
+   "page": 113,
+   "words": [
+    "p113.w73"
+   ],
+   "text": "कुमारच",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads कुमारश्च"
+   ],
+   "suggest": [
+    "कुमारश्च"
+   ]
+  },
+  {
+   "id": "p113.w95",
+   "page": 113,
+   "words": [
+    "p113.w95"
+   ],
+   "text": "राजन्नुषाः",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads राजन्स्नुषाः"
+   ],
+   "suggest": [
+    "राजन्स्नुषाः"
+   ]
+  },
+  {
+   "id": "p113.w122",
+   "page": 113,
+   "words": [
+    "p113.w122"
+   ],
+   "text": "हर्षे",
+   "kinds": [
+    "witness-variant"
+   ],
+   "score": 1.0,
+   "reasons": [
+    "Wikisource reads तर्षं: perhaps its own variant"
+   ],
+   "suggest": [
+    "तर्षं"
+   ]
+  },
+  {
+   "id": "p113.w139",
+   "page": 113,
+   "words": [
+    "p113.w139"
+   ],
+   "text": "सुरलोकं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads सुरलोके"
+   ],
+   "suggest": [
+    "सुरलोके"
+   ]
+  },
+  {
+   "id": "p113.w163",
+   "page": 113,
+   "words": [
+    "p113.w163"
+   ],
+   "text": "यदिच्छेत्सफ",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads यदीच्छेत्सफ"
+   ],
+   "suggest": [
+    "यदीच्छेत्सफ"
+   ]
+  },
+  {
+   "id": "p113.w175",
+   "page": 113,
+   "words": [
+    "p113.w175"
+   ],
+   "text": "माघमाहात्म्यै",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads माघमाहात्म्ये"
+   ],
+   "suggest": [
+    "माघमाहात्म्ये"
+   ]
+  },
+  {
+   "id": "p113.w216",
+   "page": 113,
+   "words": [
+    "p113.w216"
+   ],
+   "text": "भवनिस्तारं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads भवनिस्तार"
+   ],
+   "suggest": [
+    "भवनिस्तार"
+   ]
+  },
+  {
+   "id": "p113.w221",
+   "page": 113,
+   "words": [
+    "p113.w221"
+   ],
+   "text": "मत्ररत्नं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads मन्त्ररत्नं"
+   ],
+   "suggest": [
+    "मन्त्ररत्नं"
+   ]
+  },
+  {
+   "id": "p113.w233",
+   "page": 113,
+   "words": [
+    "p113.w233"
+   ],
+   "text": "मत्ररत्नं",
+   "kinds": [
+    "witness"
+   ],
+   "score": 4.0,
+   "reasons": [
+    "Wikisource reads मन्त्ररत्नं"
+   ],
+   "suggest": [
+    "मन्त्ररत्नं"
+   ]
+  }
+ ]
+}

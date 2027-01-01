@@ -1,0 +1,315 @@
+# Words read against the print one by one (Claude, 2027-01-01): where sa.wikisource.org or the proofreader suggested a look-alike letter.
+# Not a whole-page reading: lipi suggest BOOK FILE.tsv --spot
+p1.w177	-	=	ok	the print has what the OCR read (the proofreader: कङ्कण)
+p1.w244	-	यत्पृच्छथ	fix	the print has this, as Wikisource suggests
+p1.w256	-	पापघ्नं	fix	the print has this, as Wikisource suggests
+p1.w288	-	धर्मास्त्वत्तः	fix	the print has this, as Wikisource suggests
+p1.w302	-	चीर्णं	fix	the print has this, as Wikisource suggests
+p3.w88	-	तस्मै	fix	the print has this, as the proofreader suggests
+p3.w181	-	बहिः	doubt	the type is worn or looks like the OCR's reading here; the proofreader reads बहिः
+p3.w205	-	=	ok	the print has what the OCR read (Wikisource: उल्लङ्घितमहास्रोता)
+p3.w224	-	=	ok	the print has what the OCR read (Wikisource: स्वयमुत्पत्त्य)
+p3.w230	-	क्वचित्पश्यन्वनस्थलीम्	fix	the print has this, as Wikisource suggests
+p3.w242	-	क्वचिल्लक्ष्मीं	fix	the print has this, as Wikisource suggests
+p4.w24	-	=	ok	the print has what the OCR read (Wikisource: सूचयन्ती)
+p4.w31	-	क्वचिल्लतागृहद्वारां	fix	the print has this, as Wikisource suggests
+p4.w48	-	क्वचित्क्वचित्	fix	the print has this, as Wikisource suggests
+p4.w65	-	कोऽपि	fix	the print has this, as the proofreader suggests
+p4.w147	-	तृषार्तो	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads तृषार्तो
+p4.w179	-	=	ok	the print has what the OCR read (Wikisource: कृपणस्यैव)
+p4.w219	-	=	ok	the print has what the OCR read (Wikisource: कथयन्कथाम्)
+p4.w223	-	बाणं	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads बाणं
+p4.w240	-	=	ok	the print has what the OCR read (Wikisource: वागुराम्)
+p4.w256	-	राज्ञा	fix	the print has this, as Wikisource suggests
+p4.w289	-	=	ok	the print has what the OCR read (the proofreader: सकला)
+p5.w11	-	नियमैर्दुष्करैरुग्रैः	fix	the print has this, as Wikisource suggests
+p5.w34	-	=	ok	the print has what the OCR read (Wikisource: ससंभ्रमः)
+p5.w98	-	भगवान्द्युमणिः	fix	the print has this, as Wikisource suggests
+p5.w153	-	=	ok	the print has what the OCR read (Wikisource: श्वेताश्व)
+p5.w158	-	सुवासाश्च	fix	the print has this, as Wikisource suggests
+p5.w164	-	=	ok	the print has what the OCR read (Wikisource: जयशब्दान्पुनः)
+p5.w166	-	मागधबन्दिभिः	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads मागधबन्दिभिः
+p5.w203	-	=	ok	the print has what the OCR read (Wikisource: श्रुता)
+p5.w271	-	=	ok	the print has what the OCR read (Wikisource: स्नातु)
+p5.w277	-	यज्ञमिष्टापूर्तं	fix	the print has this, as Wikisource suggests
+p5.w278	-	=	ok	the print has what the OCR read (Wikisource: विनाऽप्रि)
+p5.w284	-	=	ok	the print has what the OCR read (Wikisource: स्नातुं)
+p5.w321	-	संवृतो	doubt	the type is worn or looks like the OCR's reading here; the proofreader reads संवृतो
+p6.w18	-	कृच्छ्रैः	fix	the print has this, as Wikisource suggests
+p6.w86	-	सस्नौ	fix	the print has this, as Wikisource suggests
+p6.w121	-	सदाऽतिथिनिषेविते	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads सदाऽतिथिनिषेविते
+p6.w123	-	=	ok	the print has what the OCR read (Wikisource: मुदितांस्ते)
+p6.w126	-	=	ok	the print has what the OCR read (Wikisource: स्नानं)
+p6.w145	-	=	ok	the print has what the OCR read (Wikisource: काममूलःफलद्वारा)
+p6.w290	-	फलमूलान्नपानीयशून्ये	fix	the print has this, as Wikisource suggests
+p7.w10	-	=	ok	the print has what the OCR read (Wikisource: अधोधस्फटिकश्वेतो)
+p7.w21	-	बभौ	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads बभौ
+p7.w72	-	=	ok	the print has what the OCR read (Wikisource: हरितोपलवैदूर्यपद्मरागशिताश्मनाम्)
+p7.w144	-	=	ok	the print has what the OCR read (Wikisource: नदत्पारावतै)
+p7.w193	-	देवदारुद्रुमाकीर्णः	fix	the print has this, as Wikisource suggests
+p8.w38	-	सुरूपिणी	fix	the print has this, as Wikisource suggests
+p8.w51	-	तन्त्रीभिः	fix	the print has this, as Wikisource suggests
+p8.w71	-	कौतुकभिन्नाङ्ग्या	fix	the print has this; Wikisource suggested ःकौतुकभिन्नाङ्ग्या
+p8.w96	-	क्वाहं	fix	the print has this, as Wikisource suggests
+p8.w243	-	=	ok	the print has what the OCR read (Wikisource: सप्तजन्मकृतार्चनः)
+p8.w312	-	भाग्यवशान्माघो	fix	the print has this, as Wikisource suggests
+p9.w13	-	शिवैस्तोयैर्मन्त्रपूतैरहं	fix	the print has this, as Wikisource suggests
+p9.w113	-	त्र्यहस्नानान्न	fix	the print has this, as Wikisource suggests
+p9.w186	-	बहिर्जले	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads बहिर्जले
+p9.w225	-	माघस्नानं	fix	the print has this, as Wikisource suggests
+p9.w294	-	=	ok	the print has what the OCR read (Wikisource: भृगुर्विध्यं)
+p10.w11	p10.w12	=	ok	the print has what the OCR read (Wikisource: माघमाहात्म्यमेतद्द्विजवरभृगुणोक्तं)
+p12.w231	-	ऋषयो	fix	the print has this, as the proofreader suggests
+p13.w146	-	पिबन्ति	doubt	the type is worn or looks like the OCR's reading here; the proofreader reads पिबन्ति
+p13.w277	-	=	ok	the print has what the OCR read (the proofreader: शम्भवे)
+p16.w97	-	=	ok	the print has what the OCR read (the proofreader: तामाह)
+p18.w161	-	भार्या	doubt	the type is worn or looks like the OCR's reading here; the proofreader reads भार्या
+p20.w81	-	=	ok	the print has what the OCR read (the proofreader: भूयास)
+p21.w127	-	=	ok	the print has what the OCR read (the proofreader: सफलं)
+p23.w187	-	निबध्य	doubt	the type is worn or looks like the OCR's reading here; the proofreader reads निबध्य
+p23.w282	-	=	ok	the print has what the OCR read (the proofreader: ममाग्रतः)
+p25.w246	-	इति	doubt	the type is worn or looks like the OCR's reading here; the proofreader reads इति
+p31.w205	-	राघवः	fix	the print has this, as the proofreader suggests
+p32.w256	-	=	ok	the print has what the OCR read (the proofreader: जीवंतु)
+p34.w154	-	=	ok	the print has what the OCR read (the proofreader: प्रभवो)
+p36.w121	-	सुलग्ने	fix	the print has this; the proofreader suggested मुने
+p39.w59	-	=	ok	the print has what the OCR read (the proofreader: तथाऽपि)
+p40.w325	-	मन्त्रितं	fix	the print has this; the proofreader suggested मंत्रितं
+p51.w31	-	प्रपञ्चमशेषलोकनिवासिनम्	doubt	the type is worn or looks like the OCR's reading here; the proofreader reads प्रपञ्चमशेषलोकनिवासिनम्
+p55.w222	-	=	ok	the print has what the OCR read (the proofreader: किंतु)
+p55.w279	-	=	ok	the print has what the OCR read (the proofreader: सर्वपापप्रणाशनः)
+p59.w233	-	=	ok	the print has what the OCR read (the proofreader: अनया)
+p60.w278	-	व्रतानामुत्तमं	fix	the print has this, as the proofreader suggests
+p61.w324	-	किल्बिषं	doubt	the type is worn or looks like the OCR's reading here; the proofreader reads किल्बिषं
+p62.w214	-	=	ok	the print has what the OCR read (the proofreader: ममाऽऽज्ञया)
+p65.w271	-	पिबेत्	doubt	the type is worn or looks like the OCR's reading here; the proofreader reads पिबेत्
+p65.w333	-	तेषां	doubt	the type is worn or looks like the OCR's reading here; the proofreader reads तेषां
+p67.w181	-	तृष्णाशतसमाकुलम्	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads तृष्णाशतसमाकुलम्
+p67.w198	-	पूतिका	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads पूतिका
+p67.w244	-	=	ok	the print has what the OCR read (Wikisource: भुङ्क्तिरसाक्षिका)
+p67.w254	-	=	ok	the print has what the OCR read (Wikisource: शूद्रभिक्षोहतो)
+p67.w282	-	मन्त्रो	fix	the print has this, as Wikisource suggests
+p67.w285	-	जपः	fix	the print has this, as Wikisource suggests
+p67.w287	-	=	ok	the print has what the OCR read (Wikisource: हतमश्रोत्रिये)
+p67.w290	-	लोकश्च	fix	the print has this, as Wikisource suggests
+p67.w350	-	ब्रह्मघ्नं	fix	the print has this, as Wikisource suggests
+p67.w355	-	=	ok	the print has what the OCR read (Wikisource: पन्तन्तं)
+p68.w62	-	मन्त्रो	fix	the print has this, as Wikisource suggests
+p68.w72	-	जन्मान्तराभ्यासान्माघस्नाने	fix	the print has this, as Wikisource suggests
+p68.w84	-	=	ok	the print has what the OCR read (Wikisource: माघस्नान)
+p68.w238	-	अयोनिजाऽबलारत्नं	fix	the print has this, as Wikisource suggests
+p68.w336	-	=	ok	the print has what the OCR read (Wikisource: कंकेलीविटपे)
+p69.w22	-	=	ok	the print has what the OCR read (Wikisource: दृष्ट्वा)
+p69.w98	-	सीधुनस्त्यक्त्वा	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads सीधुनस्त्यक्त्वा
+p69.w113	-	=	ok	the print has what the OCR read (Wikisource: भिन्ना)
+p69.w150	-	त्वमेवाऽऽर्य	fix	the print has this, as Wikisource suggests
+p69.w192	-	दैत्यौ	fix	the print has this, as Wikisource suggests
+p69.w198	-	ह्रादिनीव	fix	the print has this; Wikisource suggested ह्रादिनीवत्
+p71.w11	-	तयोस्तु	fix	the print has this; the proofreader suggested नमोऽस्तु
+p71.w37	-	=	ok	the print has what the OCR read (the proofreader: भीतो)
+p71.w295	-	भवति	fix	the print has this, as the proofreader suggests
+p72.w108	-	=	ok	the print has what the OCR read (the proofreader: महतां)
+p72.w151	-	=	ok	the print has what the OCR read (the proofreader: सफला)
+p73.w197	-	पिबन्ति	doubt	the type is worn or looks like the OCR's reading here; the proofreader reads पिबन्ति
+p74.w69	-	ध्रुवं	fix	the print has this; the proofreader suggested भुवं
+p74.w258	-	=	ok	the print has what the OCR read (the proofreader: लोमतः)
+p74.w341	-	मठमेव	fix	the print has this; the proofreader suggested तमेव
+p75.w60	-	सपुत्रपशुबान्धवम्	fix	the print has this, as the proofreader suggests
+p77.w63	-	पिबेत्	fix	the print has this, as the proofreader suggests
+p77.w397	-	संतर्तुं	fix	the print has this; the proofreader suggested संतनु
+p79.w306	-	अश्वमेधसहस्राणि	fix	the print has this, as the proofreader suggests
+p82.w15	-	माघस्नाने	fix	the print has this, as Wikisource suggests
+p82.w138	-	=	ok	the print has what the OCR read (Wikisource: ह्यक्षयं)
+p82.w190	-	=	ok	the print has what the OCR read (Wikisource: तैलङ्कार्पासकोष्ठं)
+p82.w197	-	अन्नं	fix	the print has this, as Wikisource suggests
+p82.w257	-	मन्त्रं	fix	the print has this, as Wikisource suggests
+p82.w304	-	यद्गृहे	fix	the print has this, as Wikisource suggests
+p82.w308	-	षडब्दफलदं	fix	the print has this, as Wikisource suggests
+p82.w328	-	राजन्नद्यां	fix	the print has this, as Wikisource suggests
+p82.w404	-	सुव्रत	doubt	the type is worn or looks like the OCR's reading here; the proofreader reads सुव्रत
+p83.w349	-	तस्माद्दशगुणा	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads तस्माद्दशगुणा
+p84.w41	-	=	ok	the print has what the OCR read (Wikisource: दुर्लभम्)
+p84.w111	-	त्र्यहस्नानफलं	fix	the print has this, as Wikisource suggests
+p84.w163	-	श्रवणमात्रेण	fix	the print has this, as the proofreader suggests
+p84.w176	-	=	ok	the print has what the OCR read (Wikisource: याति)
+p84.w201	-	=	ok	the print has what the OCR read (Wikisource: सुहेमाभा)
+p84.w203	-	=	ok	the print has what the OCR read (Wikisource: दीर्घलोचना)
+p84.w238	-	कबरी	fix	the print has this, as Wikisource suggests
+p84.w246	-	कुतस्ते	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads कुतस्ते
+p84.w261	-	त्वद्वस्त्रबिन्दुपातेन	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads त्वद्वस्त्रबिन्दुपातेन
+p84.w301	-	श्रूयतामप्सराश्चाहं	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads श्रूयतामप्सराश्चाहं
+p85.w17	-	सौभाग्यमदगर्विता	fix	the print has this, as Wikisource suggests
+p85.w28	-	भुक्त्वा	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads भुक्त्वा
+p85.w34	-	सर्वं	fix	the print has this, as Wikisource suggests
+p85.w200	-	पापपङ्कनिमग्नां	fix	the print has this, as Wikisource suggests
+p85.w206	-	=	ok	the print has what the OCR read (Wikisource: कारुण्यञ्जं)
+p85.w309	-	दृष्ट्वा	fix	the print has this, as Wikisource suggests
+p85.w321	-	ऋषिस्त्रीगन्तुरिन्द्रस्य	fix	the print has this, as Wikisource suggests
+p85.w339	-	=	ok	the print has what the OCR read (Wikisource: निनिन्दस्वकृतं)
+p86.w157	-	=	ok	the print has what the OCR read (Wikisource: स्वर्णपङ्कजकाननम्)
+p86.w225	-	अथो	fix	the print has this, as the proofreader suggests
+p86.w230	-	सस्नौ	fix	the print has this, as Wikisource suggests
+p86.w253	-	स्याद्दृशां	fix	the print has this, as Wikisource suggests
+p87.w143	-	गिरिगह्वरे	fix	the print has this, as Wikisource suggests
+p87.w199	-	बह्वृचो	fix	the print has this; the proofreader suggested वचो
+p87.w204	-	=	ok	the print has what the OCR read (Wikisource: द्विजःश्रेष्ठः)
+p87.w290	-	भवेद्दृढम्	fix	the print has this, as Wikisource suggests
+p87.w306	-	गृध्रयोनौ	fix	the print has this, as Wikisource suggests
+p87.w307	-	प्राक्त्रिर्व्याघ्रो	fix	the print has this, as Wikisource suggests
+p87.w353	-	सुभ्रूर्दह्यते	fix	the print has this, as Wikisource suggests
+p88.w12	-	वच्म्यतः	fix	the print has this, as Wikisource suggests
+p88.w192	-	=	ok	the print has what the OCR read (Wikisource: ततोऽभिनन्दयामास)
+p88.w270	-	वदार्चय	fix	the print has this, as Wikisource suggests
+p88.w291	-	प्रीत्या	fix	the print has this; the proofreader suggested भीत्या
+p89.w187	-	माघस्नानं	fix	the print has this, as Wikisource suggests
+p89.w202	-	रुचिरैश्च	fix	the print has this, as Wikisource suggests
+p89.w234	-	स्नानैः	fix	the print has this, as Wikisource suggests
+p90.w27	-	दीपाग्निवासांसि	fix	the print has this, as Wikisource suggests
+p90.w128	-	=	ok	the print has what the OCR read (Wikisource: गन्धर्वङ्कन्याः)
+p90.w203	-	=	ok	the print has what the OCR read (Wikisource: प्रमोदिनी)
+p91.w25	-	तालदानविनोदेषु	fix	the print has this, as Wikisource suggests
+p91.w47	-	सत्यश्चेरुश्च	fix	the print has this, as Wikisource suggests
+p91.w54	-	=	ok	the print has what the OCR read (Wikisource: मिलित्वा)
+p91.w60	-	=	ok	the print has what the OCR read (Wikisource: विचिन्वन्त्यो)
+p91.w93	-	=	ok	the print has what the OCR read (Wikisource: गौरींवरपङ्कजादिभिः)
+p91.w115	-	=	ok	the print has what the OCR read (Wikisource: तस्मिन्सुनादे)
+p91.w152	-	=	ok	the print has what the OCR read (Wikisource: धनुषैव)
+p91.w230	-	कश्चिदेवायं	fix	the print has this, as Wikisource suggests
+p91.w248	-	करुणाजलकल्लोलप्लवार्द्रीकृतचित्तया	fix	the print has this, as Wikisource suggests
+p91.w293	-	योगबलिनो	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads योगबलिनो
+p92.w16	-	नयधीर्विराजते	fix	the print has this, as Wikisource suggests
+p92.w118	-	कुरङ्ग्य	fix	the print has this, as Wikisource suggests
+p92.w137	-	दृष्टोऽप्यदृष्टरूपोऽभूदित्यूचुश्च	fix	the print has this, as Wikisource suggests
+p92.w216	-	कच्चिद्विनाऽपराधं	fix	the print has this; Wikisource suggested कच्चिद्विनापराधं
+p92.w228	-	त्वद्दर्शनं	fix	the print has this, as Wikisource suggests
+p92.w244	-	=	ok	the print has what the OCR read (Wikisource: नीयतां)
+p92.w251	-	त्वद्दर्शनहरो	fix	the print has this, as Wikisource suggests
+p93.w59	-	मुदा	fix	the print has this, as Wikisource suggests
+p93.w133	-	=	ok	the print has what the OCR read (Wikisource: वीज्यमाना)
+p93.w237	-	पूर्वेद्युर्गन्तुमद्य	fix	the print has this, as Wikisource suggests
+p94.w30	-	=	ok	the print has what the OCR read (Wikisource: शास्त्रं)
+p94.w79	-	=	ok	the print has what the OCR read (Wikisource: इत्युक्त्वा)
+p94.w247	-	जग्राहाङ्घ्रिं	fix	the print has this; Wikisource suggested जग्राहाङ्घ्री
+p94.w248	-	=	ok	the print has what the OCR read (Wikisource: प्रमोदिनी)
+p95.w29	-	=	ok	the print has what the OCR read (Wikisource: धिक्ता)
+p95.w62	-	=	ok	the print has what the OCR read (Wikisource: निःश्वसन्त्यः)
+p95.w132	-	स्नातुमागतः	fix	the print has this, as Wikisource suggests
+p95.w146	-	=	ok	the print has what the OCR read (Wikisource: दह्यमाना)
+p95.w256	-	=	ok	the print has what the OCR read (Wikisource: तमःस्तोमः)
+p95.w260	-	गह्वरे	fix	the print has this, as Wikisource suggests
+p95.w283	-	धर्मं	fix	the print has this, as Wikisource suggests
+p96.w19	-	भवेन्नृणाम्	fix	the print has this, as Wikisource suggests
+p96.w99	-	=	ok	the print has what the OCR read (Wikisource: शरयूगण्डकी)
+p96.w100	-	सिंधुश्चन्द्रभागा	fix	the print has this, as Wikisource suggests
+p96.w118	-	=	ok	the print has what the OCR read (Wikisource: आशु)
+p96.w137	-	देवह्रदे	fix	the print has this, as Wikisource suggests
+p96.w225	-	तीर्थैर्व्रतैर्दानतपोभिरध्वरैः	fix	the print has this, as Wikisource suggests
+p96.w250	-	योगैर्न	fix	the print has this; the proofreader suggested योगेन
+p97.w45	-	षोडशैरश्वमेधैश्च	fix	the print has this, as Wikisource suggests
+p97.w73	-	सर्वधर्मबहिष्कृतः	fix	the print has this, as Wikisource suggests
+p97.w92	-	सस्नौ	fix	the print has this, as Wikisource suggests
+p97.w113	-	=	ok	the print has what the OCR read (Wikisource: तयोर्गतिः)
+p97.w115	-	=	ok	the print has what the OCR read (Wikisource: दृष्टा)
+p97.w126	-	विभूषणम्	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads विभूषणम्
+p97.w158	-	=	ok	the print has what the OCR read (the proofreader: पते)
+p97.w206	-	=	ok	the print has what the OCR read (Wikisource: मत्प्रसादात्स्मृतिर्लब्ध्वा)
+p97.w209	-	देवद्युतिर्विप्रो	fix	the print has this, as Wikisource suggests
+p97.w265	-	करञ्जैः	fix	the print has this, as Wikisource suggests
+p97.w267	-	=	ok	the print has what the OCR read (Wikisource: केसरैः)
+p97.w276	-	पीलूदुम्बर	fix	the print has this, as Wikisource suggests
+p97.w282	-	बीजपूरैः	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads बीजपूरैः
+p97.w287	-	रसवद्भिश्च	fix	the print has this, as Wikisource suggests
+p97.w292	-	शिरीषामलकैः	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads शिरीषामलकैः
+p98.w40	-	विप्र	fix	the print has this; the proofreader suggested विद्म
+p98.w92	-	देवद्युतिर्द्विजोत्तमः	fix	the print has this, as Wikisource suggests
+p98.w126	-	ह्रदे	fix	the print has this, as Wikisource suggests
+p98.w197	-	=	ok	the print has what the OCR read (Wikisource: द्विज)
+p99.w15	-	त्वद्दर्शनात्सदा	fix	the print has this, as Wikisource suggests
+p99.w29	-	सिद्धाश्च	fix	the print has this, as Wikisource suggests
+p99.w125	-	धर्मकार्यं	fix	the print has this, as Wikisource suggests
+p99.w127	-	यत्किंचित्साङ्गं	fix	the print has this; Wikisource suggested यत्किञ्चित्साङ्गं
+p99.w242	-	=	ok	the print has what the OCR read (Wikisource: निःश्वासो)
+p99.w280	-	=	ok	the print has what the OCR read (Wikisource: शुद्धम्ब्रह्म)
+p100.w158	-	जगद्व्यापी	fix	the print has this, as Wikisource suggests
+p100.w180	-	=	ok	the print has what the OCR read (Wikisource: सितविद्यासिना)
+p100.w200	-	=	ok	the print has what the OCR read (Wikisource: दशधेहावतीर्णो)
+p100.w354	-	=	ok	the print has what the OCR read (Wikisource: जन्मादिरहितः)
+p100.w371	-	नान्यत्त्वत्तोऽस्ति	fix	the print has this, as Wikisource suggests
+p101.w20	-	गतसङ्गमोहास्तस्मै	fix	the print has this, as Wikisource suggests
+p101.w40	-	=	ok	the print has what the OCR read (Wikisource: षडूर्मिवर्गः)
+p101.w284	-	=	ok	the print has what the OCR read (Wikisource: प्रज्ञालक्ष्मीर्यशःकीर्तिज्ञानधर्मविवर्धनम्)
+p101.w308	-	=	ok	the print has what the OCR read (Wikisource: अग्निचोरनिपातेषु)
+p101.w326	-	क्वचिद्भयं	fix	the print has this, as Wikisource suggests
+p102.w62	-	दुःस्वप्नं	fix	the print has this, as Wikisource suggests
+p102.w240	-	वेदांश्च	fix	the print has this, as Wikisource suggests
+p102.w347	-	पुनश्चैवान्धतामिस्रे	fix	the print has this, as Wikisource suggests
+p103.w16	-	पश्चान्मग्नः	fix	the print has this, as Wikisource suggests
+p103.w126	-	=	ok	the print has what the OCR read (Wikisource: पापसमुद्रेऽस्मिन्दुःखकल्लोलमालिनी)
+p103.w186	-	=	ok	the print has what the OCR read (Wikisource: किंचाऽहं)
+p103.w215	-	=	ok	the print has what the OCR read (Wikisource: प्राप्तेऽथे)
+p103.w292	-	द्वेषोऽभवद्द्विज	fix	the print has this, as Wikisource suggests
+p103.w299	-	जगत्त्रये	fix	the print has this, as Wikisource suggests
+p103.w341	-	विष्णुर्द्वेषितो	fix	the print has this, as Wikisource suggests
+p104.w44	-	भुक्त्वा	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads भुक्त्वा
+p104.w152	-	=	ok	the print has what the OCR read (Wikisource: यान्ति)
+p104.w199	-	तस्माद्द्वेषं	fix	the print has this, as Wikisource suggests
+p104.w272	-	तत्पृथिव्यामपावृतम्	fix	the print has this, as Wikisource suggests
+p104.w356	-	देवद्युतिरुवाच	fix	the print has this, as Wikisource suggests
+p105.w25	-	देशाद्देशं	fix	the print has this, as Wikisource suggests
+p105.w51	-	गिरिगह्वरे	fix	the print has this, as Wikisource suggests
+p105.w61	-	=	ok	the print has what the OCR read (Wikisource: निरूदकः)
+p105.w92	-	=	ok	the print has what the OCR read (Wikisource: स्वङ्कर्मणः)
+p105.w97	-	नाग्नौ	fix	the print has this, as Wikisource suggests
+p105.w278	-	गिरौ	fix	the print has this, as Wikisource suggests
+p105.w353	-	निर्मांसोदरबाहुकः	fix	the print has this, as Wikisource suggests
+p106.w42	-	=	ok	the print has what the OCR read (Wikisource: बहिर्बलि)
+p106.w200	-	=	ok	the print has what the OCR read (Wikisource: बन्दीगृहान्मया)
+p106.w204	-	क्वचित्	fix	the print has this, as Wikisource suggests
+p106.w335	-	मन्त्र	fix	the print has this, as Wikisource suggests
+p106.w379	-	यैर्दत्ताश्च	fix	the print has this, as Wikisource suggests
+p107.w81	-	ग्रहाश्चान्ये	fix	the print has this, as Wikisource suggests
+p107.w87	-	कूष्माण्डा	fix	the print has this, as Wikisource suggests
+p107.w228	-	पक्षपुटे	fix	the print has this, as Wikisource suggests
+p107.w339	-	=	ok	the print has what the OCR read (Wikisource: द्विजान्)
+p108.w102	-	ह्यनुभूताश्च	fix	the print has this, as Wikisource suggests
+p108.w120	-	पक्वरम्भाफलानि	fix	the print has this, as Wikisource suggests
+p108.w135	-	=	ok	the print has what the OCR read (Wikisource: वानरस्त्वं)
+p108.w160	-	=	ok	the print has what the OCR read (Wikisource: प्राप्तःसारसदेहोऽपि)
+p108.w185	-	कथयिष्यामि	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads कथयिष्यामि
+p108.w198	-	=	ok	the print has what the OCR read (Wikisource: धान्यङ्खारिशतं)
+p108.w211	-	भाद्वञ्चयित्वा	fix	the print has this, as Wikisource suggests
+p108.w215	-	=	ok	the print has what the OCR read (Wikisource: किंचिद्दत्त्वा)
+p108.w246	-	निरुच्छ्वासोऽभवं	fix	the print has this, as Wikisource suggests
+p108.w306	-	पुरोधाश्च	fix	the print has this, as Wikisource suggests
+p108.w308	-	=	ok	the print has what the OCR read (Wikisource: तत्वदर्शिभिः)
+p108.w345	-	=	ok	the print has what the OCR read (Wikisource: ङ्कांस्यचोरी)
+p109.w28	-	=	ok	the print has what the OCR read (Wikisource: प्राप्यामो)
+p109.w97	-	ददातीह	fix	the print has this, as Wikisource suggests
+p109.w100	-	=	ok	the print has what the OCR read (Wikisource: देशङ्कालं)
+p109.w161	-	अहमप्येवमीशानमायाबद्धो	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads अहमप्येवमीशानमायाबद्धो
+p109.w185	-	जातिस्मरोऽसि	fix	the print has this, as Wikisource suggests
+p109.w215	-	=	ok	the print has what the OCR read (Wikisource: पक्षिवानरसंवादं)
+p109.w231	-	=	ok	the print has what the OCR read (Wikisource: ब्राह्मणश्रेष्ठ)
+p109.w243	-	मयाऽऽश्चर्यं	fix	the print has this, as Wikisource suggests
+p109.w303	-	=	ok	the print has what the OCR read (Wikisource: स्तुप्रतीकारस्तस्य)
+p109.w355	-	देवद्युतिरुवाच	fix	the print has this, as Wikisource suggests
+p109.w363	-	पथिकश्चिन्तयामास	fix	the print has this, as Wikisource suggests
+p110.w33	-	ऐश्वर्यं	fix	the print has this, as Wikisource suggests
+p110.w54	-	सत्पात्रेभ्यः	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads सत्पात्रेभ्यः
+p110.w200	-	=	ok	the print has what the OCR read (Wikisource: धर्मसंदेहः)
+p110.w208	-	प्रबलं	doubt	the type is worn or looks like the OCR's reading here; Wikisource reads प्रबलं
+p111.w33	-	प्रेतत्वाद्वेणीपानीयबिन्दुभिः	fix	the print has this, as Wikisource suggests
+p111.w292	-	माघस्नानं	fix	the print has this, as Wikisource suggests
+p112.w108	-	पुण्यनद्योश्च	fix	the print has this, as Wikisource suggests
+p112.w120	-	=	ok	the print has what the OCR read (the proofreader: विमुच्यते)
+p112.w172	-	सस्नौ	fix	the print has this, as Wikisource suggests
+p112.w180	-	=	ok	the print has what the OCR read (Wikisource: ययातिर्)
+p113.w52	-	मन्त्रैश्च	fix	the print has this, as Wikisource suggests
+p113.w73	-	कुमारश्च	fix	the print has this, as Wikisource suggests
+p113.w95	-	राजन्स्नुषाः	fix	the print has this, as Wikisource suggests
+p113.w139	-	=	ok	the print has what the OCR read (Wikisource: सुरलोके)
+p113.w163	-	=	ok	the print has what the OCR read (Wikisource: यदीच्छेत्सफ)
+p113.w175	-	माघमाहात्म्ये	fix	the print has this, as Wikisource suggests
+p113.w216	-	=	ok	the print has what the OCR read (Wikisource: भवनिस्तार)
+p113.w221	-	मन्त्ररत्नं	fix	the print has this, as Wikisource suggests
+p113.w233	-	मन्त्ररत्नं	fix	the print has this, as Wikisource suggests
