@@ -1,3 +1,17 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "32e7af00",
+   "key": "1.01.007.b5",
+   "kind": "question",
+   "old": "एकदंष्ट्राय",
+   "new": null,
+   "why": "The nāmāvalī has एकदंष्ट्र where its stotram has एकदन्त, and about 200 names differ like this (रक्षोरक्षाकर against राज्यरक्षाकर, फलहस्त against फणिहस्त); which text is the authority? Keep = the nāmāvalī stays as it is; Flag with a note = follow the stotram, and a list of every difference comes next.",
+   "lists": [
+    "vakratunda-recension"
+   ],
+   "verse": "",
+   "in": "वक्रतुण्ड महागणपति सहस्रनामावलिः"
+  }
+ ]
 }

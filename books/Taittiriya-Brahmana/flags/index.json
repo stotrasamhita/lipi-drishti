@@ -1,25 +1,102 @@
 {
  "schema": "lipi-drishti/flags@1",
  "made": "2027-01-01",
- "kinds": [],
- "lists": [],
+ "kinds": [
+  {
+   "kind": "question",
+   "label": "question",
+   "about": "a place where the editor has to choose"
+  },
+  {
+   "kind": "sandhi",
+   "label": "sandhi",
+   "about": "the house conventions: avagraha, words apart, the end of a pāda"
+  },
+  {
+   "kind": "slip",
+   "label": "slip?",
+   "about": "a likely misprint or typing slip"
+  },
+  {
+   "kind": "svara",
+   "label": "svara",
+   "about": "an accent mark: missing, misplaced or impossible here"
+  }
+ ],
+ "lists": [
+  {
+   "id": "accent-end-of-word",
+   "title": "Accent differs at the end of the word, or accented against unaccented",
+   "about": "The word decodes to a different accent from most of its other places, at the last syllable or as a whole (accented here, unaccented elsewhere). Found by comparing every word of the Brāhmaṇa and Saṃhitā. Verbs, vocatives and words alike in letters explain most. Low priority."
+  },
+  {
+   "id": "accent-moved-probably-right",
+   "title": "Accent on another syllable, probably right",
+   "about": "The udātta sits on a different syllable from most other places that have the word, but there is a likely reason: a verb accented in a subordinate clause, a vocative at the start of a pāda, or a different case or word. Found by comparing every word of the text. Nearly all are right. Low priority."
+  },
+  {
+   "id": "accent-moved-unexplained",
+   "title": "Accent on another syllable, with no reason found",
+   "about": "The udātta sits on a different syllable from every other place that has the word (Brāhmaṇa and Saṃhitā), and no reason was found: not a verb accented in a subordinate clause, not a vocative, not a different word. Found by comparing every word of the text. Worth checking against the print; some will still be right."
+  },
+  {
+   "id": "avagraha-against-samhita",
+   "title": "Avagraha against the Saṃhitā: the rest",
+   "about": "Words written with a different avagraha from the Saṃhitā. The rest of this check was answered in the chat; these are the places where the Saṃhitā does not have the same passage, so the Brāhmaṇa may keep its own form. Proposal only where the case is clear."
+  },
+  {
+   "id": "avagraha-within-brahmana",
+   "title": "Avagraha missing where the Brāhmaṇa writes it elsewhere",
+   "about": "The same word is written with ऽ in its other places in the Brāhmaṇa. Found by comparing every word. Likely slips."
+  },
+  {
+   "id": "grantha-print-letters",
+   "title": "Grantha print: letters",
+   "about": "Places where the printed Grantha book has other letters than the text, and the print gives the expected word. Found by reading the print by machine and comparing; each was then looked at in the scan. Most should be real slips."
+  },
+  {
+   "id": "grantha-print-svara",
+   "title": "Grantha print: svaras",
+   "about": "Places where the svara in the printed Grantha book differs and fits the accent of the word better. Found by reading the print by machine, several times over, and comparing; each was then looked at in the scan. Most should be real, but small marks can be misread: look at the print where in doubt."
+  },
+  {
+   "id": "grantha-print-unsure",
+   "title": "Grantha print: another reading, unsure",
+   "about": "Places where the printed Grantha book reads otherwise and both readings make sense. Found by machine reading and comparison. About half may be right as they stand."
+  },
+  {
+   "id": "grantha-print-words",
+   "title": "Grantha print: words more or fewer",
+   "about": "Places where the printed Grantha book has a word more, a word fewer, or another word. Many are in the lines of opening words at the end of an anuvāka. Found by machine reading and comparison; they may be differences between editions rather than slips, so please decide from the print."
+  },
+  {
+   "id": "svara-cannot-stand",
+   "title": "Svaras that break the writing rules",
+   "about": "An independent svarita (॑ or ᳚) straight after an anudātta, or at the start of a sentence, where the syllable has no य/व glide and no vowel contraction to cause it. Found by a rule check over the whole Brāhmaṇa; the same check finds nothing wrong in the Saṃhitā. Nearly all should be typing slips."
+  },
+  {
+   "id": "unusual-accent",
+   "title": "Word accented differently elsewhere",
+   "about": "The same word has its accent on another syllable in most other places. Found by comparing every word with the Saṃhitā and the rest of the Brāhmaṇa; includes the Kāṭhaka. Nearly all are right. Low priority."
+  }
+ ],
  "lost": [],
  "volumes": [
   {
    "vol": 1,
-   "flags": 0
+   "flags": 37
   },
   {
    "vol": 2,
-   "flags": 0
+   "flags": 68
   },
   {
    "vol": 3,
-   "flags": 0
+   "flags": 65
   },
   {
    "vol": 4,
-   "flags": 0
+   "flags": 10
   }
  ],
  "outline": [

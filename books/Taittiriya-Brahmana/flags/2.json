@@ -1,3 +1,888 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "d82e29fd",
+   "key": "2.01.002.b2",
+   "kind": "svara",
+   "old": "स॑न्ति",
+   "new": null,
+   "why": "Elsewhere सन्ति॑ (8 of 9 places, 5 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-1-2-2",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "c7cc9ff7",
+   "key": "2.01.003.b9",
+   "kind": "svara",
+   "old": "प॑रि॒",
+   "new": null,
+   "why": "Elsewhere परि॑ (160 of 161 places, 119 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-1-3-9",
+   "in": "अनुवाकः ३"
+  },
+  {
+   "id": "c8b11179",
+   "key": "2.01.006.b2",
+   "kind": "svara",
+   "old": "क॒",
+   "new": null,
+   "why": "Elsewhere क (11 of 12 places, 3 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-1-6-2",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "6026a896",
+   "key": "2.01.010.b3",
+   "kind": "question",
+   "old": "शरो\\-ऽङ्गा॑रा॒ ब्रह्म॒",
+   "new": "शरो\\-ऽङ्गा॑रा॒",
+   "why": "The print has शरोऽङ्गा॑रा॒. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.1, PDF page 19, line 17.",
+   "lists": [
+    "grantha-print-words"
+   ],
+   "verse": "2-1-10-3",
+   "in": "अनुवाकः १०"
+  },
+  {
+   "id": "a765184d",
+   "key": "2.01.011.b1",
+   "kind": "sandhi",
+   "old": "नार्ति॒र्न",
+   "new": "नाऽऽर्ति॒र्न",
+   "why": "The Saṃhitā writes नाऽऽर्ति॒ for this word (न + आर्तिः), as the four places already corrected here.",
+   "lists": [
+    "avagraha-against-samhita"
+   ],
+   "verse": "2-1-11-1",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "14057f4c",
+   "key": "2.02.002.b3",
+   "kind": "sandhi",
+   "old": "सो᳚स्माथ्सृ॒ष्टो\\-ऽपा᳚क्रामत्",
+   "new": "सोऽस्माथ्सृष्टोऽपाक्रामत्",
+   "why": "Written सोऽस्माथ्सृष्टोऽपाक्रामत् in its other places in the Brāhmaṇa.",
+   "lists": [
+    "avagraha-within-brahmana"
+   ],
+   "verse": "2-2-2-3",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "4bba80c3",
+   "key": "2.02.009.b6",
+   "kind": "sandhi",
+   "old": "सो᳚न्तर्वा॑नभवत्",
+   "new": "सोऽन्तर्वानभवत्",
+   "why": "Written सोऽन्तर्वानभवत् in its other places in the Brāhmaṇa.",
+   "lists": [
+    "avagraha-within-brahmana"
+   ],
+   "verse": "2-2-9-6",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "fe1b1196",
+   "key": "2.02.009.b10",
+   "kind": "question",
+   "old": "तेऽन्नं॒",
+   "new": "तेभ्योऽन्नं॒",
+   "why": "The print has तेभ्योऽन्नं॒. Printed book, Brāhmaṇa 2.2, PDF page 21, line 8.",
+   "lists": [
+    "grantha-print-unsure"
+   ],
+   "verse": "2-2-9-10",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "14ba1eba",
+   "key": "2.02.010.b1",
+   "kind": "svara",
+   "old": "हर॑",
+   "new": null,
+   "why": "Elsewhere ह॑र॒ (3 of 4 places, 3 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-2-10-1",
+   "in": "अनुवाकः १०"
+  },
+  {
+   "id": "ad3e5a44",
+   "key": "2.03.009.b1",
+   "kind": "svara",
+   "old": "स॒म्पव॑ते",
+   "new": null,
+   "why": "Elsewhere सम्प॑वते. Elsewhere सम्प॑वते (6 times)",
+   "lists": [
+    "accent-moved-probably-right"
+   ],
+   "verse": "2-3-9-1",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "a9bf290e",
+   "key": "2.03.009.b2",
+   "kind": "svara",
+   "old": "स॒म्पव॑ते",
+   "new": null,
+   "why": "Elsewhere सम्प॑वते. Elsewhere सम्प॑वते (6 times)",
+   "lists": [
+    "accent-moved-probably-right"
+   ],
+   "verse": "2-3-9-2",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "a24a5079",
+   "key": "2.04.001.b11",
+   "kind": "svara",
+   "old": "प्रय॑न्ति॒",
+   "new": null,
+   "why": "Elsewhere प्र॒यन्ति॑. Elsewhere प्र॒यन्ति॑ (3 times)",
+   "lists": [
+    "accent-moved-probably-right"
+   ],
+   "verse": "2-4-1-10",
+   "in": "अनुवाकः १"
+  },
+  {
+   "id": "93409953",
+   "key": "2.04.001.b12",
+   "kind": "svara",
+   "old": "गो॒पा॒य",
+   "new": null,
+   "why": "Elsewhere गोपाय (7 of 9 places). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-4-1-11",
+   "in": "अनुवाकः १"
+  },
+  {
+   "id": "101739b0",
+   "key": "2.04.002.b1",
+   "kind": "svara",
+   "old": "वाचो॑",
+   "new": null,
+   "why": "The accent differs from 21 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-4-2-1",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "f34ec8ec",
+   "key": "2.04.002.b4",
+   "kind": "slip",
+   "old": "भातृ॑व्यं",
+   "new": "भ्रातृ॑व्यं",
+   "why": "The print has भ्रातृ॑व्यं. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.4, PDF page 6, line 10.",
+   "lists": [
+    "grantha-print-letters"
+   ],
+   "verse": "2-4-2-4",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "4251440e",
+   "key": "2.04.002.b5",
+   "kind": "svara",
+   "old": "यमं॑",
+   "new": null,
+   "why": "Elsewhere य॒मं.",
+   "lists": [
+    "accent-moved-unexplained"
+   ],
+   "verse": "2-4-2-5",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "59cb6e83",
+   "key": "2.04.003.b7",
+   "kind": "svara",
+   "old": "विप्रा",
+   "new": null,
+   "why": "Elsewhere विप्रा॒ (7 of 10 places, 7 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-4-3-7",
+   "in": "अनुवाकः ३"
+  },
+  {
+   "id": "71b8f7a0",
+   "key": "2.04.003.b9",
+   "kind": "svara",
+   "old": "म॒हि",
+   "new": null,
+   "why": "Elsewhere महि॒. Elsewhere महि॒ (26 times)",
+   "lists": [
+    "accent-moved-probably-right"
+   ],
+   "verse": "2-4-3-9",
+   "in": "अनुवाकः ३"
+  },
+  {
+   "id": "d8e3ab54",
+   "key": "2.04.003.b11",
+   "kind": "svara",
+   "old": "जग्मुः",
+   "new": null,
+   "why": "Elsewhere ज॒ग्मुः (3 of 4 places, 2 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-4-3-11",
+   "in": "अनुवाकः ३"
+  },
+  {
+   "id": "f0a842b0",
+   "key": "2.04.003.b12",
+   "kind": "svara",
+   "old": "अ॑व॒",
+   "new": null,
+   "why": "The accent differs from 25 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-4-3-12",
+   "in": "अनुवाकः ३"
+  },
+  {
+   "id": "41728665",
+   "key": "2.04.004.b1",
+   "kind": "svara",
+   "old": "न॒क्तं॒",
+   "new": null,
+   "why": "Elsewhere नक्तं॑ (13 of 14 places, 6 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-4-4-1",
+   "in": "अनुवाकः ४"
+  },
+  {
+   "id": "b400a163",
+   "key": "2.04.004.b4",
+   "kind": "svara",
+   "old": "देवा॑सः॒",
+   "new": null,
+   "why": "Elsewhere दे॒वासः॒. Elsewhere दे॒वासः॒ (3 times)",
+   "lists": [
+    "accent-moved-probably-right"
+   ],
+   "verse": "2-4-4-4",
+   "in": "अनुवाकः ४"
+  },
+  {
+   "id": "fff793e7",
+   "key": "2.04.005.b7",
+   "kind": "svara",
+   "old": "वि॒वेश॑",
+   "new": null,
+   "why": "Elsewhere वि॑वेश (5 of 6 places, 4 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-4-5-7",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "729e3332",
+   "key": "2.04.005.b7",
+   "kind": "svara",
+   "old": "जु॑षेथाम्",
+   "new": null,
+   "why": "Elsewhere जु॒षेथा᳚म् (4 of 5 places, 2 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-4-5-7",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "c8e9e5f0",
+   "key": "2.04.006.b2",
+   "kind": "svara",
+   "old": "वी॒हि",
+   "new": null,
+   "why": "Elsewhere वीहि॑ (7 times).",
+   "lists": [
+    "accent-moved-unexplained"
+   ],
+   "verse": "2-4-6-2",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "add05429",
+   "key": "2.04.006.b8",
+   "kind": "svara",
+   "old": "आसन्॑",
+   "new": null,
+   "why": "Elsewhere आसन् (19 of 21 places, 1 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-4-6-8",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "f98d16f9",
+   "key": "2.04.007.b7",
+   "kind": "svara",
+   "old": "पीतये",
+   "new": null,
+   "why": "Elsewhere पी॒तये᳚ (6 of 7 places, 3 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-4-7-7",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "762565e2",
+   "key": "2.04.007.b7",
+   "kind": "slip",
+   "old": "कणुहि॒",
+   "new": "कृणुहि॒",
+   "why": "The print has कृणुहि॒. Printed book, Brāhmaṇa 2.4, PDF page 23, line 18.",
+   "lists": [
+    "grantha-print-letters"
+   ],
+   "verse": "2-4-7-7",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "43b001f7",
+   "key": "2.04.007.b9",
+   "kind": "svara",
+   "old": "स॑हस्व",
+   "new": null,
+   "why": "Elsewhere सह॑स्व॒ (5 of 8 places, 5 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-4-7-9",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "6c5b0dc5",
+   "key": "2.04.008.b8",
+   "kind": "question",
+   "old": "नो॒ वृषा᳚\\-ऽस्य॒ꣳ॒शुः",
+   "new": "नः॑ प्रि॒या वृषा᳚\\-ऽस्य॒ꣳ॒शुः",
+   "why": "The print has नः॑ प्रि॒या. Printed book, Brāhmaṇa 2.4, PDF page 27, line 19.",
+   "lists": [
+    "grantha-print-words"
+   ],
+   "verse": "",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "6e3a73fd",
+   "key": "2.04.008.b8",
+   "kind": "question",
+   "old": "नः॑ प्रि॒या यद्वाग्वद॑न्ती॒",
+   "new": "नो॒ यद्वाग्वद॑न्ती॒",
+   "why": "The print has नो॒. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.4, PDF page 28, line 3.",
+   "lists": [
+    "grantha-print-words"
+   ],
+   "verse": "",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "d0a22d39",
+   "key": "2.05.001.b4",
+   "kind": "svara",
+   "old": "दि॒शः",
+   "new": null,
+   "why": "Elsewhere दिशः॑ (22 of 23 places, 12 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-5-1-3",
+   "in": "अनुवाकः १"
+  },
+  {
+   "id": "2b0a2679",
+   "key": "2.05.003.b3",
+   "kind": "svara",
+   "old": "स॒मेति॑",
+   "new": null,
+   "why": "Elsewhere समे॑ति. Elsewhere समे॑ति (6 times)",
+   "lists": [
+    "accent-moved-probably-right"
+   ],
+   "verse": "2-5-3-3",
+   "in": "अनुवाकः ३"
+  },
+  {
+   "id": "086c1fb1",
+   "key": "2.05.004.b6",
+   "kind": "slip",
+   "old": "सद॒मप्र॑यच्छन्",
+   "new": "सद॒मप्र॑युच्छन्",
+   "why": "The print has सद॒मप्र॑युच्छन्. The same phrase is written so in 2 other places of the text. Printed book, Brāhmaṇa 2.5, PDF page 7, line 11.",
+   "lists": [
+    "grantha-print-letters"
+   ],
+   "verse": "2-5-4-6",
+   "in": "अनुवाकः ४"
+  },
+  {
+   "id": "7d975a3a",
+   "key": "2.05.007.b1",
+   "kind": "svara",
+   "old": "सह॒",
+   "new": null,
+   "why": "The accent differs from 107 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-5-7-1",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "dc636629",
+   "key": "2.05.007.b4",
+   "kind": "slip",
+   "old": "रु॒पेणा॒स्मिन्",
+   "new": "रू॒पेणा॒स्मिन्",
+   "why": "The print has रू॒पेणा॒स्मिन्. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.5, PDF page 13, line 13.",
+   "lists": [
+    "grantha-print-letters"
+   ],
+   "verse": "2-5-7-4",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "9bbbe089",
+   "key": "2.05.008.b13",
+   "kind": "question",
+   "old": "पुन॒रा नो॑",
+   "new": "पुन॑र्न॒ आ नो॑",
+   "why": "The print has पुन॑र्न॒ आ नो॑. Printed book, Brāhmaṇa 2.5, PDF page 18, line 4.",
+   "lists": [
+    "grantha-print-unsure"
+   ],
+   "verse": "",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "d97b9746",
+   "key": "2.06.002.b3",
+   "kind": "svara",
+   "old": "वेदे॑न",
+   "new": null,
+   "why": "Elsewhere वे॒देन॒. Elsewhere वे॒देन॒ (4 times)",
+   "lists": [
+    "accent-moved-probably-right"
+   ],
+   "verse": "2-6-2-3",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "fefee551",
+   "key": "2.06.007.b3",
+   "kind": "svara",
+   "old": "सवा॒तरौ॒",
+   "new": "स॒वातरौ॒",
+   "why": "The print has स॒वातरौ॒. Printed book, Brāhmaṇa 2.6, PDF page 13, line 15.",
+   "lists": [
+    "grantha-print-svara"
+   ],
+   "verse": "2-6-7-3",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "c83e204d",
+   "key": "2.06.007.b5",
+   "kind": "svara",
+   "old": "धि॒यो",
+   "new": null,
+   "why": "Elsewhere धियो॒. Elsewhere धियो॒ (4 times)",
+   "lists": [
+    "accent-moved-probably-right"
+   ],
+   "verse": "2-6-7-5",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "74a0559e",
+   "key": "2.06.010.b6",
+   "kind": "svara",
+   "old": "वसु॒धेयस्य॑",
+   "new": null,
+   "why": "The accent differs from 49 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-6-10-6",
+   "in": "अनुवाकः १०"
+  },
+  {
+   "id": "74a285fc",
+   "key": "2.06.012.b1",
+   "kind": "svara",
+   "old": "ब॒र्॒\\mbox{}हिः॒ स॒प्त",
+   "new": null,
+   "why": "Elsewhere ब॒र्॒हिः (31 of 42 places, 12 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "00a511a7",
+   "key": "2.06.012.b1",
+   "kind": "question",
+   "old": "दुरो॒\\-ऽश्विना॒ नव॑",
+   "new": "दुरो॒\\-ऽश्विना॑ शु॒क्रं नव॑",
+   "why": "The print has दुरो॒ऽश्विना॑ शु॒क्रं नव॑. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.6, PDF page 23, line 11.",
+   "lists": [
+    "grantha-print-words"
+   ],
+   "verse": "",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "09bd4cbd",
+   "key": "2.06.012.b1",
+   "kind": "svara",
+   "old": "द्वाद॑श त्रयोदश",
+   "new": null,
+   "why": "Elsewhere त्रयो॑दश (3 of 4 places, 3 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "92af17b8",
+   "key": "2.06.012.b1",
+   "kind": "question",
+   "old": "त्विषि॑म॒श्विना॒ न भे॑ष॒जꣳ",
+   "new": "त्विषि॑म॒श्विना॑",
+   "why": "The print has त्विषि॑म॒श्विना॑. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.6, PDF page 23, line 15.",
+   "lists": [
+    "grantha-print-words"
+   ],
+   "verse": "",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "4bd0c6df",
+   "key": "2.06.013.b2",
+   "kind": "svara",
+   "old": "द॒धुः",
+   "new": null,
+   "why": "Elsewhere द॑धुः (15 of 16 places). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-6-13-2",
+   "in": "अनुवाकः १३"
+  },
+  {
+   "id": "9562e63a",
+   "key": "2.06.014.b6",
+   "kind": "question",
+   "old": "वषट्का॒रैर्दे॒वीस्ति॒स्रस्ति॒स्रो",
+   "new": "दे॒वीस्ति॒स्रस्ति॒स्रो",
+   "why": "The print has दे॒वीस्ति॒स्रस्ति॒स्रो. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.6, PDF page 28, line 11.",
+   "lists": [
+    "grantha-print-words"
+   ],
+   "verse": "2-6-14-6",
+   "in": "अनुवाकः १४"
+  },
+  {
+   "id": "66efa846",
+   "key": "2.06.015.b1",
+   "kind": "question",
+   "old": "स॒मिधा॒\\-ऽग्निं दे॒वं ब॒र्॒हिः",
+   "new": "होता॑ यक्षथ्स॒मिधा॒\\-ऽग्निं दे॒वं ब॒र्॒हिः",
+   "why": "The print has होता॑ यक्षथ्स॒मिधा॒ऽग्निं दे॒वं ब॒र्॒हिः. Printed book, Brāhmaṇa 2.6, PDF page 28, line 13.",
+   "lists": [
+    "grantha-print-words"
+   ],
+   "verse": "",
+   "in": "अनुवाकः १५"
+  },
+  {
+   "id": "17591b1b",
+   "key": "2.06.018.b1",
+   "kind": "question",
+   "old": "पुष्टि॒मिन्द्रं॑ द्वि॒पद॑मि॒होक्षाण॒न्न।",
+   "new": "पुष्टिं॑ द्वि॒पद॑मि॒होक्षाण॒न्न।",
+   "why": "The print has पुष्टिं॑. Printed book, Brāhmaṇa 2.6, PDF page 33, line 13.",
+   "lists": [
+    "grantha-print-words"
+   ],
+   "verse": "",
+   "in": "अनुवाकः १८"
+  },
+  {
+   "id": "fbb434a0",
+   "key": "2.06.020.b7",
+   "kind": "question",
+   "old": "सर॑स्वत्य॒ग्निम॒द्योशन्तो॒",
+   "new": "सर॑स्वत्य॒ग्निम॒द्योशन्त॑स्त्वा॒",
+   "why": "The print has सर॑स्वत्य॒ग्निम॒द्योशन्त॑स्त्वा॒. Printed book, Brāhmaṇa 2.6, PDF page 38, line 12.",
+   "lists": [
+    "grantha-print-words"
+   ],
+   "verse": "",
+   "in": "अनुवाकः २०"
+  },
+  {
+   "id": "b0575518",
+   "key": "2.06.020.b7",
+   "kind": "question",
+   "old": "बद॑रै॒रधा॑तां",
+   "new": "बद॑रै॒रधा॑ताम॒श्विना॑",
+   "why": "The print has बद॑रै॒रधा॑ताम॒श्विना॑. Printed book, Brāhmaṇa 2.6, PDF page 38, line 16.",
+   "lists": [
+    "grantha-print-words"
+   ],
+   "verse": "",
+   "in": "अनुवाकः २०"
+  },
+  {
+   "id": "347ef426",
+   "key": "2.07.011.b3",
+   "kind": "slip",
+   "old": "ए॒षः",
+   "new": "ए॒ष",
+   "why": "The print has ए॒ष. The same phrase is written so in 1 other place of the text. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.7, PDF page 12, line 9.",
+   "lists": [
+    "grantha-print-letters"
+   ],
+   "verse": "2-7-11-3",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "ddb9f618",
+   "key": "2.07.012.b2",
+   "kind": "svara",
+   "old": "धापयेते",
+   "new": null,
+   "why": "Elsewhere धा॒पये॑ते॒ (3 of 4 places, 3 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-7-12-2",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "f09aafe4",
+   "key": "2.07.013.b3",
+   "kind": "svara",
+   "old": "म॒हि",
+   "new": null,
+   "why": "Elsewhere महि॒. Elsewhere महि॒ (26 times)",
+   "lists": [
+    "accent-moved-probably-right"
+   ],
+   "verse": "2-7-13-3",
+   "in": "अनुवाकः १३"
+  },
+  {
+   "id": "5032c568",
+   "key": "2.07.015.b1",
+   "kind": "svara",
+   "old": "पित्रे",
+   "new": null,
+   "why": "Elsewhere पि॒त्रे (5 of 7 places, 2 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-7-15-1",
+   "in": "अनुवाकः १५"
+  },
+  {
+   "id": "5d91d0e8",
+   "key": "2.07.018.b1",
+   "kind": "svara",
+   "old": "सꣴ॑",
+   "new": null,
+   "why": "Elsewhere सꣴ (5 of 6 places, 5 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-7-18-1",
+   "in": "अनुवाकः १८"
+  },
+  {
+   "id": "0ebddf35",
+   "key": "2.08.002.b2",
+   "kind": "svara",
+   "old": "आदि॑त्याः॒",
+   "new": null,
+   "why": "Elsewhere आ॑दि॒त्याः. Elsewhere आ॑दि॒त्याः (5 times)",
+   "lists": [
+    "accent-moved-probably-right"
+   ],
+   "verse": "2-8-2-2",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "4a8c7526",
+   "key": "2.08.002.b3",
+   "kind": "svara",
+   "old": "आदि॑त्याः॒",
+   "new": null,
+   "why": "Elsewhere आ॑दि॒त्याः. Elsewhere आ॑दि॒त्याः (5 times)",
+   "lists": [
+    "accent-moved-probably-right"
+   ],
+   "verse": "2-8-2-3",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "397b9867",
+   "key": "2.08.005.b2",
+   "kind": "svara",
+   "old": "यं॒",
+   "new": null,
+   "why": "Elsewhere यं (135 of 137 places, 110 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-8-5-2",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "a436c198",
+   "key": "2.08.005.b3",
+   "kind": "svara",
+   "old": "रा॒यः",
+   "new": null,
+   "why": "Elsewhere रायः॒. Elsewhere रायः॒ (12 times)",
+   "lists": [
+    "accent-moved-probably-right"
+   ],
+   "verse": "2-8-5-3",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "7bc70dfb",
+   "key": "2.08.005.b4",
+   "kind": "svara",
+   "old": "धि॒यं॒",
+   "new": null,
+   "why": "Elsewhere धियं॑ (9 of 10 places, 4 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-8-5-4",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "212056ed",
+   "key": "2.08.006.b4",
+   "kind": "svara",
+   "old": "दधा॑तन॒",
+   "new": null,
+   "why": "Elsewhere दधातन (4 of 6 places, 5 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-8-6-4",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "360738e5",
+   "key": "2.08.006.b7",
+   "kind": "svara",
+   "old": "गोपा",
+   "new": null,
+   "why": "Elsewhere गो॒पा (5 of 8 places, 7 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-8-6-7",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "b8c7addd",
+   "key": "2.08.007.b3",
+   "kind": "svara",
+   "old": "हि॒मा",
+   "new": null,
+   "why": "Elsewhere हिमा᳚.",
+   "lists": [
+    "accent-moved-unexplained"
+   ],
+   "verse": "2-8-7-3",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "58aafc92",
+   "key": "2.08.007.b4",
+   "kind": "sandhi",
+   "old": "आप्रा॒",
+   "new": null,
+   "why": "The Saṃhitā writes आऽप्रा, but not in the same passage. I would keep the Brāhmaṇa's form.",
+   "lists": [
+    "avagraha-against-samhita"
+   ],
+   "verse": "2-8-7-4",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "40b0f8eb",
+   "key": "2.08.007.b9",
+   "kind": "svara",
+   "old": "अ॒ग्नीषोमा॑",
+   "new": null,
+   "why": "Elsewhere अग्नी॑षोमा॒ (7 times).",
+   "lists": [
+    "accent-moved-unexplained"
+   ],
+   "verse": "2-8-7-9",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "e4390132",
+   "key": "2.08.008.b12",
+   "kind": "svara",
+   "old": "गा॑वो",
+   "new": null,
+   "why": "Elsewhere गावो॒ (10 of 11 places, 5 in the Saṃhitā). Probably right; no proposal.",
+   "lists": [
+    "accent-end-of-word"
+   ],
+   "verse": "2-8-8-13",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "afde5145",
+   "key": "2.08.009.b10",
+   "kind": "question",
+   "old": "प्रा॒णमन्न॒न्ता",
+   "new": null,
+   "why": "The print seems to have only प्रा॒ण before न्ता सूर्या॑च॒न्द्र॒…, without मन्न॒. Please look. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.8, PDF page 30, line 7.",
+   "lists": [
+    "grantha-print-words"
+   ],
+   "verse": "",
+   "in": "अनुवाकः ९"
+  }
+ ]
 }

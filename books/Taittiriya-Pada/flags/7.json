@@ -1,3 +1,69 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "9d311d5d",
+   "key": "7.02.009.b1",
+   "kind": "svara",
+   "old": "अ॒ग्नि॒ष्टो॒मप्रा॑यणा॒ इत्यग्नि॑ष्टो॒म-प्रा॒य॒णाः॒",
+   "new": "अ॒ग्नि॒ष्टो॒मप्रा॑यणा॒ इत्य॑ग्निष्टो॒म-प्रा॒य॒णाः॒",
+   "why": "The two halves of the compound put the accent on different syllables. The proposal trusts the first half; if the first half is the wrong one, edit it.",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "7-2-9-1",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "b8f4b75c",
+   "key": "7.04.009.b1",
+   "kind": "svara",
+   "old": "उ॒प॒सद्भि॒रित्यु॑पस॒त्-भिः॒",
+   "new": "उ॒प॒सद्भि॒रित्यु॑प॒सत्-भिः॒",
+   "why": "The two halves of the compound put the accent on different syllables. The proposal trusts the first half; if the first half is the wrong one, edit it.",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "7-4-9-1",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "5af26624",
+   "key": "7.04.020.b1",
+   "kind": "svara",
+   "old": "प्र॒जा॒प॒त॒ इति॑ प्रजा-प॒ते॒",
+   "new": "प्रजा॑पत॒ इति॒ प्रजा॑-प॒ते॒",
+   "why": "4 other places have the form proposed; 1 has the one here. Often right: many are vocatives or accented verbs.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "7-4-20-1",
+   "in": "अनुवाकः २०"
+  },
+  {
+   "id": "0517028f",
+   "key": "7.05.004.b1",
+   "kind": "svara",
+   "old": "अ॒न्यद॑न्य॒दित्य॒न्यत्-अन्य॒त्॒",
+   "new": "अ॒न्यद॑न्य॒दित्य॒न्यत्-अ॒न्य॒त्॒",
+   "why": "The two halves of the compound put the accent on different syllables. The proposal trusts the first half; if the first half is the wrong one, edit it.",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "7-5-4-1",
+   "in": "अनुवाकः ४"
+  },
+  {
+   "id": "203ce5c8",
+   "key": "7.05.005.b1",
+   "kind": "svara",
+   "old": "प्रा॒त॒र॒नुवा॒कमिति॑ प्रातः-अ॒नु॒वा॒कम्",
+   "new": "प्रा॒त॒र॒नुवा॒कमिति॑ प्रातः-अ॒नुवा॒कम्",
+   "why": "The two halves of the compound put the accent on different syllables. The proposal trusts the first half; if the first half is the wrong one, edit it.",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "7-5-5-1",
+   "in": "अनुवाकः ५"
+  }
+ ]
 }

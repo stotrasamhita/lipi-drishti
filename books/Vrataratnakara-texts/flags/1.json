@@ -29,20 +29,6 @@
    "in": "सोमवती-अमावास्या-व्रत-कथा"
   },
   {
-   "id": "2cba49c1",
-   "key": "1.01.001.b8",
-   "kind": "meter",
-   "old": "अश्वत्थाम्ना निर्दग्धस्तूत्तरागर्भसम्भवः\nअतो मे द्विगुणं दुःखं पिण्डविच्छेददर्शनात्",
-   "new": null,
-   "why": "line 1 is a syllable short. · anuṣṭup: line 1 has 15 syllables (expected 16) · pattern: GGGGGGGGLGGLGLL (15) | LGGLLGGGGLGGLGLG (16) · scan p. 123: शम् ।। ५ ।। अश्वत्थामात्रनिर्दग्धस्तूत्तरागर्भसंभवः । अतो मे",
-   "row": "G1-19",
-   "lists": [
-    "G1-3"
-   ],
-   "verse": "",
-   "in": "सोमवती-अमावास्या-व्रत-कथा"
-  },
-  {
    "id": "c5cceff7",
    "key": "1.01.001.b13",
    "kind": "word",
@@ -141,15 +127,14 @@
    "in": "सोमवती-अमावास्या-व्रत-कथा"
   },
   {
-   "id": "6d6a2a8e",
+   "id": "54d40e22",
    "key": "1.01.001.b29",
-   "kind": "meter",
-   "old": "द्वारदेशमुपागत्य प्रयुयोज आशिषं तदा\nदेवस्वामिस्नुषास्सप्त समुत्थाय ससम्भ्रमम्",
-   "new": null,
-   "why": "प्रयुयोज आशिषं: hiatus, a syllable long (प्रयुयोजाशिषं?). · anuṣṭup: line 1 has 17 syllables (expected 16) · pattern: GLGLLGGGLLGLGLGLG (17) | GGGGLGGLLGGLLGLG (16) · scan p. 124: योजाशिषं तदा || २३ || देवस्वामिस्नुषास्सप्त समुत्थाय ससम्भ्रमम् ।",
-   "row": "G1-20",
+   "kind": "question",
+   "old": "प्रयुयोज आशिषं",
+   "new": "प्रयुयोजाऽऽशिषं",
+   "why": "On the old page you accepted this pāda as प्रयुयोजऽऽशिषं (verse २४), with no ā before the avagraha; the pāda needs eight syllables and a+ā is written ाऽऽ, so प्रयुयोजाऽऽशिषं looks like what you meant (the second line of the verse, स्नुषाः सप्त, is already in the text).",
    "lists": [
-    "G1-3"
+    "g1-answer-with-a-slip"
    ],
    "verse": "",
    "in": "सोमवती-अमावास्या-व्रत-कथा"
@@ -225,20 +210,6 @@
    "in": "सोमवती-अमावास्या-व्रत-कथा"
   },
   {
-   "id": "ae8c27ca",
-   "key": "1.01.001.b40",
-   "kind": "slip",
-   "old": "सस्वरम्",
-   "new": "सत्वरम्",
-   "why": "“tell me the reason quickly” (कारणं वद सत्वरम्); सस्वरम् “aloud” is possible but odd. Confirm. · scan p. 125: भूया इत्युदीर्य पुन: पुन: । आशीः प्रयुक्ता विप्रर्षे कारणं वद सस्व-",
-   "row": "G1-7",
-   "lists": [
-    "G1-1"
-   ],
-   "verse": "",
-   "in": "सोमवती-अमावास्या-व्रत-कथा"
-  },
-  {
    "id": "b8f4b258",
    "key": "1.01.001.b40",
    "kind": "word",
@@ -304,20 +275,6 @@
    "row": "G1-43",
    "lists": [
     "G1-4"
-   ],
-   "verse": "",
-   "in": "सोमवती-अमावास्या-व्रत-कथा"
-  },
-  {
-   "id": "cdec1a2d",
-   "key": "1.01.001.b50",
-   "kind": "meter",
-   "old": "का सा सोमा त्वया प्रोक्ता का जातिः कुत्र संस्थितिः\nयस्या आगमनमात्रेण भवेद्वैधव्यभञ्जनम्",
-   "new": null,
-   "why": "anuṣṭup: line 2 has 17 syllables (expected 16) · pattern: GGGGLGGGGGGGLGLG (16) | GGGLLLGGLLGGGLGLG (17) · scan p. 125: का सा सोमा त्वया प्रोक्ता का जातिः कुत्र संस्थितिः ॥ ३८ ॥ यस्या",
-   "row": "G1-21",
-   "lists": [
-    "G1-3"
    ],
    "verse": "",
    "in": "सोमवती-अमावास्या-व्रत-कथा"
@@ -421,29 +378,14 @@
    "in": "सोमवती-अमावास्या-व्रत-कथा"
   },
   {
-   "id": "f0384ea0",
+   "id": "e30864eb",
    "key": "1.01.001.b85",
    "kind": "meter",
-   "old": "एकैवाथ जगदुस्सर्वाः कृत्यमिदं हि नः\nततः कदाचिद्रजकी निभृता संस्थिता निशि",
+   "old": "कृत्यमिदं हि नः",
    "new": null,
-   "why": "line 1 is a syllable short (कृत्यमिदं हि नः). · anuṣṭup: line 1 has 15 syllables (expected 16) · pattern: GGGLLLGGGGLLGLG (15) | LGLGGLLGLLGGLGLL (16) · scan p. 127: कृत्यमिदं हि नः ॥ ततः कदाचिद्रजकी निभृता संस्थिता निशि",
-   "row": "G1-23",
+   "why": "The first line of this anuṣṭup has 15 syllables, one short (G1 row 23; printed verse ६५); check the print.",
    "lists": [
-    "G1-3"
-   ],
-   "verse": "",
-   "in": "सोमवती-अमावास्या-व्रत-कथा"
-  },
-  {
-   "id": "05730282",
-   "key": "1.01.001.b85",
-   "kind": "word",
-   "old": "कदाचिद्रजकी",
-   "new": null,
-   "why": "flag: unseen trigram रजक जकी · कदाचिद्राजकी is 6 bits likelier (suggestion कदाचिद्राजकी) · scan p. 127: कृत्यमिदं हि नः ॥ ततः कदाचिद्रजकी निभृता संस्थिता निशि",
-   "row": "G1-85",
-   "lists": [
-    "G1-5"
+    "g1-metre-carried-over"
    ],
    "verse": "",
    "in": "सोमवती-अमावास्या-व्रत-कथा"
@@ -654,20 +596,6 @@
    "row": "G1-24",
    "lists": [
     "G1-3"
-   ],
-   "verse": "",
-   "in": "सोमवती-अमावास्या-व्रत-कथा"
-  },
-  {
-   "id": "2ef8b33a",
-   "key": "1.01.001.b128",
-   "kind": "slip",
-   "old": "प्रपच्छुस्तां",
-   "new": "पप्रच्छुस्तां",
-   "why": "perfect of प्रच्छ्: पप्रच्छुः (“the daughters-in-law asked her”). · scan p. 129: तान् समासाद्य जगाम कृतकृत्यताम् । प्रणिपत्य स्नुषाः सर्वाः प्रपच्छु-",
-   "row": "G1-1",
-   "lists": [
-    "G1-1"
    ],
    "verse": "",
    "in": "सोमवती-अमावास्या-व्रत-कथा"
@@ -1331,20 +1259,6 @@
    "in": "ऋषिपञ्चमी-व्रत-कथा"
   },
   {
-   "id": "d0efa81e",
-   "key": "1.02.001.b79",
-   "kind": "slip",
-   "old": "किं करोमि शक्तोऽहं",
-   "new": "किं करोम्यशक्तोऽहं",
-   "why": "“what can I do, I am unable”: करोम्यशक्तोऽहं restores the sense and the 8th syllable (the bull speaking; line 2 of the verse is fine). · scan p. 104: किं करोमि शक्तोऽहं भारवाहोऽद्य सुस्थितः ॥",
-   "row": "G1-5",
-   "lists": [
-    "G1-1"
-   ],
-   "verse": "",
-   "in": "ऋषिपञ्चमी-व्रत-कथा"
-  },
-  {
    "id": "0e99990d",
    "key": "1.02.001.b79",
    "kind": "word",
@@ -1620,20 +1534,6 @@
    "row": "G1-113",
    "lists": [
     "G1-5"
-   ],
-   "verse": "",
-   "in": "विनायक-व्रत-कल्पः"
-  },
-  {
-   "id": "09776925",
-   "key": "1.03.001.b25",
-   "kind": "slip",
-   "old": "तन्मध्ये अष्टदलं",
-   "new": "तन्मध्येऽष्टदलं",
-   "why": "e + a: तन्मध्येऽष्टदलं; the pāda then has 8 syllables (verse २०). · scan p. 32: तन्मध्येऽदलं पद्मं यवैर्वा तण्डुलेन वा ।",
-   "row": "G1-4",
-   "lists": [
-    "G1-1"
    ],
    "verse": "",
    "in": "विनायक-व्रत-कल्पः"

@@ -1,3 +1,134 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "084e5613",
+   "key": "4.01.008.b10",
+   "kind": "svara",
+   "old": "पु॒नराकू॑त॒मागा᳚त्",
+   "new": "पुन॒राकू॑त॒मागा᳚त्",
+   "why": "The print has पुन॒राकू॑त॒मागा᳚त्. The same phrase is written so in 1 other place of the text. Printed book, Kāṭhaka 1, PDF page 8, line 16.",
+   "lists": [
+    "grantha-print-svara"
+   ],
+   "verse": "3-10-8-10",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "2d011986",
+   "key": "4.01.009.b12",
+   "kind": "svara",
+   "old": "वेद॑",
+   "new": "वे॑द",
+   "why": "The print has वे॑द. Printed book, Kāṭhaka 1, PDF page 12, line 7.",
+   "lists": [
+    "grantha-print-svara"
+   ],
+   "verse": "3-10-9-12",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "2257e933",
+   "key": "4.01.011.b2",
+   "kind": "svara",
+   "old": "है॒वैत॒मग्निꣳ",
+   "new": "है॒वैतम॒ग्निꣳ",
+   "why": "The print has है॒वैतम॒ग्निꣳ. The same phrase is written so in 1 other place of the text. Printed book, Kāṭhaka 1, PDF page 16, line 19.",
+   "lists": [
+    "grantha-print-svara"
+   ],
+   "verse": "3-10-11-2",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "2f6b5123",
+   "key": "4.02.001.b16",
+   "kind": "slip",
+   "old": "स्थ॒र्तषु॑",
+   "new": "स्थ॒र्तुषु॑",
+   "why": "The print has स्थ॒र्तुषु॑. Two separate readings of the print agree. Printed book, Kāṭhaka 2, PDF page 5, line 7.",
+   "lists": [
+    "grantha-print-letters"
+   ],
+   "verse": "3-11-1-16",
+   "in": "अनुवाकः १"
+  },
+  {
+   "id": "989a452c",
+   "key": "4.02.006.b1",
+   "kind": "svara",
+   "old": "आ॒दि॒त्यास्त॒दङ्गि॑रसश्चिन्वन्तु",
+   "new": "आ॒दि॒त्यास्तदङ्गि॑रसश्चिन्वन्तु",
+   "why": "The print has आ॒दि॒त्यास्तदङ्गि॑रसश्चिन्वन्तु. The same phrase is written so in 1 other place of the text. Printed book, Kāṭhaka 2, PDF page 11, line 17.",
+   "lists": [
+    "grantha-print-svara"
+   ],
+   "verse": "3-11-6-1",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "b0eb1e57",
+   "key": "4.02.006.b1",
+   "kind": "svara",
+   "old": "भूया॑ꣴश्चास्यग्ने",
+   "new": "भूयाꣴ॑श्चास्यग्ने",
+   "why": "The print has भूयाꣴ॑श्चास्यग्ने. The same phrase is written so in 2 other places of the text. Printed book, Kāṭhaka 2, PDF page 11, line 19.",
+   "lists": [
+    "grantha-print-svara"
+   ],
+   "verse": "3-11-6-1",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "ed00e157",
+   "key": "4.03.004.b1",
+   "kind": "svara",
+   "old": "तमिष्टिभि॒\\-रन्वै᳚च्छत्",
+   "new": "तमिष्टि॑भि॒\\-रन्वै᳚च्छत्",
+   "why": "The print has तमिष्टि॑भि॒रन्वै᳚च्छत्. The same phrase is written so in 7 other places of the text. Printed book, Kāṭhaka 3, PDF page 8, line 19.",
+   "lists": [
+    "grantha-print-svara"
+   ],
+   "verse": "3-12-4-1",
+   "in": "अनुवाकः ४"
+  },
+  {
+   "id": "93e205e7",
+   "key": "4.03.004.b6",
+   "kind": "svara",
+   "old": "प्र॒जाप॑त॒ये",
+   "new": "प्र॒जाप॑तये॒",
+   "why": "The print has प्र॒जाप॑तये॒. The same phrase is written so in 16 other places of the text. Printed book, Kāṭhaka 3, PDF page 12, line 2.",
+   "lists": [
+    "grantha-print-svara"
+   ],
+   "verse": "3-12-4-6",
+   "in": "अनुवाकः ४"
+  },
+  {
+   "id": "f9960186",
+   "key": "4.03.005.b10",
+   "kind": "svara",
+   "old": "ब्राह्म॑णं",
+   "new": null,
+   "why": "The accent differs from 34 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "3-12-5-10",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "5d17a718",
+   "key": "4.03.005.b13",
+   "kind": "svara",
+   "old": "ब्राह्म॑णम्",
+   "new": null,
+   "why": "The accent differs from 34 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "3-12-5-13",
+   "in": "अनुवाकः ५"
+  }
+ ]
 }

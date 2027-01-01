@@ -2591,43 +2591,14 @@
    "in": "षोडशोपचार-पूजा"
   },
   {
-   "id": "924da8b5",
+   "id": "7c67ab02",
    "key": "2.04.004.b5",
    "kind": "meter",
-   "old": "अर्घ्यं गृहाण भगवन्न् अच्युतानन्त केशव\nअक्षतादिसमायुक्तम् अर्घ्यं देहि मे पदम्",
+   "old": "अर्घ्यं देहि मे पदम्",
    "new": null,
-   "why": "अर्घ्यं देहि मे पदम् is a syllable short. · anuṣṭup: line 2 has 15 syllables (expected 16) · pattern: GGLGLLLGGLGGLGLL (16) | GLGLLGGLGGGLGLG (15) · scan p. 225: अर्घ्यं गृहाण भगवन्नच्युतानन्त केशव ।",
-   "row": "G1-37",
+   "why": "The second line has 15 syllables, one short (G1 row 37); check the print.",
    "lists": [
-    "G1-3"
-   ],
-   "verse": "",
-   "in": "षोडशोपचार-पूजा"
-  },
-  {
-   "id": "8696ddec",
-   "key": "2.04.004.b5",
-   "kind": "slip",
-   "old": "भगवन्न् अच्युतानन्त",
-   "new": "भगवन्नच्युतानन्त",
-   "why": "न doubled before a vowel stays joined (house rule, as प्रहसन्निव); a lone भगवन्न् is not a word. · scan p. 225: अर्घ्यं गृहाण भगवन्नच्युतानन्त केशव ।",
-   "row": "G1-3",
-   "lists": [
-    "G1-1"
-   ],
-   "verse": "",
-   "in": "षोडशोपचार-पूजा"
-  },
-  {
-   "id": "bf4bd5a0",
-   "key": "2.04.004.b5",
-   "kind": "word",
-   "old": "भगवन्न्",
-   "new": null,
-   "why": "flag: भगवन्न is 6 bits likelier · one edit from भगवन्न (×77) (suggestion भगवन्न) · scan p. 225: अर्घ्यं गृहाण भगवन्नच्युतानन्त केशव ।",
-   "row": "G1-162",
-   "lists": [
-    "G1-5"
+    "g1-metre-carried-over"
    ],
    "verse": "",
    "in": "षोडशोपचार-पूजा"
@@ -3081,20 +3052,6 @@
    "in": "उत्तराङ्ग-पूजा"
   },
   {
-   "id": "6a32c9d3",
-   "key": "2.05.004.b17",
-   "kind": "slip",
-   "old": "पिवामि",
-   "new": "पिबामि",
-   "why": "पिबामि (पा, “I drink”); व for ब. · scan p. 113: पिवामि कृपया देहि पुत्रभाग्यं फणीश्वर ||",
-   "row": "G1-2",
-   "lists": [
-    "G1-1"
-   ],
-   "verse": "",
-   "in": "उत्तराङ्ग-पूजा"
-  },
-  {
    "id": "96298147",
    "key": "2.05.004.b22",
    "kind": "word",
@@ -3160,20 +3117,6 @@
    "row": "G1-243",
    "lists": [
     "G1-5"
-   ],
-   "verse": "",
-   "in": "स्नानम्"
-  },
-  {
-   "id": "ad4ff198",
-   "key": "2.06.002.b5",
-   "kind": "slip",
-   "old": "सप्तसप्तिप्रिय सप्तलोकप्रदीपन\nसप्तमीसहित देव गृहाणार्घ्यं दिवाकर",
-   "new": "सप्तसप्तिवह प्रीत सप्तलोकप्रदीपन\nसप्तमीसहितो देव गृहाणार्घ्यं दिवाकर",
-   "why": "the print (OCR सप्तसप्तिवप्रीत … सप्तमीसहितो देव): सप्तसप्तिवह प्रीत, “borne by seven horses, pleased”; the file has सप्तसप्तिप्रिय, two syllables short, and सहित. · scan p. 242: सप्तमीसहितो देव गृहाणार्घ्यं दिवाकर ||",
-   "row": "G1-6",
-   "lists": [
-    "G1-1"
    ],
    "verse": "",
    "in": "स्नानम्"

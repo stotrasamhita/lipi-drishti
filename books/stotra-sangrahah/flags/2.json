@@ -1,3 +1,17 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "1da0c190",
+   "key": "2.01.017.b40",
+   "kind": "slip",
+   "old": "कृष्णसायुज्यमाप्युनात्",
+   "new": "कृष्णसायुज्यमाप्नुयात्",
+   "why": "आप्नुयात्, “would attain”, with two letters exchanged.",
+   "lists": [
+    "misspellings"
+   ],
+   "verse": "",
+   "in": "कृष्णाष्टोत्तरशतनामस्तोत्रम्"
+  }
+ ]
 }

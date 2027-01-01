@@ -27,6 +27,45 @@
    "in": "चतुर्दशोऽध्यायः"
   },
   {
+   "id": "8d5a875f",
+   "key": "10.01.016.b40",
+   "kind": "meter",
+   "old": "तवाङ्घ्रिरेणुस्पर्शाधिकारः",
+   "new": "तवाङ्घ्रिरेणुस्परशाधिकारः",
+   "why": "The print is a syllable short; the GRETIL text has स्परशाधिकारः.",
+   "lists": [
+    "metre-sparsha"
+   ],
+   "verse": "10-16-36",
+   "in": "षोडशोऽध्यायः"
+  },
+  {
+   "id": "44e0b0d7",
+   "key": "10.01.021.b20",
+   "kind": "meter",
+   "old": "रामकृष्णचरणस्पर्शप्रमोदः",
+   "new": "रामकृष्णचरणस्परशप्रमोदः",
+   "why": "The print is a syllable short; the GRETIL text has स्परशप्रमोदः.",
+   "lists": [
+    "metre-sparsha"
+   ],
+   "verse": "10-21-18",
+   "in": "एकविंशोऽध्यायः"
+  },
+  {
+   "id": "d1d09b1f",
+   "key": "10.01.033.b23",
+   "kind": "meter",
+   "old": "तत्कररुहस्पर्शप्रमोदाः",
+   "new": "तत्कररुहस्परशप्रमोदाः",
+   "why": "The same words and the same missing syllable as 10.21.18; not compared with another text.",
+   "lists": [
+    "metre-sparsha"
+   ],
+   "verse": "10-33-22",
+   "in": "त्रयस्त्रिंशोऽध्यायः"
+  },
+  {
    "id": "9b5ec431",
    "key": "10.01.051.b65",
    "kind": "sandhi",
@@ -89,6 +128,19 @@
     "notes"
    ],
    "verse": "10-90-17",
+   "in": "नवतितमोऽध्यायः"
+  },
+  {
+   "id": "6f427ab2",
+   "key": "10.01.090.b25",
+   "kind": "meter",
+   "old": "शुष्यद्ध्रदाः कर्शिता",
+   "new": "शुष्यद्ध्रदाः करशिता",
+   "why": "The print is a syllable short; the GRETIL text has करशिता.",
+   "lists": [
+    "metre-sparsha"
+   ],
+   "verse": "10-90-23",
    "in": "नवतितमोऽध्यायः"
   }
  ]

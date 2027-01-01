@@ -3,6 +3,11 @@
  "made": "2027-01-01",
  "kinds": [
   {
+   "kind": "question",
+   "label": "question",
+   "about": "a place where the editor has to choose"
+  },
+  {
    "kind": "slip",
    "label": "slip?",
    "about": "a likely misprint or typing slip"
@@ -19,6 +24,16 @@
   }
  ],
  "lists": [
+  {
+   "id": "g1-answer-with-a-slip",
+   "title": "Round G1: an answer typed with a slip",
+   "about": "Answers from the old claude.ai page of round G1 (November 2026) were read back on 2027-01-01. Ten of its twelve corrections are in the text now, and all 17 from H1; the other G1 row held back (8, उपायं, which row 78 contradicts) is still in the G1 list. This one had a typing slip, so it was held back rather than guessed. The metre count and the house rule are certain; what you meant is the question."
+  },
+  {
+   "id": "g1-metre-carried-over",
+   "title": "Round G1: two metre questions carried over",
+   "about": "Two G1 metre questions (rows 23 and 37) that were never answered. Each verse had a correction in its other line on 2027-01-01, so the round's row no longer matches the text; the question is asked again here, unchanged. The syllable counts come from the metre checker and are reliable; the fix needs the print."
+  },
   {
    "id": "G1-1",
    "title": "Clear slips: fix proposed",
@@ -46,17 +61,31 @@
   }
  ],
  "lost": [
+  "G1-1 kathas/amavasya-somavara-vratam/amavasya-somavara-vrata-katha.tex:449 'प्रपच्छुस्तां'",
+  "G1-2 pujas/shukla-shashthi-puja.tex:238 'पिवामि'",
+  "G1-3 pujas/akhanda-deepa-puja.tex:119 'भगवन्न् अच्युतानन्त'",
+  "G1-4 kathas/chaturthi/vrataratnakara/vinayaka-vrata-kalpa.tex:87 'तन्मध्ये अष्टदलं'",
+  "G1-5 kathas/rishi-panchami/rishi-panchami-vrata-katha.tex:286 'किं करोमि शक्तोऽहं'",
+  "G1-6 pujas/ratha-saptami-snana.tex:24 'सप्तसप्तिप्रिय सप्तलोकप्रदीपन\\nसप्तमीसहित देव गृहाणार्घ्यं दिवाकर'",
+  "G1-7 kathas/amavasya-somavara-vratam/amavasya-somavara-vrata-katha.tex:144 'सस्वरम्'",
+  "G1-19 kathas/amavasya-somavara-vratam/amavasya-somavara-vrata-katha.tex:27 'अश्वत्थाम्ना निर्दग्धस्तूत्तरागर्भसम्भवः\\nअतो मे द्विगुणं दुःखं पिण्डविच्छेददर्शनात्'",
+  "G1-20 kathas/amavasya-somavara-vratam/amavasya-somavara-vrata-katha.tex:104 'द्वारदेशमुपागत्य प्रयुयोज आशिषं तदा\\nदेवस्वामिस्नुषास्सप्त समुत्थाय ससम्भ्रमम्'",
+  "G1-21 kathas/amavasya-somavara-vratam/amavasya-somavara-vrata-katha.tex:176 'का सा सोमा त्वया प्रोक्ता का जातिः कुत्र संस्थितिः\\nयस्या आगमनमात्रेण भवेद्वैधव्यभञ्जनम्'",
+  "G1-23 kathas/amavasya-somavara-vratam/amavasya-somavara-vrata-katha.tex:297 'एकैवाथ जगदुस्सर्वाः कृत्यमिदं हि नः\\nततः कदाचिद्रजकी निभृता संस्थिता निशि'",
   "G1-31 kathas/rishi-panchami/rishi-panchami-vrata-katha.tex:88 'तदा तया सखीसङ्घातं दृष्ट्वाऽवमानितम्\\nदृष्टव्रतप्रभावेन जाता द्विजकुलेऽमले'",
-  "G1-53 kathas/chaturthi/vrataratnakara/vinayaka-vrata-kalpa.tex:86 'कारयेत्ततः'"
+  "G1-37 pujas/akhanda-deepa-puja.tex:119 'अर्घ्यं गृहाण भगवन्न् अच्युतानन्त केशव\\nअक्षतादिसमायुक्तम् अर्घ्यं देहि मे पदम्'",
+  "G1-53 kathas/chaturthi/vrataratnakara/vinayaka-vrata-kalpa.tex:86 'कारयेत्ततः'",
+  "G1-85 kathas/amavasya-somavara-vratam/amavasya-somavara-vrata-katha.tex:298 'कदाचिद्रजकी'",
+  "G1-162 pujas/akhanda-deepa-puja.tex:119 'भगवन्न्'"
  ],
  "volumes": [
   {
    "vol": 1,
-   "flags": 126
+   "flags": 119
   },
   {
    "vol": 2,
-   "flags": 231
+   "flags": 227
   }
  ],
  "outline": [

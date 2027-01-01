@@ -1,3 +1,43 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "bfab8d0d",
+   "key": "2.01.001.b13",
+   "kind": "question",
+   "old": "कन्दर्प-जनकापाङ्ग-वीक्षणायै",
+   "new": null,
+   "why": "120 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?",
+   "lists": [
+    "hyphens-in-names"
+   ],
+   "verse": "",
+   "in": "ललितात्रिशतीनामावलिः"
+  },
+  {
+   "id": "5d3a94ed",
+   "key": "2.01.002.b1",
+   "kind": "question",
+   "old": "हिर॑ण्यबाहवे॒",
+   "new": null,
+   "why": "Not in the book now: should it come in, and is the Rudra-praśna of vedamantra-book its stotra, to be printed with it?",
+   "lists": [
+    "book-plan"
+   ],
+   "verse": "",
+   "in": "श्रीरुद्रनाम त्रिशती"
+  },
+  {
+   "id": "481879cf",
+   "key": "2.01.003.b1",
+   "kind": "question",
+   "old": "हिर॑ण्यबाहवे॒",
+   "new": null,
+   "why": "Not in the book now (the compact layout of the Rudra Triśatī, used by puja-vidhanam): should it come in as well, or only one of the two?",
+   "lists": [
+    "book-plan"
+   ],
+   "verse": "",
+   "in": "श्रीरुद्रनाम त्रिशती"
+  }
+ ]
 }

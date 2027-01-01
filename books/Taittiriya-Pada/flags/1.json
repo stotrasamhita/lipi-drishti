@@ -1,3 +1,199 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "06e33ff9",
+   "key": "1.01.012.b1",
+   "kind": "svara",
+   "old": "उप॑भृ॒दित्युप॑-भृ॒त्॒",
+   "new": "उ॒प॒भृदित्यु॑प-भृत्",
+   "why": "4 other places have the form proposed; 1 has the one here. Often right: many are vocatives or accented verbs.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "1-1-12-1",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "ecb8ac4e",
+   "key": "1.02.001.b1",
+   "kind": "svara",
+   "old": "घृ॒त॒पुव॒ इति॑ घृत-पु॒वः॒",
+   "new": "घृ॒त॒पुव॒ इति॑ घृत-पुवः॑",
+   "why": "The two halves of the compound put the accent on different syllables. The proposal trusts the first half; if the first half is the wrong one, edit it.",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "1-2-1-1",
+   "in": "अनुवाकः १"
+  },
+  {
+   "id": "0a4d8805",
+   "key": "1.02.001.b2",
+   "kind": "svara",
+   "old": "द्यावा॑पृथिवी॒ इति॒ द्यावा॑-पृ॒थि॒वी॒",
+   "new": "द्यावा॑पृथि॒वी इति॒ द्यावा॑-पृ॒थि॒वी",
+   "why": "43 other places have the form proposed; 1 has the one here. Often right: many are vocatives or accented verbs.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "1-2-1-2",
+   "in": "अनुवाकः १"
+  },
+  {
+   "id": "be7e9fc3",
+   "key": "1.04.009.b1",
+   "kind": "svara",
+   "old": "ब॒र्हि॒षद॒मिति॑ बर्हि-स॒द॑म्",
+   "new": "ब॒र्हि॒षद॒मिति॑ बर्हि-सद॑म्",
+   "why": "The two halves of the compound put the accent on different syllables. The proposal trusts the first half; if the first half is the wrong one, edit it.",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "1-4-9-1",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "8e4fd3dc",
+   "key": "1.04.021.b1",
+   "kind": "svara",
+   "old": "च॒र्ष॒णि॒प्रा इति चर्षणि-प्राः",
+   "new": "च॒र्ष॒णि॒प्रा इति॑ चर्षणि-प्राः",
+   "why": "the ति of इति always carries a mark; here it has none",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "1-4-21-1",
+   "in": "अनुवाकः २१"
+  },
+  {
+   "id": "1820c8ac",
+   "key": "1.04.021.b1",
+   "kind": "svara",
+   "old": "सुकृ॑त॒ इति॒ सु-कृ॒तः॒",
+   "new": "सु॒कृत॒ इति॑ सु-कृतः॑",
+   "why": "7 other places have the form proposed; 1 has the one here. Often right: many are vocatives or accented verbs.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "1-4-21-1",
+   "in": "अनुवाकः २१"
+  },
+  {
+   "id": "418c35e9",
+   "key": "1.04.022.b1",
+   "kind": "svara",
+   "old": "व॒रि॒वो॒वित्त॒रेति॑ वरिवोवि॒त्-त॒रा॒",
+   "new": "व॒रि॒वो॒वित्त॒रेति॑ वरिवो॒वित्-त॒रा॒",
+   "why": "The two halves of the compound put the accent on different syllables. The proposal trusts the first half; if the first half is the wrong one, edit it.",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "1-4-22-1",
+   "in": "अनुवाकः २२"
+  },
+  {
+   "id": "4e77b600",
+   "key": "1.04.046.b2",
+   "kind": "svara",
+   "old": "स्याम॑",
+   "new": "स्या॒म॒",
+   "why": "28 other places have the form proposed; 1 has the one here. Often right: many are vocatives or accented verbs.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "1-4-46-2",
+   "in": "अनुवाकः ४६"
+  },
+  {
+   "id": "8cc5bf01",
+   "key": "1.06.007.b1",
+   "kind": "svara",
+   "old": "स॒मृ॒त॒य॒ज्ञा इति समृत-य॒ज्ञाः",
+   "new": "स॒मृ॒त॒य॒ज्ञा इति॑ समृत-य॒ज्ञाः",
+   "why": "the ति of इति always carries a mark; here it has none",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "1-6-7-1",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "cb8ee251",
+   "key": "1.07.006.b6",
+   "kind": "svara",
+   "old": "अ॒प्र॒ति॒ष्ठा॒न इत्यप्र॑ति-स्था॒नः",
+   "new": "अ॒प्र॒ति॒ष्ठा॒न इत्य॑प्रति-स्था॒नः",
+   "why": "The two halves of the compound put the accent on different syllables. The proposal trusts the first half; if the first half is the wrong one, edit it.",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "1-7-6-6",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "fea31444",
+   "key": "1.08.004.b1",
+   "kind": "svara",
+   "old": "सा॒न्त॒प॒नेभ्य॒ इति॒ साम्-त॒प॒नेभ्यः॑",
+   "new": "सा॒न्त॒प॒नेभ्य॒ इति॑ साम्-त॒प॒नेभ्यः॑",
+   "why": "The two halves of the compound put the accent on different syllables. The proposal trusts the first half; if the first half is the wrong one, edit it.",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "1-8-4-1",
+   "in": "अनुवाकः ४"
+  },
+  {
+   "id": "ca24148f",
+   "key": "1.08.006.b1",
+   "kind": "svara",
+   "old": "प्र॒ति॒पूरु॒षमिति॑ प्रति-पू॒रु॒षम्",
+   "new": "प्र॒ति॒पूरु॒षमिति॑ प्रति-पूरु॒षम्",
+   "why": "The two halves of the compound put the accent on different syllables. The proposal trusts the first half; if the first half is the wrong one, edit it.",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "1-8-6-1",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "1145b1b3",
+   "key": "1.08.010.b1",
+   "kind": "svara",
+   "old": "म॒हाव्री॑हीणा॒मिति॑ महा-व्री॒ही॒णा॒म्॒",
+   "new": "म॒हाव्री॑हीणा॒मिति॑ म॒हा-व्री॒ही॒णा॒म्॒",
+   "why": "The two halves of the compound put the accent on different syllables. The proposal trusts the first half; if the first half is the wrong one, edit it.",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "1-8-10-1",
+   "in": "अनुवाकः १०"
+  },
+  {
+   "id": "8d16e98c",
+   "key": "1.08.016.b2",
+   "kind": "svara",
+   "old": "स॒त्यध॒र्मेति॒ स॒त्य-ध॒र्मा॒",
+   "new": "स॒त्यध॒र्मेति॑ स॒त्य-ध॒र्मा॒",
+   "why": "marks that cannot be read; the suggestion trusts the first half",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "1-8-16-2",
+   "in": "अनुवाकः १६"
+  },
+  {
+   "id": "67b6201f",
+   "key": "1.08.021.b1",
+   "kind": "svara",
+   "old": "पु॒नातु॑",
+   "new": "पु॒ना॒तु॒",
+   "why": "10 other places have the form proposed; 1 has the one here. Often right: many are vocatives or accented verbs.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "1-8-21-1",
+   "in": "अनुवाकः २१"
+  }
+ ]
 }

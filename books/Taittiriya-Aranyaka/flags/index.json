@@ -1,13 +1,60 @@
 {
  "schema": "lipi-drishti/flags@1",
  "made": "2027-01-01",
- "kinds": [],
- "lists": [],
+ "kinds": [
+  {
+   "kind": "question",
+   "label": "question",
+   "about": "a place where the editor has to choose"
+  },
+  {
+   "kind": "slip",
+   "label": "slip?",
+   "about": "a likely misprint or typing slip"
+  },
+  {
+   "kind": "svara",
+   "label": "svara",
+   "about": "an accent mark: missing, misplaced or impossible here"
+  }
+ ],
+ "lists": [
+  {
+   "id": "grantha-print-letters",
+   "title": "Grantha print: letters",
+   "about": "Places where the printed Grantha book has other letters than the text, and the print gives the expected word. Found by reading the print by machine and comparing; each was then looked at in the scan. Most should be real slips."
+  },
+  {
+   "id": "grantha-print-svara",
+   "title": "Grantha print: svaras",
+   "about": "Places where the svara in the printed Grantha book differs and fits the accent of the word better. Found by reading the print by machine, several times over, and comparing; each was then looked at in the scan. Most should be real, but small marks can be misread: look at the print where in doubt."
+  },
+  {
+   "id": "grantha-print-unsure",
+   "title": "Grantha print: another reading, unsure",
+   "about": "Places where the printed Grantha book reads otherwise and both readings make sense. Found by machine reading and comparison. About half may be right as they stand."
+  },
+  {
+   "id": "join-to-choose",
+   "title": "A join to choose",
+   "about": "One place where the svara marks and the joined letters do not fit each other."
+  },
+  {
+   "id": "unusual-accent",
+   "title": "Word accented differently elsewhere",
+   "about": "The same word is accented differently in most other places. Found by comparing with the Saṃhitā and Brāhmaṇa. Nearly all are right. The Aruṇa and Mahānārāyaṇa praśnas are not checked: their svaras follow other habits. Low priority."
+  },
+  {
+   "id": "unusual-marks",
+   "title": "Marks that do not follow the usual rules",
+   "about": "The marks do not follow the usual writing rules. It may be the habit of the recitation rather than a slip. Low priority."
+  }
+ ],
  "lost": [],
  "volumes": [
   {
    "vol": 1,
-   "flags": 0
+   "flags": 62
   }
  ],
  "outline": [

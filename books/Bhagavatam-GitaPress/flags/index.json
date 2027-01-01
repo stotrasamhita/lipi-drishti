@@ -16,6 +16,11 @@
    "kind": "slip",
    "label": "slip?",
    "about": "a likely misprint or typing slip"
+  },
+  {
+   "kind": "meter",
+   "label": "metre",
+   "about": "the line does not scan"
   }
  ],
  "lists": [
@@ -23,6 +28,11 @@
    "id": "notes",
    "title": "Places the verse sync held back",
    "about": "The stotra books and the full text read differently here, and the conventions do not settle it."
+  },
+  {
+   "id": "metre-sparsha",
+   "title": "A syllable short: स्पर्श and कर्शित",
+   "about": "Lines one syllable short of their metre in the Gita Press print, where the longer form स्परश or करशित would fill it. Found while making the stotra book, and by searching for the same words; the print is clear, so Keep is a fair answer."
   }
  ],
  "lost": [],
@@ -65,7 +75,7 @@
   },
   {
    "vol": 10,
-   "flags": 7
+   "flags": 11
   },
   {
    "vol": 11,

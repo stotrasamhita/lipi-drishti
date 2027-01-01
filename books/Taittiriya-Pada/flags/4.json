@@ -1,3 +1,121 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "4b5f2913",
+   "key": "4.02.005.b5",
+   "kind": "svara",
+   "old": "स॒त्यध॒र्मेति॒ स॒त्य-ध॒र्मा॒",
+   "new": "स॒त्यध॒र्मेति॑ स॒त्य-ध॒र्मा॒",
+   "why": "marks that cannot be read; the suggestion trusts the first half",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "4-2-5-5",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "78bfa35f",
+   "key": "4.02.007.b1",
+   "kind": "svara",
+   "old": "स॒त्यध॒र्मेति॒ स॒त्य-ध॒र्मा॒",
+   "new": "स॒त्यध॒र्मेति॑ स॒त्य-ध॒र्मा॒",
+   "why": "marks that cannot be read; the suggestion trusts the first half",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "4-2-7-1",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "0593b3c0",
+   "key": "4.02.007.b4",
+   "kind": "svara",
+   "old": "स॒ङ्ग॒थ इति सम्-ग॒थे",
+   "new": "स॒ङ्ग॒थ इति॑ सम्-ग॒थे",
+   "why": "the ति of इति always carries a mark; here it has none",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "4-2-7-4",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "b384bd9f",
+   "key": "4.04.004.b6",
+   "kind": "svara",
+   "old": "हव्य॑वा॒डिति॒ हव्य॑-वा॒ट्॒",
+   "new": "ह॒व्य॒वाडिति॑ हव्य-वाट्",
+   "why": "5 other places have the form proposed; 1 has the one here. Often right: many are vocatives or accented verbs.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "4-4-4-6",
+   "in": "अनुवाकः ४"
+  },
+  {
+   "id": "422d8444",
+   "key": "4.06.004.b2",
+   "kind": "svara",
+   "old": "स॒जा॒ता॒ इति॑ स-जा॒ताः॒",
+   "new": "स॒जा॒ता इति॑ स-जा॒ताः",
+   "why": "9 other places have the form proposed; 1 has the one here. Often right: many are vocatives or accented verbs.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "4-6-4-2",
+   "in": "अनुवाकः ४"
+  },
+  {
+   "id": "00779809",
+   "key": "4.06.004.b3",
+   "kind": "svara",
+   "old": "दु॒श्च्य॒व॒न इति दुः-च्य॒व॒नः",
+   "new": "दु॒श्च्य॒व॒न इति॑ दुः-च्य॒व॒नः",
+   "why": "the ति of इति always carries a mark; here it has none",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "4-6-4-3",
+   "in": "अनुवाकः ४"
+  },
+  {
+   "id": "26009298",
+   "key": "4.06.006.b6",
+   "kind": "svara",
+   "old": "आवृ॑त॒मित्या-वृ॒त॒म्॒",
+   "new": "आ॒वृत॒मित्या॑-वृत॑म्",
+   "why": "6 other places have the form proposed; 1 has the one here. Often right: many are vocatives or accented verbs.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "4-6-6-6",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "5d75eaca",
+   "key": "4.07.015.b2",
+   "kind": "svara",
+   "old": "स॒त्यध॒र्मेति॒ स॒त्य-ध॒र्मा॒",
+   "new": "स॒त्यध॒र्मेति॑ स॒त्य-ध॒र्मा॒",
+   "why": "marks that cannot be read; the suggestion trusts the first half",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "4-7-15-2",
+   "in": "अनुवाकः १५"
+  },
+  {
+   "id": "a3d93d76",
+   "key": "4.07.015.b3",
+   "kind": "svara",
+   "old": "सु॒यमेभि॒रिति॑ सु-यमे॑भिः",
+   "new": "सु॒यमेभि॒रिति॑ सु-यमेभिः॑",
+   "why": "The two halves of the compound put the accent on different syllables. The proposal trusts the first half; if the first half is the wrong one, edit it.",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "4-7-15-3",
+   "in": "अनुवाकः १५"
+  }
+ ]
 }

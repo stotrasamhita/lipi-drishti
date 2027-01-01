@@ -1,3 +1,147 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "dac9fa3d",
+   "key": "3.01.007.b1",
+   "kind": "svara",
+   "old": "प्रा॒त॒र॒नुवा॒कादिति॑ प्रातः-अ॒नु॒वा॒कात्",
+   "new": "प्रा॒त॒र॒नुवा॒कादिति॑ प्रातः-अ॒नुवा॒कात्",
+   "why": "The two halves of the compound put the accent on different syllables. The proposal trusts the first half; if the first half is the wrong one, edit it.",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "3-1-7-1",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "a96139eb",
+   "key": "3.01.007.b1",
+   "kind": "svara",
+   "old": "प्राणा॑पाना॒विति॒ प्राण॑-अ॒पा॒नौ॒",
+   "new": "प्रा॒णा॒पा॒नाविति॑ प्राण-अ॒पा॒नौ",
+   "why": "30 other places have the form proposed; 1 has the one here. Often right: many are vocatives or accented verbs.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "3-1-7-1",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "1773ca1f",
+   "key": "3.01.007.b1",
+   "kind": "svara",
+   "old": "प्रा॒णा॒पा॒नाविति॑ प्राण-अ॒पा॒नौ॒",
+   "new": "प्रा॒णा॒पा॒नाविति॑ प्राण-अ॒पा॒नौ",
+   "why": "30 other places have the form proposed; 1 has the one here. Often right: many are vocatives or accented verbs.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "3-1-7-1",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "4eafd674",
+   "key": "3.01.011.b8",
+   "kind": "svara",
+   "old": "अ॒प्न॒वा॒न॒वदित्यप्न॑वान-वत्",
+   "new": "अ॒प्न॒वा॒न॒वदित्य॑प्नवान-वत्",
+   "why": "The two halves of the compound put the accent on different syllables. The proposal trusts the first half; if the first half is the wrong one, edit it.",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "3-1-11-8",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "cc3f1139",
+   "key": "3.02.002.b2",
+   "kind": "svara",
+   "old": "ति॒रो॒धायेति तिरः-धाय॑",
+   "new": "ति॒रो॒धायेति॑ तिरः-धाय॑",
+   "why": "the ति of इति always carries a mark; here it has none",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "3-2-2-2",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "3d4caf0c",
+   "key": "3.02.005.b3",
+   "kind": "svara",
+   "old": "आ॒दि॒त्य॒व॑द्गण॒स्येत्या॑दि॒त्यव॑त्-ग॒ण॒स्य॒",
+   "new": "आ॒दि॒त्य॒व॑द्गण॒स्येत्या॑दित्य॒व॑त्-ग॒ण॒स्य॒",
+   "why": "The two halves of the compound put the accent on different syllables. The proposal trusts the first half; if the first half is the wrong one, edit it.",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "3-2-5-3",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "436a5123",
+   "key": "3.02.005.b3",
+   "kind": "svara",
+   "old": "स॒ङ्ग॒थ इति सम्-ग॒थे",
+   "new": "स॒ङ्ग॒थ इति॑ सम्-ग॒थे",
+   "why": "the ति of इति always carries a mark; here it has none",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "3-2-5-3",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "17bfbc22",
+   "key": "3.02.009.b2",
+   "kind": "svara",
+   "old": "स॒प्तप॒देति॑ सप्त-प॒दा॒",
+   "new": "स॒प्तप॒देति॑ स॒प्त-प॒दा॒",
+   "why": "The two halves of the compound put the accent on different syllables. The proposal trusts the first half; if the first half is the wrong one, edit it.",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "3-2-9-2",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "89b2623e",
+   "key": "3.02.009.b4",
+   "kind": "svara",
+   "old": "स॒प्तप॒देति॑ सप्त-प॒दा॒",
+   "new": "स॒प्तप॒देति॑ स॒प्त-प॒दा॒",
+   "why": "The two halves of the compound put the accent on different syllables. The proposal trusts the first half; if the first half is the wrong one, edit it.",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "3-2-9-4",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "9f28978e",
+   "key": "3.02.010.b2",
+   "kind": "svara",
+   "old": "मि॒त्रा॒व॒रु॒णा॒विति॑ मित्रा-व॒रु॒णौ॒",
+   "new": "मि॒त्रावरु॑णा॒विति॑ मि॒त्रा-वरु॑णौ",
+   "why": "19 other places have the form proposed; 1 has the one here. Often right: many are vocatives or accented verbs.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "3-2-10-2",
+   "in": "अनुवाकः १०"
+  },
+  {
+   "id": "d2c5385c",
+   "key": "3.04.010.b4",
+   "kind": "svara",
+   "old": "पु॒रो॒नु॒वा॒क्या॑मिति पुरः-अ॒नु॒वा॒क्या॑म्",
+   "new": "पु॒रो॒नु॒वा॒क्या॑मिति॑ पुरः-अ॒नु॒वा॒क्या॑म्",
+   "why": "the ति of इति always carries a mark; here it has none",
+   "lists": [
+    "compound-halves"
+   ],
+   "verse": "3-4-10-4",
+   "in": "अनुवाकः १०"
+  }
+ ]
 }

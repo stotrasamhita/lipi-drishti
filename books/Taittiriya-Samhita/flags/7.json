@@ -1,3 +1,446 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "7e9fdc17",
+   "key": "7.01.005.b7",
+   "kind": "svara",
+   "old": "द्विभा॑गं ब्र॒ह्मणे॒ तृती॑यम॒ग्नीध॑ ऐ॒न्द्रो वै",
+   "new": null,
+   "why": "The pada has तृ॒तीय॑म् (तृ॒तीय॑म्): first vowel: pada udātta, saṃhitā anudātta; mid vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "7-1-5-7",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "8b1b360e",
+   "key": "7.01.006.b8",
+   "kind": "svara",
+   "old": "प्रिये॒",
+   "new": null,
+   "why": "The accent differs from 7 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "7-1-6-8",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "29663a93",
+   "key": "7.01.010.b3",
+   "kind": "svara",
+   "old": "भ॑व॒त्यथो॑ एनं वा॒चस्पति॒रित्या॑हु॒रना᳚प्तश्चतूरा॒त्रो\\-ऽति॑रिक्तः षड्रा॒त्रो\\-ऽथ॒ वा",
+   "new": null,
+   "why": "The pada has इति॑ (इति॑): first vowel: pada anudātta, saṃhitā udātta; last vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "7-1-10-3",
+   "in": "अनुवाकः १०"
+  },
+  {
+   "id": "88bcf9b5",
+   "key": "7.01.018.b1",
+   "kind": "svara",
+   "old": "भुवो॑ दे॒वानां॒ कर्म॑णा॒\\-ऽपस॒र्तस्य॑ प॒थ्या॑\\-ऽसि॒ वसु॑भिर्दे॒वेभि॑र्दे॒वत॑या",
+   "new": null,
+   "why": "The pada has अ॒पसा॑ (अ॒पसा॑): first vowel: pada udātta, saṃhitā anudātta; mid vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "7-1-18-1",
+   "in": "अनुवाकः १८"
+  },
+  {
+   "id": "33c96514",
+   "key": "7.01.020.b1",
+   "kind": "svara",
+   "old": "असि दे॒वानां᳚ छा॒या\\-ऽमृ॑तस्य॒ नाम॒ तथ्स॒त्यं",
+   "new": null,
+   "why": "The pada has अ॒मृत॑स्य (अ॒मृत॑स्य): mid vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-inside"
+   ],
+   "verse": "7-1-20-1",
+   "in": "अनुवाकः २०"
+  },
+  {
+   "id": "1072fcd6",
+   "key": "7.01.020.b1",
+   "kind": "svara",
+   "old": "दिवः॒",
+   "new": null,
+   "why": "The accent differs from 42 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "7-1-20-1",
+   "in": "अनुवाकः २०"
+  },
+  {
+   "id": "f6d05576",
+   "key": "7.02.002.b2",
+   "kind": "svara",
+   "old": "अथो॒ प्रैव तेन॑ जायत एकवि॒ꣳ॒शो",
+   "new": null,
+   "why": "The pada has ए॒व (ए॒व): first vowel: pada udātta, saṃhitā anudātta; last vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "7-2-2-2",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "b9a74aad",
+   "key": "7.02.003.b2",
+   "kind": "svara",
+   "old": "अथो॒ प्रैव तेन॑ जायत एकवि॒ꣳ॒शो",
+   "new": null,
+   "why": "The pada has ए॒व (ए॒व): first vowel: pada udātta, saṃhitā anudātta; last vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "7-2-3-2",
+   "in": "अनुवाकः ३"
+  },
+  {
+   "id": "f58c049a",
+   "key": "7.02.007.b2",
+   "kind": "svara",
+   "old": "दे॒वाना॑मानुजाव॒रौ प॒श्चेवाग्रं॒ पर्यैताम॒श्विना॑वे॒तस्य॑ दे॒वता॒ य",
+   "new": null,
+   "why": "The pada has ऐ॒ता॒म्॒ (ऐ॒ता॒म्॒): first vowel: pada udātta, saṃhitā anudātta; last vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "7-2-7-2",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "32cff79d",
+   "key": "7.02.007.b5",
+   "kind": "svara",
+   "old": "न॒ वर्\\mbox{}ष॑ति",
+   "new": "न वर्\\mbox{}ष॑ति",
+   "why": "Two ॒ in a row; न is udātta here and should have no mark.",
+   "lists": [
+    "svara-cannot-stand"
+   ],
+   "verse": "7-2-7-5",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "c16c1082",
+   "key": "7.02.008.b2",
+   "kind": "svara",
+   "old": "गृ॒ह्यते॒ यत्रै॒व",
+   "new": null,
+   "why": "The verb is accented here, as it would be after यत्. Probably right; no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "7-2-8-2",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "072b8105",
+   "key": "7.02.008.b3",
+   "kind": "svara",
+   "old": "न्नै॑न्द्र॒वा॒य॒वो",
+   "new": "न्नैन्द्रवाय॒वो",
+   "why": "The ॑ on न्नै has nothing to cause it. With the end of the last pañcāśat the words are पञ्चमेऽह॑न्नैन्द्रवायवो; compare चतु॒र्थेऽह॑न्नाग्रय॒णो in 7.2.8. Related to the open question of how a pañcāśat edge is marked.",
+   "lists": [
+    "svara-cannot-stand"
+   ],
+   "verse": "7-2-8-3",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "31d5f46d",
+   "key": "7.02.008.b4",
+   "kind": "svara",
+   "old": "गृ॒ह्यते॒",
+   "new": null,
+   "why": "The verb is accented here, as it would be after यत्. Probably right; no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "7-2-8-4",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "f6f04ae1",
+   "key": "7.02.008.b5",
+   "kind": "svara",
+   "old": "ए॒ते\\-ऽध्यप॑थेन यन्ति॒ ये᳚\\-ऽन्येनै᳚न्द्रवाय॒वात्प्र॑ति॒पद्य॒न्ते\\-ऽन्तः॒ खलु॒ वा",
+   "new": null,
+   "why": "The pada has अन्तः॑ (अन्तः॑): first vowel: pada anudātta, saṃhitā udātta; last vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "7-2-8-5",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "b6fafe46",
+   "key": "7.02.009.b3",
+   "kind": "svara",
+   "old": "प्र॒जा\\-प॑तिर्वा ए॒ष",
+   "new": "प्र॒जाप॑ति॒र्वा ए॒ष",
+   "why": "ति stands before the udātta वा, so it needs ॒; seven parallels have it.",
+   "lists": [
+    "svara-cannot-stand"
+   ],
+   "verse": "7-2-9-3",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "1fd38ea5",
+   "key": "7.03.003.b1",
+   "kind": "svara",
+   "old": "य ए॒वं वि॒द्वाꣳ॑सस्त्रयोदशरा॒त्रमास॑ते॒ तदा॑हु॒र्वाग्वा ए॒षा",
+   "new": null,
+   "why": "The pada has वि॒द्वाꣳसः॑ (वि॒द्वाꣳसः॑): mid vowel: pada anudātta, saṃhitā svarita. No proposal.",
+   "lists": [
+    "pada-accent-inside"
+   ],
+   "verse": "7-3-3-1",
+   "in": "अनुवाकः ३"
+  },
+  {
+   "id": "31ee41e3",
+   "key": "7.03.004.b1",
+   "kind": "svara",
+   "old": "ए॒तं च॑तुर्दशरा॒त्रम॑पश्य॒न्तमा\\-ऽह॑र॒न्तेना॑यजन्त॒ ततो॒ वै त",
+   "new": null,
+   "why": "The pada has अ॒य॒ज॒न्त॒ (अ॒य॒ज॒न्त॒): mid vowel: pada udātta, saṃhitā anudātta; last vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "7-3-4-1",
+   "in": "अनुवाकः ४"
+  },
+  {
+   "id": "3bb39612",
+   "key": "7.03.010.b5",
+   "kind": "svara",
+   "old": "वि॒द्वाꣳ॑स",
+   "new": null,
+   "why": "The accent differs from 18 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "7-3-10-5",
+   "in": "अनुवाकः १०"
+  },
+  {
+   "id": "a85f9eee",
+   "key": "7.03.013.b1",
+   "kind": "svara",
+   "old": "भ॑वं᳚ त्वा प्र॒जा",
+   "new": "भ॑व॒न्त्वा प्र॒जा",
+   "why": "The marks cannot be read as they stand. भवन्तु + आ looks meant, so the letters may be wrong too. The proposal is a guess.",
+   "lists": [
+    "svara-cannot-stand"
+   ],
+   "verse": "7-3-13-1",
+   "in": "अनुवाकः १३"
+  },
+  {
+   "id": "043d8ae3",
+   "key": "7.03.014.b1",
+   "kind": "svara",
+   "old": "पितॄन्राज्ञा॑",
+   "new": "पि॒तॄन्राज्ञा॑",
+   "why": "पि stands before an udātta and has no ॒.",
+   "lists": [
+    "svara-cannot-stand"
+   ],
+   "verse": "7-3-14-1",
+   "in": "अनुवाकः १४"
+  },
+  {
+   "id": "41bb8d5a",
+   "key": "7.03.015.b1",
+   "kind": "svara",
+   "old": "स्वाहा॒\\-ऽऽधिमाधी॑ताय॒ स्वाहा॒ स्वाहा\\-ऽऽधी॑तं॒ मन॑से॒",
+   "new": null,
+   "why": "The pada has स्वाहा॑ (स्वाहा॑): first vowel: pada anudātta, saṃhitā udātta; last vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "7-3-15-1",
+   "in": "अनुवाकः १५"
+  },
+  {
+   "id": "c6a1bbdd",
+   "key": "7.03.016.b2",
+   "kind": "svara",
+   "old": "स्वाहा॒ स्नाव॑भ्यः॒ स्वाहा॒\\-ऽस्थभ्यः॒ स्वाहा॑ म॒ज्जभ्यः॒",
+   "new": null,
+   "why": "The pada has अ॒स्थभ्यः॒ (अ॒स्थभ्य॒ इत्य॒स्थ-भ्यः॒): first vowel: pada udātta, saṃhitā anudātta; mid vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "7-3-16-2",
+   "in": "अनुवाकः १६"
+  },
+  {
+   "id": "67160176",
+   "key": "7.04.002.b1",
+   "kind": "svara",
+   "old": "य ए॒वं वि॒द्वाꣳ॑सश्चतुर्विꣳशतिरा॒त्रमास॒ते\\-ऽव॑र्तिमे॒व पा॒प्मान॑मप॒हत्य॒ श्रियं॑",
+   "new": null,
+   "why": "The pada has वि॒द्वाꣳसः॑ (वि॒द्वाꣳसः॑): mid vowel: pada anudātta, saṃhitā svarita. No proposal.",
+   "lists": [
+    "pada-accent-inside"
+   ],
+   "verse": "7-4-2-1",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "cd8b7637",
+   "key": "7.04.002.b2",
+   "kind": "svara",
+   "old": "य ए॒वं वि॒द्वाꣳ॑सश्चतुर्विꣳशतिरा॒त्रमास॑ते संवथ्स॒रमे॒व प्र॒विश्य॒",
+   "new": null,
+   "why": "The pada has वि॒द्वाꣳसः॑ (वि॒द्वाꣳसः॑): mid vowel: pada anudātta, saṃhitā svarita. No proposal.",
+   "lists": [
+    "pada-accent-inside"
+   ],
+   "verse": "7-4-2-2",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "8ead7145",
+   "key": "7.04.005.b4",
+   "kind": "svara",
+   "old": "ऐ॑षां᳚",
+   "new": "ऐषां᳚",
+   "why": "Two svaritas in a row; the first has nothing to cause it.",
+   "lists": [
+    "svara-cannot-stand"
+   ],
+   "verse": "7-4-5-4",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "243ce6c0",
+   "key": "7.04.008.b3",
+   "kind": "svara",
+   "old": "तानु॒त्तिष्ठ॑त॒ ओष॑धयो॒ वन॒स्पत॒यो\\-ऽनूत्ति॑ष्ठन्ति॒ तान्क॑ल्या॒णी की॒र्तिरनूत्ति॑ष्ठ॒त्यरा᳚थ्सुरि॒मे",
+   "new": null,
+   "why": "The pada has वन॒स्पत॑यः (वन॒स्पत॑यः): first vowel: pada anudātta, saṃhitā udātta; mid vowel: pada udātta, saṃhitā anudātta; mid vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "7-4-8-3",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "1a7bd8f1",
+   "key": "7.04.012.b1",
+   "kind": "svara",
+   "old": "मम",
+   "new": null,
+   "why": "The accent differs from 25 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "7-4-12-1",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "a3f457b6",
+   "key": "7.04.015.b1",
+   "kind": "question",
+   "old": "स्वेना॒ हि",
+   "new": null,
+   "why": "The pada pāṭha has स्वेन with a short vowel; here it is long before हि. No other place in the Saṃhitā lengthens this word, so only a printed book can confirm it. Probably right.",
+   "lists": [
+    "long-vowel-once"
+   ],
+   "verse": "7-4-15-1",
+   "in": "अनुवाकः १५"
+  },
+  {
+   "id": "17b5655a",
+   "key": "7.04.019.b4",
+   "kind": "svara",
+   "old": "जिन्व॑थ। आपो॑ ज॒नय॑था च नः॥",
+   "new": null,
+   "why": "The pada has ज॒नय॑थ (ज॒नय॑थ): first vowel: pada udātta, saṃhitā anudātta; mid vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "7-4-19-4",
+   "in": "अनुवाकः १९"
+  },
+  {
+   "id": "8acd3539",
+   "key": "7.04.020.b1",
+   "kind": "svara",
+   "old": "प्रजापते",
+   "new": null,
+   "why": "The accent differs from 16 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "7-4-20-1",
+   "in": "अनुवाकः २०"
+  },
+  {
+   "id": "8f6c0464",
+   "key": "7.05.001.b2",
+   "kind": "svara",
+   "old": "कामे॑न॑ तासां॒",
+   "new": "कामे॑न॒ तासां॒",
+   "why": "Two svaritas in a row; the second should be ॒.",
+   "lists": [
+    "svara-cannot-stand"
+   ],
+   "verse": "7-5-1-1",
+   "in": "अनुवाकः १"
+  },
+  {
+   "id": "b028dea7",
+   "key": "7.05.001.b3",
+   "kind": "svara",
+   "old": "वै स॑मु॒द्रस्य॒ पारं॒ न पश्य॑ति॒",
+   "new": null,
+   "why": "The pada has पा॒रम् (पा॒रम्): first vowel: pada udātta, saṃhitā anudātta; last vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "7-5-1-2",
+   "in": "अनुवाकः १"
+  },
+  {
+   "id": "2e95141d",
+   "key": "7.05.009.b3",
+   "kind": "svara",
+   "old": "वाचो॑",
+   "new": null,
+   "why": "The accent differs from 21 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "7-5-9-3",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "9311e891",
+   "key": "7.05.014.b1",
+   "kind": "svara",
+   "old": "का॒य",
+   "new": null,
+   "why": "The accent differs from 4 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "7-5-14-1",
+   "in": "अनुवाकः १४"
+  }
+ ]
 }

@@ -1,3 +1,30 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "30a07d01",
+   "key": "4.01.001.b1",
+   "kind": "question",
+   "old": "ॐ हनुमते",
+   "new": null,
+   "why": "All 27 names here begin with ॐ, against the book's rule of no ॐ before each name: keep it or drop it?",
+   "lists": [
+    "om-before-names"
+   ],
+   "verse": "",
+   "in": "हनुमदष्टोत्तरशतनामावलिः"
+  },
+  {
+   "id": "ad82838f",
+   "key": "4.01.001.b2",
+   "kind": "question",
+   "old": "ॐ अञ्जनासूनवे",
+   "new": null,
+   "why": "Not in the book now (27 names, titled हनुमदष्टोत्तरशतनामावलिः): should it come in, and under which title?",
+   "lists": [
+    "book-plan"
+   ],
+   "verse": "",
+   "in": "हनुमदष्टोत्तरशतनामावलिः"
+  }
+ ]
 }

@@ -1,3 +1,225 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "645b5505",
+   "key": "3.01.003.b2",
+   "kind": "question",
+   "old": "अञ्जना-सूनवे",
+   "new": null,
+   "why": "77 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?",
+   "lists": [
+    "hyphens-in-names"
+   ],
+   "verse": "",
+   "in": "हनुमदष्टोत्तरशतनामावलिः"
+  },
+  {
+   "id": "a8f77266",
+   "key": "3.01.006.b1",
+   "kind": "question",
+   "old": "श्री-काञ्ची-कामकोटि-पीठाधीश्वराय",
+   "new": null,
+   "why": "23 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?",
+   "lists": [
+    "hyphens-in-names"
+   ],
+   "verse": "",
+   "in": "चन्द्रशेखरेन्द्र सरस्वती अष्टोत्तरशतनामावलिः"
+  },
+  {
+   "id": "660c6c42",
+   "key": "3.01.010.b1",
+   "kind": "question",
+   "old": "सत्यै",
+   "new": null,
+   "why": "Not in the book now: should it come in? It is also a different recension from the Durgā stotram (81.5% of names found): follow the nāmāvalī or the stotram?",
+   "lists": [
+    "book-plan"
+   ],
+   "verse": "",
+   "in": "दुर्गाष्टोत्तरशतनामावलिः"
+  },
+  {
+   "id": "52a7fc23",
+   "key": "3.01.013.b1",
+   "kind": "question",
+   "old": "गजाननाय",
+   "new": null,
+   "why": "Not in the book now (Gaṇapati-2, no stotram yet): should it come in?",
+   "lists": [
+    "book-plan"
+   ],
+   "verse": "",
+   "in": "गणपत्यष्टोत्तरशतनामावलिः"
+  },
+  {
+   "id": "4acaf78d",
+   "key": "3.01.015.b1",
+   "kind": "question",
+   "old": "श्री-गङ्गायै",
+   "new": null,
+   "why": "81 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?",
+   "lists": [
+    "hyphens-in-names"
+   ],
+   "verse": "",
+   "in": "गङ्गाष्टोत्तरशतनामावलिः"
+  },
+  {
+   "id": "16e178e9",
+   "key": "3.01.015.b2",
+   "kind": "question",
+   "old": "विष्णु-पादाब्ज-सम्भूतायै",
+   "new": null,
+   "why": "Not in the book now (Gaṅgā-2, used by puja-vidhanam; no stotram yet): should it come in?",
+   "lists": [
+    "book-plan"
+   ],
+   "verse": "",
+   "in": "गङ्गाष्टोत्तरशतनामावलिः"
+  },
+  {
+   "id": "c9b7a7be",
+   "key": "3.01.016.b30",
+   "kind": "question",
+   "old": "चम्पकाशोक-पुन्नाग-मालती-विलसत्-कचायै",
+   "new": null,
+   "why": "25 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?",
+   "lists": [
+    "hyphens-in-names"
+   ],
+   "verse": "",
+   "in": "गोदाष्टोत्तरशतनामावलिः"
+  },
+  {
+   "id": "2988a3d5",
+   "key": "3.01.018.b8",
+   "kind": "question",
+   "old": "सदा~सकल-जगदानन्दकारकाय",
+   "new": null,
+   "why": "50 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?",
+   "lists": [
+    "hyphens-in-names"
+   ],
+   "verse": "",
+   "in": "जगदानन्दकारक शतनामावलिः"
+  },
+  {
+   "id": "9c742ac3",
+   "key": "3.01.019.b1",
+   "kind": "question",
+   "old": "कालकण्ठ्यै",
+   "new": null,
+   "why": "Not in the book now (used by puja-vidhanam; no stotram yet): should it come in?",
+   "lists": [
+    "book-plan"
+   ],
+   "verse": "",
+   "in": "कामाक्ष्यष्टोत्तरशतनामावलिः"
+  },
+  {
+   "id": "acca8011",
+   "key": "3.01.021.b1",
+   "kind": "question",
+   "old": "अनन्त-गुण-गम्भीरायै",
+   "new": null,
+   "why": "106 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?",
+   "lists": [
+    "hyphens-in-names"
+   ],
+   "verse": "",
+   "in": "कावेर्यष्टोत्तरशतनामावलिः"
+  },
+  {
+   "id": "5f2c91fe",
+   "key": "3.01.021.b2",
+   "kind": "question",
+   "old": "अर्कपुष्कर-सेवितायै",
+   "new": null,
+   "why": "Not in the book now (used by puja-vidhanam; no stotram yet): should it come in?",
+   "lists": [
+    "book-plan"
+   ],
+   "verse": "",
+   "in": "कावेर्यष्टोत्तरशतनामावलिः"
+  },
+  {
+   "id": "573a2c87",
+   "key": "3.01.024.b32",
+   "kind": "question",
+   "old": "हिरण्यक-निषूदनाय",
+   "new": null,
+   "why": "This list matches the Nṛsiṃha aṣṭottaraśatanāma stotram only in part (55%, out of order): print it with that stotram, or with none?",
+   "lists": [
+    "book-plan"
+   ],
+   "verse": "",
+   "in": "श्री-लक्ष्मी-नृसिंहाष्टोत्तरशतनामावलिः"
+  },
+  {
+   "id": "feaae2c8",
+   "key": "3.01.026.b4",
+   "kind": "question",
+   "old": "महा-मृत्युञ्जयाय",
+   "new": null,
+   "why": "108 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?",
+   "lists": [
+    "hyphens-in-names"
+   ],
+   "verse": "",
+   "in": "मृत्युञ्जयाष्टोत्तरशतनामावलिः"
+  },
+  {
+   "id": "48a681b2",
+   "key": "3.01.029.b2",
+   "kind": "question",
+   "old": "रावण-संहार-कृत-मानुष-विग्रहाय",
+   "new": null,
+   "why": "89 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?",
+   "lists": [
+    "hyphens-in-names"
+   ],
+   "verse": "",
+   "in": "रामाष्टोत्तरशतनामावलिः"
+  },
+  {
+   "id": "05d0c576",
+   "key": "3.01.035.b2",
+   "kind": "question",
+   "old": "सीर-ध्वज-सुतायै",
+   "new": null,
+   "why": "75 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?",
+   "lists": [
+    "hyphens-in-names"
+   ],
+   "verse": "",
+   "in": "सीताष्टोत्तरशतनामावलिः"
+  },
+  {
+   "id": "4f9fef69",
+   "key": "3.01.045.b1",
+   "kind": "question",
+   "old": "ॐ नारायणकुलोद्भूताय",
+   "new": null,
+   "why": "All 108 names here begin with ॐ, against the book's rule of no ॐ before each name; puja-vidhanam uses this file, so it would lose the ॐ there too: keep it or drop it?",
+   "lists": [
+    "om-before-names"
+   ],
+   "verse": "",
+   "in": "श्रीव्यासाचार्याष्टोत्तरशतनामावलिः"
+  },
+  {
+   "id": "afd13eca",
+   "key": "3.01.045.b2",
+   "kind": "question",
+   "old": "ॐ नारायणपराय",
+   "new": null,
+   "why": "Not in the book now (used by puja-vidhanam): should it come in?",
+   "lists": [
+    "book-plan"
+   ],
+   "verse": "",
+   "in": "श्रीव्यासाचार्याष्टोत्तरशतनामावलिः"
+  }
+ ]
 }

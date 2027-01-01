@@ -1,3 +1,1590 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "ba203253",
+   "key": "2.01.002.b3",
+   "kind": "pada",
+   "old": "व॒शामा॑दि॒त्येभ्यः॒ कामा॒या\\-ऽऽऽल॑भन्त॒ ततो॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has nothing where the saṃhitā has ऽऽ (…यःकामायाऽलभन्ततत्… against …यःकामायाऽऽऽलभन्ततत्…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-1-2-3",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "2280ea1e",
+   "key": "2.01.004.b5",
+   "kind": "svara",
+   "old": "य॒ज्ञेन॒ प्रणु॑दत ऐ॒न्द्रेणै॒वास्ये᳚न्द्रि॒यं वृ॑ङ्क्ते॒ भव॑त्या॒त्मना॒",
+   "new": null,
+   "why": "The pada has ऐ॒न्द्रेण॑ (ऐ॒न्द्रेण॑): mid vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-inside"
+   ],
+   "verse": "2-1-4-5",
+   "in": "अनुवाकः ४"
+  },
+  {
+   "id": "db6cc664",
+   "key": "2.01.005.b1",
+   "kind": "svara",
+   "old": "इन्द्रो॑ व॒लस्य॒ बिल॒मपौ᳚र्णो॒थ्स य उ॑त्त॒मः",
+   "new": null,
+   "why": "The pada has अप (अपेति॑): first vowel: pada anudātta, saṃhitā udātta; last vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-1-5-1",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "8f256a7b",
+   "key": "2.01.005.b4",
+   "kind": "pada",
+   "old": "यश्च॒ ना\\-ऽऽप॒स्त्वावास॑तः॒ सद्द॑द॒तीत्यै॒न्द्रीꣳ",
+   "new": null,
+   "why": "Rebuilt from the pada the text has उ where the saṃhitā has nothing (…चनाऽऽपस्तुवावासतःस्… against …चनाऽऽपस्त्वावासतःस्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-1-5-4",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "9f5a495e",
+   "key": "2.01.008.b4",
+   "kind": "svara",
+   "old": "य॑त्ते",
+   "new": null,
+   "why": "The accent differs from 40 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-1-8-4",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "a69e7a5b",
+   "key": "2.01.011.b2",
+   "kind": "pada",
+   "old": "वसु॑भिर्नो अव्या॒थ्सोमो॑ रु॒द्रेभि॑र॒भिर॑क्षतु॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…ओवसुभिर्नोऽव्याथ्सोमोरु… against …ओवसुभिर्नोअव्याथ्सोमोरु…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-1-11-2",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "4621f3f8",
+   "key": "2.01.011.b3",
+   "kind": "question",
+   "old": "कुत्रा॑चि॒द्यस्य॒",
+   "new": null,
+   "why": "The pada pāṭha has कुत्र with a short vowel; here it is long before चित्. No other place in the Saṃhitā lengthens this word, so only a printed book can confirm it. Probably right.",
+   "lists": [
+    "long-vowel-once"
+   ],
+   "verse": "2-1-11-3",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "171eaa4e",
+   "key": "2.01.011.b5",
+   "kind": "pada",
+   "old": "ति॒स्रो भूमी᳚र्धारय॒न्त्रीꣳ रु॒त द्यून्त्रीणि॑",
+   "new": null,
+   "why": "Rebuilt from the pada the text has न् where the saṃhitā has ꣳर् (…धारयन्त्रीनुतद्यून्त्री… against …धारयन्त्रीꣳरुतद्यून्त्री…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-1-11-5",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "fbcc6c2b",
+   "key": "2.01.011.b5",
+   "kind": "pada",
+   "old": "चारु॑। त्यां नु",
+   "new": null,
+   "why": "Rebuilt from the pada the text has न् where the saṃhitā has ं (…त्रचारुत्यान्नुक्षत्रिया… against …त्रचारुत्यांनुक्षत्रिया…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-1-11-5",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "ac7c35e7",
+   "key": "2.01.011.b5",
+   "kind": "pada",
+   "old": "या॑चिषामहे। सु॒मृ॒डी॒काꣳ अ॒भिष्ट॑ये",
+   "new": null,
+   "why": "Rebuilt from the pada the text has म् where the saṃhitā has ꣳ (…हेसुमृडीकामभिष्टयेन… against …हेसुमृडीकाꣳअभिष्टयेन…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-1-11-5",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "433b3f0c",
+   "key": "2.01.011.b6",
+   "kind": "question",
+   "old": "श्रुधी॒ हव॑म॒द्या",
+   "new": null,
+   "why": "The pada pāṭha has श्रुधि with a short vowel; here it is long before हवम्. No other place in the Saṃhitā lengthens this word, so only a printed book can confirm it. Probably right.",
+   "lists": [
+    "long-vowel-once"
+   ],
+   "verse": "2-1-11-6",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "791984c9",
+   "key": "2.01.011.b6",
+   "kind": "pada",
+   "old": "वरुणे॒ह बो॒द्ध्युरु॑शꣳस॒ मा",
+   "new": null,
+   "why": "Rebuilt from the pada the text has nothing where the saṃhitā has द् (…वरुणेहबोध्युरुशꣳस… against …वरुणेहबोद्ध्युरुशꣳस…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-1-11-6",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "c78aac6f",
+   "key": "2.02.001.b5",
+   "kind": "pada",
+   "old": "वी॒र्ये॑ण॒ व्यृ॑द्ध्य॒ते\\-ऽप॒ वा",
+   "new": null,
+   "why": "Rebuilt from the pada the text has nothing where the saṃhitā has द् (…वीर्येणव्यृध्यतेऽपवा… against …वीर्येणव्यृद्ध्यतेऽपवा…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-2-1-4",
+   "in": "अनुवाकः १"
+  },
+  {
+   "id": "a578f1e2",
+   "key": "2.02.001.b5",
+   "kind": "pada",
+   "old": "य एति॑ ज॒नता॑मैन्द्रा॒ग्नमेका॑\\-दश\\-कपालं॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has आ where the saṃhitā has एति (…ंक्रामतियआजनतामैन्द्… against …ंक्रामतियएतिजनतामैन्द्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-2-1-4",
+   "in": "अनुवाकः १"
+  },
+  {
+   "id": "f90c2e27",
+   "key": "2.02.002.b1",
+   "kind": "pada",
+   "old": "वा ए॒षो\\-ऽद्ध्यप॑थेनैति॒ यो",
+   "new": null,
+   "why": "Rebuilt from the pada the text has nothing where the saṃhitā has द् (…पथोवाएषोऽध्यपथेनैत्… against …पथोवाएषोऽद्ध्यपथेनैत्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-2-2-1",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "c502eb6e",
+   "key": "2.02.002.b2",
+   "kind": "pada",
+   "old": "पु॑रो॒डाश॑म॒ष्टा\\-क॑पालं॒ निर्व॑पे॒द्यꣳ रक्षाꣳ॑सि॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has अति where the saṃhitā has एद् (…आलंनिर्वपतियꣳरक्षाꣳस्… against …आलंनिर्वपेद्यꣳरक्षाꣳस्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-2-2-2",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "80c30d43",
+   "key": "2.02.002.b4",
+   "kind": "svara",
+   "old": "य॑त्ते",
+   "new": null,
+   "why": "The accent differs from 40 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-2-2-4",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "ad55b515",
+   "key": "2.02.003.b2",
+   "kind": "svara",
+   "old": "ए॒वास्मा॒द्रक्षाꣳ॑सि यवयति॒ नैन॑मभि॒चर᳚न्थ्स्तृणुते॒\\-ऽग्नय॒ आयु॑ष्मते पुरो॒डाश॑\\-म॒ष्टा\\-क॑पालं॒",
+   "new": null,
+   "why": "The pada has अ॒ग्नये॑ (अ॒ग्नये॑): first vowel: pada udātta, saṃhitā anudātta; mid vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-2-3-2",
+   "in": "अनुवाकः ३"
+  },
+  {
+   "id": "0401e9c7",
+   "key": "2.02.004.b4",
+   "kind": "svara",
+   "old": "यद्य॒न्धो भव॑ति॒ प्रैव प॑श्यत्य॒ग्नये॑ पु॒त्रव॑ते",
+   "new": null,
+   "why": "The pada has अ॒न्धः (अ॒न्धः): first vowel: pada udātta, saṃhitā anudātta; last vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-2-4-4",
+   "in": "अनुवाकः ४"
+  },
+  {
+   "id": "91fc4e2a",
+   "key": "2.02.004.b4",
+   "kind": "svara",
+   "old": "प्र॑ज॒नय॑ति",
+   "new": null,
+   "why": "The accent differs from 10 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-2-4-4",
+   "in": "अनुवाकः ४"
+  },
+  {
+   "id": "6d89a93a",
+   "key": "2.02.004.b5",
+   "kind": "svara",
+   "old": "य॑त्ते॒",
+   "new": null,
+   "why": "The accent differs from 40 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-2-4-5",
+   "in": "अनुवाकः ४"
+  },
+  {
+   "id": "76e5a5a6",
+   "key": "2.02.005.b1",
+   "kind": "svara",
+   "old": "वै हिर॑ण्यं पु॒नात्ये॒वैन॑मा॒द्य॑म॒स्यान्नं॑ भवत्ये॒तामे॒व निर्व॑पेत्प्र॒जाका॑मः",
+   "new": null,
+   "why": "The pada has आ॒द्य॑म् (आ॒द्य॑म्): first vowel: pada udātta, saṃhitā anudātta; last vowel: pada svarita, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-2-5-1",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "e92b2a2e",
+   "key": "2.02.005.b5",
+   "kind": "svara",
+   "old": "यथा॒ जनं॑ य॒ते॑\\-ऽव॒सं क॒रोति॑ ता॒दृ-",
+   "new": null,
+   "why": "The pada has अ॒व॒सम् (अ॒व॒सम्): mid vowel: pada udātta, saṃhitā anudātta; last vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-2-5-5",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "f98d93ec",
+   "key": "2.02.006.b3",
+   "kind": "svara",
+   "old": "प्रति॑ गृह्णाति॒ ना\\-ऽऽव्यं॑ प्रति॑\\-गृह्णात्या॒त्मनो॒ वा",
+   "new": null,
+   "why": "The pada has आ॒व्य॑म् (आ॒व्य॑म्): first vowel: pada udātta, saṃhitā anudātta; last vowel: pada svarita, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-2-6-3",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "28a3ee72",
+   "key": "2.02.008.b5",
+   "kind": "pada",
+   "old": "ऽपरु॒द्ध्यमा॑नो॒ वेन्द्र॑मे॒व",
+   "new": null,
+   "why": "Rebuilt from the pada the text has nothing where the saṃhitā has द् (…द्धोवाऽपरुध्यमानोवेन्… against …द्धोवाऽपरुद्ध्यमानोवेन्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-2-8-5",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "ed2224c1",
+   "key": "2.02.008.b5",
+   "kind": "pada",
+   "old": "ए॒वैनं॑ त्रायते\\-ऽनपरु॒द्ध्यो भ॑व॒तीन्द्रो॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has nothing where the saṃhitā has द् (…अतेऽनपरुध्योभवतीन्… against …अतेऽनपरुद्ध्योभवतीन्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-2-8-5",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "7111c160",
+   "key": "2.02.009.b1",
+   "kind": "svara",
+   "old": "विष्णु॑र्य॒ज्ञो दे॒वता॑भिश्चै॒वैनं॑ य॒ज्ञेन॑ चा॒भिच॑रति॒ सर॑स्व॒त्याज्य॑भागा",
+   "new": null,
+   "why": "The pada has दे॒वता॑भिः (दे॒वता॑भिः): first vowel: pada udātta, saṃhitā anudātta; mid vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-2-9-1",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "6189ead6",
+   "key": "2.02.010.b5",
+   "kind": "pada",
+   "old": "होता॒ निष्खि॑दति॒ स",
+   "new": null,
+   "why": "Rebuilt from the pada the text has ः where the saṃhitā has ष् (…इतꣳहोतानिःखिदतिसईश्… against …इतꣳहोतानिष्खिदतिसईश्…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-2-10-5",
+   "in": "अनुवाकः १०"
+  },
+  {
+   "id": "7cf80cf6",
+   "key": "2.02.012.b1",
+   "kind": "pada",
+   "old": "वे॒धसः॒ शश्व॑तस्क॒र्॒\\mbox{}हस्ते॒ दधा॑नो॒~-",
+   "new": null,
+   "why": "Rebuilt from the pada the text has ओ where the saṃhitā has अर् (…ःशश्वतःकोहस्तेदधान्… against …ःशश्वतस्कर्हस्तेदधान्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-2-12-1",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "06a8b37d",
+   "key": "2.02.012.b5",
+   "kind": "pada",
+   "old": "वर्पो॑ अ॒स्मदप॑गूह ए॒तद्यद॒न्यरू॑पः समि॒थे",
+   "new": null,
+   "why": "Rebuilt from the pada the text has ऐ where the saṃhitā has अए (…स्मदपगूहैतद्यदन्य… against …स्मदपगूहएतद्यदन्य…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-2-12-5",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "5eaf405b",
+   "key": "2.02.012.b6",
+   "kind": "svara",
+   "old": "दु॒रो",
+   "new": null,
+   "why": "The accent differs from 5 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-2-12-6",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "50a8da67",
+   "key": "2.02.012.b6",
+   "kind": "question",
+   "old": "अपा॑वृधि।",
+   "new": null,
+   "why": "The pada pāṭha has अप with a short vowel; here it is long before वृधि. No other place in the Saṃhitā lengthens this word, so only a printed book can confirm it. Probably right.",
+   "lists": [
+    "long-vowel-once"
+   ],
+   "verse": "2-2-12-6",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "c25ca85d",
+   "key": "2.02.012.b6",
+   "kind": "pada",
+   "old": "कृधि॒ सुव॒र्ण शु॒क्रमु॒षसो॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has न् where the saṃhitā has ण् (…आकृधिसुवर्नशुक्रमुष… against …आकृधिसुवर्णशुक्रमुष…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-2-12-6",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "97dbe782",
+   "key": "2.02.012.b7",
+   "kind": "pada",
+   "old": "मर्द्धी॒रा तू भ॑र",
+   "new": null,
+   "why": "Rebuilt from the pada the text has उ where the saṃhitā has ऊ (…नोमर्धीरातुभरघृतंन्… against …ओमर्द्धीरातूभरघृतंन्…). No proposal.",
+   "lists": [
+    "pada-vowel-longer"
+   ],
+   "verse": "2-2-12-7",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "4647907b",
+   "key": "2.03.007.b4",
+   "kind": "pada",
+   "old": "दे॒वता॒ अन्न॑म॒दन्त्य॒दन्त्यु॑वे॒वास्य॑ मनु॒ष्याः᳚॥",
+   "new": null,
+   "why": "Rebuilt from the pada the text has nothing where the saṃhitā has उ (…अन्त्यदन्त्य्वेवास्यमन्… against …अन्त्यदन्त्युवेवास्यमन्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-3-7-4",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "9674bba4",
+   "key": "2.03.012.b1",
+   "kind": "pada",
+   "old": "याव॒तो\\-ऽश्वा᳚न्प्रतिगृह्णी॒यात्ताव॑तो वारु॒णाञ्चतु॑ष्कपाला॒न्निर्व॑पे॒द्वरु॑णमे॒व स्वेन॑",
+   "new": null,
+   "why": "Rebuilt from the pada the text has ꣴश् where the saṃhitā has ञ् (…वतोवारुणाꣴश्चतुष्कपाल्… against …वतोवारुणाञ्चतुष्कपाल्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-3-12-1",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "343f0a60",
+   "key": "2.03.014.b1",
+   "kind": "pada",
+   "old": "वि॒श्वतो॒ रक्षा॑ राजन्नघाय॒तः",
+   "new": null,
+   "why": "Rebuilt from the pada the text has अ where the saṃhitā has आ (…इश्वतोरक्षराजन्नघाय्… against …इश्वतोरक्षाराजन्नघाय्…). No proposal.",
+   "lists": [
+    "pada-vowel-longer"
+   ],
+   "verse": "2-3-14-1",
+   "in": "अनुवाकः १४"
+  },
+  {
+   "id": "82c6ac8f",
+   "key": "2.03.014.b3",
+   "kind": "pada",
+   "old": "हि भू॒तमथा॑ धत्तं॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has अ where the saṃhitā has आ (…आहिभूतमथधत्तंयज… against …आहिभूतमथाधत्तंयज…). No proposal.",
+   "lists": [
+    "pada-vowel-longer"
+   ],
+   "verse": "2-3-14-3",
+   "in": "अनुवाकः १४"
+  },
+  {
+   "id": "0508d29c",
+   "key": "2.03.014.b6",
+   "kind": "pada",
+   "old": "उज्ज॑भार॒ मध्या᳚न्नी॒चादु॒च्चा स्व॒धया॒\\-ऽभि",
+   "new": null,
+   "why": "Rebuilt from the pada the text has ओ where the saṃhitā has आदु (…अमध्यान्नीचोच्चास्वधया… against …अमध्यान्नीचादुच्चास्वधया…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-3-14-6",
+   "in": "अनुवाकः १४"
+  },
+  {
+   "id": "2998efac",
+   "key": "2.04.001.b3",
+   "kind": "svara",
+   "old": "नि॒रव॑प॒न्॒",
+   "new": null,
+   "why": "The accent differs from 33 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-4-1-2",
+   "in": "अनुवाकः १"
+  },
+  {
+   "id": "02849d89",
+   "key": "2.04.002.b2",
+   "kind": "pada",
+   "old": "आ॒त्मन्ननु॑ स॒मार॑म्भयत॒ भूत्यै॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has ए where the saṃhitā has अ (…मारम्भयतेभूत्यैतांवा… against …मारम्भयतभूत्यैतांवा…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-4-2-2",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "b97412d5",
+   "key": "2.04.003.b1",
+   "kind": "svara",
+   "old": "वी॒र्यं॑ प्र॒जां प॒शून्थ्स॒ङ्गृह्या॒\\-ऽऽदाया॑प॒क्रम्या॑तिष्ठ॒त् ते॑\\-ऽमन्यन्त यत॒रान्",
+   "new": null,
+   "why": "The pada has आ॒दाय (आ॒दायेत्या॑-दाय॑): first vowel: pada udātta, saṃhitā anudātta; mid vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-4-3-1",
+   "in": "अनुवाकः ३"
+  },
+  {
+   "id": "7884774d",
+   "key": "2.04.003.b2",
+   "kind": "pada",
+   "old": "यद्गा॑य॒त्र्य॑प॒क्रम्याति॑ष्ठ॒त् तस्मा॑दे॒तां गा॑य॒त्रीतीष्टि॑माहुः",
+   "new": null,
+   "why": "Rebuilt from the pada the text has अ where the saṃhitā has आ (…अत्तस्मादेतंगायत्रीती… against …अत्तस्मादेतांगायत्रीती…). No proposal.",
+   "lists": [
+    "pada-vowel-longer"
+   ],
+   "verse": "2-4-3-2",
+   "in": "अनुवाकः ३"
+  },
+  {
+   "id": "ae830d3a",
+   "key": "2.04.005.b1",
+   "kind": "pada",
+   "old": "आ पू॒षा ए॒त्वा वसु॑॥",
+   "new": null,
+   "why": "Rebuilt from the pada the text has ऐ where the saṃhitā has आए (…आरणतापूषैत्वावसुधात्… against …आरणतापूषाएत्वावसुधात्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-4-5-1",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "3f3482da",
+   "key": "2.04.005.b2",
+   "kind": "svara",
+   "old": "राय॑स्पोष॒",
+   "new": null,
+   "why": "The accent differs from 9 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-4-5-2",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "fece768f",
+   "key": "2.04.005.b2",
+   "kind": "svara",
+   "old": "सह॒",
+   "new": null,
+   "why": "The accent differs from 107 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-4-5-2",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "10b7e0d0",
+   "key": "2.04.006.b1",
+   "kind": "svara",
+   "old": "प्र॒जाय॑ते॒",
+   "new": null,
+   "why": "The accent differs from 10 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-4-6-1",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "a47ec66d",
+   "key": "2.04.007.b1",
+   "kind": "pada",
+   "old": "शर्ध॑ उ॒ग्र\\-मव॑\\-सृष्ट॒मेति॒ तद॑श्विना॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has आ where the saṃhitā has एति (…मवसृष्टमातदश्विनाप्… against …मवसृष्टमेतितदश्विनाप्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-4-7-1",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "289a3ea6",
+   "key": "2.04.007.b1",
+   "kind": "svara",
+   "old": "वर्\\mbox{}ष॑ञ्जि॒न्वरा॒\\-वृथ्\\-स्वाहा॑ वा॒ता\\-व॒द्वर्\\mbox{}ष॑न्नु॒ग्ररा॒वृथ्\\-स्वाहा᳚ स्त॒न\\-य॒न्वर्\\mbox{}ष॑न्भी॒म\\-रा॒\\-वृथ्\\-स्वाहा॑\\-ऽन\\-श॒न्य॑व॒\\-स्फूर्ज॑न्दि॒द्युद्वर्\\mbox{}ष॑न्त्वे॒ष\\-रा॒\\-वृथ्\\-स्वाहा॑\\-ऽतिरा॒त्रं वर्\\mbox{}ष॑न्पू॒र्तिरा॒वृथ्-",
+   "new": null,
+   "why": "The pada has अ॒न॒श॒नि (अ॒न॒श॒नि): mid vowel: pada udātta, saṃhitā svarita. No proposal.",
+   "lists": [
+    "pada-accent-inside"
+   ],
+   "verse": "2-4-7-1",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "45314d3a",
+   "key": "2.04.008.b2",
+   "kind": "question",
+   "old": "उदी॑रयथा मरुतः",
+   "new": null,
+   "why": "The pada pāṭha has ईरयथ with a short vowel; here it is long before मरुतः. No other place in the Saṃhitā lengthens this word, so only a printed book can confirm it. Probably right.",
+   "lists": [
+    "long-vowel-once"
+   ],
+   "verse": "2-4-8-2",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "3eec4679",
+   "key": "2.04.008.b2",
+   "kind": "pada",
+   "old": "वृ॒ष्टिं व॑र्\\mbox{}षयथा पुरीषिणः",
+   "new": null,
+   "why": "Rebuilt from the pada the text has अ where the saṃhitā has आ (…इंवर्षयथपुरीषिणःन्… against …इंवर्षयथापुरीषिणःन्…). No proposal.",
+   "lists": [
+    "pada-vowel-longer"
+   ],
+   "verse": "2-4-8-2",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "427248c3",
+   "key": "2.04.008.b2",
+   "kind": "question",
+   "old": "व॑र्\\mbox{}षयथा",
+   "new": null,
+   "why": "The pada pāṭha has वर्षयथ with a short vowel; here it is long before पुरीषिणः. No other place in the Saṃhitā lengthens this word, so only a printed book can confirm it. Probably right.",
+   "lists": [
+    "long-vowel-once"
+   ],
+   "verse": "2-4-8-2",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "6f9f8ea5",
+   "key": "2.04.008.b2",
+   "kind": "pada",
+   "old": "वि सृ॑जा॒ दृतिम्᳚",
+   "new": null,
+   "why": "Rebuilt from the pada the text has अ where the saṃhitā has आ (…ईशानोविसृजदृतिम्येदेव्… against …ईशानोविसृजादृतिम्येदेव्…). No proposal.",
+   "lists": [
+    "pada-vowel-longer"
+   ],
+   "verse": "2-4-8-2",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "4a5cb115",
+   "key": "2.04.008.b3",
+   "kind": "svara",
+   "old": "विꣳ॑शति॒श्च॑",
+   "new": "विꣳ॑श॒तिश्च॑",
+   "why": "The print has विꣳ॑श॒तिश्च॑. Printed book, Saṃhitā 2.4, PDF page 9, line 9.",
+   "lists": [
+    "grantha-print-svara"
+   ],
+   "verse": "",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "0ca09d51",
+   "key": "2.04.010.b3",
+   "kind": "svara",
+   "old": "स॑मु॒द्रं पृ॒णेत्या॑हे॒माश्चै॒वामूश्चा॒पः सम॑र्धय॒त्यथो॑ आ॒भिरे॒वामूरच्छै᳚त्य॒ब्जा अ॑सि",
+   "new": null,
+   "why": "The pada has अ॒पः (अ॒पः): first vowel: pada udātta, saṃhitā anudātta; last vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-4-10-3",
+   "in": "अनुवाकः १०"
+  },
+  {
+   "id": "0d882973",
+   "key": "2.04.011.b2",
+   "kind": "pada",
+   "old": "त्री ष॒धस्थेति॒ त्रिव॑त्या॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has स् where the saṃhitā has ष् (…एवाजिनात्रीसधस्थेतित्र्… against …एवाजिनात्रीषधस्थेतित्र्…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-4-11-2",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "8f1f8109",
+   "key": "2.04.011.b4",
+   "kind": "svara",
+   "old": "प॒शूनसृ॑जत॒",
+   "new": null,
+   "why": "The accent differs from 7 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-4-11-4",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "29cab65b",
+   "key": "2.04.012.b3",
+   "kind": "svara",
+   "old": "न्य॑धत्त",
+   "new": null,
+   "why": "The accent differs from 4 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-4-12-3",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "d1bbbce0",
+   "key": "2.04.012.b3",
+   "kind": "svara",
+   "old": "पृथि॒व्यां तृती॑यम॒न्तरि॑क्षे॒ तृती॑यं दि॒वि तृती॑यमभिपर्याव॒र्ताद्ध्यबि॑भे॒द्यत्पृ॑थि॒व्यां",
+   "new": null,
+   "why": "The pada has तृ॒तीय॑म् (तृ॒तीय॑म्): first vowel: pada udātta, saṃhitā anudātta; mid vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-4-12-3",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "48c4aa4b",
+   "key": "2.04.012.b4",
+   "kind": "svara",
+   "old": "तद॑स्मै॒ प्राय॑च्छ॒त् तत् प्रत्य॑\\-गृह्णा॒दधा॒ मेति॒",
+   "new": null,
+   "why": "The pada has अ॒य॒च्छ॒त्॒ (अ॒य॒च्छ॒त्॒): mid vowel: pada udātta, saṃhitā anudātta; last vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-4-12-4",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "2d23abc5",
+   "key": "2.04.012.b4",
+   "kind": "svara",
+   "old": "द॑धा॒त्विति॒ यद॒न्तरि॑क्षे॒ तृती॑य॒मासी॒त् तेनेन्द्रो॒ वज्र॒मुद॑यच्छ॒द्विष्ण्व॑नुस्थितः॒",
+   "new": null,
+   "why": "The pada has तृ॒तीय॑म् (तृ॒तीय॑म्): first vowel: pada udātta, saṃhitā anudātta; mid vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-4-12-4",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "feeb8cd0",
+   "key": "2.04.012.b5",
+   "kind": "svara",
+   "old": "तद॑स्मै॒ प्राय॑च्छ॒त् तत्प्रत्य॑\\-गृह्णा॒द् द्विर्मा॑\\-ऽधा॒ इति॒",
+   "new": null,
+   "why": "The pada has अ॒य॒च्छ॒त्॒ (अ॒य॒च्छ॒त्॒): mid vowel: pada udātta, saṃhitā anudātta; last vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-4-12-5",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "ece08001",
+   "key": "2.04.012.b5",
+   "kind": "pada",
+   "old": "प्र हा॒र्येना॒ह-",
+   "new": null,
+   "why": "Rebuilt from the pada the text has nothing where the saṃhitā has र् (…न्मामेप्रहायेनाहमिद… against …न्मामेप्रहार्येनाहमिद…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-4-12-5",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "36a8c169",
+   "key": "2.04.012.b7",
+   "kind": "svara",
+   "old": "प्र॒त्यगृ॑ह्णा॒त्",
+   "new": null,
+   "why": "The accent differs from 10 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-4-12-7",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "b4f7f2df",
+   "key": "2.04.014.b3",
+   "kind": "pada",
+   "old": "रोद॑सी। पिबा॒ सोम॑मिन्द्र॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has अ where the saṃhitā has आ (…अरोदसीपिबसोममिन्द्र… against …अरोदसीपिबासोममिन्द्र…). No proposal.",
+   "lists": [
+    "pada-vowel-longer"
+   ],
+   "verse": "2-4-14-3",
+   "in": "अनुवाकः १४"
+  },
+  {
+   "id": "90c6e139",
+   "key": "2.04.014.b4",
+   "kind": "pada",
+   "old": "वि ज्योति॒षोदु॒ त्यं",
+   "new": null,
+   "why": "Rebuilt from the pada the text has आउ where the saṃhitā has ओ (…वविज्योतिषाउदुत्यंजात… against …वविज्योतिषोदुत्यंजात…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-4-14-4",
+   "in": "अनुवाकः १४"
+  },
+  {
+   "id": "468ca25a",
+   "key": "2.04.014.b5",
+   "kind": "pada",
+   "old": "द्यवि॒ ष्ठ। ये",
+   "new": null,
+   "why": "Rebuilt from the pada the text has स्थ् where the saṃhitā has ष्ठ् (…यउपद्यविस्थयेऽग्निजिह्… against …यउपद्यविष्ठयेअग्निजिह्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-4-14-5",
+   "in": "अनुवाकः १४"
+  },
+  {
+   "id": "82f21371",
+   "key": "2.04.014.b7",
+   "kind": "question",
+   "old": "शर्मण्या॒स्त्वष्टा॑",
+   "new": "शर्मण्याः॒ सर्वा॑णि॒ त्वष्टा॑",
+   "why": "The print has शर्मण्याः॒ सर्वा॑णि॒ त्वष्टा॑. Printed book, Saṃhitā 2.4, PDF page 18, line 11.",
+   "lists": [
+    "grantha-print-words"
+   ],
+   "verse": "2-4",
+   "in": "अनुवाकः १४"
+  },
+  {
+   "id": "3cb75734",
+   "key": "2.05.001.b5",
+   "kind": "svara",
+   "old": "नि॑र्या॒सो॑\\-ऽभव॒त् तस्मा᳚न्निर्या॒सस्य॒ ना\\-ऽऽश्यं॑ ब्रह्मह॒त्यायै॒ ह्ये॑ष",
+   "new": null,
+   "why": "The pada has आ॒श्य॑म् (आ॒श्य॑म्): first vowel: pada udātta, saṃhitā anudātta; last vowel: pada svarita, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-5-1-4",
+   "in": "अनुवाकः १"
+  },
+  {
+   "id": "1f692a6b",
+   "key": "2.05.001.b5",
+   "kind": "svara",
+   "old": "वा॒\\-ऽऽव्रश्च॑नान्नि॒र्येष॑ति॒ तस्य॒ ना\\-ऽऽश्यं॑",
+   "new": null,
+   "why": "The pada has आ॒श्य॑म् (आ॒श्य॑म्): first vowel: pada udātta, saṃhitā anudātta; last vowel: pada svarita, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-5-1-4",
+   "in": "अनुवाकः १"
+  },
+  {
+   "id": "d9506425",
+   "key": "2.05.001.b7",
+   "kind": "svara",
+   "old": "स॒हा\\-ऽऽसी॑त॒ नास्या॒",
+   "new": null,
+   "why": "The pada has स॒ह (स॒ह): first vowel: pada udātta, saṃhitā anudātta; last vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-5-1-6",
+   "in": "अनुवाकः १"
+  },
+  {
+   "id": "1a6c0205",
+   "key": "2.05.002.b3",
+   "kind": "pada",
+   "old": "प्र हा॑रा॒वम॒न्तः स्व॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has nothing where the saṃhitā has र् (…ओमौमाप्रहाआवमन्तःस्… against …ओमौमाप्रहारावमन्तःस्…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-5-2-3",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "ff2f21b9",
+   "key": "2.05.002.b5",
+   "kind": "pada",
+   "old": "प्र हा॑रा॒वयो॒र्वै श्रि॒त",
+   "new": null,
+   "why": "Rebuilt from the pada the text has nothing where the saṃhitā has र् (…इवीमाप्रहाआवयोर्वैश्र्… against …इवीमाप्रहारावयोर्वैश्र्…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-5-2-5",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "331d54f0",
+   "key": "2.05.002.b5",
+   "kind": "svara",
+   "old": "वरं॑ वृणावहै॒ नक्ष॑त्रविहिता॒\\-ऽहमसा॒नीत्य॒साव॑ब्रवीच्चि॒त्रवि॑हिता॒\\-ऽहमिती॒यं तस्मा॒न्नक्ष॑त्रविहिता॒\\-ऽसौ चि॒त्रवि॑हिते॒यं",
+   "new": null,
+   "why": "The pada has असा॑नि (असा॑नि): first vowel: pada anudātta, saṃhitā udātta; mid vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-5-2-5",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "228ecc92",
+   "key": "2.05.002.b7",
+   "kind": "pada",
+   "old": "वदन्ति किं देव॒त्यं॑",
+   "new": null,
+   "why": "Rebuilt from the pada the text has न् where the saṃhitā has ं (…ओवदन्तिकिन्देवत्यंपौ… against …ओवदन्तिकिंदेवत्यंपौ…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-5-2-7",
+   "in": "अनुवाकः २"
+  },
+  {
+   "id": "bb48b61a",
+   "key": "2.05.003.b7",
+   "kind": "pada",
+   "old": "वदन्ति किं देव॒त्यꣳ॑",
+   "new": null,
+   "why": "Rebuilt from the pada the text has न् where the saṃhitā has ं (…ओवदन्तिकिन्देवत्यꣳसा… against …ओवदन्तिकिंदेवत्यꣳसा…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-5-3-7",
+   "in": "अनुवाकः ३"
+  },
+  {
+   "id": "cc324412",
+   "key": "2.05.003.b7",
+   "kind": "pada",
+   "old": "तद्भि॑ष॒ज्यन्तो॒\\-ऽभि सम॑गच्छ॒न्तेति॑॥",
+   "new": null,
+   "why": "Rebuilt from the pada the text has ꣳस where the saṃhitā has nothing (…यन्तोऽभिसꣳसमगच्छन्ते… against …यन्तोऽभिसमगच्छन्ते…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-5-3-7",
+   "in": "अनुवाकः ३"
+  },
+  {
+   "id": "022c1064",
+   "key": "2.05.005.b2",
+   "kind": "svara",
+   "old": "प्र॑ज॒नय॑ति",
+   "new": null,
+   "why": "The accent differs from 10 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-5-5-2",
+   "in": "अनुवाकः ५"
+  },
+  {
+   "id": "6e347211",
+   "key": "2.05.006.b1",
+   "kind": "pada",
+   "old": "वि॒द्वान्द॑र्\\mbox{}शपूर्णमा॒सौ यज॒ते\\-ऽङ्गा॒परूꣴ॑ष्ये॒व सं॑वथ्स॒रस्य॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has ꣳ where the saṃhitā has ꣴ (…तेऽङ्गापरूꣳष्येवसंव… against …तेऽङ्गापरूꣴष्येवसंव…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-5-6-1",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "389357c8",
+   "key": "2.05.006.b3",
+   "kind": "svara",
+   "old": "मे॒वैभ्यो॑ ह॒व्यं व॑हत्ये॒तद्वै दे॒वाना॑मा॒स्यं॑",
+   "new": null,
+   "why": "The pada has ह॒व्यम् (ह॒व्यम्): first vowel: pada udātta, saṃhitā anudātta; last vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-5-6-3",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "1a180e28",
+   "key": "2.05.006.b3",
+   "kind": "pada",
+   "old": "सा॒यं प्रा॑तरग्निहो॒त्रं जु॑होति॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has ओऽ where the saṃhitā has अर (…ईसायम्प्रातोऽग्निहोत्रंज्… against …ईसायंप्रातरग्निहोत्रंज्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-5-6-3",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "1314a18d",
+   "key": "2.05.006.b3",
+   "kind": "pada",
+   "old": "यज॑ते दर्\\mbox{}श\\-पूर्ण\\-मा॒सावह॑रहर्\\mbox{}हविर्धा॒निनाꣳ॑ सु॒तो",
+   "new": null,
+   "why": "Rebuilt from the pada the text has ओ where the saṃhitā has अर् (…आसावहरहोहविर्धानिन्… against …आसावहरहर्हविर्धानिन्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-5-6-3",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "a051f5c9",
+   "key": "2.05.006.b6",
+   "kind": "pada",
+   "old": "संवथ्स॒रे वन॒स्पत॑य॒स्तस्मा॒दह॑रहर्मनु॒ष्या॑ अश॑नमिच्छन्ते\\-ऽर्धमा॒से",
+   "new": null,
+   "why": "Rebuilt from the pada the text has ओ where the saṃhitā has अर् (…स्मादहरहोमनुष्याअश… against …स्मादहरहर्मनुष्याअश…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-5-6-6",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "c4976206",
+   "key": "2.05.007.b3",
+   "kind": "svara",
+   "old": "वो॒ वाजा॒ इत्यन्वा॒हान्नं॒ वै वाजो\\-ऽन्न॑मे॒वाव॑",
+   "new": null,
+   "why": "The pada has वाजाः॑ (वाजाः॑): first vowel: pada anudātta, saṃhitā udātta; last vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-5-7-3",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "b96494c4",
+   "key": "2.05.009.b1",
+   "kind": "svara",
+   "old": "भर॑ति",
+   "new": null,
+   "why": "The accent differs from 19 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-5-9-1",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "d3670bbe",
+   "key": "2.05.009.b2",
+   "kind": "svara",
+   "old": "ब्रह्म॑सꣳशित॒ इत्या॑ह॒ ब्रह्म॑सꣳशितो॒ ह्ये॑ष घृ॒ताह॑वन॒",
+   "new": null,
+   "why": "The pada has क॒वयः॑ (क॒वयः॑): first vowel: pada udātta, saṃhitā anudātta; mid vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-5-9-2",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "1f838f83",
+   "key": "2.05.009.b4",
+   "kind": "svara",
+   "old": "सꣳशि॑तो दे॒वेभ्यो॑ ह॒व्यं",
+   "new": null,
+   "why": "The pada has ह॒व्यम् (ह॒व्यम्): first vowel: pada udātta, saṃhitā anudātta; last vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-5-9-4",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "d021ed4a",
+   "key": "2.05.009.b6",
+   "kind": "pada",
+   "old": "ह्ये॑षा\\-ऽव॒तीडा॑महै दे॒वाꣳ ई॒डेन्या᳚न्नम॒स्याम॑",
+   "new": null,
+   "why": "Rebuilt from the pada the text has न् where the saṃhitā has ꣳ (…डामहैदेवानीडेन्यान्नम्… against …डामहैदेवाꣳईडेन्यान्नम्…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-5-9-6",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "9c84d323",
+   "key": "2.05.011.b4",
+   "kind": "pada",
+   "old": "ति॒सृभि॒रति॒ तद्रे॑चये॒न्मन॒सा\\-ऽऽ घा॑रयति॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has nothing where the saṃhitā has ऽऽ (…अयेन्मनसाघारयतिम… against …अयेन्मनसाऽऽघारयतिम…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-5-11-4",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "2f4f5568",
+   "key": "2.05.011.b4",
+   "kind": "svara",
+   "old": "ति॒र्यञ्च॒मा घा॑रय॒त्यछ॑म्बट्कारं॒ वाक्च॒ मन॑श्चा\\-ऽऽर्तीयेताम॒हं दे॒वेभ्यो॑",
+   "new": null,
+   "why": "The pada has मनः॑ (मनः॑): first vowel: pada anudātta, saṃhitā udātta; last vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-5-11-4",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "37e52563",
+   "key": "2.05.011.b7",
+   "kind": "svara",
+   "old": "तस्या\\-ऽऽ",
+   "new": null,
+   "why": "The accent differs from 17 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-5-11-7",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "a2e9e15c",
+   "key": "2.05.011.b9",
+   "kind": "svara",
+   "old": "प्र॒श्ञमे॒यातां᳚ ब्राह्म॒णायाधि॑ ब्रूया॒द्यद्ब्रा᳚ह्म॒णाया॒ध्याहा॒\\-ऽऽत्मने\\-ऽध्या॑ह॒ यद्ब्रा᳚ह्म॒णं प॒राहा॒\\-ऽऽत्मानं॒",
+   "new": null,
+   "why": "The pada has अ॒ध्याह (अ॒ध्याहेत्य॑धि-आह॑): mid vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-inside"
+   ],
+   "verse": "2-5-11-9",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "257fdc50",
+   "key": "2.05.011.b9",
+   "kind": "svara",
+   "old": "यद्ब्रा᳚ह्म॒णं प॒राहा॒\\-ऽऽत्मानं॒ परा॑\\-ऽऽह॒ तस्मा᳚द्\\-ब्राह्म॒णो न",
+   "new": null,
+   "why": "The pada has आ॒त्मान॑म् (आ॒त्मान॑म्): mid vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-inside"
+   ],
+   "verse": "2-5-11-9",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "5abd2090",
+   "key": "2.05.012.b2",
+   "kind": "pada",
+   "old": "पृणन्ति। तमू॒ शुचि॒ꣳ॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has उ where the saṃhitā has ऊ (…पृणन्तितमुशुचिꣳशुचय्… against …पृणन्तितमूशुचिꣳशुचय्…). No proposal.",
+   "lists": [
+    "pada-vowel-longer"
+   ],
+   "verse": "2-5-12-2",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "3260ac6c",
+   "key": "2.06.001.b4",
+   "kind": "svara",
+   "old": "य॒ज्ञ ए॒वान्तरि॑क्षे॒ प्रति॑",
+   "new": null,
+   "why": "The pada has य॒ज्ञे (य॒ज्ञे): first vowel: pada udātta, saṃhitā anudātta; last vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-6-1-3",
+   "in": "अनुवाकः १"
+  },
+  {
+   "id": "9b48e240",
+   "key": "2.06.001.b7",
+   "kind": "pada",
+   "old": "प्रया॒जेषु॑ सꣴस्था॒पय॑न्ति प्रया॒जानि॒ष्ट्वा",
+   "new": null,
+   "why": "Rebuilt from the pada the text has न् where the saṃhitā has nothing (…षुसꣴस्थापन्यतिप्रयाज्… against …षुसꣴस्थापयन्तिप्रया…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-6-1-6",
+   "in": "अनुवाकः १"
+  },
+  {
+   "id": "49215603",
+   "key": "2.06.001.b9",
+   "kind": "svara",
+   "old": "य॒ज्ञमेवा॒व॑\\-रुन्धे॒",
+   "new": "य॒ज्ञमे॒वाव॑\\-रुन्धे॒",
+   "why": "The print has य॒ज्ञमे॒वाव॑रुन्धे॒. The same phrase is written so in 9 other places of the text. Printed book, Saṃhitā 2.6, PDF page 3, line 12.",
+   "lists": [
+    "grantha-print-svara"
+   ],
+   "verse": "",
+   "in": "अनुवाकः १"
+  },
+  {
+   "id": "647d7c46",
+   "key": "2.06.003.b2",
+   "kind": "svara",
+   "old": "प्री॒तानि॑ दे॒वेभ्यो॑ ह॒व्यं व॑ह॒न्त्यङ्गि॑रसो॒ वा",
+   "new": null,
+   "why": "The pada has ह॒व्यम् (ह॒व्यम्): first vowel: pada udātta, saṃhitā anudātta; last vowel: pada anudātta, saṃhitā udātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-6-3-2",
+   "in": "अनुवाकः ३"
+  },
+  {
+   "id": "2a77b665",
+   "key": "2.06.003.b4",
+   "kind": "sandhi",
+   "old": "वे॒देना॒भि",
+   "new": "वे॒देना॒ऽभि",
+   "why": "The anuvāka's summary line has वे॒देना॒ऽभि वा॑सयति, and वेदेन + अभि lose an अ, which the Saṃhitā marks with ऽ between two words.",
+   "lists": [
+    "avagraha-same-word"
+   ],
+   "verse": "2-6-3-4",
+   "in": "अनुवाकः ३"
+  },
+  {
+   "id": "f79dafb7",
+   "key": "2.06.006.b3",
+   "kind": "svara",
+   "old": "य॑जेत॒ यो य॒ज्ञस्या\\-ऽऽर्त्या॒ वसी॑या॒न्थ्स्यादिति॒ भूप॑तये॒",
+   "new": null,
+   "why": "The pada has य॒ज्ञस्य॑ (य॒ज्ञस्य॑): mid vowel: pada anudātta, saṃhitā udātta; last vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-6-6-3",
+   "in": "अनुवाकः ६"
+  },
+  {
+   "id": "c11a711e",
+   "key": "2.06.007.b3",
+   "kind": "svara",
+   "old": "ह्वयत॒ उप॑हूतो भ॒क्षः सखेत्या॑ह सोमपी॒थमे॒वोप॑",
+   "new": null,
+   "why": "The pada has ह्व॒य॒ते॒ (ह्व॒य॒ते॒): first vowel: pada udātta, saṃhitā anudātta; mid vowel: pada udātta, saṃhitā anudātta; last vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-6-7-3",
+   "in": "अनुवाकः ७"
+  },
+  {
+   "id": "7263f37b",
+   "key": "2.06.008.b3",
+   "kind": "pada",
+   "old": "कल्प॑तां न इ॒दमिति॒ ते᳚\\-ऽब्रुव॒न्थ्स्वि॑ष्टं॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has ए where the saṃhitā has अइ (…अकल्पतांनेदमितितेऽब्… against …अकल्पतांनइदमितितेऽब्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-6-8-3",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "fb36ae58",
+   "key": "2.06.008.b6",
+   "kind": "svara",
+   "old": "गृह्णा॒मीत्य॑ब्रवीथ्सवि॒तृप्र॑सूत",
+   "new": null,
+   "why": "The syllables after the svarita are left unmarked, which is usual; the word looks different elsewhere. Probably right; no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-6-8-6",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "a22da2ea",
+   "key": "2.06.008.b7",
+   "kind": "pada",
+   "old": "ब्रा᳚ह्म॒णस्यो॒दरं॒ किं च॒न",
+   "new": null,
+   "why": "Rebuilt from the pada the text has अ where the saṃhitā has इ (…अस्योदरंकंचनहिनस्… against …अस्योदरंकिंचनहिनस्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-6-8-7",
+   "in": "अनुवाकः ८"
+  },
+  {
+   "id": "5046c5c3",
+   "key": "2.06.009.b5",
+   "kind": "svara",
+   "old": "द्यावापृथिवी भ॒द्रम॑भू॒दित्ये॒तदु॑मे॒वा\\-ऽऽसु॒रं य॒ज्ञस्या॒\\-ऽऽशिषं॑ गमयेदि॒दं",
+   "new": null,
+   "why": "The pada has य॒ज्ञस्य॑ (य॒ज्ञस्य॑): first vowel: pada udātta, saṃhitā anudātta; mid vowel: pada anudātta, saṃhitā udātta; last vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-6-9-5",
+   "in": "अनुवाकः ९"
+  },
+  {
+   "id": "a130576c",
+   "key": "2.06.011.b1",
+   "kind": "svara",
+   "old": "स॑दः",
+   "new": null,
+   "why": "The accent differs from 10 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-6-11-1",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "b18337a7",
+   "key": "2.06.011.b1",
+   "kind": "pada",
+   "old": "ने॒मिमृ॒भवो॑ य॒था\\-ऽऽ न॑मस्व॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has nothing where the saṃhitā has ऽऽ (…मृभवोयथानमस्वसह्… against …मृभवोयथाऽऽनमस्वसह्…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-6-11-1",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "d0f5538e",
+   "key": "2.06.011.b2",
+   "kind": "pada",
+   "old": "कमु॑ ष्विदस्य॒ सेन॑या॒\\-ऽग्नेरपा॑कचक्षसः",
+   "new": null,
+   "why": "Rebuilt from the pada the text has स् where the saṃhitā has ष् (…ष्टुतिम्कमुस्विदस्यसेन्… against …ष्टुतिम्कमुष्विदस्यसेन्…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-6-11-2",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "68a57508",
+   "key": "2.06.011.b3",
+   "kind": "pada",
+   "old": "कु॒विथ्सु नो॒ गवि॑ष्ट॒ये\\-ऽग्ने॑",
+   "new": null,
+   "why": "Rebuilt from the pada the text has ण् where the saṃhitā has न् (…अयकुविथ्सुणोगविष्टये… against …अयकुविथ्सुनोगविष्टये…). No proposal.",
+   "lists": [
+    "pada-visarga-nasal"
+   ],
+   "verse": "2-6-11-3",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "5935245a",
+   "key": "2.06.011.b3",
+   "kind": "question",
+   "old": "वर्धा॑ नो॒",
+   "new": null,
+   "why": "The pada pāṭha has वर्ध with a short vowel; here it is long before नः. No other place in the Saṃhitā lengthens this word, so only a printed book can confirm it. Probably right.",
+   "lists": [
+    "long-vowel-once"
+   ],
+   "verse": "2-6-11-3",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "18a1be0a",
+   "key": "2.06.011.b4",
+   "kind": "svara",
+   "old": "सं॒वतो\\-ऽव॑राꣳ अ॒भ्या त॑र। यत्रा॒हमस्मि॒ ताꣳ",
+   "new": null,
+   "why": "The pada has अव॑रान् (अव॑रान्): first vowel: pada anudātta, saṃhitā udātta; mid vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-6-11-4",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "a9b1b09b",
+   "key": "2.06.011.b4",
+   "kind": "svara",
+   "old": "अ॑व",
+   "new": null,
+   "why": "The accent differs from 25 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-6-11-4",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "3643d26d",
+   "key": "2.06.011.b4",
+   "kind": "pada",
+   "old": "पि॒तुर्यथा\\-ऽव॑सः। अधा॑ ते",
+   "new": null,
+   "why": "Rebuilt from the pada the text has अ where the saṃhitā has आ (…थाऽवसःअधतेसुम्नमीम्… against …थाऽवसःअधातेसुम्नमीम्…). No proposal.",
+   "lists": [
+    "pada-vowel-longer"
+   ],
+   "verse": "2-6-11-4",
+   "in": "अनुवाकः ११"
+  },
+  {
+   "id": "fb688166",
+   "key": "2.06.012.b1",
+   "kind": "pada",
+   "old": "ह॒विषे॒ अत्त॑वे। त्वꣳ",
+   "new": null,
+   "why": "Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…इतॄन्हविषेऽत्तवेत्वꣳस्… against …इतॄन्हविषेअत्तवेत्वꣳस्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-6-12-1",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "a7f26522",
+   "key": "2.06.012.b1",
+   "kind": "svara",
+   "old": "प॑वमान॒",
+   "new": null,
+   "why": "The accent differs from 8 other places that have this word. Probably right (a vocative, an accented verb or a different word can explain it); no proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-6-12-1",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "a1fa5d47",
+   "key": "2.06.012.b2",
+   "kind": "question",
+   "old": "अ॒त्ता ह॒वीꣳषि॒",
+   "new": null,
+   "why": "The pada pāṭha has अत्त with a short vowel; here it is long before हवीꣳषि. No other place in the Saṃhitā lengthens this word, so only a printed book can confirm it. Probably right.",
+   "lists": [
+    "long-vowel-once"
+   ],
+   "verse": "2-6-12-2",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "507f172d",
+   "key": "2.06.012.b2",
+   "kind": "pada",
+   "old": "प्रय॑तानि ब॒र्॒\\mbox{}हिष्यथा॑ र॒यिꣳ",
+   "new": null,
+   "why": "Rebuilt from the pada the text has अ where the saṃhitā has आ (…इबर्हिष्यथरयिꣳसर्व… against …इबर्हिष्यथारयिꣳसर्व…). No proposal.",
+   "lists": [
+    "pada-vowel-longer"
+   ],
+   "verse": "2-6-12-2",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "2b720671",
+   "key": "2.06.012.b2",
+   "kind": "svara",
+   "old": "ह॒व्या च॑कृमा जु॒षध्वम्᳚। त आ",
+   "new": null,
+   "why": "The pada has अव॑सा (अव॑सा): first vowel: pada anudātta, saṃhitā udātta; mid vowel: pada udātta, saṃhitā anudātta; last vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "lists": [
+    "pada-accent-shifted"
+   ],
+   "verse": "2-6-12-2",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "e42fda76",
+   "key": "2.06.012.b2",
+   "kind": "pada",
+   "old": "ह॒व्या च॑कृमा जु॒षध्वम्᳚",
+   "new": null,
+   "why": "Rebuilt from the pada the text has अ where the saṃhitā has आ (…हव्याचकृमजुषध्वम्त… against …हव्याचकृमाजुषध्वम्त…). No proposal.",
+   "lists": [
+    "pada-vowel-longer"
+   ],
+   "verse": "2-6-12-2",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "825104e4",
+   "key": "2.06.012.b3",
+   "kind": "pada",
+   "old": "ते अ॑वन्त्व॒स्मान्। उदी॑रता॒मव॑र॒",
+   "new": null,
+   "why": "Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…ब्रुवन्तुतेऽवन्त्वस्मान्… against …ब्रुवन्तुतेअवन्त्वस्मान्…). No proposal.",
+   "lists": [
+    "pada-letters"
+   ],
+   "verse": "2-6-12-3",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "9a5b5558",
+   "key": "2.06.012.b4",
+   "kind": "pada",
+   "old": "वि॒क्षु। अधा॒ यथा॑",
+   "new": null,
+   "why": "Rebuilt from the pada the text has अ where the saṃhitā has आ (…आसुविक्षुअधयथानःपित्… against …आसुविक्षुअधायथानःपित्…). No proposal.",
+   "lists": [
+    "pada-vowel-longer"
+   ],
+   "verse": "2-6-12-4",
+   "in": "अनुवाकः १२"
+  },
+  {
+   "id": "5157f595",
+   "key": "2.06.012.b4",
+   "kind": "pada",
+   "old": "शुचीद॑य॒न्दीधि॑तिमुक्थ॒शासः॒ क्षामा॑ भि॒न्दन्तो॑",
+   "new": null,
+   "why": "Rebuilt from the pada the text has अ where the saṃhitā has आ (…अशासःक्षामभिन्दन्तोऽर्… against …अशासःक्षामाभिन्दन्तोअर्…). No proposal.",
+   "lists": [
+    "pada-vowel-longer"
+   ],
+   "verse": "2-6-12-4",
+   "in": "अनुवाकः १२"
+  }
+ ]
 }

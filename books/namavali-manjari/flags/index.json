@@ -1,25 +1,52 @@
 {
  "schema": "lipi-drishti/flags@1",
  "made": "2027-01-01",
- "kinds": [],
- "lists": [],
+ "kinds": [
+  {
+   "kind": "question",
+   "label": "question",
+   "about": "a place where the editor has to choose"
+  }
+ ],
+ "lists": [
+  {
+   "id": "book-plan",
+   "title": "Which files go into the book, and with which stotra",
+   "about": "Questions from the Step 1 inventory of the book (namavali-manjari CLAUDE.md, \"Open questions\"), put to the editor on 2026-10-22 and not yet answered. They are about the plan of the book, not its spelling, so each stands on the first name of its file (the second, where the first already carries another question). Keep = leave it as it is now; Flag with a note = anything else. Two more questions have no file to stand on and stay in the notes: whether the 12 short nāma-stotras get nāmāvalīs, and the order of the deities."
+  },
+  {
+   "id": "hyphens-in-names",
+   "title": "Hyphens inside names",
+   "about": "Ten files join the members of a compound with a visible hyphen (श्री-गङ्गायै, अनन्त-गुण-गम्भीरायै), while most files write compounds solid; \\- is only a line break and is not counted. Found by counting hyphens in every file (20 to 120 names in each of these ten; eight other files have one to fifteen). Asked in chat on 2026-11-14, not yet answered. One question per file, on its first hyphenated name: Keep = the file keeps its hyphens; Flag with a note = write the names solid."
+  },
+  {
+   "id": "om-before-names",
+   "title": "ॐ before every name",
+   "about": "Two files put ॐ before every name, which no other file in the book does. Found by reading every file; asked in chat on 2026-11-14 and not yet answered. One question per file, placed on its first name: Keep = the file keeps its ॐ; Flag with a note = take ॐ off every name. Accepting changes nothing, as there is no proposal."
+  },
+  {
+   "id": "vakratunda-recension",
+   "title": "Vakratuṇḍa 1000: which text to follow",
+   "about": "Vakratuṇḍa 1000 set against its sahasranāma stotram in stotra-sangrahah (namalign.py, Phase D2). About 200 names follow another recension than the stotram. This is a choice of source, not a slip, so one question stands for all of them, on the first such name. Asked in chat on 2026-11-14 and not yet answered. The list of differences (281 lines, some only grammar) is kept with the Phase D files."
+  }
+ ],
  "lost": [],
  "volumes": [
   {
    "vol": 1,
-   "flags": 0
+   "flags": 1
   },
   {
    "vol": 2,
-   "flags": 0
+   "flags": 3
   },
   {
    "vol": 3,
-   "flags": 0
+   "flags": 17
   },
   {
    "vol": 4,
-   "flags": 0
+   "flags": 2
   }
  ],
  "outline": [

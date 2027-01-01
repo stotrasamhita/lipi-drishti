@@ -1,37 +1,134 @@
 {
  "schema": "lipi-drishti/flags@1",
  "made": "2027-01-01",
- "kinds": [],
- "lists": [],
+ "kinds": [
+  {
+   "kind": "question",
+   "label": "question",
+   "about": "a place where the editor has to choose"
+  },
+  {
+   "kind": "sandhi",
+   "label": "sandhi",
+   "about": "the house conventions: avagraha, words apart, the end of a pāda"
+  },
+  {
+   "kind": "slip",
+   "label": "slip?",
+   "about": "a likely misprint or typing slip"
+  },
+  {
+   "kind": "svara",
+   "label": "svara",
+   "about": "an accent mark: missing, misplaced or impossible here"
+  },
+  {
+   "kind": "pada",
+   "label": "pada",
+   "about": "the pada pāṭha and the saṃhitā disagree"
+  }
+ ],
+ "lists": [
+  {
+   "id": "avagraha-same-word",
+   "title": "Same phrase written with and without ऽ",
+   "about": "Words the Saṃhitā writes both with and without an avagraha. Found by comparing every word form; this is the one left after the upasarga आ and the summary lines are set aside. A single place, worth a look."
+  },
+  {
+   "id": "grantha-print-letters",
+   "title": "Grantha print: letters",
+   "about": "Places where the printed Grantha book has other letters than the text, and the print gives the expected word. Found by reading the print by machine and comparing; each was then looked at in the scan. Most should be real slips."
+  },
+  {
+   "id": "grantha-print-svara",
+   "title": "Grantha print: svaras",
+   "about": "Places where the svara in the printed Grantha book differs and fits the accent of the word better. Found by reading the print by machine, several times over, and comparing; each was then looked at in the scan. Most should be real, but small marks can be misread: look at the print where in doubt."
+  },
+  {
+   "id": "grantha-print-unsure",
+   "title": "Grantha print: another reading, unsure",
+   "about": "Places where the printed Grantha book reads otherwise and both readings make sense. Found by machine reading and comparison. About half may be right as they stand."
+  },
+  {
+   "id": "grantha-print-words",
+   "title": "Grantha print: words more or fewer",
+   "about": "Places where the printed Grantha book has a word more, a word fewer, or another word. Many are in the lines of opening words at the end of an anuvāka. Found by machine reading and comparison; they may be differences between editions rather than slips, so please decide from the print."
+  },
+  {
+   "id": "long-vowel-once",
+   "title": "Long vowel at the end of a word, seen only once",
+   "about": "The pada pāṭha has a short final vowel, the Saṃhitā a long one, and no other place lengthens this word. Most are the usual Vedic lengthening, but a typing slip here could not be noticed by our other checks. Compare with a printed book. Low priority."
+  },
+  {
+   "id": "pada-accent-inside",
+   "title": "Accent inside a word differs from the pada",
+   "about": "The pada and the saṃhitā disagree on a vowel in the middle of a word, where sandhi cannot change the accent. Found by the same comparison. More likely to be real than the list above."
+  },
+  {
+   "id": "pada-accent-shifted",
+   "title": "Accent differs from the pada, between vowels of a word",
+   "about": "The pada word has its accent on other vowels than the saṃhitā here. Found by decoding the accents of both for the whole Saṃhitā. Most follow from sandhi or the pada's own marks; some are slips."
+  },
+  {
+   "id": "pada-letters",
+   "title": "Letters differ from the pada",
+   "about": "The text rebuilt from the pada has other letters here. Found by comparing the saṃhitā with its pada, letter by letter, for kāṇḍas 1 to 6.3.4. The saṃhitā is usually right and the pada sandhi too simple; a few are real slips."
+  },
+  {
+   "id": "pada-visarga-nasal",
+   "title": "Visarga, nasal, avagraha or doubling differs from the pada",
+   "about": "Differences of visarga, anusvāra, avagraha or a doubled letter between the saṃhitā and the text rebuilt from the pada, kāṇḍas 1 to 6.3.4. Mostly the saṃhitā's conventions; nearly all are right. Low priority."
+  },
+  {
+   "id": "pada-vowel-longer",
+   "title": "Saṃhitā vowel longer than the pada",
+   "about": "The saṃhitā has a long vowel where the text rebuilt from the pada has a short one. Found by the same comparison, kāṇḍas 1 to 6.3.4. Mostly the lengthening the saṃhitā is known for; nearly all are right. Low priority."
+  },
+  {
+   "id": "pada-vowel-shorter",
+   "title": "Saṃhitā vowel shorter than the pada, or ऽ missing",
+   "about": "The text rebuilt from the pada has a long vowel or a ऽ where the saṃhitā has a short vowel or none. Rare, and the most suspicious of the pada comparisons: earlier fixes of this kind were सू॒नुस्तन॑यो and माऽꣳह॑सस्. Kāṇḍas 1 to 6.3.4 only."
+  },
+  {
+   "id": "svara-cannot-stand",
+   "title": "Svaras that break the writing rules",
+   "about": "Places where the marks cannot be read as an accent, e.g. two ॒ or two ॑ in a row. Found by a rule check over the whole Saṃhitā. Nearly all are typing slips; the proposals rest on the rules and on parallels."
+  },
+  {
+   "id": "unusual-accent",
+   "title": "Word accented differently elsewhere",
+   "about": "The same word has its accent on another syllable in most other places. Found by comparing every word of the Saṃhitā and Brāhmaṇa. Nearly all are right (vocatives, accented verbs, different words with the same letters). Low priority."
+  }
+ ],
  "lost": [],
  "volumes": [
   {
    "vol": 1,
-   "flags": 0
+   "flags": 120
   },
   {
    "vol": 2,
-   "flags": 0
+   "flags": 122
   },
   {
    "vol": 3,
-   "flags": 0
+   "flags": 68
   },
   {
    "vol": 4,
-   "flags": 0
+   "flags": 138
   },
   {
    "vol": 5,
-   "flags": 0
+   "flags": 86
   },
   {
    "vol": 6,
-   "flags": 0
+   "flags": 45
   },
   {
    "vol": 7,
-   "flags": 0
+   "flags": 34
   }
  ],
  "outline": [

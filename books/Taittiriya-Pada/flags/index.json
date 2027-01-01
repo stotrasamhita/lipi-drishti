@@ -1,37 +1,54 @@
 {
  "schema": "lipi-drishti/flags@1",
  "made": "2027-01-01",
- "kinds": [],
- "lists": [],
+ "kinds": [
+  {
+   "kind": "svara",
+   "label": "svara",
+   "about": "an accent mark: missing, misplaced or impossible here"
+  }
+ ],
+ "lists": [
+  {
+   "id": "compound-halves",
+   "title": "Compounds whose two halves disagree",
+   "about": "A pada of the form X इति A-B gives the word twice, so both must have the same accent, and the ति of इति must be marked. These places fail that. Nearly all are slips; the proposal trusts X, which is sometimes the wrong half."
+  },
+  {
+   "id": "unusual-accent",
+   "title": "Pada accented differently elsewhere",
+   "about": "The same pada is accented differently nearly everywhere else. The proposal is the usual form, but many are right as they stand: vocatives and accented verbs."
+  }
+ ],
  "lost": [],
  "volumes": [
   {
    "vol": 1,
-   "flags": 0
+   "flags": 15
   },
   {
    "vol": 2,
-   "flags": 0
+   "flags": 18
   },
   {
    "vol": 3,
-   "flags": 0
+   "flags": 11
   },
   {
    "vol": 4,
-   "flags": 0
+   "flags": 9
   },
   {
    "vol": 5,
-   "flags": 0
+   "flags": 11
   },
   {
    "vol": 6,
-   "flags": 0
+   "flags": 15
   },
   {
    "vol": 7,
-   "flags": 0
+   "flags": 5
   }
  ],
  "outline": [

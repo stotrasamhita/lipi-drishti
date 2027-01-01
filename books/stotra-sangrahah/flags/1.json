@@ -1,3 +1,264 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "98200a9a",
+   "key": "1.04.015.b4",
+   "kind": "slip",
+   "old": "पठेछ्रद्धयान्वितः",
+   "new": "पठेच्छ्रद्धयान्वितः",
+   "why": "पठेत् + श्रद्धया gives च्छ्र; the च् is missing.",
+   "lists": [
+    "misspellings"
+   ],
+   "verse": "",
+   "in": "रामद्वादशनामस्तोत्रम्"
+  },
+  {
+   "id": "1e25fc4c",
+   "key": "1.10.007.b9",
+   "kind": "slip",
+   "old": "युक्तिश्च",
+   "new": "शक्तिश्च",
+   "why": "The verse names the bīja, śakti and kīlaka; later verses of the same kavaca have शक्ति.",
+   "lists": [
+    "odd-in-the-print"
+   ],
+   "verse": "",
+   "in": "गायत्रीकवचम्"
+  },
+  {
+   "id": "6f617cd1",
+   "key": "1.10.007.b32",
+   "kind": "question",
+   "old": "रक्षेत्तु कारकः",
+   "new": null,
+   "why": "The letters of the mantra are being named, so तुकारकः (the तु of सवितुः) seems meant. Should it be रक्षेत् तुकारकः?",
+   "lists": [
+    "unclear-places"
+   ],
+   "verse": "",
+   "in": "गायत्रीकवचम्"
+  },
+  {
+   "id": "f54d7eef",
+   "key": "1.10.008.b28",
+   "kind": "slip",
+   "old": "महासिद्धिविदायकम्",
+   "new": "महासिद्धिविधायकम्",
+   "why": "विधायक, “bringing about”; विदायक is not a usual word.",
+   "lists": [
+    "misspellings"
+   ],
+   "verse": "",
+   "in": "गायत्रीस्तोत्रम्"
+  },
+  {
+   "id": "3433dd58",
+   "key": "1.10.009.b11",
+   "kind": "question",
+   "old": "क्ॡम्",
+   "new": null,
+   "why": "The sign after क् is not clear in the print; it may be क्लूम्. Which bīja do you know here?",
+   "lists": [
+    "unclear-places"
+   ],
+   "verse": "",
+   "in": "इन्द्राक्षीस्तोत्रम्"
+  },
+  {
+   "id": "0b057b10",
+   "key": "1.10.009.b19",
+   "kind": "slip",
+   "old": "महिषासुरसंहत्रीं",
+   "new": "महिषासुरसंहर्त्री",
+   "why": "संहर्त्री, “slayer”, has a repha, and the names around it are nominative, without an anusvāra.",
+   "lists": [
+    "odd-in-the-print"
+   ],
+   "verse": "",
+   "in": "इन्द्राक्षीस्तोत्रम्"
+  },
+  {
+   "id": "8cf3da32",
+   "key": "1.10.020.b12",
+   "kind": "slip",
+   "old": "ब्रह्मण् यः",
+   "new": "ब्रह्मन् यः",
+   "why": "The vocative is ब्रह्मन्, with न्.",
+   "lists": [
+    "misspellings"
+   ],
+   "verse": "",
+   "in": "षष्ठीदेवी-स्तोत्रम्"
+  },
+  {
+   "id": "6fba3d06",
+   "key": "1.11.005.b11",
+   "kind": "slip",
+   "old": "विच्छदो",
+   "new": "विच्छेदो",
+   "why": "विच्छेदः, “a break” in the line of children; an e-sign is missing.",
+   "lists": [
+    "misspellings"
+   ],
+   "verse": "",
+   "in": "महालक्ष्मीस्तुतिः (अगस्त्यकृता)"
+  },
+  {
+   "id": "71b96ff6",
+   "key": "1.12.004.b1",
+   "kind": "slip",
+   "old": "श्वेतपद्मासना देवि",
+   "new": "श्वेतपद्मासना देवी",
+   "why": "The words around it are nominative, and other texts that begin like this have देवी.",
+   "lists": [
+    "odd-in-the-print"
+   ],
+   "verse": "",
+   "in": "सरस्वतीस्तोत्रम्"
+  },
+  {
+   "id": "1114e29d",
+   "key": "1.13.008.b6",
+   "kind": "slip",
+   "old": "एतट्षोडशनामानि",
+   "new": "एतत् षोडशनामानि",
+   "why": "एतत् keeps its त् before ष, and the house form writes the words apart.",
+   "lists": [
+    "misspellings"
+   ],
+   "verse": "",
+   "in": "सुब्रह्मण्यषोडशनामस्तोत्रम्"
+  },
+  {
+   "id": "28b49d34",
+   "key": "1.15.024.b8",
+   "kind": "slip",
+   "old": "जगत्कर्ता जगद्धर्तस्त्वां",
+   "new": "जगत्कर्तर्जगद्धर्तस्त्वां",
+   "why": "The next word, जगद्धर्तः, is a vocative; this would make the first one a vocative too. A guess.",
+   "lists": [
+    "odd-in-the-print"
+   ],
+   "verse": "",
+   "in": "सूर्यस्तोत्रम्"
+  },
+  {
+   "id": "4a39ec57",
+   "key": "1.15.024.b11",
+   "kind": "question",
+   "old": "सप्तकोटिषु",
+   "new": null,
+   "why": "The print has सप्तकोटिसु, which is only a wrong sibilant.",
+   "lists": [
+    "print-corrected"
+   ],
+   "verse": "",
+   "in": "सूर्यस्तोत्रम्"
+  },
+  {
+   "id": "70bfb162",
+   "key": "1.15.024.b13",
+   "kind": "question",
+   "old": "गयापिण्डः परं दाने पितॄणां च समुद्धरम्",
+   "new": null,
+   "why": "As printed, but it does not construe. Do you know another reading?",
+   "lists": [
+    "unclear-places"
+   ],
+   "verse": "",
+   "in": "सूर्यस्तोत्रम्"
+  },
+  {
+   "id": "ee2cf2d5",
+   "key": "1.15.024.b14",
+   "kind": "sandhi",
+   "old": "अग्र्येश्वरसमोपेतो सोमनाथस्तथैव",
+   "new": "अग्र्येश्वरसमोपेतः सोमनाथस्तथैव",
+   "why": "Before स the ending is ः, not ओ.",
+   "lists": [
+    "odd-in-the-print"
+   ],
+   "verse": "",
+   "in": "सूर्यस्तोत्रम्"
+  },
+  {
+   "id": "15118894",
+   "key": "1.15.027.b20",
+   "kind": "slip",
+   "old": "त्वनादिरन्तश्च",
+   "new": "त्वमादिरन्तश्च",
+   "why": "Mahābhārata 3.3.36 (Kumbhakonam) has त्वमादिरन्तश्च, “you are its beginning and end”, which the sense wants.",
+   "lists": [
+    "odd-in-the-print"
+   ],
+   "verse": "",
+   "in": "युधिष्ठिरकृत-सूर्यस्तोत्रम्"
+  },
+  {
+   "id": "dcf6c570",
+   "key": "1.15.027.b23",
+   "kind": "question",
+   "old": "महाघनाः",
+   "new": null,
+   "why": "The print has महाधनाः; Mahābhārata 3.3.39 (Kumbhakonam) has महाघनाः, “great clouds”.",
+   "lists": [
+    "print-corrected"
+   ],
+   "verse": "",
+   "in": "युधिष्ठिरकृत-सूर्यस्तोत्रम्"
+  },
+  {
+   "id": "bdefc887",
+   "key": "1.15.027.b32",
+   "kind": "question",
+   "old": "दातुमभितः",
+   "new": null,
+   "why": "The print has दातुममितः; Mahābhārata 3.3.48 has अभितः.",
+   "lists": [
+    "print-corrected"
+   ],
+   "verse": "",
+   "in": "युधिष्ठिरकृत-सूर्यस्तोत्रम्"
+  },
+  {
+   "id": "37d3de6b",
+   "key": "1.15.027.b34",
+   "kind": "question",
+   "old": "क्षुभया सहिता",
+   "new": null,
+   "why": "The print has सहितो; Mahābhārata 3.3.50 has सहिता, which agrees with मैत्री.",
+   "lists": [
+    "print-corrected"
+   ],
+   "verse": "",
+   "in": "युधिष्ठिरकृत-सूर्यस्तोत्रम्"
+  },
+  {
+   "id": "f65a9e0e",
+   "key": "1.16.005.b1",
+   "kind": "question",
+   "old": "स्नास्थितां",
+   "new": "स्नास्यतां",
+   "why": "स्नास्यताम्, “of those about to bathe”, would fit; स्नास्थितां gives no sense. A guess; the source was not looked at.",
+   "lists": [
+    "unclear-places"
+   ],
+   "verse": "",
+   "in": "कावेरी प्रार्थना"
+  },
+  {
+   "id": "f356e671",
+   "key": "1.17.003.b8",
+   "kind": "slip",
+   "old": "वाञ्चितार्थप्रदं",
+   "new": "वाञ्छितार्थप्रदं",
+   "why": "वाञ्छित, “wished for”, has छ.",
+   "lists": [
+    "misspellings"
+   ],
+   "verse": "",
+   "in": "कार्तवीर्यार्जुन-द्वादशनामस्तोत्रम्"
+  }
+ ]
 }

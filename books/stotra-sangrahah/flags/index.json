@@ -1,17 +1,54 @@
 {
  "schema": "lipi-drishti/flags@1",
  "made": "2027-01-01",
- "kinds": [],
- "lists": [],
+ "kinds": [
+  {
+   "kind": "question",
+   "label": "question",
+   "about": "a place where the editor has to choose"
+  },
+  {
+   "kind": "sandhi",
+   "label": "sandhi",
+   "about": "the house conventions: avagraha, words apart, the end of a pāda"
+  },
+  {
+   "kind": "slip",
+   "label": "slip?",
+   "about": "a likely misprint or typing slip"
+  }
+ ],
+ "lists": [
+  {
+   "id": "misspellings",
+   "title": "Misspelt words seen while indexing",
+   "about": "Found by eye while reading the stotras for the phala index, not by a check, so there will be others. Each is a letter wrong or missing where the word itself is plain; the print was not looked at."
+  },
+  {
+   "id": "odd-in-the-print",
+   "title": "Odd readings kept as printed (Bṛhat-stotra-ratnākara)",
+   "about": "Places in the stotras taken from vol. 2 of the Nirnaya Sagara print where the text follows the print but the grammar or a parallel wants something else. A proposal is a correction of the print, so Keep is a fair answer."
+  },
+  {
+   "id": "print-corrected",
+   "title": "Places where the print was corrected: is that right?",
+   "about": "Four places in the two Sūrya stotras from the Bṛhat-stotra-ratnākara, vol. 2, where the text already differs from the print. Keep means the correction stands; to go back to the print, Edit it."
+  },
+  {
+   "id": "unclear-places",
+   "title": "Unclear places, mostly without a proposal",
+   "about": "Places where something looks wrong but the right reading is not known. Most need the print, another edition, or your memory of the recited text."
+  }
+ ],
  "lost": [],
  "volumes": [
   {
    "vol": 1,
-   "flags": 0
+   "flags": 20
   },
   {
    "vol": 2,
-   "flags": 0
+   "flags": 1
   },
   {
    "vol": 3,

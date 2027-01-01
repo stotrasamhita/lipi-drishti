@@ -45,11 +45,29 @@
    "about": "mostly real words; mark correct, or type the fix"
   }
  ],
- "lost": [],
+ "lost": [
+  "H1-1 kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex:1639 'परदीपप्रबबोधस्य फलमीदृग्विधं मुने\\nसाक्षाद्दीपप्रदानस्य माहात्म्यं केन वर्ण्यते'",
+  "H1-2 kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex:1721 'मार्जारो जगृहे तत्र शाखामतरगतं खगम्\\nदैवेन चोदितौ वृक्षाच्छिलायां पतितौ तदा'",
+  "H1-3 kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex:4242 'वरं वरय भो ब्रह्मन् प्रीतः स्तुत्याऽनया तव\\nइन्द्रस्य जीवदानेन जीवेति त्वं प्रथां वज्र'",
+  "H1-6 kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex:5348 'ततो हरिस्तामनुसंस्मरन्मुहुर्-\\nवृन्दान्वितोभस्मरजोवगुण्ठितः\\nतत्रैव तस्थौ सुरसिद्धसङ्घैः\\nप्रबोध्यमानोऽपि ययौ न शान्तिम्'",
+  "H1-7 kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex:5114 'बाणैर्विधाऽच्छिनत्'",
+  "H1-8 kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex:5551 'गृहे तस्यावतिष्ठते'",
+  "H1-9 kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex:7706 'दुमर्दाश्च'",
+  "H1-10 kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex:7830 'सः स्नानात्'",
+  "H1-11 kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex:2103 'सवपापविमुक्तात्मा'",
+  "H1-12 kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex:4721 'मां वाधतेऽत्यन्तं'",
+  "H1-13 kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex:4987 'त्वरत्वितौ'",
+  "H1-14 kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex:4991 'हतैर्देत्यैः'",
+  "H1-15 kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex:5621 'महदुदादृतम्'",
+  "H1-16 kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex:7358 'किं दानैः कि तपोभिश्च'",
+  "H1-17 kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex:5356 'द्वाविंशोऽयायः'",
+  "H1-18 kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex:5539 'ख्यामवापाध'",
+  "H1-671 kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex:5348 'हरिस्तामनुसंस्मरन्मुहुर्वृन्दान्वितोभस्मरजोवगुण्ठितः'"
+ ],
  "volumes": [
   {
    "vol": 1,
-   "flags": 956
+   "flags": 939
   }
  ],
  "outline": [
