@@ -1,0 +1,12 @@
+{
+ "schema": "lipi-drishti/book@1",
+ "id": "AdhyatmaRamayanam",
+ "kind": "spelling",
+ "title": "अध्यात्मरामायणम्",
+ "lang": "sa",
+ "group": "stotrasamhita",
+ "about": "The full text. The stotra books take their verses from it.",
+ "created": "2027-01-01T00:00:00+00:00",
+ "source": "https://github.com/stotrasamhita/AdhyatmaRamayanam",
+ "review": "text.html"
+}

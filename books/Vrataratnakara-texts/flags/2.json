@@ -1,0 +1,2083 @@
+{
+ "flags": [
+  {
+   "id": "6a32c9d3",
+   "key": "2.05.004.b17",
+   "kind": "slip",
+   "old": "पिवामि",
+   "new": "पिबामि",
+   "why": "पिबामि (पा, “I drink”); व for ब. · scan p. 113: पिवामि कृपया देहि पुत्रभाग्यं फणीश्वर ||",
+   "row": "G1-2"
+  },
+  {
+   "id": "8696ddec",
+   "key": "2.04.004.b5",
+   "kind": "slip",
+   "old": "भगवन्न् अच्युतानन्त",
+   "new": "भगवन्नच्युतानन्त",
+   "why": "न doubled before a vowel stays joined (house rule, as प्रहसन्निव); a lone भगवन्न् is not a word. · scan p. 225: अर्घ्यं गृहाण भगवन्नच्युतानन्त केशव ।",
+   "row": "G1-3"
+  },
+  {
+   "id": "ad4ff198",
+   "key": "2.06.002.b5",
+   "kind": "slip",
+   "old": "सप्तसप्तिप्रिय सप्तलोकप्रदीपन\nसप्तमीसहित देव गृहाणार्घ्यं दिवाकर",
+   "new": "सप्तसप्तिवह प्रीत सप्तलोकप्रदीपन\nसप्तमीसहितो देव गृहाणार्घ्यं दिवाकर",
+   "why": "the print (OCR सप्तसप्तिवप्रीत … सप्तमीसहितो देव): सप्तसप्तिवह प्रीत, “borne by seven horses, pleased”; the file has सप्तसप्तिप्रिय, two syllables short, and सहित. · scan p. 242: सप्तमीसहितो देव गृहाणार्घ्यं दिवाकर ||",
+   "row": "G1-6"
+  },
+  {
+   "id": "20ec5701",
+   "key": "2.03.003.b3",
+   "kind": "word",
+   "old": "पर्णे वो वसतिः कृता",
+   "new": "पर्णे वो वसतिष्कृता",
+   "why": "ṚV 10.97.5 (= TS 4.2.6.2): वसतिष्कृता. · scan p. 117: \"अश्वत्थे वो निषदनं पर्णे वो वसतिः कृता । गोभाय इत्किला-",
+   "row": "G1-9"
+  },
+  {
+   "id": "34e61a1a",
+   "key": "2.03.003.b3",
+   "kind": "word",
+   "old": "यत्सनवद् पुरुषम्",
+   "new": "यत्सनवथ पूरुषम्",
+   "why": "ṚV 10.97.5: …इत्किलासथ यत्सनवथ पूरुषम्. · scan p. 117: \"अश्वत्थे वो निषदनं पर्णे वो वसतिः कृता । गोभाय इत्किला-",
+   "row": "G1-10"
+  },
+  {
+   "id": "95b86eba",
+   "key": "2.01.003.b11",
+   "kind": "meter",
+   "old": "स्वर्भानो रथ यदिन्द्रमाया आवोदिवा वर्तमाना आवाहन्\nगूळ्हं सूर्यं तमसापवृतेन तुरीयेण ब्रह्मणा विन्ददत्रिः",
+   "new": "स्वर्भानोरध यदिन्द्र माया अवो दिवो वर्तमाना अवाहन्\nगूळ्हं सूर्यं तमसापव्रतेन तुरीयेण ब्रह्मणाविन्ददत्रिः",
+   "why": "Atri, ṚV 5.40.6: स्वर्भानोरध (not रथ), अवो दिवो … अवाहन्, अपव्रतेन, ब्रह्मणाविन्ददत्रिः (अविन्दत्). · scan p. 81: यदिन्द्रमाया आवोदिवा वर्तमाना आवाहन् । गूळहं सूर्य तमसाप-",
+   "row": "G1-11"
+  },
+  {
+   "id": "507761d4",
+   "key": "2.01.003.b17",
+   "kind": "meter",
+   "old": "अविन्दतेति हि हितं यदासीद्यज्ञस्य धाम परमं गुहा यत्\nधातुर्द्युतानात्सवितुश्च विष्णोर्भरद्वाजो बृहदाचक्रे अग्नेः",
+   "new": "अविन्दन्ते अतिहितं यदासीद्यज्ञस्य धाम परमं गुहा यत्\nधातुर्द्युतानात्सवितुश्च विष्णोर्भरद्वाजो बृहदा चक्रे अग्नेः",
+   "why": "Bharadvāja, ṚV 10.181.2: अविन्दन्ते अतिहितं (the file अविन्दतेति हि हितं); बृहदा चक्रे. · scan p. 82: हि हितं यदासीद्यज्ञस्य धाम परमं गुहा यत् । धातुद्युतानात्सवितुश्च",
+   "row": "G1-12"
+  },
+  {
+   "id": "33db3335",
+   "key": "2.01.003.b16",
+   "kind": "word",
+   "old": "सौज्जिको भारद्वाज",
+   "new": "सप्रथो भारद्वाज",
+   "why": "the Anukramaṇī gives ṚV 10.181.2 to सप्रथ भारद्वाज; सौज्जिको is not a name I know. Edit to the print if it has something else. · scan p. 82: अविन्दन्नित्यस्य मन्त्रस्य || सौजिको भारद्वाज ऋषिः । त्रिष्टुप्",
+   "row": "G1-13"
+  },
+  {
+   "id": "911b65e6",
+   "key": "2.01.003.b23",
+   "kind": "meter",
+   "old": "इमे भोजा अङ्गिरसो विरूपा दिवस्पुत्रासो असुरस्य वीराः\nविश्वामित्राय ददतो मघानि सप्त प्रतिरन्तो न आयुः",
+   "new": "इमे भोजा अङ्गिरसो विरूपा दिवस्पुत्रासो असुरस्य वीराः\nविश्वामित्राय ददतो मघानि सहस्रसावे प्र तिरन्त आयुः",
+   "why": "Viśvāmitra, ṚV 3.53.7: …सहस्रसावे प्र तिरन्त आयुः (the file सप्त प्रतिरन्तो न आयुः, two syllables short). · scan p. 83: असुरस्य वीराः । विश्वामित्राय ददतो मघानि सावे प्रतिरं न आयुः ॥",
+   "row": "G1-14"
+  },
+  {
+   "id": "61157f97",
+   "key": "2.01.003.b29",
+   "kind": "word",
+   "old": "अभि त्वा गौतमा गिरा",
+   "new": "अभि त्वा गोतमा गिरा",
+   "why": "Gotama, ṚV 1.78.1: गोतमाः (the Gotamas), not गौतमा. The viniyoga line above keeps गौतम. · scan p. 84: गौतमा गिरा जातवेदो विचर्षणे । द्युम्नै रभिप्रणो नुमः ॥ ओं भूः",
+   "row": "G1-15"
+  },
+  {
+   "id": "69813ee3",
+   "key": "2.01.003.b35",
+   "kind": "meter",
+   "old": "प्रसूतो भक्षं करामः स्तोमं चेमं प्रथमः सूरिरुन्मृजे\nसुते सातेन यद्यगामं वां प्रति विश्वामित्र जमदग्नीदमे",
+   "new": "प्रसूतो भक्षमकरं चरावपि स्तोमं चेमं प्रथमः सूरिरुन्मृजे\nसुते सातेन यद्यागमं वां प्रति विश्वामित्रजमदग्नी दमे",
+   "why": "Jamadagni, ṚV 10.167.4: भक्षमकरं चरावपि (the file भक्षं करामः), यद्यागमं, विश्वामित्रजमदग्नी दमे (dual, then दमे “at home”). · scan p. 86: सुते सातेन यद्यागमं वां प्रति विश्वामित्र जमदग्नीदमे || ओं भूः ॥",
+   "row": "G1-16"
+  },
+  {
+   "id": "c88aa6ce",
+   "key": "2.01.003.b41",
+   "kind": "meter",
+   "old": "श्वित्यञ्चो मा दक्षिणतस्कपर्दा धियं जिन्वासो अभि हि प्र मन्दुः\nउत्तिष्ठन्वो वृषणो युध्यमाना नमेदूरादवितवे वसिष्ठाः",
+   "new": "श्वित्यञ्चो मा दक्षिणतस्कपर्दा धियंजिन्वासो अभि हि प्रमन्दुः\nउत्तिष्ठन्वोचे परि बर्हिषो नॄन् न मे दूरादवितवे वसिष्ठाः",
+   "why": "Vasiṣṭha, ṚV 7.33.1: the second line in the file (उत्तिष्ठन्वो वृषणो युध्यमाना नमेदूरा…) is not the saṃhitā's: उत्तिष्ठन्वोचे परि बर्हिषो नॄन् न मे दूरादवितवे. धियंजिन्वासो, प्रमन्दुः are one word each in the padapāṭha-free saṃhitā text; split them back if you prefer. · scan p. 87: श्वित्यञ्चोमा दक्षिणतस्कपर्दा धियं जिन्वासो अभिहिप्रमन्दुः । उत्तिष्ठ-",
+   "row": "G1-17"
+  },
+  {
+   "id": "e23e8d71",
+   "key": "2.01.003.b47",
+   "kind": "meter",
+   "old": "अगस्त्यः खनमानः खनित्रैरुभे वर्णावृषिरुग्रः पुपोष\nसत्या देवेष्वाशिषो जगाम स्वादित्संगृभ्ण उभयाँ अमेने",
+   "new": "अगस्त्यः खनमानः खनित्रैः प्रजामपत्यं बलमिच्छमानः\nउभौ वर्णावृषिरुग्रः पुपोष सत्या देवेष्वाशिषो जगाम",
+   "why": "Agastya, ṚV 1.179.6: the file drops प्रजामपत्यं बलमिच्छमानः, has उभे for उभौ, and adds स्वादित्संगृभ्ण उभयाँ अमेने, which is not in this ṛc. Confirm against the print: it may quote a different mantra. · scan p. 88: वर्णावृषिरुग्रः पुपोष सत्यादेवेष्वा शिष्यो जिगाय ॥ ओं भूः ॥",
+   "row": "G1-18"
+  },
+  {
+   "id": "924da8b5",
+   "key": "2.04.004.b5",
+   "kind": "meter",
+   "old": "अर्घ्यं गृहाण भगवन्न् अच्युतानन्त केशव\nअक्षतादिसमायुक्तम् अर्घ्यं देहि मे पदम्",
+   "new": null,
+   "why": "अर्घ्यं देहि मे पदम् is a syllable short. · anuṣṭup: line 2 has 15 syllables (expected 16) · pattern: GGLGLLLGGLGGLGLL (16) | GLGLLGGLGGGLGLG (15) · scan p. 225: अर्घ्यं गृहाण भगवन्नच्युतानन्त केशव ।",
+   "row": "G1-37"
+  },
+  {
+   "id": "f9f11ab1",
+   "key": "2.03.004.b5",
+   "kind": "meter",
+   "old": "त्वद्भासा भासते लोकः कोटिसूर्यसमप्रभ\nनीराजयिष्ये त्वां विष्णो कृपां कुरु जगदीश्वर",
+   "new": null,
+   "why": "कृपां कुरु जगदीश्वर is a syllable long (जगत्पते?). · anuṣṭup: line 2 has 17 syllables (expected 16) · pattern: GGGGLGGGGLGLLGLL (16) | GGLGGGGGLGLLLLGLL (17) · scan p. 121: नीराजयिष्ये त्वां विष्णो कृपां कुरु मर्याश्वर ॥",
+   "row": "G1-38"
+  },
+  {
+   "id": "1b23ab29",
+   "key": "2.01.004.b7",
+   "kind": "meter",
+   "old": "मन्दाकिन्यास्समानीतं यमुनागौतमीजलम्\nकृष्णा-नर्मदा-गोदाभ्यः स्नानार्थमाहृतम्",
+   "new": null,
+   "why": "line 2 has 14 syllables (स्नानार्थमाहृतम्). · lines have unequal lengths: 16 14 (closest known metre: Anuṣṭup (Śloka)) · pattern: GGGGLGGGLLGGLGLG (16) | GGGLGGGGGGLGLG (14) · scan p. 91: मन्दाकिन्यास्समानीतं यमुनागौतमीजलम् ।",
+   "row": "G1-39"
+  },
+  {
+   "id": "26a05a44",
+   "key": "2.01.004.b19",
+   "kind": "meter",
+   "old": "नानापक्वान्नसंयुक्तं रसैस्सप्तभिस्समन्वितम्\nगृह्णन्तु मुनयस्सर्वे नैवेद्यं वसुदायकाः",
+   "new": null,
+   "why": "रसैस्सप्तभिस्समन्वितम् is a syllable long; the usual is षड्रसैः, so रसैः षड्भिः समन्वितम्? · anuṣṭup: line 1 has 17 syllables (expected 16) · pattern: GGGGLGGGLGGLGLGLG (17) | GGLLLGGGGGGLLGLG (16) · scan p. 95: गृह्णन्तु मुनयस्सर्वे नैवेद्यं वसुदायकाः ॥",
+   "row": "G1-40"
+  },
+  {
+   "id": "de8a87e8",
+   "key": "2.04.005.b18",
+   "kind": "word",
+   "old": "पूजयेत्पश्चात्",
+   "new": "पूजयेत् पश्चात्",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 230: दशदानं ततो दद्यात् भूरिदानं यथाबलम् ।",
+   "row": "G1-59"
+  },
+  {
+   "id": "c8c54136",
+   "key": "2.05.002.b1",
+   "kind": "word",
+   "old": "कारयेद्धीमान्",
+   "new": "कारयेद् धीमान्",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 109: पुत्रार्थी कारयेद्धीमान् वन्ध्यात्रय निवृत्तये ।",
+   "row": "G1-60"
+  },
+  {
+   "id": "c8f383f2",
+   "key": "2.01.002.b8",
+   "kind": "word",
+   "old": "यत्त्वगस्थिगतं",
+   "new": "यत् त्वगस्थिगतं",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 71: यत्त्वगस्थिगतं पापं देहे तिष्ठति मामके ।",
+   "row": "G1-63"
+  },
+  {
+   "id": "94bd18df",
+   "key": "2.04.002.b2",
+   "kind": "word",
+   "old": "आश्वयुग्दर्शतः",
+   "new": null,
+   "why": "flag: आश्वयुग्दर्शनः is 9 bits likelier (suggestion आश्वयुग्दर्शनः) · scan p. 224: शृण्वन्तु श्रद्धया यूयमाश्वयुग्दर्शतः परम् ॥",
+   "row": "G1-149"
+  },
+  {
+   "id": "91ba9117",
+   "key": "2.04.002.b5",
+   "kind": "word",
+   "old": "कल्पोक्तेन",
+   "new": null,
+   "why": "flag: unseen trigram पोक · scan p. 224: कल्पोक्तेन प्रकारेण पूजयेत्प्रत्यहं द्विजाः ||",
+   "row": "G1-150"
+  },
+  {
+   "id": "5c8f0fb1",
+   "key": "2.04.002.b9",
+   "kind": "word",
+   "old": "पीठपूजां",
+   "new": null,
+   "why": "flag: unseen trigram ीठप ठपू · scan p. 224: कलशं शंखमभ्यर्च्य पीठपूजां विधाय च ।",
+   "row": "G1-151"
+  },
+  {
+   "id": "2bbd57e6",
+   "key": "2.04.003.b3",
+   "kind": "word",
+   "old": "क्षयद्वारा",
+   "new": null,
+   "why": "flag: unseen trigram षयद · क्षयवारा is 8 bits likelier (suggestion क्षयवारा)",
+   "row": "G1-152"
+  },
+  {
+   "id": "35ea081e",
+   "key": "2.04.003.b3",
+   "kind": "word",
+   "old": "जम्बूद्वीपे",
+   "new": null,
+   "why": "flag: unseen trigram बूद",
+   "row": "G1-153"
+  },
+  {
+   "id": "e3095b24",
+   "key": "2.04.003.b3",
+   "kind": "word",
+   "old": "भरतखण्डे",
+   "new": null,
+   "why": "flag: unseen trigram रतख · भरताखण्डे is 5 bits likelier (suggestion भरताखण्डे)",
+   "row": "G1-154"
+  },
+  {
+   "id": "43f061a4",
+   "key": "2.04.003.b3",
+   "kind": "word",
+   "old": "व्यावहारिकाणां",
+   "new": null,
+   "why": "flag: व्यवहारिकाणां is 10 bits likelier (suggestion व्यवहारिकाणां)",
+   "row": "G1-155"
+  },
+  {
+   "id": "606d4fa3",
+   "key": "2.04.003.b3",
+   "kind": "word",
+   "old": "अयने",
+   "new": null,
+   "why": "flag: one edit from नयने (×9) (suggestion नयने)",
+   "row": "G1-156"
+  },
+  {
+   "id": "ef80d0d5",
+   "key": "2.04.003.b3",
+   "kind": "word",
+   "old": "विशेषण",
+   "new": null,
+   "why": "flag: विशेषेण is 12 bits likelier (gold word) · (occurs 2× in this file) (suggestion विशेषेण)",
+   "row": "G1-157"
+  },
+  {
+   "id": "615972ee",
+   "key": "2.04.003.b3",
+   "kind": "word",
+   "old": "आगामि",
+   "new": null,
+   "why": "flag: unseen trigram आगा · scan p. 225: समेतमहाविष्णुप्रीत्यर्थं अद्य प्रतिपद्दिनमारभ्य आगामिदर्शपर्यन्तं पुरा-",
+   "row": "G1-158"
+  },
+  {
+   "id": "6533eca7",
+   "key": "2.04.003.b3",
+   "kind": "word",
+   "old": "कलशपूजां",
+   "new": null,
+   "why": "flag: unseen trigram लशप · scan p. 225: णोक्तां अखण्डदीपे महाविष्णुपूजां कर्तुं योग्यतासिद्धिमनुगृहाण ||",
+   "row": "G1-159"
+  },
+  {
+   "id": "0775a2ab",
+   "key": "2.04.003.b6",
+   "kind": "word",
+   "old": "ऋचं",
+   "new": null,
+   "why": "flag: unseen trigram ऋचं (suggestion ऋचः) · scan p. 225: कलशपूजां शङ्खपीठपूजाञ्च कृत्वा । दीपं प्रज्वाल्य वक्ष्यमाणप्रकारेण",
+   "row": "G1-160"
+  },
+  {
+   "id": "0b328b93",
+   "key": "2.04.004.b3",
+   "kind": "word",
+   "old": "मुक्तावैडूर्यखचितं",
+   "new": null,
+   "why": "flag: unseen trigram यखच · scan p. 225: मुक्तावैडूर्यखचितं मुकुन्द मुनिसेवित ।",
+   "row": "G1-161"
+  },
+  {
+   "id": "bf4bd5a0",
+   "key": "2.04.004.b5",
+   "kind": "word",
+   "old": "भगवन्न्",
+   "new": null,
+   "why": "flag: भगवन्न is 6 bits likelier · one edit from भगवन्न (×77) (suggestion भगवन्न) · scan p. 225: अर्घ्यं गृहाण भगवन्नच्युतानन्त केशव ।",
+   "row": "G1-162"
+  },
+  {
+   "id": "d60fd0e8",
+   "key": "2.04.004.b10",
+   "kind": "word",
+   "old": "पीताम्बरयुगं",
+   "new": null,
+   "why": "flag: unseen trigram बरय · scan p. 226: पीतांबरयुगं देव दामोदर गुणार्णव ।",
+   "row": "G1-163"
+  },
+  {
+   "id": "a162f579",
+   "key": "2.04.004.b11",
+   "kind": "word",
+   "old": "आभरणानि",
+   "new": null,
+   "why": "flag: unseen trigram आभर · scan p. 226: श्रीमहाविष्णवे नमः आभरणानि समर्पयामि ॥",
+   "row": "G1-164"
+  },
+  {
+   "id": "ccf05ffc",
+   "key": "2.04.004.b13",
+   "kind": "word",
+   "old": "पदमक्षतम्",
+   "new": null,
+   "why": "flag: unseen trigram षतं · पदमक्षितम् is 9 bits likelier (suggestion पदमक्षितम्) · scan p. 227: गृहाण कमलाकान्त देहि मे पदमक्षतम् ॥",
+   "row": "G1-165"
+  },
+  {
+   "id": "3854e3a5",
+   "key": "2.04.004.b15",
+   "kind": "word",
+   "old": "कपोलौ",
+   "new": null,
+   "why": "flag: unseen trigram ोलौ (suggestion कपोल) · scan p. 227: चन्द्रवदनाय नमः चुबुकं \"",
+   "row": "G1-166"
+  },
+  {
+   "id": "e578b8fb",
+   "key": "2.04.005.b6",
+   "kind": "word",
+   "old": "प्रकृष्टपदलब्धये",
+   "new": null,
+   "why": "flag: unseen trigram टपद · scan p. 228: प्रकृष्टपापनाशाय प्रकृष्टपदलब्धये ।",
+   "row": "G1-167"
+  },
+  {
+   "id": "89619f5c",
+   "key": "2.04.005.b11",
+   "kind": "word",
+   "old": "ऋणपातकदौर्भाग्यव्याधीन्",
+   "new": null,
+   "why": "flag: unseen trigram ऋणप · scan p. 229: ऋणपातकदौर्भाग्यव्याधीन् मे विनिवारय ।",
+   "row": "G1-168"
+  },
+  {
+   "id": "ac1c11bf",
+   "key": "2.04.005.b11",
+   "kind": "word",
+   "old": "प्रार्थनाः",
+   "new": null,
+   "why": "flag: प्रार्थना is 6 bits likelier (gold word) (suggestion प्रार्थना) · scan p. 229: पदं देहि परं देव प्रसीद पुरुषोत्तम ॥",
+   "row": "G1-169"
+  },
+  {
+   "id": "2f7c620d",
+   "key": "2.04.005.b13",
+   "kind": "word",
+   "old": "विशेषण",
+   "new": null,
+   "why": "flag: विशेषेण is 12 bits likelier (gold word) · (occurs 2× in this file) (suggestion विशेषेण) · scan p. 229: अद्य पूर्वोक्त... तिथौ श्रीभूमिनीला समेत श्रीमहाविष्णुप्रीत्यर्थ",
+   "row": "G1-170"
+  },
+  {
+   "id": "b96bc683",
+   "key": "2.04.005.b18",
+   "kind": "word",
+   "old": "दशदानं",
+   "new": null,
+   "why": "flag: one edit from ददानं (×1) (suggestion ददानं) · scan p. 230: दशदानं ततो दद्यात् भूरिदानं यथाबलम् ।",
+   "row": "G1-171"
+  },
+  {
+   "id": "8f1b237f",
+   "key": "2.04.005.b18",
+   "kind": "word",
+   "old": "ओदनैस्तथा",
+   "new": null,
+   "why": "flag: unseen trigram ओद ओदन · scan p. 230: ब्राह्मणान् पूजयेत्पश्चात् षड्रसैरोदनैस्तथा ॥",
+   "row": "G1-172"
+  },
+  {
+   "id": "632110e9",
+   "key": "2.03.002.b3",
+   "kind": "word",
+   "old": "क्षयद्वारा",
+   "new": null,
+   "why": "flag: unseen trigram षयद · क्षयवारा is 8 bits likelier · (occurs 2× in this file) (suggestion क्षयवारा)",
+   "row": "G1-173"
+  },
+  {
+   "id": "8fbab2a9",
+   "key": "2.03.002.b3",
+   "kind": "word",
+   "old": "जम्बूद्वीपे",
+   "new": null,
+   "why": "flag: unseen trigram बूद",
+   "row": "G1-174"
+  },
+  {
+   "id": "774d14e6",
+   "key": "2.03.002.b3",
+   "kind": "word",
+   "old": "भरतखण्डे",
+   "new": null,
+   "why": "flag: unseen trigram रतख · भरताखण्डे is 5 bits likelier (suggestion भरताखण्डे)",
+   "row": "G1-175"
+  },
+  {
+   "id": "0a3ccfa7",
+   "key": "2.03.002.b3",
+   "kind": "word",
+   "old": "व्यावहारिकाणां",
+   "new": null,
+   "why": "flag: व्यवहारिकाणां is 10 bits likelier (suggestion व्यवहारिकाणां)",
+   "row": "G1-176"
+  },
+  {
+   "id": "84b552b0",
+   "key": "2.03.002.b3",
+   "kind": "word",
+   "old": "विशेषण",
+   "new": null,
+   "why": "flag: विशेषेण is 12 bits likelier (gold word) (suggestion विशेषेण)",
+   "row": "G1-177"
+  },
+  {
+   "id": "f157d3c7",
+   "key": "2.03.002.b3",
+   "kind": "word",
+   "old": "शुभतिथौ",
+   "new": null,
+   "why": "flag: unseen trigram भति",
+   "row": "G1-178"
+  },
+  {
+   "id": "950ad3ce",
+   "key": "2.03.002.b3",
+   "kind": "word",
+   "old": "चतुर्विधफलपुरुषार्थसिद्ध्यर्थं",
+   "new": null,
+   "why": "flag: unseen trigram िधफ",
+   "row": "G1-179"
+  },
+  {
+   "id": "7658dcea",
+   "key": "2.03.002.b3",
+   "kind": "word",
+   "old": "इहजन्मनि",
+   "new": null,
+   "why": "flag: unseen trigram इहज हजन",
+   "row": "G1-180"
+  },
+  {
+   "id": "2e04290f",
+   "key": "2.03.002.b3",
+   "kind": "word",
+   "old": "कलशपूजां",
+   "new": null,
+   "why": "flag: unseen trigram लशप · scan p. 116: पुनस्संकल्पः । अमासोमवारपुण्यकाले अश्वत्थनारायणपूजां करिष्ये",
+   "row": "G1-181"
+  },
+  {
+   "id": "ca5500f4",
+   "key": "2.03.002.b5",
+   "kind": "word",
+   "old": "अष्टोत्तरशत",
+   "new": null,
+   "why": "flag: अष्टोत्तरशतं is 6 bits likelier (gold word) (suggestion अष्टोत्तरशतं) · scan p. 116: शतसंख्याकानि अश्वत्थप्रदक्षिणानि करिष्ये इति सङ्कल्प्य । मूलतो",
+   "row": "G1-182"
+  },
+  {
+   "id": "34cb6e90",
+   "key": "2.03.002.b5",
+   "kind": "word",
+   "old": "प्रदक्षिण",
+   "new": null,
+   "why": "flag: प्रदक्षिणं is 9 bits likelier (gold word) (suggestion प्रदक्षिणं) · scan p. 116: शतसंख्याकानि अश्वत्थप्रदक्षिणानि करिष्ये इति सङ्कल्प्य । मूलतो",
+   "row": "G1-183"
+  },
+  {
+   "id": "d67c99e1",
+   "key": "2.03.003.b2",
+   "kind": "word",
+   "old": "अवन्तु",
+   "new": null,
+   "why": "flag: one edit from भवन्तु (×10) (suggestion भवन्तु) · scan p. 117: इति मन्त्रेण अश्वत्थमूले विष्णुं ध्यात्वा स्पृष्ट्वा पूजयेत् ॥",
+   "row": "G1-184"
+  },
+  {
+   "id": "236f5e4e",
+   "key": "2.03.003.b3",
+   "kind": "word",
+   "old": "निषदनं",
+   "new": null,
+   "why": "flag: unseen trigram षदन · scan p. 117: \"अश्वत्थे वो निषदनं पर्णे वो वसतिः कृता । गोभाय इत्किला-",
+   "row": "G1-185"
+  },
+  {
+   "id": "f03f263f",
+   "key": "2.03.003.b3",
+   "kind": "word",
+   "old": "इत्किलासथ",
+   "new": null,
+   "why": "flag: unseen trigram ासथ · इत्किलासय is 12 bits likelier (suggestion इत्किलासय) · scan p. 117: \"अश्वत्थे वो निषदनं पर्णे वो वसतिः कृता । गोभाय इत्किला-",
+   "row": "G1-186"
+  },
+  {
+   "id": "c70f2ce8",
+   "key": "2.03.003.b10",
+   "kind": "word",
+   "old": "आचम्यं",
+   "new": null,
+   "why": "flag: unseen trigram आचम · scan p. 118: उमारमण देवेदमाचम्यं प्रतिगृह्यताम् ॥",
+   "row": "G1-187"
+  },
+  {
+   "id": "93e11657",
+   "key": "2.03.003.b11",
+   "kind": "word",
+   "old": "पयो",
+   "new": null,
+   "why": "flag: one edit from यो (×169) (suggestion यो) · scan p. 118: पञ्चामृतं मया नीतं पयो दधि घृतं मधु ।",
+   "row": "G1-188"
+  },
+  {
+   "id": "e6facab9",
+   "key": "2.03.003.b15",
+   "kind": "word",
+   "old": "अशेषं",
+   "new": null,
+   "why": "flag: one edit from शेषं (×8) (suggestion शेषं) · scan p. 130: प्रिय ॥ ११६ ॥ अशेषं हर मे पापं वृक्षराज नमोऽस्तु ते । प्राणिसंजीव कं",
+   "row": "G1-189"
+  },
+  {
+   "id": "34afaaf7",
+   "key": "2.03.003.b15",
+   "kind": "word",
+   "old": "आभरणानि",
+   "new": null,
+   "why": "flag: unseen trigram आभर · scan p. 119: अशेषं हर मे पापं वृक्षराज नमोऽस्तु ते ॥",
+   "row": "G1-190"
+  },
+  {
+   "id": "f6f697b2",
+   "key": "2.03.003.b19",
+   "kind": "word",
+   "old": "पर्ण",
+   "new": null,
+   "why": "flag: one edit from कर्ण (×19) (suggestion कर्ण)",
+   "row": "G1-191"
+  },
+  {
+   "id": "b5214bb6",
+   "key": "2.03.003.b19",
+   "kind": "word",
+   "old": "छन्दःपर्णाय",
+   "new": null,
+   "why": "flag: unseen trigram दःप · छन्दपर्णाय is 10 bits likelier (suggestion छन्दपर्णाय) · scan p. 120: ॐ परमात्मने नमः",
+   "row": "G1-192"
+  },
+  {
+   "id": "fdc34ee6",
+   "key": "2.03.003.b19",
+   "kind": "word",
+   "old": "अरणये",
+   "new": null,
+   "why": "flag: अरण्ये is 10 bits likelier (gold word) · one edit from अरण्ये (×2) (suggestion अरण्ये) · scan p. 120: अग्निगर्भाय नमः",
+   "row": "G1-193"
+  },
+  {
+   "id": "6c77c595",
+   "key": "2.03.004.b1",
+   "kind": "word",
+   "old": "गन्धाढ्योऽतिमनोहरः",
+   "new": null,
+   "why": "flag: unseen trigram धाढ · गन्धाद्योऽतिमनोहरः is 12 bits likelier (suggestion गन्धाद्योऽतिमनोहरः) · scan p. 120: वनस्पतिरसोद्भूतो गन्धाढ्यो ऽतिमनोहरः ।",
+   "row": "G1-194"
+  },
+  {
+   "id": "fc0ee6ea",
+   "key": "2.03.004.b9",
+   "kind": "word",
+   "old": "प्रार्थनाः",
+   "new": null,
+   "why": "flag: प्रार्थना is 6 bits likelier (gold word) (suggestion प्रार्थना) · scan p. 121: मत्कृतं दुरितं शोध्वा ज्ञानं मे देहि शाश्वतम् ॥",
+   "row": "G1-195"
+  },
+  {
+   "id": "04383c27",
+   "key": "2.03.004.b10",
+   "kind": "word",
+   "old": "क्षयद्वारा",
+   "new": null,
+   "why": "flag: unseen trigram षयद · क्षयवारा is 8 bits likelier · (occurs 2× in this file) (suggestion क्षयवारा) · scan p. 117: अश्वत्थनारायणप्रसादसिद्ध्यर्थं एभिर्ब्राह्मणैस्सह कल्पोक्तप्रकारेण आ-",
+   "row": "G1-196"
+  },
+  {
+   "id": "ad46cade",
+   "key": "2.03.004.b10",
+   "kind": "word",
+   "old": "अमासोमवारव्रतोद्यापनान्ते",
+   "new": null,
+   "why": "flag: अमासोमवारव्रतोद्यापिनान्ते is 6 bits likelier (suggestion अमासोमवारव्रतोद्यापिनान्ते) · scan p. 122: क्षीरार्घ्यप्रदानमुपायनदानञ्च करिष्ये । अक्षतपुष्पाणि गृहीत्वा ।",
+   "row": "G1-197"
+  },
+  {
+   "id": "aee2b9b6",
+   "key": "2.03.004.b14",
+   "kind": "word",
+   "old": "सहिरण्यं",
+   "new": null,
+   "why": "flag: one edit from हिरण्यं (×2) (suggestion हिरण्यं) · scan p. 122: वायनं द्विजवर्याय सहिरण्यं ददाम्यहम् ||",
+   "row": "G1-198"
+  },
+  {
+   "id": "5a6db869",
+   "key": "2.03.004.b16",
+   "kind": "word",
+   "old": "यद्देयमुपायनदानं",
+   "new": null,
+   "why": "flag: यदेयमुपायनदानं is 6 bits likelier (suggestion यदेयमुपायनदानं) · scan p. 122: अनेनार्घ्यप्रदानेन अश्वत्थनारायणस्वामी प्रीयताम् ॥",
+   "row": "G1-199"
+  },
+  {
+   "id": "f2b2fa68",
+   "key": "2.07.001.t",
+   "kind": "word",
+   "old": "स्नान",
+   "new": null,
+   "why": "flag: स्नानं is 7 bits likelier (gold word) (suggestion स्नानं)",
+   "row": "G1-200"
+  },
+  {
+   "id": "0a687f7f",
+   "key": "2.07.002.b1",
+   "kind": "word",
+   "old": "रटन्त्यापः",
+   "new": null,
+   "why": "flag: unseen trigram रटं · scan p. 241: माघमासे रटन्त्यापः किञ्चिदभ्युदिते रवौ ।",
+   "row": "G1-201"
+  },
+  {
+   "id": "444b3c23",
+   "key": "2.07.002.b1",
+   "kind": "word",
+   "old": "पतन्तं",
+   "new": null,
+   "why": "flag: one edit from पतितं (×26) (suggestion पतितं) · scan p. 241: ब्रह्मघ्नं वा सुरापं वा कं पतन्तं पुनीमहे ||",
+   "row": "G1-202"
+  },
+  {
+   "id": "db9db285",
+   "key": "2.07.002.b6",
+   "kind": "word",
+   "old": "सहस्रधा",
+   "new": null,
+   "why": "flag: सहस्रद्धा is 10 bits likelier (suggestion सहस्रद्धा) · scan p. 241: त्वत्तेजसा परिभ्रष्टं पापं यातु सहस्रधा ॥",
+   "row": "G1-203"
+  },
+  {
+   "id": "a429c669",
+   "key": "2.02.002.b3",
+   "kind": "word",
+   "old": "क्षयद्वारा",
+   "new": null,
+   "why": "flag: unseen trigram षयद · क्षयवारा is 8 bits likelier · (occurs 2× in this file) (suggestion क्षयवारा)",
+   "row": "G1-204"
+  },
+  {
+   "id": "66932bc1",
+   "key": "2.02.002.b3",
+   "kind": "word",
+   "old": "जम्बूद्वीपे",
+   "new": null,
+   "why": "flag: unseen trigram बूद",
+   "row": "G1-205"
+  },
+  {
+   "id": "f3a173cf",
+   "key": "2.02.002.b3",
+   "kind": "word",
+   "old": "भरतखण्डे",
+   "new": null,
+   "why": "flag: unseen trigram रतख · भरताखण्डे is 5 bits likelier (suggestion भरताखण्डे)",
+   "row": "G1-206"
+  },
+  {
+   "id": "63aa1710",
+   "key": "2.02.002.b3",
+   "kind": "word",
+   "old": "व्यावहारिकाणां",
+   "new": null,
+   "why": "flag: व्यवहारिकाणां is 10 bits likelier (suggestion व्यवहारिकाणां)",
+   "row": "G1-207"
+  },
+  {
+   "id": "3dee062e",
+   "key": "2.02.002.b3",
+   "kind": "word",
+   "old": "शुभतिथौ",
+   "new": null,
+   "why": "flag: unseen trigram भति · (occurs 2× in this file) · scan p. 142: पप्रच्छ शिवपूजाविधेः क्रमम् ॥ शाण्डिल्य उवाच – पक्षद्वये त्रयो-",
+   "row": "G1-208"
+  },
+  {
+   "id": "060de339",
+   "key": "2.02.002.b3",
+   "kind": "word",
+   "old": "विशेषण",
+   "new": null,
+   "why": "flag: विशेषेण is 12 bits likelier (gold word) (suggestion विशेषेण)",
+   "row": "G1-209"
+  },
+  {
+   "id": "f3fdc7ca",
+   "key": "2.02.002.b3",
+   "kind": "word",
+   "old": "चतुर्विधफलपुरुषार्थसिद्ध्यर्थं",
+   "new": null,
+   "why": "flag: unseen trigram िधफ · scan p. 133: वृद्ध्यर्थं आयुरभिवृद्ध्यर्थमपमृत्युपरिहारार्थं सर्वारिष्टनिवृत्त्यर्थं सर्वा-",
+   "row": "G1-211"
+  },
+  {
+   "id": "97fa9289",
+   "key": "2.02.002.b3",
+   "kind": "word",
+   "old": "इहजन्मनि",
+   "new": null,
+   "why": "flag: unseen trigram इहज हजन",
+   "row": "G1-212"
+  },
+  {
+   "id": "37e54212",
+   "key": "2.02.003.b1",
+   "kind": "word",
+   "old": "चित्रपटे",
+   "new": null,
+   "why": "flag: unseen trigram रपट · चित्रपुटे is 9 bits likelier (suggestion चित्रपुटे)",
+   "row": "G1-213"
+  },
+  {
+   "id": "76ed394c",
+   "key": "2.02.003.b3",
+   "kind": "word",
+   "old": "स्वर्णसिंहासनं",
+   "new": null,
+   "why": "flag: स्वर्णासिंहासनं is 6 bits likelier (suggestion स्वर्णासिंहासनं)",
+   "row": "G1-214"
+  },
+  {
+   "id": "be26f61b",
+   "key": "2.02.003.b13",
+   "kind": "word",
+   "old": "वलयं",
+   "new": null,
+   "why": "flag: one edit from वयं (×71) (suggestion वयं) · scan p. 135: किरीटं कटकं चैव वलयं हारकुण्डलम् ।",
+   "row": "G1-215"
+  },
+  {
+   "id": "be1ca92a",
+   "key": "2.02.003.b13",
+   "kind": "word",
+   "old": "आभरणानि",
+   "new": null,
+   "why": "flag: unseen trigram आभर · scan p. 135: गृहाणाभरणं शंभो शरणागतवत्सल ||",
+   "row": "G1-216"
+  },
+  {
+   "id": "48bb2350",
+   "key": "2.02.003.b17",
+   "kind": "word",
+   "old": "कम्बुकण्ठ्यै",
+   "new": null,
+   "why": "flag: unseen trigram ंठ् · scan p. 137: कालकण्ठाय नमः, कंबुकण्ठ्यै नमः",
+   "row": "G1-217"
+  },
+  {
+   "id": "82d43d3e",
+   "key": "2.02.003.b17",
+   "kind": "word",
+   "old": "चम्पकनासाय",
+   "new": null,
+   "why": "flag: चम्पकनाशाय is 4 bits likelier (suggestion चम्पकनाशाय) · scan p. 137: चंपकनासाय नमः, सुनासायै नमः",
+   "row": "G1-218"
+  },
+  {
+   "id": "22ac0da3",
+   "key": "2.02.004.b2",
+   "kind": "word",
+   "old": "दीपोऽयमवलोक्यताम्",
+   "new": null,
+   "why": "flag: दीपोऽयमविलोक्यताम् is 5 bits likelier (suggestion दीपोऽयमविलोक्यताम्) · scan p. 139: घृतवर्तिसुसंयुक्तं दीपोऽयमवलोक्यताम् ॥",
+   "row": "G1-219"
+  },
+  {
+   "id": "90b67804",
+   "key": "2.02.004.b6",
+   "kind": "word",
+   "old": "स्वरः",
+   "new": null,
+   "why": "flag: one edit from सत्वरः (×13) (suggestion सत्वरः) · scan p. 140: यो वेदादौ स्वरः प्रोक्तो वेदान्ते च प्रतिष्ठितः ।",
+   "row": "G1-220"
+  },
+  {
+   "id": "dae44bc9",
+   "key": "2.02.004.b6",
+   "kind": "word",
+   "old": "प्रकृतिलीनस्य",
+   "new": null,
+   "why": "flag: प्रकृतिर्लीनस्य is 5 bits likelier (suggestion प्रकृतिर्लीनस्य) · scan p. 140: तस्य प्रकृतिलीनस्य यः परस्स महेश्वरः ॥",
+   "row": "G1-221"
+  },
+  {
+   "id": "d0c07f13",
+   "key": "2.02.004.b10",
+   "kind": "word",
+   "old": "ऋणपातकदौर्भाग्यदारिद्र्यविनिवृत्तये",
+   "new": null,
+   "why": "flag: unseen trigram ऋणप · scan p. 144: दौर्भाग्यदारिद्रयविनिवृत्तये । अशेषाघविनाशाय प्रसीद मम शङ्कर ॥",
+   "row": "G1-222"
+  },
+  {
+   "id": "8d9f521b",
+   "key": "2.02.004.b10",
+   "kind": "word",
+   "old": "अशेषाघविनाशाय",
+   "new": null,
+   "why": "flag: unseen trigram षाघ · scan p. 144: दौर्भाग्यदारिद्रयविनिवृत्तये । अशेषाघविनाशाय प्रसीद मम शङ्कर ॥",
+   "row": "G1-223"
+  },
+  {
+   "id": "c55d8850",
+   "key": "2.02.004.b11",
+   "kind": "word",
+   "old": "प्रार्थनाः",
+   "new": null,
+   "why": "flag: प्रार्थना is 6 bits likelier (gold word) (suggestion प्रार्थना) · scan p. 140: बहुपापकृतं दीनं पाहि मां वृषवाहन ||",
+   "row": "G1-224"
+  },
+  {
+   "id": "5f2f1944",
+   "key": "2.02.004.b13",
+   "kind": "word",
+   "old": "क्षयद्वारा",
+   "new": null,
+   "why": "flag: unseen trigram षयद · क्षयवारा is 8 bits likelier · (occurs 2× in this file) (suggestion क्षयवारा) · scan p. 133: भीष्टसिद्ध्यर्थं सांबपरमेश्वरवरप्रसादसिद्ध्यर्थं मया आचरितस्य महा-",
+   "row": "G1-225"
+  },
+  {
+   "id": "c53148ff",
+   "key": "2.02.004.b15",
+   "kind": "word",
+   "old": "जटामकुटमण्डित",
+   "new": null,
+   "why": "flag: जटामुकुटमण्डित is 10 bits likelier (suggestion जटामुकुटमण्डित) · scan p. 141: उमाकान्त नमस्तुभ्यं जटामकुटमण्डित ।",
+   "row": "G1-226"
+  },
+  {
+   "id": "54ac4c9d",
+   "key": "2.02.004.b17",
+   "kind": "word",
+   "old": "चण्डहालाहलाशन",
+   "new": null,
+   "why": "flag: unseen trigram डहा · scan p. 141: समुद्रमथनोद्भूत चण्डहालाहलाशन ।",
+   "row": "G1-227"
+  },
+  {
+   "id": "dcae4896",
+   "key": "2.02.004.b23",
+   "kind": "word",
+   "old": "यद्देयमुपायनदानं",
+   "new": null,
+   "why": "flag: यदेयमुपायनदानं is 6 bits likelier (suggestion यदेयमुपायनदानं) · scan p. 133: भीष्टसिद्ध्यर्थं सांबपरमेश्वरवरप्रसादसिद्ध्यर्थं मया आचरितस्य महा-",
+   "row": "G1-228"
+  },
+  {
+   "id": "48efc13a",
+   "key": "2.02.004.b25",
+   "kind": "word",
+   "old": "वृत्वा",
+   "new": null,
+   "why": "flag: one edit from कृत्वा (×204) (suggestion कृत्वा) · scan p. 133: अघोरं, तत्पुरुषं, ईशानं, एवं क्रमशः ब्राह्मणान् वृत्वा शुचौ समे",
+   "row": "G1-229"
+  },
+  {
+   "id": "52aa5007",
+   "key": "2.02.004.b25",
+   "kind": "word",
+   "old": "तण्डुलोपरि",
+   "new": null,
+   "why": "flag: unseen trigram डुल · तण्डलोपरि is 10 bits likelier (suggestion तण्डलोपरि) · scan p. 133: देशे चतुरश्रं स्थण्डिलं कल्पयित्वा तन्मध्ये व्रीही निक्षिप्य तदुपरि",
+   "row": "G1-230"
+  },
+  {
+   "id": "932ee272",
+   "key": "2.02.004.b25",
+   "kind": "word",
+   "old": "पुण्याहवाचनं",
+   "new": null,
+   "why": "flag: पुण्याहवचनं is 5 bits likelier (suggestion पुण्याहवचनं) · scan p. 133: यित्वा सर्वोपकरणानि प्रोक्ष्य। ऋत्विग्भिस्सह आचार्यः तत्तत्प्रतिमा-",
+   "row": "G1-231"
+  },
+  {
+   "id": "62821632",
+   "key": "2.02.004.b25",
+   "kind": "word",
+   "old": "प्रोक्ष्य",
+   "new": null,
+   "why": "flag: one edit from प्रेक्ष्य (×18) (suggestion प्रेक्ष्य) · scan p. 133: यित्वा सर्वोपकरणानि प्रोक्ष्य। ऋत्विग्भिस्सह आचार्यः तत्तत्प्रतिमा-",
+   "row": "G1-232"
+  },
+  {
+   "id": "354a59bf",
+   "key": "2.02.004.b25",
+   "kind": "word",
+   "old": "इदꣳ",
+   "new": null,
+   "why": "flag: unseen trigram इदꣳ दꣳ (suggestion इदं) · scan p. 133: आपो वा ... दुरितक्षयकारकाः ॥ इति जपित्वा कुम्भेषु 'इमं मे वरुण'",
+   "row": "G1-233"
+  },
+  {
+   "id": "9d235383",
+   "key": "2.02.004.b25",
+   "kind": "word",
+   "old": "जपित्वा",
+   "new": null,
+   "why": "flag: one edit from जित्वा (×26) (suggestion जित्वा) · scan p. 133: आपो वा ... दुरितक्षयकारकाः ॥ इति जपित्वा कुम्भेषु 'इमं मे वरुण'",
+   "row": "G1-234"
+  },
+  {
+   "id": "3a39880c",
+   "key": "2.02.004.b26",
+   "kind": "word",
+   "old": "आवाहयेदुमाकान्तं",
+   "new": null,
+   "why": "flag: आवाहयेंदुमाकान्तं is 5 bits likelier (suggestion आवाहयेंदुमाकान्तं) · scan p. 134: आवाहयेदुमाकान्तं सद्योजातादिमन्त्रकैः ।",
+   "row": "G1-235"
+  },
+  {
+   "id": "95e5f59a",
+   "key": "2.02.004.b26",
+   "kind": "word",
+   "old": "मुक्ताप्रवालसहिते",
+   "new": null,
+   "why": "flag: unseen trigram लसह · scan p. 134: मुक्ताप्रवालसहिते जांबूनदपरिष्कृते ।",
+   "row": "G1-236"
+  },
+  {
+   "id": "128033cd",
+   "key": "2.02.004.b32",
+   "kind": "word",
+   "old": "तिल",
+   "new": null,
+   "why": "flag: one edit from किल (×31) (suggestion किल) · scan p. 142: प्रत्येकं त्र्यंबकमन्त्रेणाष्टोत्तरशतं हुत्वा होमशेषं परिसमाप्य पुनः पूजां",
+   "row": "G1-237"
+  },
+  {
+   "id": "208d74b1",
+   "key": "2.02.004.b32",
+   "kind": "word",
+   "old": "आशिषो",
+   "new": null,
+   "why": "flag: unseen trigram आशि · scan p. 142: मेश्वरं संपूज्य ब्राह्मणान् भोजयित्वा आशिषो वाचयित्वा, बन्धुभि-",
+   "row": "G1-238"
+  },
+  {
+   "id": "10614d3e",
+   "key": "2.02.004.b32",
+   "kind": "word",
+   "old": "वाचयित्वा",
+   "new": null,
+   "why": "flag: one edit from वञ्चयित्वा (×3) (suggestion वञ्चयित्वा) · scan p. 142: मेश्वरं संपूज्य ब्राह्मणान् भोजयित्वा आशिषो वाचयित्वा, बन्धुभि-",
+   "row": "G1-239"
+  },
+  {
+   "id": "8acb86de",
+   "key": "2.06.001.t",
+   "kind": "word",
+   "old": "स्नान",
+   "new": null,
+   "why": "flag: स्नानं is 7 bits likelier (gold word) (suggestion स्नानं)",
+   "row": "G1-240"
+  },
+  {
+   "id": "d3c92947",
+   "key": "2.06.002.b1",
+   "kind": "word",
+   "old": "रोगं",
+   "new": null,
+   "why": "flag: one edit from योगं (×11) (suggestion योगं) · scan p. 242: तन्मे रोगच शोकञ्च माकरी हन्तु सप्तमी ॥",
+   "row": "G1-241"
+  },
+  {
+   "id": "ae37c8d9",
+   "key": "2.06.002.b1",
+   "kind": "word",
+   "old": "माकरी",
+   "new": null,
+   "why": "flag: मकरी is 7 bits likelier (gold word) · one edit from मकरी (×1) (suggestion मकरी) · scan p. 242: तन्मे रोगच शोकञ्च माकरी हन्तु सप्तमी ॥",
+   "row": "G1-242"
+  },
+  {
+   "id": "5122e86a",
+   "key": "2.06.002.b3",
+   "kind": "word",
+   "old": "माकरि",
+   "new": null,
+   "why": "flag: मकरि is 5 bits likelier (suggestion मकरि) · scan p. 242: सप्तव्याधिसमायुक्तं हर माकरि सप्तमि ||",
+   "row": "G1-243"
+  },
+  {
+   "id": "a1a18d9b",
+   "key": "2.01.002.b2",
+   "kind": "word",
+   "old": "समिधा",
+   "new": null,
+   "why": "flag: समिद्धा is 10 bits likelier (suggestion समिद्धा) · scan p. 106: कृत्वाऽपामार्गसमिधा दन्तधावनमादितः ||",
+   "row": "G1-244"
+  },
+  {
+   "id": "c6c50171",
+   "key": "2.01.002.b4",
+   "kind": "word",
+   "old": "वर्चः",
+   "new": null,
+   "why": "flag: unseen trigram ्चः · वचः is 21 bits likelier (gold word) (suggestion वचः) · scan p. 106: 'आयुर्बलं यशो वर्चः प्रजाः पशुवसूनि च ।",
+   "row": "G1-245"
+  },
+  {
+   "id": "9da7b975",
+   "key": "2.01.002.b4",
+   "kind": "word",
+   "old": "पशुवसूनि",
+   "new": null,
+   "why": "flag: पशवसूनि is 10 bits likelier (suggestion पशवसूनि) · scan p. 106: 'आयुर्बलं यशो वर्चः प्रजाः पशुवसूनि च ।",
+   "row": "G1-246"
+  },
+  {
+   "id": "7721171f",
+   "key": "2.01.002.b6",
+   "kind": "word",
+   "old": "पञ्चगव्य",
+   "new": null,
+   "why": "flag: पञ्चमव्य is 9 bits likelier · (occurs 2× in this file) (suggestion पञ्चमव्य) · scan p. 71: नालोड्य, प्रणवेनाभिमन्त्रय पञ्चगव्येन प्रतिमाशुद्धिं कृत्वा प्राशयेत् ॥",
+   "row": "G1-247"
+  },
+  {
+   "id": "431efc45",
+   "key": "2.01.002.b7",
+   "kind": "word",
+   "old": "पञ्चगव्य",
+   "new": null,
+   "why": "flag: पञ्चमव्य is 9 bits likelier · (occurs 2× in this file) (suggestion पञ्चमव्य) · scan p. 71: गायत्र्याssधाय गोमूत्रं गन्धद्वारेति गोमयम् ।",
+   "row": "G1-248"
+  },
+  {
+   "id": "b72a7c0d",
+   "key": "2.01.002.b7",
+   "kind": "word",
+   "old": "गन्धद्वारा",
+   "new": null,
+   "why": "flag: गन्धवारा is 9 bits likelier (suggestion गन्धवारा) · scan p. 71: गायत्र्याssधाय गोमूत्रं गन्धद्वारेति गोमयम् ।",
+   "row": "G1-249"
+  },
+  {
+   "id": "a89c3936",
+   "key": "2.01.002.b7",
+   "kind": "word",
+   "old": "मिति",
+   "new": null,
+   "why": "flag: one edit from महति (×16) (suggestion महति) · scan p. 71: गायत्र्याssधाय गोमूत्रं गन्धद्वारेति गोमयम् ।",
+   "row": "G1-250"
+  },
+  {
+   "id": "2e1310e0",
+   "key": "2.01.002.b7",
+   "kind": "word",
+   "old": "दधिक्राव्णो",
+   "new": null,
+   "why": "flag: unseen trigram व्ण · दधिक्रावणो is 24 bits likelier (suggestion दधिक्रावणो) · scan p. 71: शुक्रमसीत्याज्यम् || देवस्य त्वेति कुशोदकम् ॥ दर्भैः प्रणवे-",
+   "row": "G1-251"
+  },
+  {
+   "id": "77b0a893",
+   "key": "2.01.002.b7",
+   "kind": "word",
+   "old": "पञ्चगव्येन",
+   "new": null,
+   "why": "flag: पञ्चमव्येन is 6 bits likelier (suggestion पञ्चमव्येन) · scan p. 71: नालोड्य, प्रणवेनाभिमन्त्रय पञ्चगव्येन प्रतिमाशुद्धिं कृत्वा प्राशयेत् ॥",
+   "row": "G1-252"
+  },
+  {
+   "id": "1ce2cc8f",
+   "key": "2.01.002.b8",
+   "kind": "word",
+   "old": "पञ्चगव्यस्य",
+   "new": null,
+   "why": "flag: पञ्चमव्यस्य is 8 bits likelier (suggestion पञ्चमव्यस्य) · scan p. 71: प्राशनं पञ्चगव्यस्य दहत्वग्निरिवेन्धनम् ॥",
+   "row": "G1-253"
+  },
+  {
+   "id": "3ed414e7",
+   "key": "2.01.002.b9",
+   "kind": "word",
+   "old": "वेदिं",
+   "new": null,
+   "why": "flag: वेदं is 4 bits likelier (gold word) (suggestion वेदं) · scan p. 71: रङ्गवल्लीसमायुक्ते सर्वतोभद्रमण्डले ।",
+   "row": "G1-254"
+  },
+  {
+   "id": "e3682914",
+   "key": "2.01.002.b9",
+   "kind": "word",
+   "old": "मृण्मयं",
+   "new": null,
+   "why": "flag: मृन्मयं is 6 bits likelier (gold word) · one edit from मृन्मयं (×1) (suggestion मृन्मयं) · scan p. 71: अव्रणं सजलं कुम्भं ताम्रं मृण्मयमेव वा ।",
+   "row": "G1-255"
+  },
+  {
+   "id": "3f4e9571",
+   "key": "2.01.002.b9",
+   "kind": "word",
+   "old": "पञ्चरत्नफलगन्धाक्षतैर्युतं",
+   "new": null,
+   "why": "flag: unseen trigram ्नफ · scan p. 71: पञ्चरत्नसमायुक्तं फलगन्धाक्षतैर्युतम् ॥",
+   "row": "G1-256"
+  },
+  {
+   "id": "9979d934",
+   "key": "2.01.002.b9",
+   "kind": "word",
+   "old": "सहिरण्यं",
+   "new": null,
+   "why": "flag: one edit from हिरण्यं (×2) (suggestion हिरण्यं) · scan p. 71: पञ्चरत्नसमायुक्तं फलगन्धाक्षतैर्युतम् ॥",
+   "row": "G1-257"
+  },
+  {
+   "id": "27df7d31",
+   "key": "2.01.002.b11",
+   "kind": "word",
+   "old": "क्षयद्वारा",
+   "new": null,
+   "why": "flag: unseen trigram षयद · क्षयवारा is 8 bits likelier · (occurs 2× in this file) (suggestion क्षयवारा) · scan p. 77: सिद्धिरस्तु ) विघ्नेश्वरपूजां कृत्वा ॥ सङ्कल्प्य ॥ शुभे शोभने",
+   "row": "G1-258"
+  },
+  {
+   "id": "25e7c62c",
+   "key": "2.01.002.b11",
+   "kind": "word",
+   "old": "जम्बूद्वीपे",
+   "new": null,
+   "why": "flag: unseen trigram बूद",
+   "row": "G1-259"
+  },
+  {
+   "id": "c4b89166",
+   "key": "2.01.002.b11",
+   "kind": "word",
+   "old": "भरतखण्डे",
+   "new": null,
+   "why": "flag: unseen trigram रतख · भरताखण्डे is 5 bits likelier (suggestion भरताखण्डे)",
+   "row": "G1-260"
+  },
+  {
+   "id": "f4c16bfe",
+   "key": "2.01.002.b11",
+   "kind": "word",
+   "old": "व्यावहारिकाणां",
+   "new": null,
+   "why": "flag: व्यवहारिकाणां is 10 bits likelier (suggestion व्यवहारिकाणां)",
+   "row": "G1-261"
+  },
+  {
+   "id": "e47ba9b4",
+   "key": "2.01.002.b11",
+   "kind": "word",
+   "old": "शुभतिथौ",
+   "new": null,
+   "why": "flag: unseen trigram भति · (occurs 2× in this file)",
+   "row": "G1-262"
+  },
+  {
+   "id": "232df5ce",
+   "key": "2.01.002.b11",
+   "kind": "word",
+   "old": "विशेषण",
+   "new": null,
+   "why": "flag: विशेषेण is 12 bits likelier (gold word) (suggestion विशेषेण)",
+   "row": "G1-263"
+  },
+  {
+   "id": "32473e89",
+   "key": "2.01.002.b11",
+   "kind": "word",
+   "old": "इहजन्मनि",
+   "new": null,
+   "why": "flag: unseen trigram इहज हजन · (occurs 2× in this file) · scan p. 77: र्भावसंभूतरजोदर्शनादारभ्य रजोनिवृत्तिपर्यन्तं मध्यवर्तिनि काले",
+   "row": "G1-265"
+  },
+  {
+   "id": "446859b7",
+   "key": "2.01.002.b11",
+   "kind": "word",
+   "old": "कलशपूजां",
+   "new": null,
+   "why": "flag: unseen trigram लशप · scan p. 97: करिष्य इति संकल्प्य आसनादि षोडशोपचारपूजां कृत्वा, \"यज्ञेन",
+   "row": "G1-267"
+  },
+  {
+   "id": "db096bb4",
+   "key": "2.01.003.b1",
+   "kind": "word",
+   "old": "समया",
+   "new": null,
+   "why": "flag: one edit from मया (×333) (suggestion मया) · scan p. 78: आदौ प्रत्येकमेकैकं ऋषिं संपूज्य तदनन्तरं समया सर्वान्",
+   "row": "G1-268"
+  },
+  {
+   "id": "5c79b197",
+   "key": "2.01.003.b5",
+   "kind": "word",
+   "old": "स्तोमैः",
+   "new": null,
+   "why": "flag: one edit from स्तोकैः (×1) (suggestion स्तोकैः) · scan p. 80: स्तोमैः कश्यपोद्वर्धयन् गिरः । सोमं नमस्य राजानं यो जज्ञे वीरुधां",
+   "row": "G1-269"
+  },
+  {
+   "id": "1abf6f82",
+   "key": "2.01.003.b5",
+   "kind": "word",
+   "old": "वीरुधां",
+   "new": null,
+   "why": "flag: विरुधां is 5 bits likelier (suggestion विरुधां) · scan p. 80: स्तोमैः कश्यपोद्वर्धयन् गिरः । सोमं नमस्य राजानं यो जज्ञे वीरुधां",
+   "row": "G1-270"
+  },
+  {
+   "id": "a3b8bdb9",
+   "key": "2.01.003.b6",
+   "kind": "word",
+   "old": "वामनगुरवे",
+   "new": null,
+   "why": "flag: unseen trigram मनग · (occurs 2× in this file) · scan p. 80: गुरवे मधुपर्क | अदिति भर्त्रे पञ्चामृतस्नानम् ॥ ब्रह्मनेत्रे शुद्धोदक-",
+   "row": "G1-271"
+  },
+  {
+   "id": "4dfed4a6",
+   "key": "2.01.003.b7",
+   "kind": "word",
+   "old": "वामनगुरवे",
+   "new": null,
+   "why": "flag: unseen trigram मनग · (occurs 2× in this file) · scan p. 80: स्नानम् || देवप्रियाय वस्त्रद्वयम् ॥ सुवर्चसे यज्ञोपवीतम् ॥ विशा-",
+   "row": "G1-272"
+  },
+  {
+   "id": "2d153b29",
+   "key": "2.01.003.b11",
+   "kind": "word",
+   "old": "आवोदिवा",
+   "new": null,
+   "why": "flag: unseen trigram आवो · आवादिवा is 5 bits likelier (suggestion आवादिवा) · scan p. 81: यदिन्द्रमाया आवोदिवा वर्तमाना आवाहन् । गूळहं सूर्य तमसाप-",
+   "row": "G1-273"
+  },
+  {
+   "id": "1240d2b6",
+   "key": "2.01.003.b11",
+   "kind": "word",
+   "old": "गूळ्हं",
+   "new": null,
+   "why": "flag: unseen trigram गूळ ूळ् ळ्ह · scan p. 81: वृतेन तुरीयेण ब्रह्मणा विन्ददत्रिः ॥ ओं भूः ॥ अनसूयासमेत-",
+   "row": "G1-274"
+  },
+  {
+   "id": "2662a18a",
+   "key": "2.01.003.b12",
+   "kind": "word",
+   "old": "आभरणम्",
+   "new": null,
+   "why": "flag: unseen trigram आभर · (occurs 2× in this file) · scan p. 81: वल्कलधारिणे वस्त्रम् ॥ ब्रह्मिष्ठाय यज्ञोपवीतम् । दीप्ताय आभरणम् ॥",
+   "row": "G1-275"
+  },
+  {
+   "id": "87beae7e",
+   "key": "2.01.003.b12",
+   "kind": "word",
+   "old": "दण्डधारिणे",
+   "new": null,
+   "why": "flag: unseen trigram डधा · scan p. 81: वल्कलधारिणे वस्त्रम् ॥ ब्रह्मिष्ठाय यज्ञोपवीतम् । दीप्ताय आभरणम् ॥",
+   "row": "G1-276"
+  },
+  {
+   "id": "1b2cde76",
+   "key": "2.01.003.b13",
+   "kind": "word",
+   "old": "दमिने",
+   "new": null,
+   "why": "flag: one edit from दिने (×31) (suggestion दिने) · scan p. 81: क्षिणम् || दमिने नमः नमस्कारान् ॥ कल्मषघ्नाय नमः पुनरर्ध्य 11",
+   "row": "G1-277"
+  },
+  {
+   "id": "793e4296",
+   "key": "2.01.003.b15",
+   "kind": "word",
+   "old": "आङ्गिरसं",
+   "new": null,
+   "why": "flag: unseen trigram आंग · scan p. 82: अक्षस्रग्गन्धहस्तं च मुनिमाङ्गिरसं भजे ||",
+   "row": "G1-278"
+  },
+  {
+   "id": "300c713e",
+   "key": "2.01.003.b16",
+   "kind": "word",
+   "old": "सौज्जिको",
+   "new": null,
+   "why": "flag: unseen trigram सौज · सौज्ञिको is 12 bits likelier (suggestion सौज्ञिको) · scan p. 82: अविन्दन्नित्यस्य मन्त्रस्य || सौजिको भारद्वाज ऋषिः । त्रिष्टुप्",
+   "row": "G1-279"
+  },
+  {
+   "id": "c98054f5",
+   "key": "2.01.003.b21",
+   "kind": "word",
+   "old": "जटामकुटधारिणम्",
+   "new": null,
+   "why": "flag: जटामुकुटधारिणम् is 9 bits likelier (gold word) · one edit from जटामुकुटधारिणम् (×2) (suggestion जटामुकुटधारिणम्) · scan p. 83: हिरण्यगर्भसम्भूतं जटामकुटधारिणम् ।",
+   "row": "G1-280"
+  },
+  {
+   "id": "79cda4e6",
+   "key": "2.01.003.b23",
+   "kind": "word",
+   "old": "ददतो",
+   "new": null,
+   "why": "flag: one edit from दूतो (×3) (suggestion दूतो) · scan p. 83: असुरस्य वीराः । विश्वामित्राय ददतो मघानि सावे प्रतिरं न आयुः ॥",
+   "row": "G1-281"
+  },
+  {
+   "id": "af9f1fa3",
+   "key": "2.01.003.b23",
+   "kind": "word",
+   "old": "मघानि",
+   "new": null,
+   "why": "flag: one edit from अघानि (×1) (suggestion अघानि) · scan p. 83: असुरस्य वीराः । विश्वामित्राय ददतो मघानि सावे प्रतिरं न आयुः ॥",
+   "row": "G1-282"
+  },
+  {
+   "id": "d99968ef",
+   "key": "2.01.003.b24",
+   "kind": "word",
+   "old": "कुशिकपौत्राय",
+   "new": null,
+   "why": "flag: unseen trigram कपौ · (occurs 2× in this file) · scan p. 83: गन्धम् ॥ वरदाय अक्षतान् ॥",
+   "row": "G1-283"
+  },
+  {
+   "id": "5eee6f3d",
+   "key": "2.01.003.b25",
+   "kind": "word",
+   "old": "अनघतेजसे",
+   "new": null,
+   "why": "flag: unseen trigram नघत · scan p. 83: वेदशास्त्रार्थतत्त्वज्ञानाय नमः",
+   "row": "G1-284"
+  },
+  {
+   "id": "7c88a3a5",
+   "key": "2.01.003.b25",
+   "kind": "word",
+   "old": "कुशिकपौत्राय",
+   "new": null,
+   "why": "flag: unseen trigram कपौ · (occurs 2× in this file) · scan p. 83: वेदशास्त्रार्थतत्त्वज्ञानाय नमः",
+   "row": "G1-285"
+  },
+  {
+   "id": "12079253",
+   "key": "2.01.003.b25",
+   "kind": "word",
+   "old": "गाधितनूभवाय",
+   "new": null,
+   "why": "flag: unseen trigram ूभव · गाधितनूद्भवाय is 6 bits likelier (suggestion गाधितनूद्भवाय) · scan p. 83: वेदशास्त्रार्थतत्त्वज्ञानाय नमः",
+   "row": "G1-286"
+  },
+  {
+   "id": "d09597bc",
+   "key": "2.01.003.b27",
+   "kind": "word",
+   "old": "रहूगणात्मजं",
+   "new": null,
+   "why": "flag: unseen trigram रहू हूग ूगण · scan p. 84: रहोगणात्मजं शान्तं त्रिपुंड्राङ्कितमस्तकम् ।",
+   "row": "G1-287"
+  },
+  {
+   "id": "95133873",
+   "key": "2.01.003.b27",
+   "kind": "word",
+   "old": "अक्षस्रक्कुण्डले",
+   "new": null,
+   "why": "flag: अक्षस्क्कुण्डले is 6 bits likelier (suggestion अक्षस्क्कुण्डले) · scan p. 84: अक्षस्रक्कुण्डले दण्डान् दधानं गौतमं भजे ॥",
+   "row": "G1-288"
+  },
+  {
+   "id": "417441c6",
+   "key": "2.01.003.b28",
+   "kind": "word",
+   "old": "गायत्रीछन्दः",
+   "new": null,
+   "why": "flag: unseen trigram रीछ ीछं · scan p. 84: अभित्वा गौतम इत्यस्य मन्त्रस्य || गौतमऋषिः ॥ गायत्री-",
+   "row": "G1-289"
+  },
+  {
+   "id": "1f7fcb2e",
+   "key": "2.01.003.b29",
+   "kind": "word",
+   "old": "णोनुमः",
+   "new": null,
+   "why": "flag: unseen trigram णो · scan p. 84: गौतमा गिरा जातवेदो विचर्षणे । द्युम्नै रभिप्रणो नुमः ॥ ओं भूः",
+   "row": "G1-290"
+  },
+  {
+   "id": "b27c33cf",
+   "key": "2.01.003.b34",
+   "kind": "word",
+   "old": "जगतीछन्दः",
+   "new": null,
+   "why": "flag: unseen trigram तीछ ीछं · scan p. 86: प्रसूतो भक्षमित्यस्य मन्त्रस्य । प्रगाधो जमदग्नि ऋषिः ॥",
+   "row": "G1-291"
+  },
+  {
+   "id": "6a5e6544",
+   "key": "2.01.003.b35",
+   "kind": "word",
+   "old": "करामः",
+   "new": null,
+   "why": "flag: one edit from रामः (×163) (suggestion रामः) · scan p. 86: मन्त्रः ॥ प्रसूतो भक्ष मकरं चरामः स्तोमं चेमं प्रथमः सूरिरुन्मृजे ॥",
+   "row": "G1-292"
+  },
+  {
+   "id": "b7134cb3",
+   "key": "2.01.003.b35",
+   "kind": "word",
+   "old": "जमदग्नीदमे",
+   "new": null,
+   "why": "flag: जमदग्निदमे is 6 bits likelier (suggestion जमदग्निदमे) · scan p. 86: सुते सातेन यद्यागमं वां प्रति विश्वामित्र जमदग्नीदमे || ओं भूः ॥",
+   "row": "G1-293"
+  },
+  {
+   "id": "e94b737a",
+   "key": "2.01.003.b36",
+   "kind": "word",
+   "old": "अकामाय",
+   "new": null,
+   "why": "flag: one edit from कामाय (×2) (suggestion कामाय) · scan p. 86: नमः यज्ञोपवीतम् ॥ भक्तप्रियाय नमः आभरणानि ॥ दण्डिने नमः",
+   "row": "G1-294"
+  },
+  {
+   "id": "9ef02d30",
+   "key": "2.01.003.b40",
+   "kind": "word",
+   "old": "श्वित्यञ्चोमा",
+   "new": null,
+   "why": "flag: unseen trigram यंच · श्वियञ्चोमा is 6 bits likelier (suggestion श्वियञ्चोमा) · scan p. 87: श्वित्यञ्चोमा इत्यस्य मन्त्रस्य || मैत्रावरुणो वसिष्ठ ऋषिः ॥",
+   "row": "G1-295"
+  },
+  {
+   "id": "f008c177",
+   "key": "2.01.003.b41",
+   "kind": "word",
+   "old": "श्वित्यञ्चो",
+   "new": null,
+   "why": "flag: unseen trigram यंच · श्वियञ्चो is 6 bits likelier (suggestion श्वियञ्चो) · scan p. 87: श्वित्यञ्चोमा दक्षिणतस्कपर्दा धियं जिन्वासो अभिहिप्रमन्दुः । उत्तिष्ठ-",
+   "row": "G1-296"
+  },
+  {
+   "id": "cf3e7ccd",
+   "key": "2.01.003.b41",
+   "kind": "word",
+   "old": "जिन्वासो",
+   "new": null,
+   "why": "flag: जित्वासो is 12 bits likelier (suggestion जित्वासो) · scan p. 87: श्वित्यञ्चोमा दक्षिणतस्कपर्दा धियं जिन्वासो अभिहिप्रमन्दुः । उत्तिष्ठ-",
+   "row": "G1-297"
+  },
+  {
+   "id": "4ec5295f",
+   "key": "2.01.003.b41",
+   "kind": "word",
+   "old": "नमेदूरादवितवे",
+   "new": null,
+   "why": "flag: unseen trigram ेदू · नमदूरादवितवे is 14 bits likelier (suggestion नमदूरादवितवे) · scan p. 87: न्वोचे परिवर्हिषो नृन्नमेदूरादवितवे वसिष्ठाः ॥ ओं भूः ॥ अरुन्धती-",
+   "row": "G1-298"
+  },
+  {
+   "id": "70727a82",
+   "key": "2.01.003.b42",
+   "kind": "word",
+   "old": "आभरणम्",
+   "new": null,
+   "why": "flag: unseen trigram आभर · (occurs 2× in this file) · scan p. 87: मनोरथफलप्रदाय नमः अक्षतान् ॥",
+   "row": "G1-299"
+  },
+  {
+   "id": "742dc188",
+   "key": "2.01.003.b46",
+   "kind": "word",
+   "old": "खनमान",
+   "new": null,
+   "why": "flag: unseen trigram खनम · scan p. 88: अगस्त्यः खनमान इत्यस्य मन्त्रस्य । अगस्त्य ऋषिः ॥ त्रिष्टुप्",
+   "row": "G1-300"
+  },
+  {
+   "id": "ab2ccd12",
+   "key": "2.01.003.b47",
+   "kind": "word",
+   "old": "खनमानः",
+   "new": null,
+   "why": "flag: unseen trigram खनम · scan p. 88: अगस्त्यः खनमानः खनित्रीहि प्रजामप्यतं बलमिच्छमानाः ॥ उभौ",
+   "row": "G1-301"
+  },
+  {
+   "id": "d5a54b01",
+   "key": "2.01.003.b47",
+   "kind": "word",
+   "old": "स्वादित्संगृभ्ण",
+   "new": null,
+   "why": "flag: unseen trigram गृभ भ्ण · स्वादित्संगृम्ण is 7 bits likelier (suggestion स्वादित्संगृम्ण)",
+   "row": "G1-302"
+  },
+  {
+   "id": "077fc92e",
+   "key": "2.01.003.b47",
+   "kind": "word",
+   "old": "उभयाँ",
+   "new": null,
+   "why": "flag: unseen trigram याँ",
+   "row": "G1-303"
+  },
+  {
+   "id": "5b165e3b",
+   "key": "2.01.003.b47",
+   "kind": "word",
+   "old": "अमेने",
+   "new": null,
+   "why": "flag: one edit from मेने (×6) (suggestion मेने)",
+   "row": "G1-304"
+  },
+  {
+   "id": "082c552d",
+   "key": "2.01.003.b48",
+   "kind": "word",
+   "old": "ऋणमोचनाय",
+   "new": null,
+   "why": "flag: unseen trigram ऋणम · scan p. 88: ऊर्जिततपसे नमः पञ्चामृतस्नानम् ॥ ऋग्यजुस्सामपारगाय नमः",
+   "row": "G1-305"
+  },
+  {
+   "id": "c45085ea",
+   "key": "2.01.003.b49",
+   "kind": "word",
+   "old": "तापसप्रियाय",
+   "new": null,
+   "why": "flag: unseen trigram पसप · scan p. 88: लोपामुद्रापतये नमः रामप्रियाय नमः",
+   "row": "G1-306"
+  },
+  {
+   "id": "ae3c32f7",
+   "key": "2.01.003.b51",
+   "kind": "word",
+   "old": "अक्षतव्रतायै",
+   "new": null,
+   "why": "flag: unseen trigram षतव · अक्षितव्रतायै is 10 bits likelier (suggestion अक्षितव्रतायै) · scan p. 89: नमः अक्षतान् ।। सुमङ्गल्यै नमः हरिद्राचूर्णम् ॥ वसिष्ठप्रियायै नमः",
+   "row": "G1-307"
+  },
+  {
+   "id": "0840c53b",
+   "key": "2.01.003.b54",
+   "kind": "word",
+   "old": "वसिष्ठैककुटुम्बिनि",
+   "new": null,
+   "why": "flag: unseen trigram ठैक · scan p. 90: जय त्वं नित्यकल्याणि वसिष्ठैककुटुम्बिनि ॥",
+   "row": "G1-308"
+  },
+  {
+   "id": "1a9ac079",
+   "key": "2.01.004.t",
+   "kind": "word",
+   "old": "सामूहिक",
+   "new": null,
+   "why": "flag: समूहिक is 13 bits likelier (suggestion समूहिक) · scan p. 90: अरुन्धतीसहित कश्यपादिसप्तर्षिभ्यो नमः आसनं समर्पयामि ||",
+   "row": "G1-309"
+  },
+  {
+   "id": "0a9c38a6",
+   "key": "2.01.004.b1",
+   "kind": "word",
+   "old": "आगच्छन्तु",
+   "new": null,
+   "why": "flag: one edit from गच्छन्तु (×17) (suggestion गच्छन्तु) · scan p. 90: आगच्छन्तु महाभागाश्चतुर्वेदपरायणाः ।",
+   "row": "G1-310"
+  },
+  {
+   "id": "d08ae561",
+   "key": "2.01.004.b4",
+   "kind": "word",
+   "old": "गृह्णन्त्वर्घ्यं",
+   "new": null,
+   "why": "flag: गृह्णन्त्वार्घ्यं is 9 bits likelier (suggestion गृह्णन्त्वार्घ्यं) · scan p. 90: दहन्तु पापं मे सर्वे गृहन्त्वये नमो नमः ||",
+   "row": "G1-311"
+  },
+  {
+   "id": "4a6231b2",
+   "key": "2.01.004.b5",
+   "kind": "word",
+   "old": "धर्मविज्ञेभ्यो",
+   "new": null,
+   "why": "flag: unseen trigram ञेभ · scan p. 91: नमो वो धर्मविज्ञेभ्यो महर्षिभ्यो नमो नमः ॥",
+   "row": "G1-312"
+  },
+  {
+   "id": "a3686e2d",
+   "key": "2.01.004.b6",
+   "kind": "word",
+   "old": "पयो",
+   "new": null,
+   "why": "flag: one edit from यो (×169) (suggestion यो) · scan p. 91: पयो दधि घृतं चैव शर्करामधुसंयुतम् ।",
+   "row": "G1-313"
+  },
+  {
+   "id": "08b11119",
+   "key": "2.01.004.b10",
+   "kind": "word",
+   "old": "गन्धाढ्यं",
+   "new": null,
+   "why": "flag: unseen trigram धाढ · गन्धाद्यं is 8 bits likelier (suggestion गन्धाद्यं) · scan p. 91: गन्धाढ्यं चन्दनं दिव्यं गृह्णन्तु मुनिसत्तमाः ॥",
+   "row": "G1-314"
+  },
+  {
+   "id": "f64bf7f9",
+   "key": "2.01.004.b14",
+   "kind": "word",
+   "old": "अष्टोत्तरशत",
+   "new": null,
+   "why": "flag: अष्टोत्तरशतं is 6 bits likelier (gold word) (suggestion अष्टोत्तरशतं) · scan p. 93: अथ ऋष्यष्टोत्तरशतनामानि ॥",
+   "row": "G1-315"
+  },
+  {
+   "id": "37e0b02d",
+   "key": "2.01.004.b15",
+   "kind": "word",
+   "old": "यज्ञदीक्षितेभ्यो",
+   "new": null,
+   "why": "flag: unseen trigram ञदी · scan p. 93: यज्ञदीक्षितेभ्यो",
+   "row": "G1-316"
+  },
+  {
+   "id": "753748f2",
+   "key": "2.01.004.b15",
+   "kind": "word",
+   "old": "कर्मठेभ्यो",
+   "new": null,
+   "why": "flag: unseen trigram ्मठ · कमठेभ्यो is 16 bits likelier (suggestion कमठेभ्यो) · scan p. 93: ३० सर्ववन्द्येभ्यो",
+   "row": "G1-317"
+  },
+  {
+   "id": "c362eae8",
+   "key": "2.01.004.b15",
+   "kind": "word",
+   "old": "होतृभ्यो",
+   "new": null,
+   "why": "flag: unseen trigram ोतृ · scan p. 93: अग्निहोत्रपरायणेभ्यो होतृभ्यो",
+   "row": "G1-318"
+  },
+  {
+   "id": "e6af9dc3",
+   "key": "2.01.004.b15",
+   "kind": "word",
+   "old": "प्रस्तोतृभ्यो",
+   "new": null,
+   "why": "flag: unseen trigram ोतृ · प्रस्तातृभ्यो is 6 bits likelier (suggestion प्रस्तातृभ्यो) · scan p. 93: सत्यव्रतेभ्यो",
+   "row": "G1-319"
+  },
+  {
+   "id": "f1e59b9f",
+   "key": "2.01.004.b15",
+   "kind": "word",
+   "old": "शापशक्तेभ्यो",
+   "new": null,
+   "why": "flag: unseen trigram पशक · शापाशक्तेभ्यो is 8 bits likelier (suggestion शापाशक्तेभ्यो) · scan p. 93: अनुशासितृभ्यो ४० शापशक्तेभ्यो",
+   "row": "G1-320"
+  },
+  {
+   "id": "1b7e7a87",
+   "key": "2.01.004.b15",
+   "kind": "word",
+   "old": "शापानुग्रहशक्तेभ्यो",
+   "new": null,
+   "why": "flag: unseen trigram हशक · scan p. 93: शापानुग्रहशक्तेभ्यो",
+   "row": "G1-321"
+  },
+  {
+   "id": "dc621d53",
+   "key": "2.01.004.b15",
+   "kind": "word",
+   "old": "विवेकिभ्यो",
+   "new": null,
+   "why": "flag: unseen trigram किभ · scan p. 94: वेदवेद्येभ्यो",
+   "row": "G1-322"
+  },
+  {
+   "id": "0fb23cad",
+   "key": "2.01.004.b15",
+   "kind": "word",
+   "old": "विज्ञेभ्यो",
+   "new": null,
+   "why": "flag: unseen trigram ञेभ · scan p. 94: स्मृतिकर्तृभ्यो",
+   "row": "G1-323"
+  },
+  {
+   "id": "ebea8a20",
+   "key": "2.01.004.b16",
+   "kind": "word",
+   "old": "गन्धाढ्यस्सुमनोहरः",
+   "new": null,
+   "why": "flag: unseen trigram धाढ · गन्धाद्यस्सुमनोहरः is 15 bits likelier (suggestion गन्धाद्यस्सुमनोहरः) · scan p. 94: वनस्पतिरसोद्भूतों गन्धाढ्यस्सुमनोहरः ।",
+   "row": "G1-324"
+  },
+  {
+   "id": "c514afb6",
+   "key": "2.01.004.b19",
+   "kind": "word",
+   "old": "रसैस्सप्तभिस्समन्वितम्",
+   "new": null,
+   "why": "flag: unseen trigram सैस · scan p. 95: नानापकान्नसंयुक्तं रसैष्पइभिस्समन्वितम् ।",
+   "row": "G1-325"
+  },
+  {
+   "id": "ddc73a60",
+   "key": "2.01.004.b20",
+   "kind": "word",
+   "old": "रसालजम्बूद्राक्षेक्षुकपित्थकदलीफलम्",
+   "new": null,
+   "why": "flag: unseen trigram बूद थकद · scan p. 95: रसालजम्बूद्राक्षेक्षुकपित्थकदलीफलम् ।",
+   "row": "G1-326"
+  },
+  {
+   "id": "f980e470",
+   "key": "2.01.004.b20",
+   "kind": "word",
+   "old": "नालिकेरफलानि",
+   "new": null,
+   "why": "flag: unseen trigram ेरफ · scan p. 95: खर्जूरपनसादीनि नालिकेरफलानि च ॥",
+   "row": "G1-327"
+  },
+  {
+   "id": "df6032d9",
+   "key": "2.01.004.b20",
+   "kind": "word",
+   "old": "नानाविधफलानि",
+   "new": null,
+   "why": "flag: unseen trigram िधफ · scan p. 95: अरुन्धती...भ्यो नमः नानाविधफलानि समर्पयामि ॥",
+   "row": "G1-328"
+  },
+  {
+   "id": "08ef11fb",
+   "key": "2.01.005.b1",
+   "kind": "word",
+   "old": "प्रार्थनाः",
+   "new": null,
+   "why": "flag: प्रार्थना is 6 bits likelier (gold word) (suggestion प्रार्थना) · scan p. 96: सर्वे पापं व्यपोहन्तु ज्ञानतोऽज्ञानतः कृतम् ॥",
+   "row": "G1-329"
+  },
+  {
+   "id": "c27ec339",
+   "key": "2.01.005.b2",
+   "kind": "word",
+   "old": "क्षयद्वारा",
+   "new": null,
+   "why": "flag: unseen trigram षयद · क्षयवारा is 8 bits likelier · (occurs 2× in this file) (suggestion क्षयवारा) · scan p. 77: साङ्गफलसिद्ध्यर्थं अरुन्धतीसहित कश्यपादिसप्तऋपिप्रीत्यर्थं सप्तर्षि-",
+   "row": "G1-330"
+  },
+  {
+   "id": "501ffdb0",
+   "key": "2.01.005.b3",
+   "kind": "word",
+   "old": "प्रसन्नहृदयाश्शान्ता",
+   "new": null,
+   "why": "flag: प्रसन्नहृदयाशशान्ता is 4 bits likelier (suggestion प्रसन्नहृदयाशशान्ता) · scan p. 96: प्रसन्नहृदयाश्शान्ता जटामण्डलमण्डिताः ।",
+   "row": "G1-331"
+  },
+  {
+   "id": "f9a62959",
+   "key": "2.01.005.b4",
+   "kind": "word",
+   "old": "जितकामाद्यरिचयाश्शमादिगुणभूषिताः",
+   "new": null,
+   "why": "flag: जितकामाद्यरचयाश्शमादिगुणभूषिताः is 4 bits likelier (suggestion जितकामाद्यरचयाश्शमादिगुणभूषिताः) · scan p. 96: जितकामाद्यरिचयाश्शमादिगुणभूषिताः ।",
+   "row": "G1-332"
+  },
+  {
+   "id": "7b525d3b",
+   "key": "2.01.005.b6",
+   "kind": "word",
+   "old": "ब्रह्मदण्डधराश्शान्ताः",
+   "new": null,
+   "why": "flag: ब्रह्मदण्डधरश्शान्ताः is 18 bits likelier (suggestion ब्रह्मदण्डधरश्शान्ताः) · scan p. 96: ब्रह्मदण्डधराश्शान्ताः कर्मठा वीतकल्मषाः ।",
+   "row": "G1-333"
+  },
+  {
+   "id": "e5564e3b",
+   "key": "2.01.005.b6",
+   "kind": "word",
+   "old": "कर्मठा",
+   "new": null,
+   "why": "flag: unseen trigram ्मठ · कमठा is 17 bits likelier (suggestion कमठा) · scan p. 96: ब्रह्मदण्डधराश्शान्ताः कर्मठा वीतकल्मषाः ।",
+   "row": "G1-334"
+  },
+  {
+   "id": "6025566b",
+   "key": "2.01.005.b9",
+   "kind": "word",
+   "old": "सपात्रं",
+   "new": null,
+   "why": "flag: one edit from पात्रं (×7) (suggestion पात्रं) · scan p. 97: सपात्रं फलसंयुक्तं सघृतं दक्षिणान्वितम् ॥",
+   "row": "G1-335"
+  },
+  {
+   "id": "e1570ff8",
+   "key": "2.01.005.b9",
+   "kind": "word",
+   "old": "सघृतं",
+   "new": null,
+   "why": "flag: unseen trigram सघ सघृ · सुघृतं is 9 bits likelier · one edit from सुघृतं (×2) (suggestion सुघृतं) · scan p. 97: सपात्रं फलसंयुक्तं सघृतं दक्षिणान्वितम् ॥",
+   "row": "G1-336"
+  },
+  {
+   "id": "bd149089",
+   "key": "2.01.005.b10",
+   "kind": "word",
+   "old": "ऋषयस्तारकास्सन्तूपायनस्य",
+   "new": null,
+   "why": "flag: unseen trigram तूप · ऋषयस्तारकास्सन्तृपायनस्य is 5 bits likelier (suggestion ऋषयस्तारकास्सन्तृपायनस्य) · scan p. 97: ऋषयस्ता रकास्सन्तूपायनस्य प्रदानतः ॥",
+   "row": "G1-337"
+  },
+  {
+   "id": "a4417486",
+   "key": "2.01.006.b1",
+   "kind": "word",
+   "old": "ऋषिपञ्चमीव्रतोद्यापनहोमं",
+   "new": null,
+   "why": "flag: unseen trigram पनह · ऋषिपञ्चमीव्रतोद्यापानहोमं is 9 bits likelier (suggestion ऋषिपञ्चमीव्रतोद्यापानहोमं) · scan p. 97: ततः परेद्युः नित्यकर्म समाप्य ऋषिपञ्चमीव्रतोद्यापनहोमं करिष्ये",
+   "row": "G1-338"
+  },
+  {
+   "id": "b016b0f3",
+   "key": "2.01.006.b4",
+   "kind": "word",
+   "old": "सदक्षिणां",
+   "new": null,
+   "why": "flag: one edit from दक्षिणां (×10) (suggestion दक्षिणां) · scan p. 98: इमां कश्यपप्रतिमां सदक्षिणाकां सतांबूलां कश्यपप्रीतिं कामय-",
+   "row": "G1-339"
+  },
+  {
+   "id": "578dcf63",
+   "key": "2.01.006.b4",
+   "kind": "word",
+   "old": "दम्पति",
+   "new": null,
+   "why": "flag: दम्पती is 7 bits likelier (gold word) (suggestion दम्पती) · scan p. 98: दंपतिपूजनं कृत्वा ब्राह्मणान्भोजयित्वा तांबूलानन्तरं आशिषः",
+   "row": "G1-340"
+  },
+  {
+   "id": "a53fa187",
+   "key": "2.01.006.b4",
+   "kind": "word",
+   "old": "आशिषः",
+   "new": null,
+   "why": "flag: unseen trigram आशि · scan p. 98: प्राप्य तैरनुज्ञातः पुत्रमित्रकलत्राद्यैस्सह स्वयं भुञ्जीत ॥ इति ब्रह्माण्ड-",
+   "row": "G1-341"
+  },
+  {
+   "id": "11481bfb",
+   "key": "2.05.001.t",
+   "kind": "word",
+   "old": "शुक्लषष्ठी",
+   "new": null,
+   "why": "flag: unseen trigram ्लष लषष · शुक्लेषष्ठी is 5 bits likelier · (occurs 4× in this file) (suggestion शुक्लेषष्ठी) · scan p. 110: राजप्रसादसिद्ध्यर्थं शुक्लषष्ठी व्रतारंभ कर्म कर्तुं योग्यता सिद्धिमनुगृहाण ।",
+   "row": "G1-342"
+  },
+  {
+   "id": "ae2ae257",
+   "key": "2.05.002.b4",
+   "kind": "word",
+   "old": "शुक्लषष्ठी",
+   "new": null,
+   "why": "flag: unseen trigram ्लष लषष · शुक्लेषष्ठी is 5 bits likelier · (occurs 4× in this file) (suggestion शुक्लेषष्ठी) · scan p. 109: इति कर्मविपाकसमुच्चये वन्ध्यात्रयहरशुक्कुषष्ठीव्रतविधिः ॥",
+   "row": "G1-343"
+  },
+  {
+   "id": "769c92ca",
+   "key": "2.05.002.b7",
+   "kind": "word",
+   "old": "क्षयद्वारा",
+   "new": null,
+   "why": "flag: unseen trigram षयद · क्षयवारा is 8 bits likelier · (occurs 2× in this file) (suggestion क्षयवारा)",
+   "row": "G1-344"
+  },
+  {
+   "id": "daf59023",
+   "key": "2.05.002.b7",
+   "kind": "word",
+   "old": "जम्बूद्वीपे",
+   "new": null,
+   "why": "flag: unseen trigram बूद",
+   "row": "G1-345"
+  },
+  {
+   "id": "27b4c9f5",
+   "key": "2.05.002.b7",
+   "kind": "word",
+   "old": "भरतखण्डे",
+   "new": null,
+   "why": "flag: unseen trigram रतख · भरताखण्डे is 5 bits likelier (suggestion भरताखण्डे)",
+   "row": "G1-346"
+  },
+  {
+   "id": "3ee4757e",
+   "key": "2.05.002.b7",
+   "kind": "word",
+   "old": "व्यावहारिकाणां",
+   "new": null,
+   "why": "flag: व्यवहारिकाणां is 10 bits likelier (suggestion व्यवहारिकाणां)",
+   "row": "G1-347"
+  },
+  {
+   "id": "5562766f",
+   "key": "2.05.002.b7",
+   "kind": "word",
+   "old": "अयने",
+   "new": null,
+   "why": "flag: one edit from नयने (×9) (suggestion नयने)",
+   "row": "G1-348"
+  },
+  {
+   "id": "50c6be5b",
+   "key": "2.05.002.b7",
+   "kind": "word",
+   "old": "शुभतिथौ",
+   "new": null,
+   "why": "flag: unseen trigram भति · (occurs 2× in this file)",
+   "row": "G1-349"
+  },
+  {
+   "id": "6b0ef1a8",
+   "key": "2.05.002.b7",
+   "kind": "word",
+   "old": "विशेषण",
+   "new": null,
+   "why": "flag: विशेषेण is 12 bits likelier (gold word) (suggestion विशेषेण)",
+   "row": "G1-350"
+  },
+  {
+   "id": "1a1a726b",
+   "key": "2.05.002.b7",
+   "kind": "word",
+   "old": "शुक्लषष्ठ्यां",
+   "new": null,
+   "why": "flag: unseen trigram ्लष लषष · शुक्लेषष्ठ्यां is 5 bits likelier (suggestion शुक्लेषष्ठ्यां)",
+   "row": "G1-351"
+  },
+  {
+   "id": "a9b2745e",
+   "key": "2.05.002.b7",
+   "kind": "word",
+   "old": "परहृत्क्लेशकरण",
+   "new": null,
+   "why": "flag: परिहृत्क्लेशकरण is 8 bits likelier (suggestion परिहृत्क्लेशकरण) · scan p. 109: जन परहृत्क्लेशकरण प्राण्यण्डभेदन अन्यसुतविद्वेषण मृगशाबहनन",
+   "row": "G1-353"
+  },
+  {
+   "id": "399bbbef",
+   "key": "2.05.002.b7",
+   "kind": "word",
+   "old": "मृगशाबहनन",
+   "new": null,
+   "why": "flag: unseen trigram बहन · मृगशावहनन is 13 bits likelier (suggestion मृगशावहनन) · scan p. 109: जन परहृत्क्लेशकरण प्राण्यण्डभेदन अन्यसुतविद्वेषण मृगशाबहनन",
+   "row": "G1-354"
+  },
+  {
+   "id": "d279c44c",
+   "key": "2.05.002.b7",
+   "kind": "word",
+   "old": "कलशपूजां",
+   "new": null,
+   "why": "flag: unseen trigram लशप · scan p. 110: पूजां करिष्ये । तदङ्गं कलशपूजां च करिष्ये इति सङ्कल्प्य । कलश-",
+   "row": "G1-355"
+  },
+  {
+   "id": "791b3aae",
+   "key": "2.05.003.b2",
+   "kind": "word",
+   "old": "बिम्बेऽस्मिन्",
+   "new": null,
+   "why": "flag: unseen trigram बेस · scan p. 110: एहि सर्प महाभाग बिंबेऽस्मिन् सन्निधिं कुरु ।",
+   "row": "G1-356"
+  },
+  {
+   "id": "86d2a02e",
+   "key": "2.05.003.b11",
+   "kind": "word",
+   "old": "धौतयज्ञोपवीताय",
+   "new": null,
+   "why": "flag: unseen trigram ौतय तयज · scan p. 111: धौतयज्ञोपवीताय तक्षकाय महात्मने ।",
+   "row": "G1-357"
+  },
+  {
+   "id": "19f9ed2c",
+   "key": "2.05.004.b3",
+   "kind": "word",
+   "old": "रसैः",
+   "new": null,
+   "why": "flag: one edit from रथैः (×3) (suggestion रथैः) · scan p. 112: नानाभक्ष्यैश्च भोज्यैश्च रसैष्षभिस्समन्वितम् ।",
+   "row": "G1-358"
+  },
+  {
+   "id": "e793003d",
+   "key": "2.05.004.b7",
+   "kind": "word",
+   "old": "हरभूषण",
+   "new": null,
+   "why": "flag: unseen trigram हरभ · scan p. 113: नमस्करोमि देवेश नागेन्द्र हरभूषण ।",
+   "row": "G1-359"
+  },
+  {
+   "id": "b490da28",
+   "key": "2.05.004.b8",
+   "kind": "word",
+   "old": "प्रार्थनाः",
+   "new": null,
+   "why": "flag: प्रार्थना is 6 bits likelier (gold word) (suggestion प्रार्थना) · scan p. 113: देहि मे पुत्रसौभाग्यं मम वंशाभिवृद्धये ॥",
+   "row": "G1-360"
+  },
+  {
+   "id": "a6c6901f",
+   "key": "2.05.004.b9",
+   "kind": "word",
+   "old": "क्षयद्वारा",
+   "new": null,
+   "why": "flag: unseen trigram षयद · क्षयवारा is 8 bits likelier · (occurs 2× in this file) (suggestion क्षयवारा) · scan p. 110: प्रीतिं कृत्वा, अद्य पूर्वोक्त...प्रीत्यर्थं शुकुषष्ठीपुण्यकाले नागराज-",
+   "row": "G1-361"
+  },
+  {
+   "id": "fd7ad89c",
+   "key": "2.05.004.b13",
+   "kind": "word",
+   "old": "शुक्लषष्ठी",
+   "new": null,
+   "why": "flag: unseen trigram ्लष लषष · शुक्लेषष्ठी is 5 bits likelier · (occurs 4× in this file) (suggestion शुक्लेषष्ठी) · scan p. 110: प्रीतिं कृत्वा, अद्य पूर्वोक्त...प्रीत्यर्थं शुकुषष्ठीपुण्यकाले नागराज-",
+   "row": "G1-362"
+  },
+  {
+   "id": "96298147",
+   "key": "2.05.004.b22",
+   "kind": "word",
+   "old": "शुक्लषष्ठी",
+   "new": null,
+   "why": "flag: unseen trigram ्लष लषष · शुक्लेषष्ठी is 5 bits likelier · (occurs 4× in this file) (suggestion शुक्लेषष्ठी) · scan p. 110: राजप्रसादसिद्ध्यर्थं शुक्लषष्ठी व्रतारंभ कर्म कर्तुं योग्यता सिद्धिमनुगृहाण ।",
+   "row": "G1-363"
+  }
+ ]
+}

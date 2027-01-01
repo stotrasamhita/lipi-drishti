@@ -1,0 +1,60 @@
+{
+ "flags": [
+  {
+   "id": "f33800eb",
+   "key": "4.01.007.b56",
+   "kind": "sandhi",
+   "old": "प्रेयान्न ते",
+   "new": "प्रेयान् न ते",
+   "why": "the house form writes these words apart"
+  },
+  {
+   "id": "1128abb6",
+   "key": "4.01.007.b56",
+   "kind": "sandhi",
+   "old": "पृथग्य आत्मनः",
+   "new": "पृथग् य आत्मनः",
+   "why": "the house form writes these words apart"
+  },
+  {
+   "id": "3943d201",
+   "key": "4.01.009.b9",
+   "kind": "sandhi",
+   "old": "तदसद् गुणेषु",
+   "new": "तदसद्गुणेषु",
+   "why": "the house form does not part a compound"
+  },
+  {
+   "id": "bcf9995c",
+   "key": "4.01.009.b15",
+   "kind": "sandhi",
+   "old": "सदसद् विशेषम्",
+   "new": "सदसद्विशेषम्",
+   "why": "the house form does not part a compound"
+  },
+  {
+   "id": "ea285602",
+   "key": "4.01.009.b17",
+   "kind": "sandhi",
+   "old": "यद्बुद्ध्य",
+   "new": "यद् बुद्ध्य",
+   "why": "the house form writes these words apart"
+  },
+  {
+   "id": "a64eb945",
+   "key": "4.01.009.b18",
+   "kind": "sandhi",
+   "old": "तद्ब्रह्म",
+   "new": "तद् ब्रह्म",
+   "why": "the house form writes these words apart"
+  },
+  {
+   "id": "e3d2fe39",
+   "key": "4.01.020.b33",
+   "kind": "sandhi",
+   "old": "भगवन्न विद्महे",
+   "new": "भगवन् न विद्महे",
+   "why": "the house form writes these words apart"
+  }
+ ]
+}

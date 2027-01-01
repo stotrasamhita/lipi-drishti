@@ -1,0 +1,159 @@
+{
+ "repo": "https://github.com/stotrasamhita/Bhagavatam-GitaPress",
+ "volumes": [
+  {
+   "name": "प्रथमः स्कन्धः",
+   "sections": [
+    {
+     "title": "प्रथमः स्कन्धः",
+     "files": [
+      "TeX/01-Skandha/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "द्वितीयः स्कन्धः",
+   "sections": [
+    {
+     "title": "द्वितीयः स्कन्धः",
+     "files": [
+      "TeX/02-Skandha/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "तृतीयः स्कन्धः",
+   "sections": [
+    {
+     "title": "तृतीयः स्कन्धः",
+     "files": [
+      "TeX/03-Skandha/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "चतुर्थः स्कन्धः",
+   "sections": [
+    {
+     "title": "चतुर्थः स्कन्धः",
+     "files": [
+      "TeX/04-Skandha/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "पञ्चमः स्कन्धः",
+   "sections": [
+    {
+     "title": "पञ्चमः स्कन्धः",
+     "files": [
+      "TeX/05-Skandha/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "षष्ठः स्कन्धः",
+   "sections": [
+    {
+     "title": "षष्ठः स्कन्धः",
+     "files": [
+      "TeX/06-Skandha/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "सप्तमः स्कन्धः",
+   "sections": [
+    {
+     "title": "सप्तमः स्कन्धः",
+     "files": [
+      "TeX/07-Skandha/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "अष्टमः स्कन्धः",
+   "sections": [
+    {
+     "title": "अष्टमः स्कन्धः",
+     "files": [
+      "TeX/08-Skandha/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "नवमः स्कन्धः",
+   "sections": [
+    {
+     "title": "नवमः स्कन्धः",
+     "files": [
+      "TeX/09-Skandha/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "दशमः स्कन्धः",
+   "sections": [
+    {
+     "title": "दशमः स्कन्धः",
+     "files": [
+      "TeX/10-Skandha/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "एकादशः स्कन्धः",
+   "sections": [
+    {
+     "title": "एकादशः स्कन्धः",
+     "files": [
+      "TeX/11-Skandha/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "द्वादशः स्कन्धः",
+   "sections": [
+    {
+     "title": "द्वादशः स्कन्धः",
+     "files": [
+      "TeX/12-Skandha/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "पाद्मे माहात्म्यम्",
+   "sections": [
+    {
+     "title": "श्रीमद्भागवतमाहात्म्यम् (पाद्मे)",
+     "files": [
+      "TeX/00-Mahatmya-Padma/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "स्कान्दे माहात्म्यम्",
+   "sections": [
+    {
+     "title": "श्रीमद्भागवतमाहात्म्यम् (स्कान्दे)",
+     "files": [
+      "TeX/13-Mahatmya-Skanda/*.tex"
+     ]
+    }
+   ]
+  }
+ ]
+}

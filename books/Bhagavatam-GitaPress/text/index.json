@@ -1,0 +1,89 @@
+{
+ "volumes": [
+  {
+   "vol": 1,
+   "name": "प्रथमः स्कन्धः",
+   "chapters": 19,
+   "blocks": 900
+  },
+  {
+   "vol": 2,
+   "name": "द्वितीयः स्कन्धः",
+   "chapters": 10,
+   "blocks": 426
+  },
+  {
+   "vol": 3,
+   "name": "तृतीयः स्कन्धः",
+   "chapters": 33,
+   "blocks": 1583
+  },
+  {
+   "vol": 4,
+   "name": "चतुर्थः स्कन्धः",
+   "chapters": 31,
+   "blocks": 1644
+  },
+  {
+   "vol": 5,
+   "name": "पञ्चमः स्कन्धः",
+   "chapters": 26,
+   "blocks": 754
+  },
+  {
+   "vol": 6,
+   "name": "षष्ठः स्कन्धः",
+   "chapters": 19,
+   "blocks": 976
+  },
+  {
+   "vol": 7,
+   "name": "सप्तमः स्कन्धः",
+   "chapters": 15,
+   "blocks": 850
+  },
+  {
+   "vol": 8,
+   "name": "अष्टमः स्कन्धः",
+   "chapters": 24,
+   "blocks": 1058
+  },
+  {
+   "vol": 9,
+   "name": "नवमः स्कन्धः",
+   "chapters": 24,
+   "blocks": 1047
+  },
+  {
+   "vol": 10,
+   "name": "दशमः स्कन्धः",
+   "chapters": 90,
+   "blocks": 4391
+  },
+  {
+   "vol": 11,
+   "name": "एकादशः स्कन्धः",
+   "chapters": 31,
+   "blocks": 1517
+  },
+  {
+   "vol": 12,
+   "name": "द्वादशः स्कन्धः",
+   "chapters": 13,
+   "blocks": 623
+  },
+  {
+   "vol": 13,
+   "name": "पाद्मे माहात्म्यम्",
+   "chapters": 6,
+   "blocks": 574
+  },
+  {
+   "vol": 14,
+   "name": "स्कान्दे माहात्म्यम्",
+   "chapters": 4,
+   "blocks": 243
+  }
+ ],
+ "commit": "95ff8ceeb3061003bfd679fdc553354ca0069638"
+}

@@ -42,6 +42,7 @@
   --del: #4a2422; --del-ink: #ffc9c3; --ins: #1b3f2c; --ins-ink: #bff0d3;
   color-scheme: dark;
 }
+:root[lang="sa"] { --tamil: "Noto Serif Devanagari", serif; }   /* a Sanskrit book: the same page, Devanāgarī throughout */
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.5 var(--ui); }
@@ -207,7 +208,7 @@ ins { background: var(--ins); color: var(--ins-ink); }
 </head>
 <body>
 <div class="top">
-  <a href="./">lipi-dṛṣṭi</a><span>·</span><span id="bookname">text</span><span>·</span>
+  <a href="./">lipi-dṛṣṭi</a><span>·</span><a id="home" href="stotrasamhita/" hidden>StotraSamhita</a><span id="homesep" hidden>·</span><span id="bookname">text</span><span>·</span>
   <a class="here" id="totext" href="#">Text</a><a id="tospell" href="#">Spelling</a>
   <button class="link" id="toprog">Progress</button>
   <button class="link" id="openlist">All edits <span id="count"></span></button>
@@ -225,7 +226,8 @@ ins { background: var(--ins); color: var(--ins-ink); }
     <div class="toc" id="toc"></div>
   </nav>
   <main>
-    <p class="intro">Read, and correct what is wrong: <b>Edit</b> a paragraph, verse or footnote and save it, or <b>Flag</b> it with a note when you are not sure. Typing mistakes, broken or joined words, punctuation, footnotes (<code>[^1]</code> marks where a note belongs). Spelling conventions (ச/ஸ/ஶ, ப்ர/பிர) are decided on the <a id="tospell2" href="#">spelling page</a>, so leave those as they are; Sanskrit verses go into Devanagari: where a verse was found in the StotraSamhita texts the Devanagari is proposed below it. <b>Notes</b> under a block are the machine's questions (a word found only here, the other copy of the text, a verse quoted differently elsewhere): <b>Use this</b> opens the edit with the proposal in place, <b>Not a mistake</b> closes the note. When you have read a whole chapter, mark it <b>read</b> at the end. Nothing changes in the edition until the edits are applied, and every change is logged.</p>
+    <p class="intro" id="intro-ta">Read, and correct what is wrong: <b>Edit</b> a paragraph, verse or footnote and save it, or <b>Flag</b> it with a note when you are not sure. Typing mistakes, broken or joined words, punctuation, footnotes (<code>[^1]</code> marks where a note belongs). Spelling conventions (ச/ஸ/ஶ, ப்ர/பிர) are decided on the <a id="tospell2" href="#">spelling page</a>, so leave those as they are; Sanskrit verses go into Devanagari: where a verse was found in the StotraSamhita texts the Devanagari is proposed below it. <b>Notes</b> under a block are the machine's questions (a word found only here, the other copy of the text, a verse quoted differently elsewhere): <b>Use this</b> opens the edit with the proposal in place, <b>Not a mistake</b> closes the note. When you have read a whole chapter, mark it <b>read</b> at the end. Nothing changes in the edition until the edits are applied, and every change is logged.</p>
+    <p class="intro" id="intro-sa" hidden>Notes stand under the verses they are about. <b>Accept</b> takes the proposal, <b>Keep</b> leaves the text as it is; <b>Edit</b> any verse yourself, or <b>Flag</b> it with a note. Keys: <kbd>n</kbd> next note, <kbd>a</kbd> accept, <kbd>k</kbd> keep. Nothing changes in the book until the edits are applied.</p>
     <div class="notice" id="notice" hidden></div>
     <div id="chapter"><div class="empty">Loading the text…</div></div>
     <div id="progress" hidden></div>
@@ -255,6 +257,7 @@ const BOOK = params.get('book') || 'deivattin-kural';
 const LANG = { 'sa-taml': 'Sanskrit, in Tamil script', ta: 'Tamil verse', sa: 'Sanskrit' };
 
 let api = null, user = null, bases = [], vols = [], volCache = {}, vol = null, chap = null, items = {}, editing = null;
+let man = {}, SA = false;                                             // the manifest; a Sanskrit book of StotraSamhita
 let flagIdx = null, flagCache = {}, kindLabel = {}, fromFlag = null;   // machine notes (flags/<vol>.json)
 const SUB = 12;                                                       // chapters per sub-section in a long section
 
@@ -304,13 +307,16 @@ function flagsHTML(c, b) {
     const sug = f.new == null || done ? '' : sv
       ? `<div class="sug"><pre lang="sa">${esc(sv)}</pre></div>`
       : `<div class="sug">${f.old.length < 300 ? diffHTML(f.old, f.new) : esc(f.new)}</div>`;
-    const state = st === 'ok' ? `checked by @${esc(d.who || '?')}: not a mistake` : st === 'used' ? `used by @${esc(d.who || '?')}` : st === 'fixed' ? 'fixed in the edit above' : '';
-    const acts = done
+    const state = st === 'ok' ? (SA ? `kept by @${esc(d.who || '?')}` : `checked by @${esc(d.who || '?')}: not a mistake`) : st === 'used' ? `used by @${esc(d.who || '?')}` : st === 'fixed' ? 'fixed in the edit above' : '';
+    const acts = SA && !done
+      ? `${f.new != null ? '<button class="btn primary" data-do="flagtake">Accept</button><button class="btn" data-do="flaguse">Edit it</button>' : '<button class="btn" data-do="flagedit">Edit</button>'}
+         <button class="btn" data-do="flagok">Keep</button>`
+      : done
       ? `<span class="muted">${state}</span>${d ? '<button class="btn" data-do="flagundo">Undo</button>' : ''}`
       : `${f.new != null ? '<button class="btn primary" data-do="flaguse">Use this</button>' : '<button class="btn" data-do="flagedit">Edit the block</button>'}
          <button class="btn" data-do="flagok">Not a mistake</button>`;
     return `<div class="flag ${done ? 'done' : ''}" data-f="${esc(f.id)}" id="f-${esc(f.id)}"><div class="fh"><span class="kind">${esc(kindLabel[f.kind] || f.kind)}</span>
-      <span class="why">${esc(f.why).replace(/“([^”]*)”/g, '<q lang="ta">“$1”</q>')}</span></div>${sug}<div class="acts">${acts}</div></div>`;
+      <span class="why">${esc(f.why).replace(/“([^”]*)”/g, `<q lang="${SA ? 'sa' : 'ta'}">“$1”</q>`)}</span></div>${sug}<div class="acts">${acts}</div></div>`;
   }).join('') + '</div>';
 }
 function textbookVerse(s) { const v = s.match(/^```verse ?(\S*)\n([\s\S]*?)\n?```$/); return v ? v[2] : null; }
@@ -337,9 +343,9 @@ function diffHTML(a, b) {
 function inline(s) {
   return esc(s).replace(/\[\^(\d+)\]/g, '<sup>$1</sup>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
 }
-function blockHTML(src, html) {          // html: an already-marked-up rendering of src (a diff), or null
+function blockHTML(src, html, label) {   // html: an already-marked-up rendering of src (a diff), or null
   const v = src.match(/^```verse ?(\S*)\n([\s\S]*?)\n?```$/);
-  if (v) return `<div class="vlabel">${esc(LANG[v[1]] || v[1] || 'verse')}</div><pre class="verse" lang="${v[1] === 'ta' ? 'ta' : 'sa'}">${html != null ? html : esc(v[2])}</pre>`;
+  if (v) return `<div class="vlabel">${esc(label != null ? label : LANG[v[1]] || v[1] || 'verse')}</div><pre class="verse" lang="${v[1] === 'ta' ? 'ta' : 'sa'}">${html != null ? html.replace(/^```verse ?\S*\n/, '').replace(/\n?```$/, '') : esc(v[2])}</pre>`;
   const f = src.match(/^\[\^(\d+)\]:\s*([\s\S]*)$/);
   if (f) return `<p class="fn"><b>${f[1]}</b>${html != null ? html : inline(f[2])}</p>`;
   if (src.trim() === '* * *') return '<p class="sep">* * *</p>';
@@ -351,14 +357,14 @@ function blockView(c, b) {
   let body;
   if (editing === key) {
     const cur = fromFlag && fromFlag.key === key ? fromFlag.text : d && d.new != null ? d.new : src;
-    body = `<div class="ed"><textarea id="ta" lang="ta" spellcheck="false" aria-label="Corrected text">${esc(cur)}</textarea>
+    body = `<div class="ed"><textarea id="ta" lang="${SA ? 'sa' : 'ta'}" spellcheck="false" aria-label="Corrected text">${esc(cur)}</textarea>
       <input id="tnote" value="${esc(d && d.note || '')}" placeholder="Note for the other reviewers (optional; say what is doubtful when flagging)" aria-label="Note">
       <div class="row"><button class="btn primary" data-do="save">Save edit</button><button class="btn doubt" data-do="flag">Flag as doubtful</button>
       <button class="btn" data-do="cancel">Cancel</button><span class="hint"><kbd>Ctrl</kbd>+<kbd>Enter</kbd> save · <kbd>Esc</kbd> cancel</span></div></div>`;
   } else {
     const shown = d && d.new != null && d.new !== src;
     const inner = shown ? (b === 't' ? diffHTML(src, d.new) : diffHTML(src, d.new)) : null;
-    body = b === 't' ? `<h1 class="txt">${inner != null ? inner : esc(src)}</h1>` : blockHTML(src, inner);
+    body = b === 't' ? `<h1 class="txt">${inner != null ? inner : esc(src)}</h1>` : blockHTML(src, inner, c.labels ? c.labels[b] : null);
     if (d) {
       const stale = d.old != null && d.old !== src;
       body += `<div class="by"><span>${d.status === 'doubt' ? 'flagged' : 'edited'} by @${esc(d.who || '?')}${d.whoAt ? ' · ' + esc(when(d.whoAt)) : ''}</span>
@@ -375,7 +381,7 @@ function renderChapter() {
   const all = V.chapters, i = all.indexOf(c);
   $('#chapter').innerHTML = `<div class="chead"><span class="num">${esc(c.id)}</span><span class="sec">${esc(si ? si.title : '')}</span>
       <span class="pager"><button class="btn" data-go="${i - 1}" ${i > 0 ? '' : 'disabled'}>‹ Previous</button><button class="btn" data-go="${i + 1}" ${i < all.length - 1 ? '' : 'disabled'}>Next ›</button></span></div>
-    <article lang="ta">${blockView(c, 't')}${c.blocks.map((_, b) => blockView(c, b)).join('')}</article>${readBox(c)}`;
+    <article lang="${SA ? 'sa' : 'ta'}">${blockView(c, 't')}${c.blocks.map((_, b) => blockView(c, b)).join('')}</article>${readBox(c)}`;
   const ta = $('#ta');
   if (ta) { ta.style.height = Math.min(600, ta.scrollHeight + 4) + 'px'; ta.focus(); }
 }
@@ -434,7 +440,7 @@ function renderList() {
   $('#drawcount').textContent = `${t.length}`;
   $('#edlist').innerHTML = t.length ? t.map(([k, d]) => `<a href="?book=${encodeURIComponent(BOOK)}&ch=${esc(d.chapter)}" data-key="${esc(k)}" class="${d.status}">
       <div class="m">${esc(d.chapter)} · ${d.block === 't' ? 'title' : 'block ' + esc(d.block)} · @${esc(d.who || '?')} ${esc(when(d.whoAt || d.at))}${d.note ? ' · “' + esc(d.note) + '”' : ''}</div>
-      <div class="d" lang="ta">${d.new != null && d.new !== d.old ? diffHTML(d.old || '', d.new) : esc(d.old || '')}</div></a>`).join('')
+      <div class="d" lang="${SA ? 'sa' : 'ta'}">${d.new != null && d.new !== d.old ? diffHTML(d.old || '', d.new) : esc(d.old || '')}</div></a>`).join('')
     : '<p class="empty">No edits yet.</p>';
 }
 
@@ -488,7 +494,7 @@ function blockOfKey(key) {
 
 // ---------------------------------------------------------------- progress
 function showProgress(on) {
-  $('#progress').hidden = !on; $('#chapter').hidden = on; $('.intro').hidden = on;
+  $('#progress').hidden = !on; $('#chapter').hidden = on; $('#intro-ta').hidden = on || SA; $('#intro-sa').hidden = on || !SA;
   $('#toprog').style.fontWeight = on ? '600' : '';
 }
 function renderProgress() {
@@ -508,7 +514,7 @@ function renderProgress() {
   for (const V of flagIdx.outline) {
     const all = V.sections.flatMap(s => s.chapters), r = all.filter(c => readSet.has(c)).length, e = all.reduce((n, c) => n + (edits[c] || 0), 0);
     const f = fcount(V.vol, all); T.n += all.length; T.r += r;
-    rows += `<tr class="vol"><td class="n">${V.vol}</td><td>Volume ${V.vol}</td><td class="n">${r}/${all.length}</td><td>${pb(r, all.length)}</td><td class="n">${e || ''}</td><td class="n">${f == null ? (nflags[V.vol] || 0) + ' (all)' : f || ''}</td></tr>`;
+    rows += `<tr class="vol"><td class="n">${V.vol}</td><td>${esc((vols.find(v => v.vol === V.vol) || {}).name || 'Volume ' + V.vol)}</td><td class="n">${r}/${all.length}</td><td>${pb(r, all.length)}</td><td class="n">${e || ''}</td><td class="n">${f == null ? (nflags[V.vol] || 0) + ' (all)' : f || ''}</td></tr>`;
     for (const sec of V.sections) {
       const rr = sec.chapters.filter(c => readSet.has(c)).length, ee = sec.chapters.reduce((n, c) => n + (edits[c] || 0), 0), ff = fcount(V.vol, sec.chapters);
       const next = sec.chapters.find(c => !readSet.has(c)) || sec.chapters[0];
@@ -537,12 +543,18 @@ async function nextFlag() {                // the next open note after the curre
   const order = volCache[vol].chapters, here = chap ? order.indexOf(chap) : 0;
   const cur = document.querySelector('.flag.cur'), curId = cur && cur.dataset.f;
   const inChap = c => chapFlags(vol, c.id).filter(f => flagState(f, c) === 'open');
-  let list = inChap(chap), i = curId ? list.findIndex(f => f.id === curId) + 1 : 0;
+  const every = chapFlags(vol, chap.id), from = curId ? every.findIndex(f => f.id === curId) : -1;   // the current one may be closed by now
+  let list = every.slice(from + 1).filter(f => flagState(f, chap) === 'open'), i = 0;
   if (i < list.length) return focusFlag(list[i]);
   for (let k = here + 1; k < order.length; k++) {
     const l = inChap(order[k]); if (l.length) { await openChapter(order[k].id, true); return focusFlag(l[0]); }
   }
-  toast('No more open notes in this volume');
+  for (const v of SA ? vols.map(x => x.vol).filter(x => x > vol) : []) {       // a StotraSamhita book goes on into the next volume
+    await loadFlags(v); if (!flagCache[v].some(f => !items[flagDecKey(f)])) continue;
+    await loadVol(v);
+    const c = volCache[v].chapters.find(c => openFlags(v, c).length); if (c) { await openChapter(c.id, true); return focusFlag(openFlags(v, c)[0]); }
+  }
+  toast(SA ? 'No more open notes after this one' : 'No more open notes in this volume');
 }
 function focusFlag(f) {
   document.querySelectorAll('.flag.cur').forEach(e => e.classList.remove('cur'));
@@ -628,6 +640,26 @@ document.addEventListener('click', e => {
     const n = $('#tnote'); if (n && !n.value) n.value = `${kindLabel[f.kind] || f.kind}: ${f.why}`.slice(0, 300);
     return;
   }
+  if (f && act === 'flagtake') {
+    if (!guard() || (editing && !confirmLeave())) return;
+    const src = b === 't' ? chap.title : chap.blocks[b], d = items[key], base = d && d.new != null ? d.new : src, p = proposal(f, base);
+    if (p == null) { const u = fe.querySelector('[data-do=flaguse]'); if (u) u.click(); return; }   // not there once: placed by hand
+    const at = new Date().toISOString();
+    putMany({ [key]: { kind: 'text', chapter: chap.id, block: b === 't' ? 't' : b + 1, old: src, new: p, status: d && d.status === 'doubt' ? 'doubt' : 'fix', note: d && d.note || '', at },
+              [flagDecKey(f)]: { kind: 'flag', flag: f.id, flagkind: f.kind, chapter: chap.id, status: 'used', at } });
+    return;
+  }
+  if (f && act === 'flagundo' && SA && items[flagDecKey(f)] && items[flagDecKey(f)].status === 'used') {   // take the proposal out again too
+    if (!guard()) return;
+    const src = b === 't' ? chap.title : chap.blocks[b], d = items[key], docs = { [flagDecKey(f)]: null };
+    if (d && d.new != null && f.new != null) {
+      const back = proposal({ old: f.new, new: f.old }, d.new);
+      if (back === src && d.status === 'fix') docs[key] = null;
+      else if (back != null) { const { who, whoAt, ...doc } = d; docs[key] = { ...doc, new: back === src ? null : back, at: new Date().toISOString() }; }
+      else toast('The note is open again; the edit above is still there');
+    }
+    return putMany(docs);
+  }
   if (f && act === 'flagok') { if (guard()) put(flagDecKey(f), { kind: 'flag', flag: f.id, flagkind: f.kind, chapter: chap.id, status: 'ok', at: new Date().toISOString() }); return; }
   if (f && act === 'flagundo') { if (guard()) put(flagDecKey(f), null); return; }
   if (act === 'edit' || act === 'flagnow') { if (!guard() || (editing && editing !== key && !confirmLeave())) return; editing = key; renderChapter(); if (act === 'flagnow') $('#tnote').focus(); }
@@ -638,6 +670,11 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('keydown', e => {
   if (!editing && e.key === 'n' && !e.ctrlKey && !e.metaKey && !e.altKey && !document.activeElement.matches('textarea, select, input:not([type=checkbox])')) { e.preventDefault(); nextFlag(); return; }
+  if (SA && !editing && (e.key === 'a' || e.key === 'k') && !e.ctrlKey && !e.metaKey && !e.altKey && !document.activeElement.matches('textarea, select, input:not([type=checkbox])')) {
+    const btn = document.querySelector(`.flag.cur:not(.done) [data-do=${e.key === 'a' ? 'flagtake' : 'flagok'}]`);
+    if (btn) { e.preventDefault(); const id = btn.closest('.flag').dataset.f; btn.click(); const el = document.getElementById('f-' + id); if (el) el.classList.add('cur'); if (!editing && canWrite()) nextFlag(); }
+    return;
+  }
   if (!editing) return;
   if (e.key === 'Escape') { editing = null; fromFlag = null; renderChapter(); }
   else if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); save('fix'); }
@@ -687,18 +724,24 @@ async function start() {
     try {
       const r = await fetch(b + 'text/index.json', { cache: 'no-store' }); if (!r.ok) continue;
       idx = await r.json(); bases = [b, ...bases.filter(x => x !== b)];
-      try { const m = await (await fetch(b + 'manifest.json', { cache: 'no-store' })).json(); $('#bookname').textContent = (m.title || BOOK).split(' · ')[0]; document.title = `${(m.title || BOOK).split(' · ')[0]} · text · lipi-dṛṣṭi`; } catch (e) {}
+      try { const m = man = await (await fetch(b + 'manifest.json', { cache: 'no-store' })).json(); $('#bookname').textContent = (m.title || BOOK).split(' · ')[0]; document.title = `${(m.title || BOOK).split(' · ')[0]} · text · lipi-dṛṣṭi`; } catch (e) {}
       break;
     } catch (e) {}
   }
   if (!idx) { $('#chapter').innerHTML = `<div class="empty">No text found for “${esc(BOOK)}”.</div>`; return; }
   vols = idx.volumes;
+  SA = man.lang === 'sa';
+  if (SA) {
+    document.documentElement.lang = 'sa';
+    $('#home').hidden = $('#homesep').hidden = man.group !== 'stotrasamhita';
+    $('#tospell').hidden = true; showProgress(false);
+  }
   try {
     const r = await fetch(bases[0] + 'flags/index.json', { cache: 'no-store' });
     if (r.ok) { flagIdx = await r.json(); (flagIdx.kinds || []).forEach(k => { kindLabel[k.kind] = k.label; }); }
   } catch (e) {}
   if (!flagIdx) { $('#nextflag').hidden = true; $('#onlyflags').parentNode.hidden = true; $('#toprog').hidden = true; }
-  $('#vol').innerHTML = vols.map(v => `<option value="${v.vol}">Volume ${v.vol} · ${v.chapters} chapters</option>`).join('');
+  $('#vol').innerHTML = vols.map(v => `<option value="${v.vol}">${v.name ? esc(v.name) : 'Volume ' + v.vol} · ${v.chapters} chapters</option>`).join('');
   if (api) {
     try {
       const { rows } = await api.load(BOOK);

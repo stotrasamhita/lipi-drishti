@@ -141,6 +141,10 @@ made elsewhere, with the text itself (no OCR): `books/deivattin-kural/`, read an
 `text.html`, spellings decided on `spelling.html`. Setup: [docs/COLLABORATE.md](docs/COLLABORATE.md); where
 `*.supabase.co` is blocked (several Indian ISPs), a Cloudflare Worker relay (`relay/`) carries everything, sign-in included.
 
+**StotraSamhita texts** (Bhāgavata, Rāmāyaṇa, pūjās and kathās) have a page of their own, with every open proofreading question
+under its verse: https://stotrasamhita.github.io/lipi-drishti/stotrasamhita/. How to add a question, take the decisions home or add
+a text: [review/stotrasamhita/README.md](review/stotrasamhita/README.md). `python3 -m lipi.status` prints where every book stands.
+
 ## The review page without the command line
 
 https://stotrasamhita.github.io/lipi-drishti/ is the same page as a static site. Drop in

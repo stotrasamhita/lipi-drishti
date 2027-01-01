@@ -1,0 +1,41 @@
+{
+ "books": [
+  {
+   "id": "Bhagavatam-GitaPress",
+   "title": "श्रीमद्भागवतम्",
+   "about": "The Gita Press text in the house form. The stotra books take their verses from it.",
+   "source": "https://github.com/stotrasamhita/Bhagavatam-GitaPress"
+  },
+  {
+   "id": "ValmikiRamayanam-GitaPress",
+   "title": "श्रीमद्वाल्मीकिरामायणम्",
+   "about": "The Gita Press text in the house form. The stotra books take their verses from it.",
+   "source": "https://github.com/stotrasamhita/ValmikiRamayanam-GitaPress"
+  },
+  {
+   "id": "AdhyatmaRamayanam",
+   "title": "अध्यात्मरामायणम्",
+   "about": "The full text. The stotra books take their verses from it.",
+   "source": "https://github.com/stotrasamhita/AdhyatmaRamayanam"
+  },
+  {
+   "id": "Vrataratnakara-texts",
+   "title": "व्रतरत्नाकरः: दश ग्रन्थाः",
+   "about": "Three kathās and seven pūjās of puja-vidhanam taken from the Vrataratnākara. Round G1.",
+   "source": "https://github.com/stotrasamhita/puja-vidhanam"
+  },
+  {
+   "id": "KarttikaMasaMahatmyam",
+   "title": "कार्तिकमासमाहात्म्यम्",
+   "about": "The Kārtika-māhātmya of puja-vidhanam. Round H1.",
+   "source": "https://github.com/stotrasamhita/puja-vidhanam"
+  },
+  {
+   "id": "VrataRaja-Ekadashi",
+   "title": "व्रतराज-एकादशी-माहात्म्यम्",
+   "about": "The Vrata-rāja Ekādaśī chapters of puja-vidhanam. The OCR is poor: read each chapter against the mūlam. Round F1.",
+   "source": "https://github.com/stotrasamhita/puja-vidhanam",
+   "parked": true
+  }
+ ]
+}

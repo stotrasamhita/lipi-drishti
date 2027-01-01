@@ -1,0 +1,28 @@
+{
+ "flags": [
+  {
+   "id": "8a6797c8",
+   "key": "6.01.067.b23",
+   "kind": "sandhi",
+   "old": "तदापतन्तं",
+   "new": "तदाऽऽपतन्तं",
+   "why": "The avagraha was left unmarked because the split is open. तद् + आपतन्तं (then leave it), or तदा + आपतन्तं (then ऽऽ)?"
+  },
+  {
+   "id": "0904e36a",
+   "key": "6.01.067.b47",
+   "kind": "sandhi",
+   "old": "तदापतन्तं",
+   "new": "तदाऽऽपतन्तं",
+   "why": "The avagraha was left unmarked because the split is open. तद् + आपतन्तं (then leave it), or तदा + आपतन्तं (then ऽऽ)?"
+  },
+  {
+   "id": "bb276071",
+   "key": "6.01.111.b66",
+   "kind": "sandhi",
+   "old": "तदागतम्",
+   "new": "तदाऽऽगतम्",
+   "why": "The avagraha was left unmarked because the split is open. तद् + आगतम् (then leave it), or तदा + आगतम् (then ऽऽ)?"
+  }
+ ]
+}

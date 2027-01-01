@@ -1,0 +1,12 @@
+{
+ "flags": [
+  {
+   "id": "059e65c3",
+   "key": "4.01.065.b16",
+   "kind": "sandhi",
+   "old": "तदासीन्मे",
+   "new": "तदाऽऽसीन्मे",
+   "why": "The avagraha was left unmarked because the split is open. तद् + आसीत् (then leave it), or तदा + आसीत् (then ऽऽ)?"
+  }
+ ]
+}

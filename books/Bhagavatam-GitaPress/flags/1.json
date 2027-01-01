@@ -1,0 +1,12 @@
+{
+ "flags": [
+  {
+   "id": "1dcb5f24",
+   "key": "1.01.009.b42",
+   "kind": "question",
+   "old": "सरूपम्",
+   "new": "स्वरूपम्",
+   "why": "Gita Press prints सरूपम्, “the same form”; the Bhīṣmastuti is recited with स्वरूपम्, and the stotra books keep that. Which belongs here?"
+  }
+ ]
+}

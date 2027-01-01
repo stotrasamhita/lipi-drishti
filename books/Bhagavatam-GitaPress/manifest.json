@@ -1,0 +1,12 @@
+{
+ "schema": "lipi-drishti/book@1",
+ "id": "Bhagavatam-GitaPress",
+ "kind": "spelling",
+ "title": "श्रीमद्भागवतम्",
+ "lang": "sa",
+ "group": "stotrasamhita",
+ "about": "The Gita Press text in the house form. The stotra books take their verses from it.",
+ "created": "2027-01-01T00:00:00+00:00",
+ "source": "https://github.com/stotrasamhita/Bhagavatam-GitaPress",
+ "review": "text.html"
+}

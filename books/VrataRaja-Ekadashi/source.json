@@ -1,0 +1,16 @@
+{
+ "repo": "https://github.com/stotrasamhita/puja-vidhanam",
+ "volumes": [
+  {
+   "name": "एकादशी-माहात्म्यानि",
+   "sections": [
+    {
+     "title": "एकादशी-माहात्म्यानि",
+     "files": [
+      "kathas/ekadashi/vrata-raja/ekadashi-mahatmyam-vrata-raja.tex"
+     ]
+    }
+   ]
+  }
+ ]
+}

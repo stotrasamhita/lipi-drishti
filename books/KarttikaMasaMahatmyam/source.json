@@ -1,0 +1,28 @@
+{
+ "repo": "https://github.com/stotrasamhita/puja-vidhanam",
+ "volumes": [
+  {
+   "name": "कार्तिकमासमाहात्म्यम्",
+   "sections": [
+    {
+     "title": "कार्तिकमासमाहात्म्यम्",
+     "files": [
+      "kathas/kartika-mahatymam/KarttikaMasaMahatmyam.tex"
+     ]
+    },
+    {
+     "title": "तुलसीविवाहः (separate file)",
+     "files": [
+      "kathas/kartika-mahatymam/tulasi-vivaha.tex"
+     ]
+    },
+    {
+     "title": "धात्रीतुलस्युत्पत्तिः (separate file)",
+     "files": [
+      "kathas/kartika-mahatymam/dhatri-tulasi-utpatti.tex"
+     ]
+    }
+   ]
+  }
+ ]
+}

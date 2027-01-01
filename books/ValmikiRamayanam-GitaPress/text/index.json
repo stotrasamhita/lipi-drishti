@@ -1,0 +1,47 @@
+{
+ "volumes": [
+  {
+   "vol": 1,
+   "name": "बालकाण्डः",
+   "chapters": 77,
+   "blocks": 2347
+  },
+  {
+   "vol": 2,
+   "name": "अयोध्याकाण्डः",
+   "chapters": 119,
+   "blocks": 4423
+  },
+  {
+   "vol": 3,
+   "name": "अरण्यकाण्डः",
+   "chapters": 76,
+   "blocks": 2549
+  },
+  {
+   "vol": 4,
+   "name": "किष्किन्धाकाण्डः",
+   "chapters": 67,
+   "blocks": 2529
+  },
+  {
+   "vol": 5,
+   "name": "सुन्दरकाण्डः",
+   "chapters": 68,
+   "blocks": 2933
+  },
+  {
+   "vol": 6,
+   "name": "युद्धकाण्डः",
+   "chapters": 128,
+   "blocks": 5927
+  },
+  {
+   "vol": 7,
+   "name": "उत्तरकाण्डः",
+   "chapters": 113,
+   "blocks": 3652
+  }
+ ],
+ "commit": "f774cafe5742e11ea5a9b4c735534422cf571fb0"
+}

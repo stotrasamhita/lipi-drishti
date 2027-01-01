@@ -1,0 +1,36 @@
+{
+ "flags": [
+  {
+   "id": "4c9a7878",
+   "key": "5.01.003.b10",
+   "kind": "sandhi",
+   "old": "नाथाशिष",
+   "new": "नाथाऽऽशिष",
+   "why": "नाथ आशिषः: the avagraha is missing"
+  },
+  {
+   "id": "aa35bcc5",
+   "key": "5.01.003.b15",
+   "kind": "slip",
+   "old": "धनदमिवधनःफलीकरणम्",
+   "new": "धनदमिवाधनः फलीकरणम्",
+   "why": "“as one without wealth goes to the giver of wealth”: इव अधनः"
+  },
+  {
+   "id": "fe205103",
+   "key": "5.01.018.b5",
+   "kind": "sandhi",
+   "old": "मिषन्न पश्यति",
+   "new": "मिषन् न पश्यति",
+   "why": "the house form writes these words apart"
+  },
+  {
+   "id": "9e0e6ac7",
+   "key": "5.01.018.b5",
+   "kind": "sandhi",
+   "old": "ध्यायन्नसद्यर्हि",
+   "new": "ध्यायन्नसद् यर्हि",
+   "why": "the house form writes these words apart"
+  }
+ ]
+}
