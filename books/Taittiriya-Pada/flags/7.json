@@ -14,6 +14,19 @@
    "in": "अनुवाकः ९"
   },
   {
+   "id": "41d071dd",
+   "key": "7.03.011.b2",
+   "kind": "svara",
+   "old": "ते । हु॒वे॒",
+   "new": "ते॒ । हु॒वे॒",
+   "why": "The Saṃhitā has ते॒ here (\"to you\"), which never carries the accent; the pada leaves it accented.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "7-3-11-2",
+   "in": "अनुवाकः ११"
+  },
+  {
    "id": "b8f4b75c",
    "key": "7.04.009.b1",
    "kind": "svara",

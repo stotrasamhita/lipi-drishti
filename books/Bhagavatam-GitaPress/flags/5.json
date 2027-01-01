@@ -1,19 +1,6 @@
 {
  "flags": [
   {
-   "id": "4c9a7878",
-   "key": "5.01.003.b10",
-   "kind": "sandhi",
-   "old": "नाथाशिष",
-   "new": "नाथाऽऽशिष",
-   "why": "नाथ आशिषः: the avagraha is missing",
-   "lists": [
-    "notes"
-   ],
-   "verse": "5-3-8",
-   "in": "तृतीयोऽध्यायः"
-  },
-  {
    "id": "aa35bcc5",
    "key": "5.01.003.b15",
    "kind": "slip",
