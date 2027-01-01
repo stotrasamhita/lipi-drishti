@@ -1,0 +1,23 @@
+#title: Grantha print: words more or fewer
+#about: Places where the printed Grantha book has a word more, a word fewer, or another word. Many are in the lines of opening words at the end of an anuvāka. Found by machine reading and comparison; they may be differences between editions rather than slips, so please decide from the print.
+verse	kind	old	new	why
+2.1.10.3	question	शरो\-ऽङ्गा॑रा॒ ब्रह्म॒	शरो\-ऽङ्गा॑रा॒	The print has शरोऽङ्गा॑रा॒. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.1, PDF page 19, line 17.
+2.6.14.6	question	वषट्का॒रैर्दे॒वीस्ति॒स्रस्ति॒स्रो	दे॒वीस्ति॒स्रस्ति॒स्रो	The print has दे॒वीस्ति॒स्रस्ति॒स्रो. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.6, PDF page 28, line 11.
+3.7.2.7	question	प्राजाप॒त्यया॒	प्राजाप॒त्यय॒र्चा	The print has प्राजाप॒त्यय॒र्चा. Two separate readings of the print agree. Printed book, Brāhmaṇa 3.7, PDF page 6, line 18.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	त्विषि॑म॒श्विना॒ न भे॑ष॒जꣳ	त्विषि॑म॒श्विना॑	The print has त्विषि॑म॒श्विना॑. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.6, PDF page 23, line 15.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	बद॑रै॒रधा॑तां	बद॑रै॒रधा॑ताम॒श्विना॑	The print has बद॑रै॒रधा॑ताम॒श्विना॑. Printed book, Brāhmaṇa 2.6, PDF page 38, line 16.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	सर॑स्वत्य॒ग्निम॒द्योशन्तो॒	सर॑स्वत्य॒ग्निम॒द्योशन्त॑स्त्वा॒	The print has सर॑स्वत्य॒ग्निम॒द्योशन्त॑स्त्वा॒. Printed book, Brāhmaṇa 2.6, PDF page 38, line 12.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	उद्धा॒रं वा अ॒ग्नये॑	उद्धा॒रम॒ग्नये॑	The print has उद्धा॒रम॒ग्नये॑. Two separate readings of the print agree. Printed book, Brāhmaṇa 1.6, PDF page 26, line 15.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	घर्मः शिर॑	घर्म	The print has घर्म. Printed book, Brāhmaṇa 1.1, PDF page 27, line 6.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	पुष्टि॒मिन्द्रं॑ द्वि॒पद॑मि॒होक्षाण॒न्न।	पुष्टिं॑ द्वि॒पद॑मि॒होक्षाण॒न्न।	The print has पुष्टिं॑. Printed book, Brāhmaṇa 2.6, PDF page 33, line 13.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	दुरो॒\-ऽश्विना॒ नव॑	दुरो॒\-ऽश्विना॑ शु॒क्रं नव॑	The print has दुरो॒ऽश्विना॑ शु॒क्रं नव॑. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.6, PDF page 23, line 11.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	प॒रोर॑जाः॒	प॒रोर॑जास्ते॒	The print has प॒रोर॑जास्ते॒. Two separate readings of the print agree. Printed book, Brāhmaṇa 3.7, PDF page 45, line 7.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	वैष्ण॒वं त्रि॑कपा॒लमन्नं॒	वैष्ण॒वमन्नं॒	The print has वैष्ण॒वमन्नं॒. Printed book, Brāhmaṇa 1.7, PDF page 24, line 15.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	प्र॒जा\-प॑तये त्वा॒ यथा॒	प्र॒जाप॑तये॒ यथा॒	The print has प्र॒जाप॑तये॒. Printed book, Brāhmaṇa 3.8, PDF page 37, line 11.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	यु॒वꣳ सु॒राम॒मुद॑स्था॒न्नि	यु॒वमुद॑स्था॒न्नि	The print has यु॒वमुद॑स्था॒न्नि. Two separate readings of the print agree. Printed book, Brāhmaṇa 1.4, PDF page 25, line 10.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	स॒मिधा॒\-ऽग्निं दे॒वं ब॒र्॒हिः	होता॑ यक्षथ्स॒मिधा॒\-ऽग्निं दे॒वं ब॒र्॒हिः	The print has होता॑ यक्षथ्स॒मिधा॒ऽग्निं दे॒वं ब॒र्॒हिः. Printed book, Brāhmaṇa 2.6, PDF page 28, line 13.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	व्र॒तानां᳚ पर्णव॒ल्कः	व्र॒तानां᳚ व्रतपते पर्णव॒ल्कः	The print has व्र॒तानां᳚ व्रतपते. Printed book, Brāhmaṇa 3.7, PDF page 45, line 6.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	नो॒ वृषा᳚\-ऽस्य॒ꣳ॒शुः	नः॑ प्रि॒या वृषा᳚\-ऽस्य॒ꣳ॒शुः	The print has नः॑ प्रि॒या. Printed book, Brāhmaṇa 2.4, PDF page 27, line 19.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	प्रा॒णमन्न॒न्ता		The print seems to have only प्रा॒ण before न्ता सूर्या॑च॒न्द्र॒…, without मन्न॒. Please look. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.8, PDF page 30, line 7.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	सर्वꣳ॑ ह॒ वै तत्र॒ पयः॑		The print has other words here, read as साऽऽप्ता भ॑वति प्र॒जाप॑ति॒… Please look. Printed book, Brāhmaṇa 3.9, PDF page 34, line 3.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	नः॑ प्रि॒या यद्वाग्वद॑न्ती॒	नो॒ यद्वाग्वद॑न्ती॒	The print has नो॒. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.4, PDF page 28, line 3.

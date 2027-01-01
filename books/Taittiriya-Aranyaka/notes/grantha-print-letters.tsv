@@ -1,0 +1,11 @@
+#title: Grantha print: letters
+#about: Places where the printed Grantha book has other letters than the text, and the print gives the expected word. Found by reading the print by machine and comparing; each was then looked at in the scan. Most should be real slips.
+verse	kind	old	new	why
+1-7-3	slip	अपश्यमहमेथ्सूर्यमण्डलं	अपश्यमहमेतथ्सूर्यमण्डलं	The print has अपश्यमहमेतथ्सूर्यमण्डलं. Two separate readings of the print agree. Printed book, Āraṇyaka 1, PDF page 8, line 14.
+1-8-6	slip	रोदस्योन्त॑र्दे\-शे॒षु	रोदस्योरन्त॑र्दे\-शे॒षु	The print has रोदस्योरन्त॑र्देशे॒षु. Printed book, Āraṇyaka 1, PDF page 11, line 8.
+1-12-5	slip	वासिष्टो	वासिष्ठो	The print has वासिष्ठो. Two separate readings of the print agree. Printed book, Āraṇyaka 1, PDF page 20, line 12.
+1-24-4	slip	प॑ल्व॒याः	प॑ल्व॒ल्याः	The print has प॑ल्व॒ल्याः. Printed book, Āraṇyaka 1, PDF page 36, line 8.
+1-32-1	slip	पुनर्मामैत्त्विन्द्रियमि\-त्येतेनानु॑वाके॒न	पुनर्मामैत्विन्द्रियमि\-त्येतेनानु॑वाके॒न	The print has पुनर्मामैत्विन्द्रियमित्येतेनानु॑वाके॒न. The same phrase is written so in 1 other place of the text. Two separate readings of the print agree. Printed book, Āraṇyaka 1, PDF page 45, line 15.
+5-10-4	slip	स्वयै॒वैनं॒	स्व ए॒वैनं॒	The print has स्व ए॒वैनं॒. The same phrase is written so in 1 other place of the text. Printed book, Āraṇyaka 5, PDF page 36, line 17.
+10-1-1	slip	ब्रहा॒हम॑स्मि	ब्रह्मा॒हम॑स्मि	The print has ब्रह्मा॒हम॑स्मि. The same phrase is written so in 1 other place of the text. Printed book, Āraṇyaka 10, PDF page 9, line 4.
+10-12-1	slip	वि॒भ्राज॑ते॒ यद्यत॑यो	वि॒भ्राज॑दे॒तद्यत॑यो	The print has वि॒भ्राज॑दे॒तद्यत॑यो. Printed book, Āraṇyaka 10, PDF page 15, line 3.

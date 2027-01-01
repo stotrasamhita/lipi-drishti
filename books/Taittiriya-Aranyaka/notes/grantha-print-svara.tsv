@@ -1,0 +1,15 @@
+#title: Grantha print: svaras
+#about: Places where the svara in the printed Grantha book differs and fits the accent of the word better. Found by reading the print by machine, several times over, and comparing; each was then looked at in the scan. Most should be real, but small marks can be misread: look at the print where in doubt.
+verse	kind	old	new	why
+1-26-1	svara	अ॒बीष्टका॒	अ॒बीष्ट॑का॒	The print has अ॒बीष्ट॑का॒. The same phrase is written so in 1 other place of the text. Printed book, Āraṇyaka 1, PDF page 38, line 3.
+1-26-1	svara	तम॒भित	तम॒भित॑	The print has तम॒भित॑. The same phrase is written so in 1 other place of the text. Printed book, Āraṇyaka 1, PDF page 38, line 2.
+1-27-1	svara	भु॑वना	भुव॑ना	The print has भुव॑ना. Printed book, Āraṇyaka 1, PDF page 40, line 3.
+1-31-2	svara	सु॒द॒र्॒\mbox{}शने	सु॒द॒र्॒\mbox{}श॒ने	The print has सु॒द॒र्॒श॒ने. Printed book, Āraṇyaka 1, PDF page 43, line 16.
+2-12-1	svara	विद्वान्थ्स्वा᳚ध्या॒यमधी॑ते॒	वि॒द्वान्थ्स्वा᳚ध्या॒यमधी॑ते॒	The print has वि॒द्वान्थ्स्वा᳚ध्या॒यमधी॑ते॒. The same phrase is written so in 9 other places of the text. Printed book, Āraṇyaka 2, PDF page 14, line 16.
+4-10-1	svara	द्यावा॑पृ॒थिवीभ्यां᳚	द्यावा॑पृथि॒वीभ्यां᳚	The print has द्यावा॑पृथि॒वीभ्यां᳚. The same phrase is written so in 3 other places of the text. Printed book, Āraṇyaka 4, PDF page 13, line 7.
+4-12-1	svara	ज्यो॒ति॒र्भा	ज्योति॒र्भा	The print has ज्योति॒र्भा. The same phrase is written so in 1 other place of the text. Printed book, Āraṇyaka 4, PDF page 17, line 8.
+4-17-1	svara	प्र॒जापति॑स्त्वा	प्र॒जाप॑तिस्त्वा	The print has प्र॒जाप॑तिस्त्वा. The same phrase is written so in 36 other places of the text. Printed book, Āraṇyaka 4, PDF page 18, line 13.
+4-42-4	svara	शं॒ योर॒भि	शं योर॒भि	The print has शं योर॒भि. The same phrase is written so in 2 other places of the text. Printed book, Āraṇyaka 4, PDF page 28, line 14.
+5-9-11	svara	प्र॑व॒र्ग्य॑मुद्वा॒सयति॑	प्र॑व॒र्ग्य॑मुद्वा॒सय॑ति	The print has प्र॑व॒र्ग्य॑मुद्वा॒सय॑ति. Printed book, Āraṇyaka 5, PDF page 35, line 4.
+5-10-2	svara	ए॒ष ह	ए॒ष ह॒	The print has ए॒ष ह॒. Printed book, Āraṇyaka 5, PDF page 36, line 3.
+6-7-1	svara	स॒न्त्वनप॑स्फुरन्तीः	स॒न्त्वन॑पस्फुरन्तीः	The print has स॒न्त्वन॑पस्फुरन्तीः. Printed book, Āraṇyaka 6, PDF page 12, line 10.

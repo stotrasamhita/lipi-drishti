@@ -1,0 +1,10 @@
+#title: Grantha print: another reading, unsure
+#about: Places where the printed Grantha book reads otherwise and both readings make sense. Found by machine reading and comparison. About half may be right as they stand.
+verse	kind	old	new	why
+2-19-1	question	नाफ्सु		The print has the two sentences the other way round: first नाग्नौ, then नाफ्सु. Which order is right? The same phrase is written so in 1 other place of the text. Two separate readings of the print agree. Printed book, Āraṇyaka 2, PDF page 19, line 17.
+3-1-1	question	पिबति	पिबतु	The print has पिबतु here and पिबति in the next such sentence; the text has them the other way round. Printed book, Āraṇyaka 3, PDF page 1, line 14.
+3-2-1	question	पिबतु	पिबति	The print has पिबति here and पिबतु in the sentence before; the text has them the other way round. Printed book, Āraṇyaka 3, PDF page 2, line 3.
+5-2-8	question	क॑रु॒ण्य॑तरः	क॑रु॒ण्य॑तमः	The print has क॑रु॒ण्य॑तमः. Printed book, Āraṇyaka 5, PDF page 6, line 3.
+5-10-2	question	तत्पय॑सा॒ऽन्नाद्ये॑न॒	तद्दे॒वान्पय॑सा॒ऽन्नाद्ये॑न॒	The print has तद्दे॒वान्पय॑सा॒ऽन्नाद्ये॑न॒. Printed book, Āraṇyaka 5, PDF page 36, line 3.
+10-2-1	question	सह॑मानम॒ग्निमु॒ग्रꣳ	सह॑मानमु॒ग्रम॒ग्निꣳ	The print has सह॑मानमु॒ग्रम॒ग्निꣳ. Printed book, Āraṇyaka 10, PDF page 10, line 11.
+10-41-1	question	जु॒षमा॑णा दु॒रुक्ता᳚न्बृ॒हद्व॑देम	नु॒दमा॑ना दु॒रुक्ता᳚न्बृ॒हद्व॑देम	The print has नु॒दमा॑ना. Printed book, Āraṇyaka 10, PDF page 25, line 8.

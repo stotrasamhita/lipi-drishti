@@ -1,0 +1,9 @@
+#title: Grantha print: letters
+#about: Places where the printed Grantha book has other letters than the text, and the print gives the expected word. Found by reading the print by machine and comparing; each was then looked at in the scan. Most should be real slips.
+verse	kind	old	new	why
+4.4.4.3	slip	त्वं चि॑त्रश्रवस्तम	त्वां चि॑त्रश्रवस्तम	The print has त्वां चि॑त्रश्रवस्तम. Two separate readings of the print agree. Printed book, Saṃhitā 4.4, PDF page 5, line 19.
+5.2.1.5	slip	छन्दो॑भिरे॒वाति॑छन्दसोत्त॒मया॒	छन्दो॑भिरे॒वाति॑च्छन्दसोत्त॒मया॒	The print has छन्दो॑भिरे॒वाति॑च्छन्दसोत्त॒मया॒. The same phrase is written so in 1 other place of the text. Two separate readings of the print agree. Printed book, Saṃhitā 5.2, PDF page 3, line 9.
+5.5	slip	नप्रे\-ऽश्व॑स्तूप॒रो	नप्त्रे\-ऽश्व॑स्तूप॒रो	The print has नप्त्रेऽश्व॑स्तूप॒रो. Printed book, Saṃhitā 5.5, PDF page 22, line 7.
+6.1.11.5	slip	य॒ज्ञस्या᳚न्वार॒म्भो\-ऽन॑वछित्त्यै॒	य॒ज्ञस्या᳚न्वार॒म्भो\-ऽन॑वच्छित्त्यै॒	The print has य॒ज्ञस्या᳚न्वार॒म्भोऽन॑वच्छित्त्यै॒. The same phrase is written so in 4 other places of the text. Printed book, Saṃhitā 6.1, PDF page 27, line 14.
+kandas/TaittiriyaSamhita-Kandas.R0.tex	slip	ह॒विष्म॑ती॒श्चतु॑स्रिꣳशत्	ह॒विष्म॑ती॒श्चतु॑स्त्रिꣳशत्	The print has ह॒विष्म॑ती॒श्चतु॑स्त्रिꣳशत्. The same phrase is written so in 1 other place of the text. Printed book, Saṃhitā 1.3, PDF page 9, line 3.
+kandas/TaittiriyaSamhita-Kandas.R0.tex	slip	अ॒ग्नयो\-ऽनी॑कवते॒	अ॒ग्नये\-ऽनी॑कवते॒	The print has अ॒ग्नयेऽनी॑कवते॒. The same phrase is written so in 8 other places of the text. Two separate readings of the print agree. Printed book, Saṃhitā 5.5, PDF page 21, line 18.

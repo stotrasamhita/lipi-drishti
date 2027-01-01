@@ -1,0 +1,19 @@
+#title: Grantha print: letters
+#about: Places where the printed Grantha book has other letters than the text, and the print gives the expected word. Found by reading the print by machine and comparing; each was then looked at in the scan. Most should be real slips.
+verse	kind	old	new	why
+1.7.1.9	slip	नि॒रव॑त्यै	नि॒रव॑त्त्यै	The print has नि॒रव॑त्त्यै. The same phrase is written so in 1 other place of the text. Printed book, Brāhmaṇa 1.7, PDF page 3, line 20.
+1.7.4.2	slip	देवः॒ सुवः॒	देव॒सुवः॒	The print has one word, देव॒सुवः॒. The same phrase is written so in 1 other place of the text. Two separate readings of the print agree. Printed book, Brāhmaṇa 1.7, PDF page 9, line 9.
+1.8.7.2	slip	भव॒त्यनु॒ सन्त॑त्त्यै	भव॒त्यनु॒ सन्त॑त्यै	The print has भव॒त्यनु॒ सन्त॑त्यै. The same phrase is written so in 3 other places of the text. Two separate readings of the print agree. Printed book, Brāhmaṇa 1.8, PDF page 11, line 4.
+2.4.2.4	slip	भातृ॑व्यं	भ्रातृ॑व्यं	The print has भ्रातृ॑व्यं. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.4, PDF page 6, line 10.
+2.4.7.7	slip	कणुहि॒	कृणुहि॒	The print has कृणुहि॒. Printed book, Brāhmaṇa 2.4, PDF page 23, line 18.
+2.5.4.6	slip	सद॒मप्र॑यच्छन्	सद॒मप्र॑युच्छन्	The print has सद॒मप्र॑युच्छन्. The same phrase is written so in 2 other places of the text. Printed book, Brāhmaṇa 2.5, PDF page 7, line 11.
+2.5.7.4	slip	रु॒पेणा॒स्मिन्	रू॒पेणा॒स्मिन्	The print has रू॒पेणा॒स्मिन्. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.5, PDF page 13, line 13.
+2.7.11.3	slip	ए॒षः	ए॒ष	The print has ए॒ष. The same phrase is written so in 1 other place of the text. Two separate readings of the print agree. Printed book, Brāhmaṇa 2.7, PDF page 12, line 9.
+3.1.5.14	slip	निर॑पवत्	निर॑वपत्	The print has निर॑वपत्. The same phrase is written so in 11 other places of the text. Two separate readings of the print agree. Printed book, Brāhmaṇa 3.1, PDF page 21, line 14.
+3.2.6.3	slip	यत्त्यै᳚	यत्यै᳚	The print has यत्यै᳚. The same phrase is written so in 7 other places of the text. Two separate readings of the print agree. Printed book, Brāhmaṇa 3.2, PDF page 18, line 8.
+3.3.6.11	slip	वीणु॑र्वी॒र्य॑सम्मितं	विष्णु॑र्वी॒र्य॑सम्मितं	The print has विष्णु॑र्वी॒र्य॑सम्मितं. Printed book, Brāhmaṇa 3.3, PDF page 14, line 14.
+3.5.7.1	slip	जहु॒मस्तं	जुहु॒मस्तं	The print has जुहु॒मस्तं. The same phrase is written so in 4 other places of the text. Two separate readings of the print agree. Printed book, Brāhmaṇa 3.5, PDF page 4, line 15.
+3.9.3.1	slip	गा॒म्याꣴश्चा॑र॒ण्याꣴश्च॑	ग्रा॒म्याꣴश्चा॑र॒ण्याꣴश्च॑	The print has ग्रा॒म्याꣴश्चा॑र॒ण्याꣴश्च॑. The same phrase is written so in 2 other places of the text. Two separate readings of the print agree. Printed book, Brāhmaṇa 3.9, PDF page 4, line 13.
+3.9.4.7	slip	तेज॑सै॒वास्मे॑	तेज॑सै॒वास्मै॑	The print has तेज॑सै॒वास्मै॑. The same phrase is written so in 9 other places of the text. Two separate readings of the print agree. Printed book, Brāhmaṇa 3.9, PDF page 7, line 14.
+3.11.1.16	slip	स्थ॒र्तषु॑	स्थ॒र्तुषु॑	The print has स्थ॒र्तुषु॑. Two separate readings of the print agree. Printed book, Kāṭhaka 2, PDF page 5, line 7.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	slip	ब्रह्म॑न्प्र॒जा\-प॑तिर्दे॒वैभ्यः॑	ब्रह्म॑न्प्र॒जा\-प॑तिर्दे॒वेभ्यः॑	The print has ब्रह्म॑न्प्र॒जाप॑तिर्दे॒वेभ्यः॑. The same phrase is written so in 4 other places of the text. Printed book, Brāhmaṇa 3.8, PDF page 37, line 13.
