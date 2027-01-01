@@ -13,7 +13,7 @@ Proposals only: nothing here touches decisions.json.
 from collections import Counter
 
 from . import SUSPECTS_SCHEMA
-from .book import read_json, write_json
+from .book import now, read_json, write_json
 
 KIND_SCORE = {"fix": 6.0, "doubt": 3.0, "ok": 0.5}
 
@@ -34,7 +34,7 @@ def load_tsv(path):
     return rows
 
 
-def add(book, name, rows, source="claude"):
+def add(book, name, rows, source="claude", whole_pages=True):
     ocr = read_json(book.ocr_path)
     where = {}
     for p in ocr["pages"]:
@@ -68,6 +68,24 @@ def add(book, name, rows, source="claude"):
         items[tuple(it["words"])] = it
     doc["items"] = sorted(items.values(), key=lambda it: (it["page"], int(it["words"][0].rsplit(".w", 1)[1])))
     doc["counts"] = dict(Counter(k for it in doc["items"] for k in it["kinds"]))
-    doc["pages_read"] = sorted(set(doc.get("pages_read", [])) | {where[r[0]][0]["n"] for r in rows if r[0] in where})
+    doc["pages_read"] = sorted(set(doc.get("pages_read", [])) | {where[r[0]][0]["n"] for r in rows if whole_pages and r[0] in where})
     write_json(path, doc)
     return path, doc, problems
+
+
+def accept(doc, decisions):
+    """Turn a pass's certain verdicts into decisions, in place: fix -> its reading, ok -> keep. Doubts stay for the editor,
+    and nothing decided (or un-resolved) already is touched. Returns {status: count}. Only on the editor's word."""
+    source, stamp, added = doc["source"], now(), Counter()
+    covered = {w for k, d in decisions["items"].items() for w in d.get("words") or [k]} | set(decisions.get("auto_declined", []))
+    for it in doc["items"]:
+        ok = f"{source}-ok" in it["kinds"]
+        if f"{source}-doubt" in it["kinds"] or covered & set(it["words"]) or not (ok or it["suggest"]):
+            continue
+        d = {"words": it["words"], "old": it["text"], "status": "keep" if ok else "fix", "by": source, "rule": f"{source}: read against the print", "at": stamp}
+        if not ok:
+            d["new"] = it["suggest"][0]
+        decisions["items"][it["words"][0]] = d
+        covered.update(it["words"])
+        added[d["status"]] += 1
+    return dict(added)

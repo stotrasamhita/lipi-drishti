@@ -256,6 +256,9 @@ def _norm_line(page, line):
 def check_layout(pages, col, min_repeat=3, edge_lines=2):
     """Running heads/feet (a line that recurs at the top or bottom of several pages) and
     bare page numbers. Suggests deleting the line; the editor decides."""
+    from .auto import _number, layout_rules
+
+    printed = layout_rules(pages)[1]
     seen = defaultdict(set)
     edge = []
     for p in pages:
@@ -272,6 +275,8 @@ def check_layout(pages, col, min_repeat=3, edge_lines=2):
         idx = list(range(a, b + 1))
         text = span_text(p, idx)
         if re.fullmatch(r"[\s\d०-९()\[\]\-–—.|।॥]*", text) and re.search(r"[\d०-९]", text):
+            if p["n"] in printed and _number(text) != printed[p["n"]]:
+                continue  # this page's number is known, and this is not it: a verse number
             col.add(p, idx, "layout", 2, "page number line", [""])
         elif len(seen.get(key, ())) >= min_repeat and len(key) <= 80:
             col.add(p, idx, "layout", 2, f"running head/foot (on {len(seen[key])} pages)", [""])

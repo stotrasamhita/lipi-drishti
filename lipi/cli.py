@@ -76,6 +76,14 @@ def _ranges(ns):
     return ",".join(out)
 
 
+def _hint(a, book):
+    """Say what is still to do; not inside `lipi prepare`, which says it once at the end."""
+    from . import steps
+
+    if not getattr(a, "quiet", False):
+        steps.report(book)
+
+
 # ---------------------------------------------------------------- commands
 
 def cmd_ocr(a):
@@ -120,6 +128,7 @@ def cmd_ocr(a):
         book.freeze()
         print("all pages done: raw output frozen (raw/SHA256SUMS)")
     _derive(book, lang=a.lang, vedic=a.vedic)
+    _hint(a, book)
 
 
 def cmd_read(a):
@@ -173,6 +182,7 @@ def cmd_read(a):
         book.freeze()
         print("all pages read: raw output frozen (raw/SHA256SUMS)")
     _derive(book, lang=a.lang, vedic=a.vedic)
+    _hint(a, book)
 
 
 def cmd_import(a):
@@ -203,6 +213,7 @@ def cmd_import(a):
     book.freeze()
     print(f"imported {n_pages} pages into {book.root} (frozen)")
     _derive(book, lang=a.lang, vedic=a.vedic)
+    _hint(a, book)
 
 
 def cmd_normalize(a):
@@ -227,7 +238,11 @@ def cmd_pages(a):
     if not shutil.which("pdftoppm"):
         sys.exit("pdftoppm (poppler-utils) is needed")
     m = book.manifest()
-    pdf = Path(a.pdf)
+    from .steps import find_pdf
+
+    pdf = Path(a.pdf) if a.pdf else find_pdf(book, m)
+    if not pdf or not pdf.is_file():
+        sys.exit(f"no such file: {pdf}" if pdf else f"where is {(m.get('pdf') or {}).get('name') or 'the PDF'}? It is not in this folder or by the book: give --pdf FILE")
     print(f"checking {pdf.name} against the book's manifest ...", flush=True)
     if m.get("pdf", {}).get("sha256") and m["pdf"]["sha256"] != sha256_file(pdf):
         sys.exit("this PDF is not the one the book was OCR'd from (sha256 differs)")
@@ -243,7 +258,7 @@ def cmd_pages(a):
     print(f"{len(todo)} page(s) to render at {a.dpi} dpi into {book.pages_dir}"
           + (f" ({skipped} already there; --force redoes them)" if skipped else ""), flush=True)
     if not todo:
-        return
+        return _hint(a, book)
 
     def render(n):
         tmp = book.pages_dir / f"_tmp{n:04d}"
@@ -280,6 +295,7 @@ def cmd_pages(a):
           + (f"; FAILED: {_ranges(failed)} (run again to retry)" if failed else ""))
     if failed:
         sys.exit(1)
+    _hint(a, book)
 
 
 def cmd_review(a):
@@ -349,6 +365,8 @@ def cmd_sections(a):
     if a.draft or not book.sections_path.exists():
         doc = sections.draft(ocr)
         if not doc["sections"]:
+            if getattr(a, "quiet", False):
+                return print("no numbered or chapter headings found: no sections.json written")
             sys.exit("no numbered headings or chapter headings (अथ … ऽध्यायः) found: write sections.json by hand (docs/FORMATS.md)")
         out = book.sections_path if not book.sections_path.exists() else book.root / "sections.draft.json"
         write_json(out, doc)
@@ -369,6 +387,7 @@ def cmd_sections(a):
         print(f"numbers with no section: {', '.join(gaps)}")
     for msg in problems:
         print(f"problem: {msg}")
+    _hint(a, book)
 
 
 def cmd_auto(a):
@@ -395,7 +414,7 @@ def cmd_auto(a):
     for rule, n in sorted(added.items(), key=lambda kv: -kv[1]):
         print(f"  {n:5}  {rule}")
     if printed:
-        print(f"  printed page numbers: {len(printed)} pages, PDF page − {off} (pages.json)")
+        print(f"  printed page numbers: {len(printed)} pages, PDF page {'−' if off >= 0 else '+'} {abs(off)} (pages.json)")
         if len(runs) > 1:
             print("  the offset shifts (missing, repeated or unnumbered leaves?): "
                   + ", ".join(f"{a}-{b}: {o}" for a, b, o in runs))
@@ -403,6 +422,7 @@ def cmd_auto(a):
     if declined:
         print(f"  {declined} auto decision(s) you undid were not re-applied")
     print("Undo one in the review page; all of them: lipi auto BOOK --undo")
+    _hint(a, book)
 
 
 def cmd_proof(a):
@@ -423,15 +443,86 @@ def cmd_proof(a):
             n = proofbridge.prune_suspects(sus, proofbridge.known(session))
             write_json(book.suspects_path, sus)
             print(f"suspects.json: {n} rare/confidence-only suspects dropped (words gold knows); {len(sus['items'])} left")
+    _hint(a, book)
+
+
+def cmd_witness(a):
+    from . import apply, proofbridge, witness
+
+    book = Book(a.book)
+    ocr = read_json(book.ocr_path)
+    dec = read_json(book.decisions_path) if book.decisions_path.exists() else apply.empty_decisions(ocr)
+    text = "".join(line for f in a.texts for line in open(f, encoding="utf-8") if not line.startswith("#"))
+    try:
+        known = proofbridge.known(proofbridge.load_session(a.proofreader, meter=False))
+    except SystemExit as e:
+        known = None
+        print(f"without gold's word list: {e}")
+    docs = {p: read_json(p) for p in (book.suspects_path, book.suggestions_dir / "proofreader.json") if p.exists()}
+    flagged = {w for d in docs.values() for it in d["items"] if "metre" not in it["kinds"] for w in it["words"]}
+    res, agree = witness.run(ocr, dec, text, a.name, known, flagged)
+    st = res["settings"]
+    if not st["aligned"]:
+        sys.exit("nothing in that text matches this book")
+    write_json(book.suggestions_dir / "witness.json", res)
+    print(f"{100 * st['aligned'] // st['letters']}% of the book is in {a.name}: {st['agree']} words agree, "
+          f"{res['counts'].get('witness', 0)} look misread (suggested), {st['variants']} differ otherwise (most likely its own readings)")
+    for p, d in docs.items():
+        n = witness.settle(d, agree)
+        write_json(p, d)
+        print(f"{p.name}: {n} flags dropped where {a.name} has the same word; {len(d['items'])} left")
+
+
+def cmd_prepare(a):
+    """Everything between the OCR and the review."""
+    from . import steps
+
+    book = Book(a.book)
+    if not book.ocr_path.exists():
+        sys.exit(f"{book.ocr_path} missing: run `lipi ocr` first (or `lipi normalize {a.book}`)")
+    base = dict(book=a.book, quiet=True)
+    N = argparse.Namespace
+    jobs = [("page images", lambda: cmd_pages(N(**base, pdf=a.pdf, dpi=150, pages=None, workers=4, force=False)), bool(steps.missing_pages(book))),
+            ("auto", lambda: cmd_auto(N(**base, undo=False)), steps.auto_left(book) > 0),
+            ("proof", lambda: cmd_proof(N(**base, proofreader=None, threshold=None, no_meter=False)),
+             not (book.suggestions_dir / "proofreader.json").exists()),
+            ("sections", lambda: cmd_sections(N(**base, draft=False)), not book.sections_path.exists())]
+    failed = []
+    for name, job, needed in jobs:
+        print(f"\n== {name}" + ("" if needed else ": already done"), flush=True)
+        if needed:
+            try:
+                job()
+            except SystemExit as e:             # one missing piece (the PDF, gold's index) does not stop the others
+                failed.append(name)
+                print(f"not done: {e}")
+    steps.report(book)
+    if failed:
+        sys.exit(1)
 
 
 def cmd_publish(a):
     from . import shared
 
+    from . import steps
+
     book = Book(a.book)
+    m = book.manifest()
     c = shared.Client()
+    if m.get("kind") != "spelling" and not a.no_images:
+        gone = steps.missing_pages(book)
+        if gone:
+            there = c.list_objects(f"{m['id']}/pages/")
+            gone = [n for n in gone if f"{n:04d}.jpg" not in there]
+        if gone:
+            cmd = next((x for x, _ in steps.next_steps(book) if x.startswith("lipi pages")), f"lipi pages {a.book}")
+            sys.exit(f"not published: {len(gone)} page(s) have no image, so reviewers would see no scan ({_ranges(gone)}).\n"
+                     f"Make them first:  {cmd}\nor publish without them:  lipi publish {a.book} --no-images")
+    for cmd, why in steps.next_steps(book):
+        if not cmd.startswith("lipi pages"):
+            print(f"note: {cmd} has not been run: {why}")
     bid = shared.publish(book, c, images=not a.no_images, decisions=not a.no_decisions, force_images=a.force_images)
-    print(f"published {bid}: open the review page with ?book={bid}")
+    print(f"published {bid}: {steps.site_url(m)}")
 
 
 def cmd_pull(a):
@@ -453,11 +544,29 @@ def cmd_suggest(a):
 
     book = Book(a.book)
     rows = suggest.load_tsv(a.tsv)
-    path, doc, problems = suggest.add(book, a.name, rows, source=a.source)
+    path, doc, problems = suggest.add(book, a.name, rows, source=a.source, whole_pages=not a.spot)
     print(f"{path}: {len(doc['items'])} proposals ({', '.join(f'{k} {v}' for k, v in doc['counts'].items())}); "
           f"pages read: {len(doc['pages_read'])}")
     for msg in problems:
         print(f"  skipped {msg}")
+
+
+def cmd_accept(a):
+    from . import apply, suggest
+
+    book = Book(a.book)
+    doc = read_json(book.suggestions_dir / f"{a.name}.json")
+    dec = read_json(book.decisions_path) if book.decisions_path.exists() else apply.empty_decisions(read_json(book.ocr_path))
+    if a.undo:
+        gone = [k for k, d in dec["items"].items() if d.get("by") == doc["source"]]
+        for k in gone:
+            del dec["items"][k]
+        write_json(book.decisions_path, dec)
+        return print(f"removed {len(gone)} decisions taken from {a.name}.json (the others untouched)")
+    n = suggest.accept(doc, dec)
+    write_json(book.decisions_path, dec)
+    print(f"{n.get('fix', 0)} corrected and {n.get('keep', 0)} kept as read, from {a.name}.json; its doubts are left for you. "
+          f"Take them all back: lipi accept {a.book} --name {a.name} --undo")
 
 
 def cmd_info(a):
@@ -599,7 +708,7 @@ def main(argv=None):
 
     p = sub.add_parser("pages", help="render page images into BOOK/pages/ (faster review than the PDF)")
     p.add_argument("book")
-    p.add_argument("--pdf", required=True)
+    p.add_argument("--pdf", help="the book's PDF (default: a file of its name in this folder, the book's, or the one above it)")
     p.add_argument("--dpi", type=int, default=150)
     p.add_argument("--pages", help="only these pages, e.g. 1-10,15")
     p.add_argument("--workers", type=int, default=4)
@@ -626,6 +735,18 @@ def main(argv=None):
     p.add_argument("book")
     p.add_argument("--draft", action="store_true", help="draft again, into sections.draft.json if there is a sections.json")
     p.set_defaults(fn=cmd_sections)
+
+    p = sub.add_parser("prepare", help="after the OCR, everything up to the review: page images, auto, proof, sections (what is done already is left)")
+    p.add_argument("book")
+    p.add_argument("--pdf", help="the book's PDF, for the page images (default: looked for by name)")
+    p.set_defaults(fn=cmd_prepare)
+
+    p = sub.add_parser("witness", help="compare with a second text of the same work: clears flags where they agree, suggests where the OCR looks misread")
+    p.add_argument("book")
+    p.add_argument("texts", nargs="+", help="plain text files (lines starting with # are left out)")
+    p.add_argument("--name", default="the second text", help="what to call it on the review page, e.g. Wikisource")
+    p.add_argument("--proofreader", help="path to a proofreader checkout (as for lipi proof)")
+    p.set_defaults(fn=cmd_witness)
 
     p = sub.add_parser("auto", help="auto-resolve the mechanical suspects (ASCII dandas, page numbers, running heads)")
     p.add_argument("book")
@@ -661,7 +782,14 @@ def main(argv=None):
     p.add_argument("tsv")
     p.add_argument("--name", default="claude")
     p.add_argument("--source", default="claude", help="the kind shown on the review page")
+    p.add_argument("--spot", action="store_true", help="single words were checked, not whole pages: don't count the pages as read")
     p.set_defaults(fn=cmd_suggest)
+
+    p = sub.add_parser("accept", help="make decisions of a proofreading pass's certain verdicts (fix and ok; its doubts stay open)")
+    p.add_argument("book")
+    p.add_argument("--name", default="claude", help="which suggestions/NAME.json")
+    p.add_argument("--undo", action="store_true", help="remove them again")
+    p.set_defaults(fn=cmd_accept)
 
     p = sub.add_parser("info", help="summary of a book")
     p.add_argument("book")

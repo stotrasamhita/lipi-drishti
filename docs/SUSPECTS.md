@@ -18,7 +18,7 @@ goes through suspects in page order, and the score only colours the boxes.
 | `script` | a word starting with a vowel sign or mark; two vowel signs in a row; virama followed by a sign; anusvara/visarga before a vowel sign; one character three times | 3–5 | – | rare |
 | `script` | an invisible character (ZWJ, ZWNJ, soft hyphen, BOM) | 3 | – | ZWJ/ZWNJ meant to control a conjunct's shape |
 | `hyphen` | a word hyphenated at a line end (Vision's HYPHEN break) | 1.5 | the two halves joined | a dash that opens a quotation |
-| `layout` | a line at the top or bottom of the page with only digits and punctuation | 2 | delete the line | a verse number alone on the last line |
+| `layout` | a line at the top or bottom of the page with only digits and punctuation, unless the page's printed number is known and is another | 2 | delete the line | a verse number alone on the last line |
 | `layout` | a top/bottom line that recurs (digits ignored) on ≥ 3 pages: running head or foot | 2 | delete the line | refrains at a page's end |
 | `rare` | a word seen once in the book that differs by one character from a word seen ≥ 5 times (only for books of 2,000+ words) | 1.5 | the frequent words | real rare forms (vibhakti variants): low score on purpose |
 
@@ -45,6 +45,24 @@ on words gold knows (the proofreader's key), e.g. स्थानं, which the 
 of स्नानं. Not run here: the consonant-split checks (`freeword.py`, `tjoin.py`) and the corpus checks; they
 read the .tex texts.
 
+## A second text (`lipi witness`, suggestions/witness.json)
+
+Compares the book with a typed copy or another edition of the same work, letter by letter, spelling conventions aside
+(`lipi/witness.py`). The text is kept in `books/<id>/witness/`, with its source and licence on `#` lines.
+
+| kind | check | suggests | false hits |
+|---|---|---|---|
+| `witness` | the two differ only as look-alike letters do (`LOOKALIKE`: व/ब, प/ष, श्च/श्व, a lost र or anusvara …), and gold does not know the OCR's word or the OCR was unsure | the second text's word in the book's spelling | about 4 in 10: the other edition's variants (दृष्टा / दृष्ट्वा) |
+| `witness-variant` | they differ otherwise, on a word flagged already | the second text's word | most: real variants |
+
+Where the two agree, items resting on doubt alone (`conf`, `rare`, `word`, `metre`, `confusion`) are dropped. Run it again after
+`lipi suspects` or `lipi proof`, which write those lists anew.
+
+Measured on the Padmapurāṇa, Māghamāhātmya (2027-01-01; 10 of 33 chapters are on Wikisource, 7,601 words that agree or look
+misread, those differing otherwise left out): 3% of words misread; of `conf` flags 13% (19% on words gold does not know), of
+`rare` 13% (33%), of all words gold does not know 6%. The systematic misreadings of this type: श्च read as श्व, च or थ;
+क्व as क; न्त्र as त्र; स्न as स्त्र; द्यु as यु; द्द, ग्न and घ्न as द, न and न्न.
+
 ## Auto-resolved (`lipi auto`)
 
 Mechanical suspects decided without asking, as decisions with `"by": "auto"` and the `rule`; each can be
@@ -55,12 +73,14 @@ re-applied (`auto_declined`). `lipi auto BOOK --undo` removes them all. Never to
 |---|---|---|
 | `punct: \| → ।`, `punct: \|\| → ॥`, `punct: ।। → ॥` | the whole word, on a mostly-Devanagari page | । / ॥ |
 | `punct: 1 → ।`, `punct: 11 → ॥` (also l, I) | between Devanagari words or at a line end, not alone on its line, no Latin letter or digit next to it, box at least 1.2× as tall as wide | । / ॥ |
-| `layout: page number` | a digits-only line (spaces and stray . : * " allowed) in the top band (see below) or bottom band (starts below 93%), whose value = PDF page − an offset that ≥ 3 such lines within 8 pages agree on (so it may shift inside a book); with no such agreement nearby, the offset most lines of the book agree on (≥ 3) | deleted; the number goes to pages.json |
+| `layout: page number` | a digits-only line (spaces and stray . : * " allowed) in the top band (see below) or bottom band (starts below 93%), whose value = PDF page − an offset that ≥ 3 such lines within 8 pages agree on (so it may shift inside a book); with no such agreement nearby, the offset most lines of the book agree on (≥ 3, and ≥ 1 page in 20: three verse numbers at the foot of the page once agreed by chance) | deleted; the number goes to pages.json |
 | `layout: running head` / `running foot / signature mark` | a line in the top (bottom) band whose text, digits and punctuation removed, recurs in that band on ≥ 3 pages, or is within 2 character edits of such a line (an OCR-garbled head); or, in the top band, a section name set off by a square bracket (`[ सौंदर्यलहरी`, `देवीसूक्तम् ]`), no danda in the line, when ≥ 3 pages have one | deleted |
 
 The top band is a line ending above 7.5% of the page height, or deeper if the book's own page numbers sit lower:
 just below the 98th percentile of the page-number lines that nearby pages confirm (at least 10 of them; never
-below 15%). Below 7.5%, a line with a danda is never taken for a head: it is verse, or a section title (गायत्रीस्तोत्राणि ।). A shift of the offset inside a book (`offsets` in pages.json) points to missing or repeated leaves.
+below 15%). A scan with a margin so wide that the print begins below 15% is measured from where the print usually begins
+instead: the numbers are looked for in the next 5% (Padmapurāṇa, heads at 18–21%). Below 7.5%, a line with a danda is never taken for a head: it is verse, or a section title (गायत्रीस्तोत्राणि ।), unless the line has the form
+`number chapter ] book ।` (`२२१ एकविंशत्यधिकद्विशततमोऽध्यायः ] पद्मपुराणम् ।`). A shift of the offset inside a book (`offsets` in pages.json) points to missing or repeated leaves.
 
 Position matters: ॥ श्रीरस्तु ॥ at the head of a chapter recurs on 15 pages of the Vrataratnakara but sits
 below the head band, so it stays. Left for review: page numbers that do not fit the offset (a misread

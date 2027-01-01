@@ -190,3 +190,43 @@ def test_rare_check_reads_broken_words_whole():
     col = suspects.Collector()
     suspects.check_rare_repeat([page(1, lines)], col)
     assert [it["text"] for it in col.result()] == ["नितरीं"]
+
+
+def wide_margin_book():
+    """The print begins at 18% of the page; verse numbers stand alone on the last line of some pages."""
+    dev = str.maketrans("0123456789", "०१२३४५६७८९")
+    pages = []
+    for n in range(1, 31):
+        foot = [(0.94, 0.955, [str(n + 3).translate(dev)])] if n in (12, 18, 20) else []      # three agree by chance
+        pages.append(page(n, [(0.18, 0.2, ["२२१", "एकविंशो" + "कखगघच"[n % 5] * 4 + "ऽध्यायः", "]", "पद्मपुराणम्", "।"]),
+                              (0.185, 0.2, [str(n + 1686).translate(dev)]), (0.215, 0.24, [*BODY, "।"])] + foot))
+    return {"book": "t", "pages": pages}
+
+
+def test_heads_below_a_wide_margin():
+    ocr = wide_margin_book()
+    assert 0.2 < auto.top_band(ocr["pages"]) < 0.24
+    dec = {"items": {}}
+    added, printed, off = auto.resolve(ocr, dec)
+    assert off == -1686 and len(printed) == 30 and added == {"layout: page number": 30, "layout: running head": 30}
+    assert apply.clean_text(ocr, dec, markers=False)[0].count("१५\n") == 1      # the verse number stays
+
+
+def test_a_few_numbers_agreeing_by_chance_are_no_page_numbers():
+    ocr = wide_margin_book()
+    ocr["pages"] += [page(n, [(0.2, 0.23, BODY)]) for n in range(31, 80)]
+    for p in ocr["pages"][:30]:
+        p["words"][5]["t"] = "क"                     # no printed page numbers in this one
+    ocr["pages"][11]["n"], ocr["pages"][11]["words"][-1]["t"] = 75, "७८"     # too far apart to vouch for each other
+    _, printed, _ = auto.resolve(ocr, {"items": {}})
+    assert printed == {}
+
+
+def test_known_page_number_clears_verse_numbers():
+    from lipi import suspects
+
+    ocr = wide_margin_book()
+    col = suspects.Collector()
+    suspects.check_layout(ocr["pages"], col)
+    texts = [it["text"] for it in col.result()]
+    assert "१५" not in texts and "१६९८" in texts

@@ -14,6 +14,7 @@ A book is a folder, normally `books/<id>/`:
 | `suspects.json` | `suspects` | yes | regenerable at any time |
 | `suggestions/*.json` | `lipi proof` (proofreader.json), a proofreading pass | yes | regenerable / added per pass |
 | `pages.json` | `lipi auto` | yes | printed page numbers: `{"offset": 8, "offsets": [[first PDF page, last, offset], ...], "printed": {"150": 142, ...}}` |
+| `witness/*.txt` | the editor | yes | a second text of the same work, for `lipi witness`; `#` lines give its source |
 | `sections.json` | `lipi sections` (draft), then the editor | yes | named stretches of the book: stotras, chapters |
 | `decisions.json` | the review page | yes | **the work** |
 | `clean.txt`, `corrections.tsv` | `apply` | yes | derived from the files above |

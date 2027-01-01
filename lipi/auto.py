@@ -12,7 +12,8 @@ Only where the evidence is unambiguous:
   line (an OCR-garbled head: त्रतरत्नाकरः for व्रतरत्नाकरः). Printers' signature marks at the foot
   (Vratha - 2, Vratha - 3, ...) come under the same rule.
   So does a section name set off by a bracket in the head ([ सौंदर्यलहरी, देवीसूक्तम् ]), if 3+ pages have one.
-- the top band is 7.5% of the page, or deeper where the book's own page numbers sit lower (top_band).
+- the top band is 7.5% of the page, or deeper where the book's own page numbers sit lower (top_band). In a scan
+  with a wide margin above the print, it is measured from where the print begins (head_start).
 
 An undone auto decision is listed in decisions.json `auto_declined` and never re-applied.
 Every rule is in docs/SUSPECTS.md.
@@ -110,17 +111,26 @@ def _local_offsets(numbers):
     return supported
 
 
+def head_start(pages):
+    """Where the print usually begins, if the scan has a margin so wide that the heads lie below TOP_SEARCH; else 0."""
+    tops = sorted(min(line["box"][1] for line in p["lines"] if line.get("box")) for p in pages
+                  if any(line.get("box") for line in p["lines"]))
+    return tops[len(tops) // 2] if tops and tops[len(tops) // 2] > TOP_SEARCH else 0
+
+
 def top_band(pages):
     """Depth of the head band: TOP_BAND, or deeper if this book's page numbers sit lower.
 
     Measured on number lines whose offset the pages around confirm, so a verse number alone on a
     line does not count. The deepest 2% are left out (skewed scans)."""
-    numbers = [x for x in _number_lines(pages, TOP_SEARCH) if x[2]["box"][3] <= TOP_SEARCH]
+    start = head_start(pages)
+    search, least, margin = (start + 0.05, start + 0.025, 2 * BAND_MARGIN) if start else (TOP_SEARCH, TOP_BAND, BAND_MARGIN)
+    numbers = [x for x in _number_lines(pages, search) if x[2]["box"][3] <= search]
     supported = _local_offsets(numbers)
     ends = sorted(line["box"][3] for n, off, line in numbers if supported(n, off))
     if len(ends) < 10:
-        return TOP_BAND
-    return min(TOP_SEARCH, max(TOP_BAND, ends[int(0.98 * (len(ends) - 1))] + BAND_MARGIN))
+        return least
+    return min(search, max(least, ends[int(0.98 * (len(ends) - 1))] + margin))
 
 
 def page_offset(pages, top=TOP_BAND):
@@ -151,6 +161,14 @@ def _bracketed(text):
     return bool(BRACKET.search(text)) and not re.search("[।॥|]", text)
 
 
+CLOSED_HEAD = re.compile(r"^\s*[\d०-९][^।॥|\[\]]*\][^।॥|\[\]]*[।॥|]?\s*$")
+
+
+def _closed_head(text):
+    """`२२१ एकविंशोऽध्यायः ] पद्मपुराणम् ।`: a number, the chapter closed by a bracket, the book. Its danda is no verse's."""
+    return bool(CLOSED_HEAD.match(text))
+
+
 def _head_key(text):
     return re.sub(r"[\s\d\u0966-\u096F.,:;'\"()\[\]|।॥\-–—]", "", text)
 
@@ -177,12 +195,21 @@ def layout_rules(pages, min_repeat=3):
     numbers = _number_lines(pages, top)
     supported = _local_offsets(numbers)
     offsets = {o for _n, o, _line in numbers}
+    # a page has one number: of several that fit, the one most pages around agree with
+    strength = lambda n, o: len({m for m, x, _line in numbers if x == o and abs(m - n) <= NEAR})
+    best = {}
+    for n, o, _line in numbers:
+        if n not in best or strength(n, o) > strength(n, best[n]):
+            best[n] = o
 
     def fits(n, v):
+        if best.get(n) != n - v:
+            return False
         if supported(n, n - v):
             return True
         # no local support: the book's main offset, unless the pages around have another
-        return n - v == off and agree >= AGREE and not any(supported(n, o) for o in offsets)
+        # (agreed by 1 page in 20 at least: a few verse numbers alone on the last line can agree by chance)
+        return n - v == off and agree >= max(AGREE, len(pages) / 20) and not any(supported(n, o) for o in offsets)
 
     printed = {}
     bracketed = set()
@@ -192,7 +219,7 @@ def layout_rules(pages, min_repeat=3):
             band = _band(line, top)
             if band:
                 text = _line_text(p, line)
-                if band == "top" and _bracketed(text):
+                if band == "top" and (_bracketed(text) or _closed_head(text)):
                     bracketed.add(p["n"])
                 key = _head_key(text)
                 if len(key) >= 4:
@@ -211,7 +238,7 @@ def layout_rules(pages, min_repeat=3):
                 printed[p["n"]] = v
                 found.append((p, idx, f"layout: page number {v} ({band} of the page; PDF page − {p['n'] - v})", "layout: page number"))
                 continue
-            if band == "top" and line["box"][3] > TOP_BAND and re.search("[।॥|]", text):
+            if band == "top" and line["box"][3] > TOP_BAND and re.search("[।॥|]", text) and not _closed_head(text):
                 continue  # in a deepened band a danda means verse, or a section's title page
             key = _head_key(text)
             if len(key) < 4:
@@ -224,7 +251,7 @@ def layout_rules(pages, min_repeat=3):
                 if near:
                     found.append((p, idx, f"layout: {what}, OCR-garbled ({band} of the page; like {near[0]})", f"layout: {what}"))
                     continue
-            if band == "top" and len(bracketed) >= min_repeat and _bracketed(text):
+            if band == "top" and len(bracketed) >= min_repeat and (_bracketed(text) or _closed_head(text)):
                 found.append((p, idx, f"layout: {what}, bracketed ({band} of the page)", f"layout: {what}"))
     return found, printed, off
 

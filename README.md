@@ -57,9 +57,15 @@ lipi ocr book.pdf --out books/mybook --title "My book"
 This OCRs the book, freezes `raw/`, and writes `ocr.json.gz`, `raw/ocr.txt` and `suspects.json`.
 If it is interrupted or some pages fail, run the same command again: only the missing pages are sent.
 
+Then run the rest in one go, before reviewing or publishing:
+
 ```bash
-lipi pages books/mybook --pdf book.pdf
+lipi prepare books/mybook
 ```
+
+It makes the page images (the PDF is looked for by name here and beside the book; else `--pdf book.pdf`), then runs
+`lipi auto`, `lipi proof` and `lipi sections`, and skips what is done already. Each of these commands ends by naming
+the next one still to run, and `lipi publish` refuses a book whose pages have no image.
 
 ```bash
 lipi review books/mybook --pdf book.pdf
@@ -67,7 +73,7 @@ lipi review books/mybook --pdf book.pdf
 
 `lipi review` opens http://127.0.0.1:8765/, and decisions save to `books/mybook/decisions.json` as you go.
 
-Before reviewing, let the machine take what it can:
+What `lipi prepare` lets the machine take, step by step:
 
 ```bash
 lipi auto books/mybook
@@ -97,6 +103,8 @@ Other commands:
 | `lipi import DIR... --out BOOK [--pdf X]` | bring in Vision JSON from an earlier run (`completed/<name>/json/`); several DIRs = one PDF split into parts, numbered on |
 | `lipi auto BOOK [--undo]` | auto-resolve dandas, page numbers, running heads (docs/SUSPECTS.md) |
 | `lipi proof BOOK [--proofreader P]` | proofreader word + metre checks onto the page |
+| `lipi witness BOOK TEXT.txt [--name Wikisource]` | compare with a second text of the same work: flags are cleared where the two agree, and likely misreadings get its reading as a suggestion |
+| `lipi accept BOOK [--name claude] [--undo]` | make decisions of a proofreading pass's certain verdicts; its doubts stay open. For the editor to run |
 | `lipi publish BOOK` / `lipi pull BOOK` | share a book for reviewing together / bring the decisions home |
 | `lipi reviewers add\|remove\|list NAMES` | who may decide on the shared site |
 | `lipi info BOOK` | pages, words, confidence, suspects, decisions |
