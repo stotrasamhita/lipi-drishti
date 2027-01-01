@@ -7,6 +7,9 @@
    "old": "नाथाशिष",
    "new": "नाथाऽऽशिष",
    "why": "नाथ आशिषः: the avagraha is missing",
+   "lists": [
+    "notes"
+   ],
    "verse": "5-3-8",
    "in": "तृतीयोऽध्यायः"
   },
@@ -17,6 +20,9 @@
    "old": "धनदमिवधनःफलीकरणम्",
    "new": "धनदमिवाधनः फलीकरणम्",
    "why": "“as one without wealth goes to the giver of wealth”: इव अधनः",
+   "lists": [
+    "notes"
+   ],
    "verse": "5-3-13",
    "in": "तृतीयोऽध्यायः"
   },
@@ -27,6 +33,9 @@
    "old": "मिषन्न पश्यति",
    "new": "मिषन् न पश्यति",
    "why": "the house form writes these words apart",
+   "lists": [
+    "notes"
+   ],
    "verse": "5-18-3",
    "in": "अष्टादशोऽध्यायः"
   },
@@ -37,6 +46,9 @@
    "old": "ध्यायन्नसद्यर्हि",
    "new": "ध्यायन्नसद् यर्हि",
    "why": "the house form writes these words apart",
+   "lists": [
+    "notes"
+   ],
    "verse": "5-18-3",
    "in": "अष्टादशोऽध्यायः"
   }

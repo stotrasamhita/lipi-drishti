@@ -18,6 +18,33 @@
    "about": "a word the proofreader does not know; a proposal is given only where there is one"
   }
  ],
+ "lists": [
+  {
+   "id": "G1-1",
+   "title": "Clear slips: fix proposed",
+   "about": ""
+  },
+  {
+   "id": "G1-2",
+   "title": "Saptarṣi and Aśvattha mantras against the Ṛgveda saṃhitā",
+   "about": "my text from memory of the saṃhitā: confirm against a printed one"
+  },
+  {
+   "id": "G1-3",
+   "title": "Metre: verses that do not scan",
+   "about": "check against the print; edit any pāda"
+  },
+  {
+   "id": "G1-4",
+   "title": "Consonant-final words written apart",
+   "about": "house rule; freeword.py, tjoin.py"
+  },
+  {
+   "id": "G1-5",
+   "title": "Word check: the rest",
+   "about": "mostly real words; mark correct, or type the fix"
+  }
+ ],
  "lost": [
   "G1-31 kathas/rishi-panchami/rishi-panchami-vrata-katha.tex:88 'तदा तया सखीसङ्घातं दृष्ट्वाऽवमानितम्\\nदृष्टव्रतप्रभावेन जाता द्विजकुलेऽमले'",
   "G1-53 kathas/chaturthi/vrataratnakara/vinayaka-vrata-kalpa.tex:86 'कारयेत्ततः'"

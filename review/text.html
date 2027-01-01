@@ -200,6 +200,15 @@ ins { background: var(--ins); color: var(--ins-ink); }
 #questions .q .m b { font: 500 13px var(--mono); color: var(--accent); margin-right: 4px; }
 #questions .q .d { font: 17px/1.8 var(--tamil); overflow-wrap: anywhere; }
 #questions .q .w { font-size: 13.5px; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.lists { border-top: 1px solid var(--line); margin: 0 0 26px; }
+.lists .lst { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; gap: 0 14px; align-items: baseline; padding: 10px 12px; border-bottom: 1px solid var(--line); color: inherit; text-decoration: none; }
+.lists .lst:hover { background: var(--hover); }
+.lists .lst.on { background: var(--surface); box-shadow: inset 3px 0 var(--accent); }
+.lists .lst b { font: 600 17px var(--ui); text-align: right; font-variant-numeric: tabular-nums; }
+.lists .lt { font-weight: 500; } .lists .la { display: block; font-size: 13px; color: var(--muted); }
+.lists .ln { font-size: 12.5px; color: var(--muted); white-space: nowrap; }
+@media (max-width: 560px) { .lists .lst { grid-template-columns: 40px minmax(0, 1fr); } .lists .ln { grid-column: 2; } }
+#nextq .inlist { display: block; font-size: 12px; font-weight: 400; opacity: .85; max-width: 240px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #questions summary { cursor: pointer; margin-top: 24px; color: var(--accent); }
 #toast { position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%);
   background: var(--ink); color: var(--paper); padding: 8px 14px; border-radius: 8px; font-size: 14px; z-index: 30;
@@ -273,7 +282,7 @@ const BOOK = params.get('book') || 'deivattin-kural';
 const LANG = { 'sa-taml': 'Sanskrit, in Tamil script', ta: 'Tamil verse', sa: 'Sanskrit' };
 
 let api = null, user = null, bases = [], vols = [], volCache = {}, vol = null, chap = null, items = {}, editing = null;
-let man = {}, SA = false, applied = {};                                             // the manifest; a Sanskrit book of StotraSamhita
+let man = {}, SA = false, applied = {}, lists = [], list = null;                                             // the manifest; a Sanskrit book of StotraSamhita
 let flagIdx = null, flagCache = {}, kindLabel = {}, fromFlag = null;   // machine notes (flags/<vol>.json)
 const SUB = 12;                                                       // chapters per sub-section in a long section
 
@@ -493,7 +502,7 @@ async function openChapter(id, push) {
   showProgress(false);
   chap = volCache[v].chapters.find(c => c.id === id) || volCache[v].chapters[0];
   ls.set('tx-ch:' + BOOK, chap.id);
-  const url = `?book=${encodeURIComponent(BOOK)}&ch=${chap.id}`;
+  const url = `?book=${encodeURIComponent(BOOK)}&ch=${chap.id}${list ? '&list=' + encodeURIComponent(list.id) : ''}${params.get('src') ? '&src=' + encodeURIComponent(params.get('src')) : ''}`;
   if (push) history.pushState(null, '', url); else history.replaceState(null, '', url);
   renderToc(); renderChapter(); countQuestions();
   const cur = document.querySelector('.toc a.cur'); if (cur) cur.scrollIntoView({ block: 'nearest' });
@@ -551,6 +560,15 @@ function renderProgress() {
     <p class="intro">Notes made ${esc(flagIdx.made || '')}${flagIdx.witness && flagIdx.witness.length ? `; volume ${flagIdx.witness.join(', ')} compared with a second copy of the text` : ''}.</p>`;
 }
 // ---------------------------------------------------------------- the questions of a StotraSamhita book, in one list
+// A list is one check's questions (flags/index.json, "lists"). Like a section of an OCR book it only chooses what is shown and
+// stepped through: the answers are the book's. A question two checks found is in both.
+const inList = f => !list || (f.lists || []).includes(list.id);
+const listURL = l => { const u = new URL(location.href); l ? u.searchParams.set('list', l.id) : u.searchParams.delete('list'); u.searchParams.delete('ch'); return u.search; };
+function chooseList(id) {
+  list = lists.find(l => l.id === id) || null;
+  history.replaceState(null, '', listURL(list));
+  renderQuestions(); countQuestions(); window.scrollTo(0, 0);
+}
 const allFlags = () => vols.flatMap(v => flagCache[v.vol] || []);
 function decided(f) {                      // as flagState, without needing the text of its volume
   const t = items[f.key];
@@ -558,19 +576,25 @@ function decided(f) {                      // as flagState, without needing the 
 }
 function countQuestions() {
   if (!SA || !flagIdx) return;
-  const n = allFlags().filter(f => !decided(f)).length, list = !$('#questions').hidden;
+  const open = allFlags().filter(f => !decided(f)), n = open.length, here = open.filter(inList).length, listing = !$('#questions').hidden;
   $('#toqs').hidden = false; $('#toqs').textContent = `Questions (${n} open)`;
-  $('#nextq').hidden = !n || !!editing;
-  $('#nextq').innerHTML = `${list ? 'Start with the first' : 'Next question'} › <kbd>n</kbd>`;
+  $('#nextq').hidden = !(listing ? here : n) || !!editing;
+  $('#nextq').innerHTML = `${list ? `<span class="inlist">${esc(list.title)} · ${here ? `${here} left` : 'done'}</span>` : ''}${listing ? 'Start with the first' : 'Next question'} › <kbd>n</kbd>`;
 }
 function renderQuestions() {
-  const fl = allFlags(), open = fl.filter(f => !decided(f)), shut = fl.filter(decided);
+  const fl = allFlags().filter(inList), open = fl.filter(f => !decided(f)), shut = fl.filter(decided);
   const row = f => { const d = items[flagDecKey(f)];
     return `<a class="q" href="?book=${encodeURIComponent(BOOK)}&ch=${f.key.replace(/\.(t|b\d+)$/, '')}" data-q="${esc(f.id)}">
       <div class="m"><b>${esc(f.verse || '')}</b>${esc(f.in || '')} · ${esc(kindLabel[f.kind] || f.kind)}${d ? ` · ${d.status === 'used' ? 'accepted' : 'kept'} by @${esc(d.who || '?')}` : decided(f) ? ' · edited' : ''}</div>
       <div class="d" lang="sa">${f.new != null ? diffHTML(tidy(f.old), tidy(f.new)) : esc(tidy(f.old))}</div><div class="w">${esc(f.why)}</div></a>`; };
   const groups = l => vols.map(v => { const x = l.filter(f => +f.key.split('.')[0] === v.vol); return x.length ? `<h2 lang="sa">${esc(v.name || 'Volume ' + v.vol)}</h2>${x.map(row).join('')}` : ''; }).join('');
-  $('#questions').innerHTML = `<h1>${open.length ? `${open.length} open question${open.length > 1 ? 's' : ''}` : 'No open questions'}</h1>
+  const card = l => { const x = allFlags().filter(f => !l || (f.lists || []).includes(l.id)), o = x.filter(f => !decided(f)).length, on = (l && l.id) === (list && list.id) || !l && !list;
+    return !x.length ? '' : `<a class="lst${on ? ' on' : ''}" href="${esc(listURL(l))}" data-list="${l ? esc(l.id) : ''}"${on ? ' aria-current="true"' : ''}><b>${o || '✓'}</b>
+      <span><span class="lt">${l ? esc(l.title) : 'All questions'}</span>${l && l.about ? `<span class="la">${esc(l.about)}</span>` : ''}</span><span class="ln">${x.length - o} of ${x.length} answered</span></a>`; };
+  const filled = lists.filter(l => allFlags().some(f => (f.lists || []).includes(l.id)));
+  const cards = filled.length > 1 ? `<div class="lists">${[null, ...filled].map(card).join('')}</div>` : '';
+  const what = list || (filled.length === 1 ? filled[0] : null);
+  $('#questions').innerHTML = `${cards}${what ? `<p class="intro"><b>${esc(what.title)}</b>${what.about ? `: ${esc(what.about)}` : ''}</p>` : ''}<h1>${open.length ? `${open.length} open question${open.length > 1 ? 's' : ''}` : 'No open questions'}</h1>
     <p class="intro">Choose one to see it under its verse and answer it there, or press <kbd>n</kbd> to take them in order.${shut.length ? ` ${shut.length} answered.` : ''}</p>
     ${groups(open)}${shut.length ? `<details><summary>${shut.length} answered</summary>${groups(shut)}</details>` : ''}`;
 }
@@ -594,21 +618,22 @@ async function loadFlags(v) {
   flagCache[v] = [];
 }
 async function nextFlag() {                // the next open note after the current position, across chapters
-  if (SA && !$('#questions').hidden) { const f = allFlags().find(f => !decided(f)); return f ? goFlag(f) : toast('No open questions'); }
+  if (SA && !$('#questions').hidden) { const f = allFlags().find(f => inList(f) && !decided(f)); return f ? goFlag(f) : toast('No open questions'); }
   const order = volCache[vol].chapters, here = chap ? order.indexOf(chap) : 0;
   const cur = document.querySelector('.flag.cur'), curId = cur && cur.dataset.f;
-  const inChap = c => chapFlags(vol, c.id).filter(f => flagState(f, c) === 'open');
+  const inChap = c => chapFlags(vol, c.id).filter(f => inList(f) && flagState(f, c) === 'open');
   const every = chapFlags(vol, chap.id), from = curId ? every.findIndex(f => f.id === curId) : -1;   // the current one may be closed by now
-  let list = every.slice(from + 1).filter(f => flagState(f, chap) === 'open'), i = 0;
-  if (i < list.length) return focusFlag(list[i]);
+  let rest = every.slice(from + 1).filter(f => inList(f) && flagState(f, chap) === 'open'), i = 0;
+  if (i < rest.length) return focusFlag(rest[i]);
   for (let k = here + 1; k < order.length; k++) {
     const l = inChap(order[k]); if (l.length) { await openChapter(order[k].id, true); return focusFlag(l[0]); }
   }
   for (const v of SA ? vols.map(x => x.vol).filter(x => x > vol) : []) {       // a StotraSamhita book goes on into the next volume
-    await loadFlags(v); if (!flagCache[v].some(f => !items[flagDecKey(f)])) continue;
+    await loadFlags(v); if (!flagCache[v].some(f => inList(f) && !items[flagDecKey(f)])) continue;
     await loadVol(v);
-    const c = volCache[v].chapters.find(c => openFlags(v, c).length); if (c) { await openChapter(c.id, true); return focusFlag(openFlags(v, c)[0]); }
+    const some = c => openFlags(v, c).filter(inList), c = volCache[v].chapters.find(c => some(c).length); if (c) { await openChapter(c.id, true); return focusFlag(some(c)[0]); }
   }
+  if (SA && list && !allFlags().some(f => inList(f) && !decided(f))) { const t = list.title; await openQuestions(); return toast(`“${t}” is done. Choose another list`); }
   if (SA && allFlags().some(f => !decided(f))) { await openQuestions(); return toast('That was the last one in order; these are still open'); }
   toast(SA ? 'Every question is answered' : 'No more open notes in this volume');
 }
@@ -676,6 +701,7 @@ function save(status) {
 
 document.addEventListener('click', e => {
   const t = e.target;
+  const ls_ = t.closest('a[data-list]'); if (ls_) { e.preventDefault(); chooseList(ls_.dataset.list); return; }
   const q = t.closest('a[data-q]'); if (q) { e.preventDefault(); const f = allFlags().find(f => f.id === q.dataset.q); if (f) goFlag(f); return; }
   const a = t.closest('a[data-ch]'); if (a) { e.preventDefault(); openChapter(a.dataset.ch, true); return; }
   const g = t.closest('[data-go]'); if (g) { const c = volCache[vol].chapters[+g.dataset.go]; if (c) openChapter(c.id, true); return; }
@@ -802,7 +828,7 @@ async function start() {
   }
   try {
     const r = await fetch(bases[0] + 'flags/index.json', { cache: 'no-store' });
-    if (r.ok) { flagIdx = await r.json(); (flagIdx.kinds || []).forEach(k => { kindLabel[k.kind] = k.label; }); }
+    if (r.ok) { flagIdx = await r.json(); (flagIdx.kinds || []).forEach(k => { kindLabel[k.kind] = k.label; }); lists = flagIdx.lists || []; list = lists.find(l => l.id === params.get('list')) || null; }
   } catch (e) {}
   if (!flagIdx) { $('#nextflag').hidden = true; $('#onlyflags').parentNode.hidden = true; $('#toprog').hidden = true; }
   $('#vol').innerHTML = vols.map(v => `<option value="${v.vol}">${v.name ? esc(v.name) : 'Volume ' + v.vol} · ${v.chapters} chapters</option>`).join('');

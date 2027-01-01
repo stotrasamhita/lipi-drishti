@@ -8,6 +8,38 @@
    "about": "a word the proofreader does not know; a proposal is given only where there is one"
   }
  ],
+ "lists": [
+  {
+   "id": "F1-1",
+   "title": "Needs your choice",
+   "about": ""
+  },
+  {
+   "id": "F1-2",
+   "title": "Against Padma: different ending",
+   "about": ""
+  },
+  {
+   "id": "F1-3",
+   "title": "Against Padma: different word",
+   "about": "recension?"
+  },
+  {
+   "id": "F1-4",
+   "title": "Word check: strong suggestion",
+   "about": ""
+  },
+  {
+   "id": "F1-5",
+   "title": "Word check: weaker suggestion",
+   "about": ""
+  },
+  {
+   "id": "F1-6",
+   "title": "Word check: no suggestion",
+   "about": "type the fix or mark correct"
+  }
+ ],
  "lost": [],
  "volumes": [
   {

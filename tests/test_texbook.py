@@ -65,6 +65,7 @@ def test_round_rows_find_their_line_after_it_moved(tmp_path):
     _, flags, lost, _ = build(book, repo)
     assert [(f["key"], f["old"], f["new"]) for f in flags] == [("1.01.001.b2", "विजयते", None), ("1.01.001.b5", "रामवर्णनं}{नाम", None)]
     assert len(lost) == 1 and lost[0].startswith("G1-3")
+    assert flags[0]["lists"] == ["G1-1"] and read_json(book / "flags/index.json")["lists"][-1] == {"id": "G1-1", "title": "Word check", "about": ""}
 
 
 def test_apply(tmp_path):
@@ -112,17 +113,19 @@ def test_veda(tmp_path):
 def test_a_question_is_asked_once(tmp_path):
     repo, book = make(tmp_path)
     (book / "notes").mkdir()
-    (book / "notes/meter.tsv").write_text("verse\tkind\told\tnew\twhy\nTeX/a.tex\tmeter\tसङ्ग व्युदस्य\tसङ्गं व्युदस्य\ta second chat\n"
+    (book / "notes/meter.tsv").write_text("#title: Metre\n#about: does not scan\nverse\tkind\told\tnew\twhy\nTeX/a.tex\tmeter\tसङ्ग व्युदस्य\tसङ्गं व्युदस्य\ta second chat\n"
                                           "1-1\tslip\tनमो\tनमः\talready so\n1-1\tword\tरामो\t\tis it?\n", encoding="utf-8")
     _, flags, lost, done = build(book, repo)
-    assert [f["why"] for f in flags] == ["why", "is it?"] and done == 1 and len(lost) == 1
-    keep = flags[1]
+    assert [f["why"] for f in flags] == ["is it?", "why"] and done == 1 and len(lost) == 1
+    assert [f["lists"] for f in flags] == [["meter"], ["notes", "meter"]]
+    assert read_json(book / "flags/index.json")["lists"][1] == {"id": "meter", "title": "Metre", "about": "does not scan"}
+    keep = flags[0]
     decide(book, **{f"{keep['key']}.x{keep['id']}": dict(kind="flag", status="ok", who="k", at="2027-01-02T00:00:00Z")})
     (book / "notes/again.tsv").write_text("verse\tkind\told\tnew\twhy\n1-1\tslip\tरामो\tरामः\ta third chat\n", encoding="utf-8")
     build(book, repo)
     _, flags, _, done = build(book, repo)
-    assert [f["why"] for f in flags] == ["why", "is it?"] and done == 2
-    assert "रामो\t\tkept\tk\t2027-01-02\tis it?" in (book / "answers.tsv").read_text(encoding="utf-8")
+    assert [f["why"] for f in flags] == ["is it?", "why"] and done == 2
+    assert "रामो\t\tkept\tk\t2027-01-02\tmeter\tis it?" in (book / "answers.tsv").read_text(encoding="utf-8")
 
 
 def test_an_edit_finds_its_verse_after_others_were_added(tmp_path):

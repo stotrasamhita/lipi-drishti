@@ -8,6 +8,13 @@
    "about": "a place where the editor has to choose"
   }
  ],
+ "lists": [
+  {
+   "id": "notes",
+   "title": "Places the verse sync held back",
+   "about": "The stotra books and the full text read differently here."
+  }
+ ],
  "lost": [],
  "volumes": [
   {

@@ -24,6 +24,7 @@ build to the next (by file and title), so a new file does not move the decisions
 Notes (shown under the verses, like Deivattin Kural's) come from two places, both kept in the book's folder:
 notes.tsv and notes/<topic>.tsv, by place (`verse  kind  old  new  why`; `6:12-78` is 12-78 of volume 6; a file name will do),
 and rounds/<ROUND>.json, the proofreader's round files, by file and line.
+Each is a list of its own on the page: a notes file under its `#title:` and `#about:` lines, a round under each of its sections.
 """
 import argparse
 import csv
@@ -264,13 +265,22 @@ def find(old, text):
     return m[0] if m else None
 
 
+def read_notes(p):
+    """(title, about, rows) of a notes file. `#title: …` and `#about: …` before the heading line say what the check was."""
+    lines = p.read_text(encoding="utf-8").splitlines()
+    said = dict(re.match(r"#\s*(\w+):\s*(.*)", x).groups() for x in lines if re.match(r"#\s*(title|about):", x))
+    plain = "Places to decide" if p.stem == "notes" else p.stem.replace("-", " ").replace("_", " ").capitalize()
+    rows = csv.DictReader([x for x in lines if not x.startswith("#")], delimiter="\t", quoting=csv.QUOTE_NONE)
+    return said.get("title") or plain, said.get("about", ""), rows
+
+
 def note_files(book):
     return [p for p in [book.root / "notes.tsv", *sorted((book.root / "notes").glob("*.tsv"))] if p.exists()]
 
 
 def notes(book, chs):
     """Notes from notes.tsv, notes/*.tsv and rounds/*.json, each tied to its block; the rows that found no place; and how many are done."""
-    flags, lost, done = [], [], 0
+    flags, lost, done, lists = [], [], 0, {}                # lists: {id: what the check behind these questions was}
     by_num, by_line, by_file, where = {}, {}, {}, {}        # where: what the page's list of questions calls the place
     for c in chs:
         if c["tline"] is not None:
@@ -286,27 +296,34 @@ def notes(book, chs):
             for i in b["lines"]:
                 by_line[c["file"], i + 1] = at
     for p in note_files(book):
-        with open(p, encoding="utf-8") as fh:
-            for r in csv.DictReader(fh, delimiter="\t", quoting=csv.QUOTE_NONE):
-                if not r.get("verse"):
-                    continue
-                if None in r.values() or None in r:
-                    lost.append(f"{p.name}: {r['verse']}: not five columns")
-                    continue
-                old, new = (r[k].replace("\\n", "\n") for k in ("old", "new"))
-                path = by_file.get(r["verse"])
-                spots = path or by_num.get(r["verse"].replace(".", "-"), [])
-                hits = [(key, find(old, b["text"])) for key, b in spots if find(old, b["text"])]
-                if r["kind"] not in KINDS:
-                    lost.append(f"{p.name}: {r['verse']} {old}: no such kind as {r['kind']!r}")
-                elif hits and (len(hits) == 1 or not path):
-                    flags.append(dict(key=hits[0][0], kind=r["kind"], old=hits[0][1], new=new or None, why=r["why"]))
-                elif not hits and new and any(find(new, b["text"]) for _, b in spots):
-                    done += 1
-                else:
-                    lost.append(f"{p.name}: {r['verse']} {old}" + (": in several places" if hits else ""))
+        title, about, rows = read_notes(p)
+        lists[p.stem] = {"id": p.stem, "title": title, "about": about}
+        for r in rows:
+            if not r.get("verse"):
+                continue
+            if None in r.values() or None in r:
+                lost.append(f"{p.name}: {r['verse']}: not five columns")
+                continue
+            old, new = (r[k].replace("\\n", "\n") for k in ("old", "new"))
+            path = by_file.get(r["verse"])
+            spots = path or by_num.get(r["verse"].replace(".", "-"), [])
+            hits = [(key, find(old, b["text"])) for key, b in spots if find(old, b["text"])]
+            if r["kind"] not in KINDS:
+                lost.append(f"{p.name}: {r['verse']} {old}: no such kind as {r['kind']!r}")
+            elif hits and (len(hits) == 1 or not path):
+                flags.append(dict(key=hits[0][0], kind=r["kind"], old=hits[0][1], new=new or None, why=r["why"], lists=[p.stem]))
+            elif not hits and new and any(find(new, b["text"]) for _, b in spots):
+                done += 1
+            else:
+                lost.append(f"{p.name}: {r['verse']} {old}" + (": in several places" if hits else ""))
     for p in sorted(book.rounds_dir.glob("*.json")) if book.rounds_dir.exists() else []:
+        sections = {}
         for r in read_json(p)["rows"]:
+            if r["section"] not in sections:
+                sections[r["section"]] = f"{r['round']}-{len(sections) + 1}"
+                title = re.sub(r"^\d+\.\s*|\s*·\s*\d+\b", "", r["section"])
+                m = re.match(r"(.*?)\s*\((.*)\)$", title)
+                lists[sections[r["section"]]] = {"id": sections[r["section"]], "title": m[1] if m else title, "about": m[2] if m else ""}
             key, b = by_line.get((r["file"], r["line"]), (None, None))
             if b and r["current"] not in b["text"]:         # a word the check joined across two lines, or two braces
                 m = re.search(r"(?:-?\n|\}\{)?".join(map(re.escape, r["current"])), b["text"])
@@ -326,7 +343,7 @@ def notes(book, chs):
             if r.get("page") and r.get("ocr"):
                 why += f" · scan p. {r['page']}{' or near it' if r.get('page_approx') else ''}: {r['ocr']}"
             flags.append(dict(key=key, kind="slip" if r["section"].startswith("1. Clear slips") else "meter" if r["category"] == "meter" else "word",
-                              old=r["current"], new=new, why=why, row=f"{r['round']}-{r['id']}"))
+                              old=r["current"], new=new, why=why, row=f"{r['round']}-{r['id']}", lists=[sections[r["section"]]]))
     was = published(book)
     kept = {(a["chapter"], a["verse"], a["old"]): a["id"] for a in answers(book).values() if a["answer"] == "kept"}
     out, same = {}, {}
@@ -337,19 +354,25 @@ def notes(book, chs):
             done += 1
             continue
         k = (f["key"], f["old"], f["new"])
-        if k in same and not (f["id"] in was and same[k] not in was):       # two chats with one question: the one already on the page
-            continue
-        out.pop(same.get(k), None)
+        if f["id"] in out or k in same:                     # two checks with one question: it stands once, in both lists
+            other = out[f["id"] if f["id"] in out else same[k]]
+            f["lists"] = [*other["lists"], *(x for x in f["lists"] if x not in other["lists"])]
+            if other["id"] == f["id"] or not (f["id"] in was and other["id"] not in was):       # the one already on the page stays
+                other["lists"] = f["lists"]
+                continue
+            del out[other["id"]]
         same[k] = f["id"]
         out[f["id"]] = f
-    return list(out.values()), lost, done
+    at, text = {k: n for n, k in enumerate(where)}, {k: b["text"] for c in by_file.values() for k, b in c}
+    flags = sorted(out.values(), key=lambda f: (at[f["key"]], text.get(f["key"], "").find(f["old"])))     # the order of the book
+    return flags, lost, done, list(lists.values())
 
 
 def published(book):
     return {f["id"]: f for p in (book.root / "flags").glob("[0-9]*.json") for f in read_json(p)["flags"]}
 
 
-ANSWER = ["id", "chapter", "verse", "in", "old", "new", "answer", "by", "date", "why"]
+ANSWER = ["id", "chapter", "verse", "in", "old", "new", "answer", "by", "date", "list", "why"]
 
 
 def answers(book):
@@ -375,7 +398,7 @@ def write_answers(book, flags, items):
         d = d or t
         flat = lambda x: re.sub(r"\s*[\n\t]\s*", " / ", str(x or ""))
         rows[f"{c}.{f['id']}"] = dict(zip(ANSWER, map(flat, [f["id"], c, f.get("verse"), f.get("in"), f["old"], f.get("new"), said,
-                                                             d.get("who"), (d.get("at") or "")[:10], f["why"]])))
+                                                             d.get("who"), (d.get("at") or "")[:10], ", ".join(f.get("lists", [])), f["why"]])))
     if rows or (book.root / "answers.tsv").exists():
         text = "\n".join("\t".join(r[k] for k in ANSWER) for r in [dict(zip(ANSWER, ANSWER)), *(rows[k] for k in sorted(rows))]) + "\n"
         (book.root / "answers.tsv").write_text(text, encoding="utf-8")
@@ -385,7 +408,7 @@ def build(root, repo, commit=""):
     book = Book(root)
     src = read_json(book.root / "source.json")
     chs = chapters(src, Path(repo), book.text_dir)
-    flags, lost, done = notes(book, chs)
+    flags, lost, done, lists = notes(book, chs)
     items = read_json(book.decisions_path)["items"] if book.decisions_path.exists() else {}
     write_answers(book, flags, items)
     applied = {k: d["at"] for k, d, state, *_ in edits(items, chs, read_applied(book)) if state == "done" and d.get("at")}
@@ -406,7 +429,7 @@ def build(root, repo, commit=""):
                                                for s, sec in enumerate(vol["sections"], 1)]})
     used = {f["kind"] for f in flags}
     index = {"schema": "lipi-drishti/flags@1", "made": datetime.date.today().isoformat(),
-             "kinds": [{"kind": k, "label": a, "about": b} for k, (a, b) in KINDS.items() if k in used], "lost": lost,
+             "kinds": [{"kind": k, "label": a, "about": b} for k, (a, b) in KINDS.items() if k in used], "lists": lists, "lost": lost,
              "volumes": [{"vol": v["vol"], "flags": sum(f["key"].startswith(f"{v['vol']}.") for f in flags)} for v in vols], "outline": outline}
     p = book.root / "flags" / "index.json"
     was = read_json(p) if p.exists() else {}
@@ -605,7 +628,7 @@ def main(argv=None):
         return 1 if apply(root, a.repo, a.write, items=items, by=[x.lower() for x in a.by])[1] else 0
     if a.do == "check":
         chs = chapters(read_json(root / "source.json"), Path(a.repo), root / "text")
-        flags, lost, done = notes(Book(root), chs)
+        flags, lost, done, _ = notes(Book(root), chs)
     else:
         chs, flags, lost, done = build(root, a.repo, a.commit)
     report(root.name, chs, flags, lost, done)

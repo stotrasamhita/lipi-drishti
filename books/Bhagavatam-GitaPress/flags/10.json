@@ -7,6 +7,9 @@
    "old": "विदधन्नमस्ते",
    "new": "विदधन् नमस्ते",
    "why": "the house form writes these words apart",
+   "lists": [
+    "notes"
+   ],
    "verse": "10-14-8",
    "in": "चतुर्दशोऽध्यायः"
   },
@@ -17,6 +20,9 @@
    "old": "त्वत् पृथगीश",
    "new": "त्वत्पृथगीश",
    "why": "the house form does not part a compound",
+   "lists": [
+    "notes"
+   ],
    "verse": "10-14-10",
    "in": "चतुर्दशोऽध्यायः"
   },
@@ -27,6 +33,9 @@
    "old": "परात्मन्-\nनभयम",
    "new": "परात्मन्\nअभयम",
    "why": "the doubled न् should go back to one: the word ends the line, and the next begins with its own vowel",
+   "lists": [
+    "notes"
+   ],
    "verse": "10-51-58",
    "in": "एकपञ्चाशत्तमोऽध्यायः"
   },
@@ -37,6 +46,9 @@
    "old": "शश्वद् भयेन",
    "new": "शश्वद्भयेन",
    "why": "one word, “with constant fear”, or two?",
+   "lists": [
+    "notes"
+   ],
    "verse": "10-70-28",
    "in": "सप्ततितमोऽध्यायः"
   },
@@ -47,6 +59,9 @@
    "old": "सन्न चासद",
    "new": "सन् न चासद",
    "why": "the house form writes these words apart",
+   "lists": [
+    "notes"
+   ],
    "verse": "10-87-24",
    "in": "सप्ताशीतितमोऽध्यायः"
   },
@@ -57,6 +72,9 @@
    "old": "भगवन्-\nननपगत",
    "new": "भगवन्\nअनपगत",
    "why": "the doubled न् should go back to one: the word ends the line, and the next begins with its own vowel",
+   "lists": [
+    "notes"
+   ],
    "verse": "10-87-39",
    "in": "सप्ताशीतितमोऽध्यायः"
   },
@@ -67,6 +85,9 @@
    "old": "उदन्वन्-\nनलब्ध",
    "new": "उदन्वन्\nअलब्ध",
    "why": "the doubled न् should go back to one: the word ends the line, and the next begins with its own vowel",
+   "lists": [
+    "notes"
+   ],
    "verse": "10-90-17",
    "in": "नवतितमोऽध्यायः"
   }

@@ -7,6 +7,9 @@
    "old": "तदाश्रमपदं",
    "new": "तदाऽऽश्रमपदं",
    "why": "The avagraha was left unmarked because the split is open. तद् + आश्रमपदं (then leave it), or तदा + आश्रमपदं (then ऽऽ)?",
+   "lists": [
+    "notes"
+   ],
    "verse": "1-26-34",
    "in": "षड्विंशः सर्गः — ताटकावधः"
   },
@@ -17,6 +20,9 @@
    "old": "तदाज्ञया",
    "new": "तदाऽऽज्ञया",
    "why": "The avagraha was left unmarked because the split is open. तद् + आज्ञया (then leave it), or तदा + आज्ञया (then ऽऽ)?",
+   "lists": [
+    "notes"
+   ],
    "verse": "1-59-9",
    "in": "एकोनषष्टितमः सर्गः — वासिष्ठशापः"
   }

@@ -7,6 +7,9 @@
    "old": "सङ्ग व्युदस्य",
    "new": "सङ्गं व्युदस्य",
    "why": "the anusvāra is missing",
+   "lists": [
+    "notes"
+   ],
    "verse": "2-4-16",
    "in": "चतुर्थोऽध्यायः"
   },
@@ -17,6 +20,9 @@
    "old": "तद्विद्याद",
    "new": "तद् विद्याद",
    "why": "the house form writes these words apart",
+   "lists": [
+    "notes"
+   ],
    "verse": "2-9-33",
    "in": "नवमोऽध्यायः"
   }

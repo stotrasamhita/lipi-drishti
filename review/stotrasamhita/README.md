@@ -29,7 +29,17 @@ Only the first three are written by people or chats. The workflow `texts` makes 
 ## To ask something
 
 1. Read `answers.tsv`, and the open questions (`notes*`, `flags/`). Ask nothing twice. A question whose answer was **Keep** is dropped by the build if it is asked again.
-2. Write `books/<ID>/notes/<topic>.tsv`. The first line is the heading `verse  kind  old  new  why`; the columns are separated by tabs.
+2. Write `books/<ID>/notes/<topic>.tsv`. **Each file is one list on the page, so make one for each check** ("Metre", "Avagraha after ā", "Svara that cannot occur"): the
+   editor opens a list, sees what the check looked for, and answers that kind of question in one go. Two lines at the top name it:
+
+   ```
+   #title: Avagraha after ā
+   #about: Words where ā + a was joined without ऽ. Found by comparing with the Gita Press print; about one in ten is a real compound.
+   ```
+
+   `#about` says how the questions were found and how far to trust them. If a check gives sure and unsure results, make two lists: the sure ones first, for quick work.
+   A proofreader round becomes one list for each of its sections by itself. A question that two checks find stands once, in both lists.
+   Then the heading `verse  kind  old  new  why` and the questions; the columns are separated by tabs.
    - `verse`: the number in the TeX comment, `3-21-19` or `1.1.3.2`. Where numbers begin again in each volume, `6:12-78` (volume 6).
      Where verses have no number, the file: `stotras/rama/NamaRamayanam.tex`; `old` must then stand in one place in it.
    - `kind`: `question`, `sandhi`, `slip`, `meter`, `svara`, `pada` or `word`.

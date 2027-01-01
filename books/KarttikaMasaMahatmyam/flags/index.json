@@ -18,6 +18,33 @@
    "about": "a word the proofreader does not know; a proposal is given only where there is one"
   }
  ],
+ "lists": [
+  {
+   "id": "H1-1",
+   "title": "Clear slips: fix proposed",
+   "about": ""
+  },
+  {
+   "id": "H1-2",
+   "title": "Chapters 23 and 31 kept as standalone files: make them agree with the main file",
+   "about": ""
+  },
+  {
+   "id": "H1-3",
+   "title": "Metre: verses the checker flags that I think are right",
+   "about": "mark correct, or edit any pāda"
+  },
+  {
+   "id": "H1-4",
+   "title": "Consonant-final words written apart",
+   "about": "house rule; freeword.py, tjoin.py"
+  },
+  {
+   "id": "H1-5",
+   "title": "Word check: the rest",
+   "about": "mostly real words; mark correct, or type the fix"
+  }
+ ],
  "lost": [],
  "volumes": [
   {

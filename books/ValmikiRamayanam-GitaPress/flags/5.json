@@ -7,6 +7,9 @@
    "old": "जात्यानुरूपास",
    "new": "जात्याऽनुरूपास",
    "why": "The avagraha was left unmarked because the split is open. जात्या + अनुरूपाः?",
+   "lists": [
+    "notes"
+   ],
    "verse": "5-7-12",
    "in": "सप्तमः सर्गः — पुष्पकदर्शनम्"
   },
@@ -17,6 +20,9 @@
    "old": "तदाख्यातुं",
    "new": "तदाऽऽख्यातुं",
    "why": "The avagraha was left unmarked because the split is open. तद् + आख्यातुं (then leave it), or तदा + आख्यातुं (then ऽऽ)?",
+   "lists": [
+    "notes"
+   ],
    "verse": "5-27-1",
    "in": "सप्तविंशः सर्गः — त्रिजटास्वप्नः"
   },
@@ -27,6 +33,9 @@
    "old": "तवाविशम्",
    "new": "तवाऽऽविशम्",
    "why": "The avagraha was left unmarked because the split is open. तव + आविशम्?",
+   "lists": [
+    "notes"
+   ],
    "verse": "5-38-19",
    "in": "अष्टात्रिंशः सर्गः — वायसवृत्तान्तकथनम्"
   },
@@ -37,6 +46,9 @@
    "old": "वानराभवन्",
    "new": "वानराऽभवन्",
    "why": "The avagraha was left unmarked because the split is open. वानराः + अभवन्, joined against the usual sandhi.",
+   "lists": [
+    "notes"
+   ],
    "verse": "5-57-41",
    "in": "सप्तपञ्चाशः सर्गः — हनूमत्प्रत्यागमनम्"
   }

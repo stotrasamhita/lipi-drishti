@@ -93,14 +93,16 @@ async function fill(b, li, api) {
   const past = await get(`${RAW}${b.id}/applied.json`).catch(() => ({}));          // edits that have gone into the text
   rows.forEach(r => { if (!r.deleted && !(r.doc.at && past[r.key] === r.doc.at)) dec[r.key] = r.doc; });
   // open: no decision on the note, and no edit that has already taken its words out (as text.html has it)
-  const open = flags.filter(f => { const t = dec[f.key]; return !dec[`${f.key}.x${f.id}`] && !(t && t.kind === 'text' && t.status === 'fix' && t.new != null && !t.new.includes(f.old)); }).length;
+  const isOpen = f => { const t = dec[f.key]; return !dec[`${f.key}.x${f.id}`] && !(t && t.kind === 'text' && t.status === 'fix' && t.new != null && !t.new.includes(f.old)); };
+  const ls = (idx.lists || []).map(l => ({ ...l, n: flags.filter(f => (f.lists || []).includes(l.id) && isOpen(f)).length })).filter(l => l.n), open = flags.filter(isOpen).length;
   const all = Object.values(dec), edits = all.filter(d => d.kind === 'text' && d.status === 'fix').length, doubts = all.filter(d => d.kind === 'text' && d.status === 'doubt').length;
   const read = new Set(all.filter(d => d.kind === 'read').map(d => d.chapter)).size, chapters = idx.outline.reduce((n, v) => n + v.sections.reduce((m, s) => m + s.chapters.length, 0), 0);
   const last = rows.reduce((m, r) => r.updated_at > m ? r.updated_at : m, '');
   li.querySelector('.n').innerHTML = `<b>${open}</b><span>${b.parked ? 'open, parked' : 'open'}</span>`;
   li.insertAdjacentHTML('beforeend', `<div class="bar"><i style="width:${flags.length ? Math.round(100 * (flags.length - open) / flags.length) : 0}%"></i></div>
     <div class="more"><span>${flags.length - open} of ${flags.length} notes settled</span><span>${edits} edits</span>${doubts ? `<span>${doubts} marked doubtful</span>` : ''}
-    <span>${read} of ${chapters} chapters read</span>${last ? `<span>last worked on ${when(last)}</span>` : ''}<a href="${text(b.id)}&view=progress">Progress</a><a href="${esc(b.source)}">Source</a></div>`);
+    <span>${read} of ${chapters} chapters read</span>${last ? `<span>last worked on ${when(last)}</span>` : ''}<a href="${text(b.id)}&view=progress">Progress</a><a href="${esc(b.source)}">Source</a></div>
+    ${ls.length ? `<div class="more">Lists: ${ls.map(l => `<a href="${text(b.id)}&list=${encodeURIComponent(l.id)}" title="${esc(l.about || '')}">${esc(l.title)} (${l.n})</a>`).join('')}</div>` : ''}`);
 }
 (async () => {
   if (params.get('book')) return location.replace(text(params.get('book')) + (params.get('ch') ? '&ch=' + encodeURIComponent(params.get('ch')) : ''));
