@@ -2343,6 +2343,19 @@
    "in": "षोडशोपचार-पूजा"
   },
   {
+   "id": "3184a99a",
+   "key": "2.03.003.b9",
+   "kind": "question",
+   "old": "पुष्पदर्भासमन्वितम्",
+   "new": "पुष्पदर्भाग्रसम्मितम्",
+   "why": "The Grantha Vrata Chudamani (p. 284 of the scan) has पुष्पदर्भाग्रसम्मितम्, \"with flowers and darbha tips\"; the Vrataratnakara scan has पुष्पदर्भासम्मितम्. The long ā of दर्भा has no reason as it stands.",
+   "lists": [
+    "grantha-print-somavati-unsure"
+   ],
+   "verse": "",
+   "in": "षोडशोपचार-पूजा"
+  },
+  {
    "id": "c70f2ce8",
    "key": "2.03.003.b10",
    "kind": "word",
@@ -2441,6 +2454,19 @@
    "in": "षोडशोपचार-पूजा"
   },
   {
+   "id": "b7670da5",
+   "key": "2.03.003.b19",
+   "kind": "question",
+   "old": "शर्मापतये",
+   "new": "शमीपतये",
+   "why": "The Grantha Vrata Chudamani (p. 285 of the scan) has शमीपतये; the aśvattha is the mate of the śamī (fire sticks are cut from an aśvattha growing on a śamī), and the names before it are अग्निगर्भाय, अरणये and समिदाकराय.",
+   "lists": [
+    "grantha-print-somavati"
+   ],
+   "verse": "",
+   "in": "षोडशोपचार-पूजा"
+  },
+  {
    "id": "6c77c595",
    "key": "2.03.004.b1",
    "kind": "word",
@@ -2455,6 +2481,19 @@
    "in": "उत्तराङ्ग-पूजा"
   },
   {
+   "id": "f0f95064",
+   "key": "2.03.004.b1",
+   "kind": "question",
+   "old": "आत्रेयस्सर्वदेवानां",
+   "new": "आघ्रेयस्सर्वदेवानां",
+   "why": "The Grantha Vrata Chudamani (p. 285 of the scan) has आघ्रेयः, \"to be smelt by all the gods\", the usual dhūpa verse; the same question stands on the Ṛṣi-pañcamī pūjā.",
+   "lists": [
+    "grantha-print-somavati"
+   ],
+   "verse": "",
+   "in": "उत्तराङ्ग-पूजा"
+  },
+  {
    "id": "f9f11ab1",
    "key": "2.03.004.b5",
    "kind": "meter",
@@ -2464,6 +2503,19 @@
    "row": "G1-38",
    "lists": [
     "G1-3"
+   ],
+   "verse": "",
+   "in": "उत्तराङ्ग-पूजा"
+  },
+  {
+   "id": "03ef352d",
+   "key": "2.03.004.b9",
+   "kind": "question",
+   "old": "दुरितं शोध्य",
+   "new": "दुरितं सोढ्वा",
+   "why": "The Grantha Vrata Chudamani (p. 286 of the scan) has सोढ्वा, \"having borne with the wrong I did\"; the Vrataratnakara scan reads शोध्वा, which seems to be the same word misprinted.",
+   "lists": [
+    "grantha-print-somavati"
    ],
    "verse": "",
    "in": "उत्तराङ्ग-पूजा"

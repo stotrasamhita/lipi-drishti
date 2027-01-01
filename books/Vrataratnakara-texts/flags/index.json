@@ -45,6 +45,16 @@
    "about": "The pūjā and the kathā were read on 2027-01-01 against the Ṛṣi-pañcamī chapter of the Grantha Vrata Chudamani, a second printed edition, and against a scan of the Vrataratnakara. These are places where the other print has better sense or metre. Mostly safe; plain variants between the editions were left out."
   },
   {
+   "id": "grantha-print-somavati-unsure",
+   "title": "Grantha print: Somavatī-amāvāsyā, perhaps variants",
+   "about": "From the same reading. Here the Grantha print looks better, but the present reading may be the Vrataratnakara's own or your choice. Check the print before accepting."
+  },
+  {
+   "id": "grantha-print-somavati",
+   "title": "Grantha print: Somavatī-amāvāsyā, likely slips",
+   "about": "The Aśvattha pūjā and the kathā were read on 2027-01-02 against the Somavatī-amāvāsyā chapter of the Grantha Vrata Chudamani, a second printed edition, and looked up in a machine reading of the Vrataratnakara. Here the present reading has poor sense, grammar or metre. Most of these seem to be misprints of the Vrataratnakara itself. Mostly safe; plain variants between the editions were left out."
+  },
+  {
    "id": "G1-1",
    "title": "Clear slips: fix proposed",
    "about": ""
@@ -91,11 +101,11 @@
  "volumes": [
   {
    "vol": 1,
-   "flags": 134
+   "flags": 162
   },
   {
    "vol": 2,
-   "flags": 237
+   "flags": 241
   }
  ],
  "outline": [

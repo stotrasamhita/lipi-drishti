@@ -1,0 +1,240 @@
+{
+ "schema": "lipi-drishti/decisions@1",
+ "book": "ValmikiRamayanam-GitaPress",
+ "items": {
+  "1.01.026.b34.x37805ea6": {
+   "at": "2027-01-01T17:21:47.616Z",
+   "flag": "37805ea6",
+   "kind": "flag",
+   "status": "ok",
+   "chapter": "1.01.026",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "1.01.059.b9.x25bbb90a": {
+   "at": "2027-01-01T17:16:31.279Z",
+   "flag": "25bbb90a",
+   "kind": "flag",
+   "status": "ok",
+   "chapter": "1.01.059",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "2.01.003.b24.xab04bd75": {
+   "at": "2027-01-01T17:16:44.600Z",
+   "flag": "ab04bd75",
+   "kind": "flag",
+   "status": "ok",
+   "chapter": "2.01.003",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "2.01.005.b24.x040b998e": {
+   "at": "2027-01-01T17:16:49.678Z",
+   "flag": "040b998e",
+   "kind": "flag",
+   "status": "ok",
+   "chapter": "2.01.005",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "2.01.014.b18": {
+   "at": "2027-01-01T17:17:40.943Z",
+   "new": "```verse sa\nन शक्तोऽद्यास्म्यहं द्रष्टुं दृष्ट्वा पूर्वं तथामुखम्\nहतहर्षं तथाऽनन्दं पुनर्जनमवाङ्मुखम्\n```",
+   "old": "```verse sa\nन शक्तोऽद्यास्म्यहं द्रष्टुं दृष्ट्वा पूर्वं तथामुखम्\nहतहर्षं तथानन्दं पुनर्जनमवाङ्मुखम्\n```",
+   "kind": "text",
+   "note": "",
+   "block": 18,
+   "status": "fix",
+   "chapter": "2.01.014",
+   "who": "karthikraman"
+  },
+  "2.01.014.b18.x4b4b07f0": {
+   "at": "2027-01-01T17:17:40.943Z",
+   "flag": "4b4b07f0",
+   "kind": "flag",
+   "status": "used",
+   "chapter": "2.01.014",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "2.01.032.b43.x1e5e2b0a": {
+   "at": "2027-01-01T17:18:10.068Z",
+   "flag": "1e5e2b0a",
+   "kind": "flag",
+   "status": "ok",
+   "chapter": "2.01.032",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "2.01.036.b14": {
+   "at": "2027-01-01T17:18:23.493Z",
+   "new": "```verse sa\nवहन्तं किं तुदसि मां नियुज्य धुरि माऽऽहिते\nअनार्ये कृत्यमारब्धं किं न पूर्वमुपारुधः\n```",
+   "old": "```verse sa\nवहन्तं किं तुदसि मां नियुज्य धुरि माहिते\nअनार्ये कृत्यमारब्धं किं न पूर्वमुपारुधः\n```",
+   "kind": "text",
+   "note": "",
+   "block": 14,
+   "status": "fix",
+   "chapter": "2.01.036",
+   "who": "karthikraman"
+  },
+  "2.01.036.b14.x7acc5834": {
+   "at": "2027-01-01T17:18:23.493Z",
+   "flag": "7acc5834",
+   "kind": "flag",
+   "status": "used",
+   "chapter": "2.01.036",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "2.01.074.b13.xba5862c0": {
+   "at": "2027-01-01T17:18:41.186Z",
+   "flag": "ba5862c0",
+   "kind": "flag",
+   "status": "ok",
+   "chapter": "2.01.074",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "2.01.082.b8.x3f8fe841": {
+   "at": "2027-01-01T17:18:57.380Z",
+   "flag": "3f8fe841",
+   "kind": "flag",
+   "status": "ok",
+   "chapter": "2.01.082",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "2.01.116.b21.x7d10f36e": {
+   "at": "2027-01-01T17:19:04.326Z",
+   "flag": "7d10f36e",
+   "kind": "flag",
+   "status": "ok",
+   "chapter": "2.01.116",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "2.01.118.b48.xae7759de": {
+   "at": "2027-01-01T17:19:09.238Z",
+   "flag": "ae7759de",
+   "kind": "flag",
+   "status": "ok",
+   "chapter": "2.01.118",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "4.01.065.b16.x059e65c3": {
+   "at": "2027-01-01T17:19:22.956Z",
+   "flag": "059e65c3",
+   "kind": "flag",
+   "status": "ok",
+   "chapter": "4.01.065",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "5.01.007.b12": {
+   "at": "2027-01-01T17:19:36.254Z",
+   "new": "```verse sa\nकृताश्च वैदूर्यमया विहङ्गा\nरूप्यप्रवालैश्च तथा विहङ्गाः\nचित्राश्च नानावसुभिर्भुजङ्गा\nजात्याऽनुरूपास्तुरगाः शुभाङ्गाः\n```",
+   "old": "```verse sa\nकृताश्च वैदूर्यमया विहङ्गा\nरूप्यप्रवालैश्च तथा विहङ्गाः\nचित्राश्च नानावसुभिर्भुजङ्गा\nजात्यानुरूपास्तुरगाः शुभाङ्गाः\n```",
+   "kind": "text",
+   "note": "",
+   "block": 12,
+   "status": "fix",
+   "chapter": "5.01.007",
+   "who": "karthikraman"
+  },
+  "5.01.007.b12.x297c3575": {
+   "at": "2027-01-01T17:19:36.254Z",
+   "flag": "297c3575",
+   "kind": "flag",
+   "status": "used",
+   "chapter": "5.01.007",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "5.01.027.b1.x95b1c679": {
+   "at": "2027-01-01T17:20:12.511Z",
+   "flag": "95b1c679",
+   "kind": "flag",
+   "status": "ok",
+   "chapter": "5.01.027",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "5.01.038.b19": {
+   "at": "2027-01-01T17:20:22.471Z",
+   "new": "```verse sa\nततः श्रान्ताऽहमुत्सङ्गमासीनस्य तवाऽऽविशम्\nक्रुध्यन्तीव प्रहृष्टेन त्वयाऽहं परिसान्त्विता\n```",
+   "old": "```verse sa\nततः श्रान्ताऽहमुत्सङ्गमासीनस्य तवाविशम्\nक्रुध्यन्तीव प्रहृष्टेन त्वयाऽहं परिसान्त्विता\n```",
+   "kind": "text",
+   "note": "",
+   "block": 19,
+   "status": "fix",
+   "chapter": "5.01.038",
+   "who": "karthikraman"
+  },
+  "5.01.038.b19.x6e30108e": {
+   "at": "2027-01-01T17:20:22.471Z",
+   "flag": "6e30108e",
+   "kind": "flag",
+   "status": "used",
+   "chapter": "5.01.038",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "5.01.057.b41.xb362a068": {
+   "at": "2027-01-01T17:20:31.006Z",
+   "flag": "b362a068",
+   "kind": "flag",
+   "status": "ok",
+   "chapter": "5.01.057",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "6.01.067.b23.x8a6797c8": {
+   "at": "2027-01-01T17:21:52.333Z",
+   "flag": "8a6797c8",
+   "kind": "flag",
+   "status": "ok",
+   "chapter": "6.01.067",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "6.01.067.b47.x0904e36a": {
+   "at": "2027-01-01T17:21:53.736Z",
+   "flag": "0904e36a",
+   "kind": "flag",
+   "status": "ok",
+   "chapter": "6.01.067",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "6.01.111.b66.xbb276071": {
+   "at": "2027-01-01T17:22:06.014Z",
+   "flag": "bb276071",
+   "kind": "flag",
+   "status": "ok",
+   "chapter": "6.01.111",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "7.01.078.b47.x19c9822b": {
+   "at": "2027-01-01T17:21:16.519Z",
+   "flag": "19c9822b",
+   "kind": "flag",
+   "status": "ok",
+   "chapter": "7.01.078",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  },
+  "7.01.080.b26.x6e49f8b2": {
+   "at": "2027-01-01T17:21:20.142Z",
+   "flag": "6e49f8b2",
+   "kind": "flag",
+   "status": "ok",
+   "chapter": "7.01.080",
+   "flagkind": "sandhi",
+   "who": "karthikraman"
+  }
+ },
+ "auto_declined": []
+}

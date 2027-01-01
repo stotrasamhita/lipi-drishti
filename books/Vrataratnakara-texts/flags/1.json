@@ -15,6 +15,19 @@
    "in": "सोमवती-अमावास्या-व्रत-कथा"
   },
   {
+   "id": "64ce4a54",
+   "key": "1.01.001.b7",
+   "kind": "question",
+   "old": "स्यान् मृतेन सुगतिः",
+   "new": "स्यान् मृते न सुगतिः",
+   "why": "The Grantha Vrata Chudamani (p. 287 of the scan) has मृते न; \"living there is disgust, and in death no good end\" needs the two words, as in the first half (जीवितेऽपि).",
+   "lists": [
+    "grantha-print-somavati"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
    "id": "d62e4f23",
    "key": "1.01.001.b7",
    "kind": "word",
@@ -85,6 +98,19 @@
    "in": "सोमवती-अमावास्या-व्रत-कथा"
   },
   {
+   "id": "c1c77acc",
+   "key": "1.01.001.b21",
+   "kind": "question",
+   "old": "सौधसन्धैर्विराजिता",
+   "new": "सौधसङ्घैर्विराजिता",
+   "why": "The Grantha Vrata Chudamani (p. 287 of the scan) has सौधसङ्घैः, \"with rows of mansions\"; सन्धैः gives no sense.",
+   "lists": [
+    "grantha-print-somavati"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
    "id": "dc31c4bd",
    "key": "1.01.001.b22",
    "kind": "word",
@@ -108,6 +134,19 @@
    "row": "G1-70",
    "lists": [
     "G1-5"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
+   "id": "a2d96ae0",
+   "key": "1.01.001.b27",
+   "kind": "question",
+   "old": "चासीदनुरूपप्रियार्थिना",
+   "new": "चासीदनुरूपप्रियार्थिनी",
+   "why": "The Grantha Vrata Chudamani (p. 287 of the scan) has प्रियार्थिनी; the word describes the girl, so it must be feminine.",
+   "lists": [
+    "grantha-print-somavati"
    ],
    "verse": "",
    "in": "सोमवती-अमावास्या-व्रत-कथा"
@@ -163,6 +202,19 @@
    "row": "G1-72",
    "lists": [
     "G1-5"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
+   "id": "2df09dc9",
+   "key": "1.01.001.b33",
+   "kind": "question",
+   "old": "करे वृत्वा समाययौ",
+   "new": "करे धृत्वा समाययौ",
+   "why": "\"Took her daughter by the hand\" is करे धृत्वा; the Grantha print is worn at this word, so this rests on the sense.",
+   "lists": [
+    "grantha-print-somavati"
    ],
    "verse": "",
    "in": "सोमवती-अमावास्या-व्रत-कथा"
@@ -280,6 +332,19 @@
    "in": "सोमवती-अमावास्या-व्रत-कथा"
   },
   {
+   "id": "60bd7c81",
+   "key": "1.01.001.b50",
+   "kind": "question",
+   "old": "यस्या आगमनमात्रेण",
+   "new": "यस्याऽऽगमनमात्रेण",
+   "why": "The Grantha Vrata Chudamani (p. 288 of the scan) has यस्यागमनमात्रेण; the pāda has one syllable too many now. You kept यस्या आगमन- when the metre was asked about in round G1 (row 21), so answer no if that was on purpose.",
+   "lists": [
+    "grantha-print-somavati-unsure"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
    "id": "75c77cba",
    "key": "1.01.001.b53",
    "kind": "word",
@@ -303,6 +368,32 @@
    "row": "G1-22",
    "lists": [
     "G1-3"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
+   "id": "96d86e59",
+   "key": "1.01.001.b58",
+   "kind": "question",
+   "old": "यातुं देशान्तरं मातर्दुष्करं प्रख्यापयसि",
+   "new": "यात देशान्तरं पुत्राः प्रख्यापयसि दुर्गमम्",
+   "why": "The Grantha Vrata Chudamani (p. 289 of the scan) has यात देशान्तरं पुत्राः प्रख्यापयसि दुर्गमम् (\"go, sons, to another land, you say, hard to reach\"), which scans; the present second pāda does not.",
+   "lists": [
+    "grantha-print-somavati-unsure"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
+   "id": "34fbe072",
+   "key": "1.01.001.b59",
+   "kind": "question",
+   "old": "अत्र दुस्तरो हि सिन्धुः",
+   "new": "अन्तरे दुस्तरः सिन्धुः",
+   "why": "The Grantha Vrata Chudamani (p. 289 of the scan) has अन्तरे दुस्तरः सिन्धुः (ending misprinted), \"in between is an ocean hard to cross\", which scans; the present pāda does not.",
+   "lists": [
+    "grantha-print-somavati-unsure"
    ],
    "verse": "",
    "in": "सोमवती-अमावास्या-व्रत-कथा"
@@ -350,6 +441,19 @@
    "in": "सोमवती-अमावास्या-व्रत-कथा"
   },
   {
+   "id": "e2b75df9",
+   "key": "1.01.001.b74",
+   "kind": "question",
+   "old": "करुणाहृष्टचेतसः",
+   "new": "करुणाहृष्टचेतनः",
+   "why": "The word describes the vulture, so it must be nominative singular; The Grantha Vrata Chudamani (p. 289 of the scan) has करुणाभृतचेतनः.",
+   "lists": [
+    "grantha-print-somavati"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
    "id": "ff684b35",
    "key": "1.01.001.b78",
    "kind": "word",
@@ -373,6 +477,32 @@
    "row": "G1-84",
    "lists": [
     "G1-5"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
+   "id": "05535569",
+   "key": "1.01.001.b82",
+   "kind": "question",
+   "old": "संसृज्याङ्कणमण्डलम्",
+   "new": "संमृज्याङ्कणमण्डलम्",
+   "why": "The Grantha Vrata Chudamani (p. 290 of the scan) has सम्मृज्य, \"having swept the yard\"; the next verses call it मार्जनम्.",
+   "lists": [
+    "grantha-print-somavati"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
+   "id": "1f162561",
+   "key": "1.01.001.b85",
+   "kind": "question",
+   "old": "एकैवाथ जगदुस्सर्वाः",
+   "new": "एकधैवाथ जगदुस्सर्वाः",
+   "why": "The Grantha Vrata Chudamani (p. 290 of the scan) has एकधैवाथ, and the Vrataratnakara scan also has three letters here (read by machine as एकथैवाथ). \"They all said with one voice\"; this gives the missing syllable asked about in the metre question on कृत्यमिदं हि नः.",
+   "lists": [
+    "grantha-print-somavati"
    ],
    "verse": "",
    "in": "सोमवती-अमावास्या-व्रत-कथा"
@@ -428,6 +558,19 @@
    "row": "G1-88",
    "lists": [
     "G1-5"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
+   "id": "c467cd4e",
+   "key": "1.01.001.b93",
+   "kind": "question",
+   "old": "सह स्वस्रा पापकर्म करोमि",
+   "new": "सह स्वस्रा दासकर्म करोमि",
+   "why": "The Grantha Vrata Chudamani (p. 290 of the scan) has दासकर्म or वासकर्म (the first letter is unclear); \"I do a servant's work with my sister\" suits the sweeping better than \"I do a sin\". The Vrataratnakara scan has पापकर्म.",
+   "lists": [
+    "grantha-print-somavati-unsure"
    ],
    "verse": "",
    "in": "सोमवती-अमावास्या-व्रत-कथा"
@@ -559,6 +702,19 @@
    "in": "सोमवती-अमावास्या-व्रत-कथा"
   },
   {
+   "id": "d15353f9",
+   "key": "1.01.001.b119",
+   "kind": "question",
+   "old": "सङ्के यास्याम्यहं",
+   "new": "सङ्गे यास्याम्यहं",
+   "why": "The Grantha Vrata Chudamani (p. 291 of the scan) has सङ्गे, \"I will go in your company\"; सङ्के is not a word.",
+   "lists": [
+    "grantha-print-somavati"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
    "id": "ac9ab37e",
    "key": "1.01.001.b121",
    "kind": "word",
@@ -587,6 +743,32 @@
    "in": "सोमवती-अमावास्या-व्रत-कथा"
   },
   {
+   "id": "01f39c4c",
+   "key": "1.01.001.b122",
+   "kind": "question",
+   "old": "शर्करामिः प्रदक्षिणान्",
+   "new": "शर्कराभिः प्रदक्षिणान्",
+   "why": "A typing slip: both the Grantha Vrata Chudamani (p. 291 of the scan) and the scanned Vrataratnakara have शर्कराभिः.",
+   "lists": [
+    "grantha-print-somavati"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
+   "id": "3dc48327",
+   "key": "1.01.001.b125",
+   "kind": "question",
+   "old": "यदा प्रदक्षिणशतं कृतं",
+   "new": "यदा प्रदक्षिणं कर्तुं कृतं",
+   "why": "The Grantha Vrata Chudamani (p. 291 of the scan) has यदा प्रदक्षिणं कर्तुं कृतं शर्करहस्तया, which scans; the present first pāda does not, though its sense is easier and the Vrataratnakara scan has it.",
+   "lists": [
+    "grantha-print-somavati-unsure"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
    "id": "fdb14c44",
    "key": "1.01.001.b125",
    "kind": "meter",
@@ -596,6 +778,32 @@
    "row": "G1-24",
    "lists": [
     "G1-3"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
+   "id": "8c2e2d7c",
+   "key": "1.01.001.b133",
+   "kind": "question",
+   "old": "हृद्याजामातृपुत्रकाः",
+   "new": "ह्यद्य जामातृपुत्रकाः",
+   "why": "The Grantha Vrata Chudamani (p. 292 of the scan) has अद्य जामातृपुत्रकाः, \"today the son-in-law and the sons have come to life\"; हृद्या looks like ह्यद्य misread.",
+   "lists": [
+    "grantha-print-somavati"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
+   "id": "0b61408f",
+   "key": "1.01.001.b138",
+   "kind": "question",
+   "old": "को विधिर्वेद विस्तरात्",
+   "new": "को विधिर्वद विस्तरात्",
+   "why": "The Grantha Vrata Chudamani (p. 292 of the scan) has वद; Yudhiṣṭhira asks \"what is the rite? Tell me in full\".",
+   "lists": [
+    "grantha-print-somavati"
    ],
    "verse": "",
    "in": "सोमवती-अमावास्या-व्रत-कथा"
@@ -615,6 +823,19 @@
    "in": "सोमवती-अमावास्या-व्रत-कथा"
   },
   {
+   "id": "ed357544",
+   "key": "1.01.001.b145",
+   "kind": "question",
+   "old": "भगवान् हरः",
+   "new": "भगवान् हरिः",
+   "why": "The Grantha Vrata Chudamani (p. 292 of the scan) has हरिः; the verse before speaks of Aśvattha-nārāyaṇa. The Vrataratnakara scan has हरः, so this may be a true variant.",
+   "lists": [
+    "grantha-print-somavati-unsure"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
    "id": "0afc4b7d",
    "key": "1.01.001.b146",
    "kind": "word",
@@ -629,6 +850,19 @@
    "in": "सोमवती-अमावास्या-व्रत-कथा"
   },
   {
+   "id": "5e4d4190",
+   "key": "1.01.001.b146",
+   "kind": "question",
+   "old": "त्वयारात्तेऽग्निरस्तु ते",
+   "new": "त्वारात्ते अग्निरस्त्विति",
+   "why": "The Grantha Vrata Chudamani (p. 292 of the scan) has त्वारात्ते अग्निरस्त्विति, and the Vrataratnakara scan also begins त्वारात्ते अग्निरस्तु; the mantra is आरात्ते अग्निरस्तु, and the line only names its first words.",
+   "lists": [
+    "grantha-print-somavati-unsure"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
    "id": "e6cebbff",
    "key": "1.01.001.b146",
    "kind": "word",
@@ -638,6 +872,19 @@
    "row": "G1-100",
    "lists": [
     "G1-5"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
+   "id": "7e597f8c",
+   "key": "1.01.001.b147",
+   "kind": "question",
+   "old": "ब्रह्मज्ञानमिति ह्यपि",
+   "new": "ब्रह्मजज्ञानमित्यपि",
+   "why": "The mantra meant is ब्रह्म जज्ञानं प्रथमं पुरस्तात् (Taittirīya Saṃhitā 4.2.8); the Vrataratnakara scan has इत्यपि, and the Grantha print (p. 292 of the scan) too, though it is worn here.",
+   "lists": [
+    "grantha-print-somavati"
    ],
    "verse": "",
    "in": "सोमवती-अमावास्या-व्रत-कथा"
@@ -671,6 +918,19 @@
    "in": "सोमवती-अमावास्या-व्रत-कथा"
   },
   {
+   "id": "39827d37",
+   "key": "1.01.001.b151",
+   "kind": "question",
+   "old": "प्राणिसञ्जीवकं स्वामिन्",
+   "new": "प्राणिसञ्जीवक स्वामिन्",
+   "why": "The Grantha Vrata Chudamani (p. 293 of the scan) has प्राणिसञ्जीवक; the whole line calls upon the tree, so the vocative.",
+   "lists": [
+    "grantha-print-somavati"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
    "id": "921679d9",
    "key": "1.01.001.b153",
    "kind": "word",
@@ -685,6 +945,45 @@
    "in": "सोमवती-अमावास्या-व्रत-कथा"
   },
   {
+   "id": "677c0ad5",
+   "key": "1.01.001.b153",
+   "kind": "question",
+   "old": "रौप्यैर्हारकैर्मणिभिस्तथा",
+   "new": "रौप्यैर्हीरकैर्मणिभिस्तथा",
+   "why": "The Grantha Vrata Chudamani (p. 293 of the scan) has हीरकैः, \"diamonds\", among pearls, gold, silver and gems.",
+   "lists": [
+    "grantha-print-somavati"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
+   "id": "2f7db8b9",
+   "key": "1.01.001.b153",
+   "kind": "question",
+   "old": "कांस्यपात्रैस्तानपात्रैर्",
+   "new": "कांस्यपात्रैस्ताम्रपात्रैर्",
+   "why": "The Grantha Vrata Chudamani (p. 293 of the scan) has ताम्रपात्रैः, \"copper vessels\", after the bronze ones; तान gives no sense.",
+   "lists": [
+    "grantha-print-somavati"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
+   "id": "b1df9a94",
+   "key": "1.01.001.b154",
+   "kind": "question",
+   "old": "भ्रमणं कार्यं यावदष्टोत्तरं शतम्",
+   "new": "भ्रमणं कार्यं यावत्प्रक्रमणं भवेत्। तावत्प्रदक्षिणं कार्यं यावदष्टोत्तरं शतम्",
+   "why": "The Grantha Vrata Chudamani (p. 293 of the scan) has two more pādas here; the eye could have slipped from one यावत् to the next. The Vrataratnakara scan does not have them, so they may be an addition; if accepted, the verse needs to be set as three lines.",
+   "lists": [
+    "grantha-print-somavati-unsure"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
    "id": "487b9e9c",
    "key": "1.01.001.b154",
    "kind": "word",
@@ -694,6 +993,19 @@
    "row": "G1-103",
    "lists": [
     "G1-5"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
+   "id": "6a3599bc",
+   "key": "1.01.001.b154",
+   "kind": "question",
+   "old": "यद्द्रव्यमर्पयेद्द्विजवे",
+   "new": "यद्द्रव्यमर्पयेद्गुरवे",
+   "why": "The Grantha Vrata Chudamani (p. 293 of the scan) has गुरवे (with its र dropped); द्विजवे is not a form of द्विज.",
+   "lists": [
+    "grantha-print-somavati"
    ],
    "verse": "",
    "in": "सोमवती-अमावास्या-व्रत-कथा"
@@ -755,6 +1067,19 @@
    "in": "सोमवती-अमावास्या-व्रत-कथा"
   },
   {
+   "id": "0af03b41",
+   "key": "1.01.001.b166",
+   "kind": "question",
+   "old": "माषद्वयफलावधि",
+   "new": "माषद्वयपलावधि",
+   "why": "The Grantha Vrata Chudamani (p. 294 of the scan) has पलावधि; the weight of the gold image, \"from two māṣas up to a pala\".",
+   "lists": [
+    "grantha-print-somavati"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
    "id": "b75ae5da",
    "key": "1.01.001.b166",
    "kind": "word",
@@ -764,6 +1089,19 @@
    "row": "G1-106",
    "lists": [
     "G1-5"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
+   "id": "b3ebcc61",
+   "key": "1.01.001.b168",
+   "kind": "question",
+   "old": "दीपैश्च परितः स्थितः",
+   "new": "दीपैश्च परितः स्थितैः",
+   "why": "The Grantha Vrata Chudamani (p. 294 of the scan) has स्थितैः; the word goes with दीपैः, \"with lamps set all round\".",
+   "lists": [
+    "grantha-print-somavati"
    ],
    "verse": "",
    "in": "सोमवती-अमावास्या-व्रत-कथा"
@@ -797,6 +1135,19 @@
    "in": "सोमवती-अमावास्या-व्रत-कथा"
   },
   {
+   "id": "bda5132a",
+   "key": "1.01.001.b170",
+   "kind": "question",
+   "old": "इदं विष्णविति",
+   "new": "इदं विष्ण्विति",
+   "why": "विष्णु + इति is विष्ण्विति; the pāda also has one syllable too many now.",
+   "lists": [
+    "grantha-print-somavati"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
    "id": "e2386e81",
    "key": "1.01.001.b170",
    "kind": "meter",
@@ -820,6 +1171,19 @@
    "row": "G1-108",
    "lists": [
     "G1-5"
+   ],
+   "verse": "",
+   "in": "सोमवती-अमावास्या-व्रत-कथा"
+  },
+  {
+   "id": "9ee55336",
+   "key": "1.01.001.b171",
+   "kind": "question",
+   "old": "मूर्तित्रयात्मकाश्वत्थवृक्षं पूर्णाहुतिं",
+   "new": "मूर्तित्रयात्मकाश्वत्थं हुत्वा पूर्णाहुतिं",
+   "why": "The Grantha Vrata Chudamani (p. 294 of the scan) has अश्वत्थं हुत्वा पूर्णाहुतिं चरेत्, which gives the accusative a verb; the Vrataratnakara scan has वृक्षं.",
+   "lists": [
+    "grantha-print-somavati-unsure"
    ],
    "verse": "",
    "in": "सोमवती-अमावास्या-व्रत-कथा"
