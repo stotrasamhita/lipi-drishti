@@ -58,11 +58,11 @@ A note keeps its id while its verse, kind, `old` and `new` stay the same. Leave 
 
 ## To take the corrections into the text
 
-They go by themselves, once a day: the workflow `Apply corrections` in the text's own repository runs `itihaasa-styles/apply_corrections.py`,
+They go by themselves, once a day: the workflow `Apply corrections` in the text's own repository runs `stotra-utils/apply_corrections.py`,
 writes the edits, makes the files that depend on them, and pushes. "Run workflow" on its page does it at once. By hand, in a clone of the text:
 
 ```bash
-python3 ../itihaasa-styles/apply_corrections.py
+python3 ../stotra-utils/apply_corrections.py
 ```
 
 It shows every change; `--write` makes them. What it will not do by itself, it lists:
