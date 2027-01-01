@@ -115,7 +115,8 @@ lipi sections books/mybook
 ```
 
 The first run drafts `sections.json` from the book's numbered headings (`४१०. आदित्यहृदयम् ।`), repairs a misread
-number from its place in the run, leaves out leaves scanned twice, and lists numbers it could not find. Later runs
+number from its place in the run, leaves out leaves scanned twice, and lists numbers it could not find. In a book of
+chapters it goes by the chapter headings (`अथ विंशोऽध्यायः ।`), numbered from their colophons (`… विंशोऽध्यायः ॥ २० ॥`). Later runs
 list the sections with what is left to decide in each. The review page then has a menu of sections: with one chosen,
 the counts, `Space`, `j`/`k` and `[`/`]` stay inside it, and `&section=410` in the address opens it directly.
 **sections…** beside the menu opens `sections.html`, where a click on the scan moves the beginning or end of a section, and
