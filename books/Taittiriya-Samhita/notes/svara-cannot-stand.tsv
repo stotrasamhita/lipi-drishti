@@ -1,0 +1,11 @@
+#title: Svaras that break the writing rules
+#about: Places where the marks cannot be read as an accent, e.g. two ॒ or two ॑ in a row. Found by a rule check over the whole Saṃhitā. Nearly all are typing slips; the proposals rest on the rules and on parallels.
+verse	kind	old	new	why
+6-3-4-9	svara	स्व॒रुमय॑ज्ञवेशसाय	स्वरु॒मय॑ज्ञवेशसाय	Two ॒ in a row after an udātta, which the writing rules do not allow. The mark seems to have slipped one syllable.
+7-2-7-5	svara	न॒ वर्\mbox{}ष॑ति	न वर्\mbox{}ष॑ति	Two ॒ in a row; न is udātta here and should have no mark.
+7-2-8-3	svara	न्नै॑न्द्र॒वा॒य॒वो	न्नैन्द्रवाय॒वो	The ॑ on न्नै has nothing to cause it. With the end of the last pañcāśat the words are पञ्चमेऽह॑न्नैन्द्रवायवो; compare चतु॒र्थेऽह॑न्नाग्रय॒णो in 7.2.8. Related to the open question of how a pañcāśat edge is marked.
+7-2-9-3	svara	प्र॒जाप॑तिर्वा ए॒ष	प्र॒जाप॑ति॒र्वा ए॒ष	ति stands before the udātta वा, so it needs ॒; seven parallels have it.
+7-3-13-1	svara	भ॑वं᳚ त्वा प्र॒जा	भ॑व॒न्त्वा प्र॒जा	The marks cannot be read as they stand. भवन्तु + आ looks meant, so the letters may be wrong too. The proposal is a guess.
+7-3-14-1	svara	पितॄन्राज्ञा॑	पि॒तॄन्राज्ञा॑	पि stands before an udātta and has no ॒.
+7-4-5-4	svara	ऐ॑षां᳚	ऐषां᳚	Two svaritas in a row; the first has nothing to cause it.
+7-5-1-1	svara	कामे॑न॑ तासां॒	कामे॑न॒ तासां॒	Two svaritas in a row; the second should be ॒.
