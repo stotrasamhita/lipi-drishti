@@ -1,0 +1,4 @@
+#title: Saṃhitā vowel shorter than the pada, or ऽ missing
+#about: The text rebuilt from the pada has a long vowel or a ऽ where the saṃhitā has a short vowel or none. Rare, and the most suspicious of the pada comparisons: earlier fixes of this kind were सू॒नुस्तन॑यो and माऽꣳह॑सस्. Kāṇḍas 1 to 6.3.4 only.
+verse	kind	old	new	why
+5.7.5.3	pada	तदि॒यम॑भव॒त्तं वि॒श्वक॑र्माब्रवी॒दुप॒ त्वाऽऽऽया॒नीति॒		Rebuilt from the pada the text has ऽ where the saṃhitā has nothing (…विश्वकर्माऽब्रवीदुपत्… against …विश्वकर्माब्रवीदुपत्…). No proposal.

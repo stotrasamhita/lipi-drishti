@@ -1,0 +1,6 @@
+#title: Svaras that break the writing rules
+#about: An independent svarita (॑ or ᳚) straight after an anudātta, or at the start of a sentence, where the syllable has no य/व glide and no vowel contraction to cause it. Found by a rule check over the whole Brāhmaṇa; the same check finds nothing wrong in the Saṃhitā. Nearly all should be typing slips.
+verse	kind	old	new	why
+3.7.4.6	svara	दी॒दा॑य		॑ on दा straight after an anudātta has nothing to cause it; perhaps दी॒दाय॑. No sure proposal.
+3.8.2.3	svara	कु॑च॒रो॑		॑ on रो straight after an anudātta has nothing to cause it. No sure proposal.
+3.9.23.2	svara	अ॑श्वस्य॒	अश्व॑स्य॒	A sentence cannot begin with ॑; 30 other places have अश्व॑स्य.

@@ -1,0 +1,134 @@
+#title: Letters differ from the pada
+#about: The text rebuilt from the pada has other letters here. Found by comparing the saṃhitā with its pada, letter by letter, for kāṇḍas 1 to 6.3.4. The saṃhitā is usually right and the pada sandhi too simple; a few are real slips.
+verse	kind	old	new	why
+1.1.9.3	pada	पृथि॒वीं जी॒रदा॑नु॒र्यामैर॑यं च॒न्द्रम॑सि		Rebuilt from the pada the text has ꣴश् where the saṃhitā has ं (…उर्यामैरयꣴश्चन्द्रमसि… against …उर्यामैरयंचन्द्रमसि…). No proposal.
+1.2.6.1	pada	ते अ॒ꣳ॒शुः पृ॑च्यतां॒		Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…अꣳशुनातेऽꣳशुःपृच्यत्… against …अꣳशुनातेअꣳशुःपृच्यत्…). No proposal.
+1.2.11.1	pada	सोम सु॒त्याम॑शी॒येष्टा॒ रायः॒		Rebuilt from the pada the text has ऐ where the saṃhitā has ए (…सुत्यामशीयैष्टोरायःप्र्… against …सुत्यामशीयेष्टारायःप्र्…). No proposal.
+1.2.11.1	pada	सोम सु॒त्याम॑शी॒येष्टा॒ रायः॒		Rebuilt from the pada the text has ओ where the saṃhitā has आ (…यामशीयैष्टोरायःप्रेषे… against …यामशीयेष्टारायःप्रेषे…). No proposal.
+1.2.14.1	pada	दू॒रे अ॒घशꣳ॑सो॒~-		Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…अःयोनोदूरेऽघशꣳसोयोऽ… against …अःयोनोदूरेअघशꣳसोयोअ…). No proposal.
+1.2.14.3	pada	द्यौ᳚त्॥ सेद॑ग्ने अस्तु		Rebuilt from the pada the text has अइ where the saṃhitā has ए (…रोऽभिद्यौत्सइदग्नेऽस्तुस्… against …रोअभिद्यौत्सेदग्नेअस्तुस्…). No proposal.
+1.2.14.6	pada	सत्यतातेऽनुष्ठु॒या कृ॑णुह्यह्रयाण॥ अ॒या ते॑		Rebuilt from the pada the text has आ where the saṃhitā has अअ (…उह्यह्रयाणायातेऽग्नेस… against …उह्यह्रयाणअयातेअग्नेस…). No proposal.
+1.2.14.6	pada	मि॑त्रमहो अव॒द्यात्॥ र॒क्षो॒हणं॑		Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…ओमित्रमहोऽवद्यात्रक्ष्… against …ओमित्रमहोअवद्यात्रक्ष्…). No proposal.
+1.3.2.2	pada	परि॑ स्तृणामि वैष्ण॒वी		Rebuilt from the pada the text has ष्ट् where the saṃhitā has स्त् (…गहनौपरिष्टृणामिवैष्ण… against …गहनौपरिस्तृणामिवैष्ण…). No proposal.
+1.3.7.2	pada	दे॒वानां᳚ मिथु॒याक॑र्भाग॒धेयम्᳚॥		Rebuilt from the pada the text has ओ where the saṃhitā has अर् (…नांमिथुयाकोभागधेयम्… against …नांमिथुयाकर्भागधेयम्…). No proposal.
+1.3.8.2	pada	दे॒वाꣳ ऊ᳚ड्ढ्वꣳ शु॒द्धा		Rebuilt from the pada the text has nothing where the saṃhitā has ड् (…ऊयंदेवानूढ्वꣳशुद्धाव्… against …ऊयंदेवाꣳऊड्ढ्वꣳशुद्धाव्…). No proposal.
+1.3.10.1	pada	बो॑भुव॒द्देव॑ त्वष्ट॒र्भूरि॑ ते॒		Rebuilt from the pada the text has ओ where the saṃhitā has अर् (…द्देवत्वष्टोभूरितेसꣳस्… against …द्देवत्वष्टर्भूरितेसꣳस्…). No proposal.
+1.3.14.4	pada	भर्वन्न्॑॥ आयु॑ष्टे वि॒श्वतो॑		Rebuilt from the pada the text has स्त् where the saṃhitā has ष्ट् (…भर्वन्नायुस्तेविश्वतोद… against …भर्वन्नायुष्टेविश्वतोद…). No proposal.
+1.4.24.1	pada	सवितः पा॒युभि॒ष्ट्वꣳ शि॒वेभि॑र॒द्य		Rebuilt from the pada the text has स्त् where the saṃhitā has ष्ट् (…इतःपायुभिस्त्वꣳशिवेभिर्… against …इतःपायुभिष्ट्वꣳशिवेभिर्…). No proposal.
+1.4.27.1	pada	त इन्दो इन्द्रि॒याव॑तः॒		Rebuilt from the pada the text has अव् where the saṃhitā has ओ (…तस्यतइन्दविन्द्रियावत्… against …तस्यतइन्दोइन्द्रियावत्…). No proposal.
+1.5.2.2	pada	भव॑ति॒ सैवास्यर्धिः॒ सं		Rebuilt from the pada the text has द् where the saṃhitā has nothing (…तिसैवास्यर्द्धिःसंवाएत्… against …तिसैवास्यर्धिःसंवाएत्…). No proposal.
+1.5.2.2	pada	गृ॒हे वाक् सृ॑ज्यते॒		Rebuilt from the pada the text has ख् where the saṃhitā has क् (…अस्यगृहेवाख्सृज्यतेयोऽ… against …अस्यगृहेवाक्सृज्यतेयोऽ…). No proposal.
+1.5.6.2	pada	दि॒वेदि॑वे॒ दोषा॑वस्तर्धि॒या व॒यम्		Rebuilt from the pada the text has ओ where the saṃhitā has अर् (…वेदोषावस्तोधियावयम्न्… against …वेदोषावस्तर्धियावयम्न्…). No proposal.
+1.5.8.5	pada	परि॑ दधा॒त्यस्क॑न्दा॒याग्ने॑ गृहपत॒		Rebuilt from the pada the text has द् where the saṃhitā has ध् (…ऐतंपरिददात्यस्कन्दा… against …ऐतंपरिदधात्यस्कन्दा…). No proposal.
+1.5.9.6	pada	को दे॒वानह॑रहर्याचिष्य॒तीति॒ तस्मा॒न्नोप॒स्थेयोऽथो॒		Rebuilt from the pada the text has ओ where the saṃhitā has अर् (…एवानहरहोयाचिष्यतीत्… against …एवानहरहर्याचिष्यतीत्…). No proposal.
+1.6.3.1	pada	शी॒र्॒\mbox{}षाणि॑ मृढ्व॒मिड॒ एह्यदि॑त॒		Rebuilt from the pada the text has ड् where the saṃhitā has nothing (…उशीर्षाणिमृड्ढ्वमिडएह्य्… against …उशीर्षाणिमृढ्वमिडएह्य्…). No proposal.
+1.6.5.1	pada	प्र॒जाप॑तेर्वि॒भान्नाम॑ लो॒कस्तस्मिꣴ॑स्त्वा दधामि		Rebuilt from the pada the text has न् where the saṃhitā has ꣴस् (…लोकस्तस्मिन्त्वादधामिस्… against …लोकस्तस्मिꣴस्त्वादधामिस्…). No proposal.
+1.6.8.2	pada	सं भ॑रति य॒ज्ञो		Rebuilt from the pada the text has व् where the saṃhitā has र् (…उधानिसंभवतियज्ञोवै… against …उधानिसंभरतियज्ञोवै…). No proposal.
+1.6.10.5	pada	य॒ज्ञो यज॑मानाय वर्\mbox{}षति॒		Rebuilt from the pada the text has अस् where the saṃhitā has आ (…ज्ञोयजमानस्यवर्षतिस्… against …ज्ञोयजमानायवर्षतिस्…). No proposal.
+1.6.11.3	pada	पुरोवा॒तम॑जनय॒न्नस्तु॒ श्रौष॒डित्य॒ब्भ्रꣳ सम॑प्लावय॒न्॒		Rebuilt from the pada the text has nothing where the saṃhitā has ब् (…श्रौषडित्यभ्रꣳसमप्ल्… against …श्रौषडित्यब्भ्रꣳसमप्ल्…). No proposal.
+1.7.4.6	pada	स॒हस्रं॑ प॒शूना᳚प्नो॒त्याऽस्य॑ प्र॒जायां᳚		Rebuilt from the pada the text has इ where the saṃhitā has य् (…पशूनाप्नोतिआऽस्यप्रजा… against …पशूनाप्नोत्याऽस्यप्रजा…). No proposal.
+1.7.5.1	pada	प्र॒जाप॑तेर्वि॒भान्नाम॑ लो॒कस्तस्मिꣴ॑स्त्वा दधामि		Rebuilt from the pada the text has न् where the saṃhitā has ꣴस् (…लोकस्तस्मिन्त्वादधामिस्… against …लोकस्तस्मिꣴस्त्वादधामिस्…). No proposal.
+1.7.8.4	pada	नि मृ॑ढ्वमि॒यं वः॒		Rebuilt from the pada the text has ड् where the saṃhitā has nothing (…एर्भागेनिमृड्ढ्वमियंव… against …एर्भागेनिमृढ्वमियंव…). No proposal.
+1.7.8.4	pada	स॒न्धाऽभू॒द्यामिन्द्रे॑ण स॒मध॑ध्व॒मजी॑जिपत वनस्पतय॒		Rebuilt from the pada the text has द् where the saṃhitā has nothing (…रेणसमधद्ध्वमजीजिप्… against …रेणसमधध्वमजीजिप्…). No proposal.
+1.7.10.2	pada	अग्ने॒ अच्छा॑ वदे॒ह		Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…अच्छतुअग्नेऽच्छवदेहन्… against …अच्छतुअग्नेअच्छावदेहन्…). No proposal.
+1.7.12.1	pada	योनि॒रिन्द्रा॑य त्वोपया॒मगृ॑हीतोऽस्यफ्सु॒षदं॑ त्वा		Rebuilt from the pada the text has आउ where the saṃhitā has ओ (…रिन्द्रायत्वाउपयामगृही… against …रिन्द्रायत्वोपयामगृही…). No proposal.
+1.7.12.1	pada	योनि॒रिन्द्रा॑य त्वोपया॒मगृ॑हीतोऽसि पृथिवि॒षदं॑		Rebuilt from the pada the text has आउ where the saṃhitā has ओ (…रिन्द्रायत्वाउपयामगृही… against …रिन्द्रायत्वोपयामगृही…). No proposal.
+1.8.3.1	pada	मो षू ण॑		Rebuilt from the pada the text has सु where the saṃhitā has षू (…अजोषसःमोसुणइन्द्रपृथ्… against …अजोषसःमोषूणइन्द्रपृथ्…). No proposal.
+1.8.22.2	pada	बृह॑स्पते॒ अति॒ यद॒र्यो		Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…म्बृहस्पतेऽतियदर्योऽ… against …म्बृहस्पतेअतियदर्योअ…). No proposal.
+2.1.5.4	pada	यश्च॒ नाऽऽप॒स्त्वावास॑तः॒ सद्द॑द॒तीत्यै॒न्द्रीꣳ		Rebuilt from the pada the text has उ where the saṃhitā has nothing (…चनाऽऽपस्तुवावासतःस्… against …चनाऽऽपस्त्वावासतःस्…). No proposal.
+2.1.11.2	pada	वसु॑भिर्नो अव्या॒थ्सोमो॑ रु॒द्रेभि॑र॒भिर॑क्षतु॒		Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…ओवसुभिर्नोऽव्याथ्सोमोरु… against …ओवसुभिर्नोअव्याथ्सोमोरु…). No proposal.
+2.1.11.5	pada	ति॒स्रो भूमी᳚र्धारय॒न्त्रीꣳ रु॒त द्यून्त्रीणि॑		Rebuilt from the pada the text has न् where the saṃhitā has ꣳर् (…धारयन्त्रीनुतद्यून्त्री… against …धारयन्त्रीꣳरुतद्यून्त्री…). No proposal.
+2.1.11.6	pada	वरुणे॒ह बो॒द्ध्युरु॑शꣳस॒ मा		Rebuilt from the pada the text has nothing where the saṃhitā has द् (…वरुणेहबोध्युरुशꣳस… against …वरुणेहबोद्ध्युरुशꣳस…). No proposal.
+2.2.1.4	pada	वी॒र्ये॑ण॒ व्यृ॑द्ध्य॒तेऽप॒ वा		Rebuilt from the pada the text has nothing where the saṃhitā has द् (…वीर्येणव्यृध्यतेऽपवा… against …वीर्येणव्यृद्ध्यतेऽपवा…). No proposal.
+2.2.1.4	pada	य एति॑ ज॒नता॑मैन्द्रा॒ग्नमेका॑दशकपालं॒		Rebuilt from the pada the text has आ where the saṃhitā has एति (…ंक्रामतियआजनतामैन्द्… against …ंक्रामतियएतिजनतामैन्द्…). No proposal.
+2.2.2.1	pada	वा ए॒षोऽद्ध्यप॑थेनैति॒ यो		Rebuilt from the pada the text has nothing where the saṃhitā has द् (…पथोवाएषोऽध्यपथेनैत्… against …पथोवाएषोऽद्ध्यपथेनैत्…). No proposal.
+2.2.2.2	pada	पु॑रो॒डाश॑म॒ष्टाक॑पालं॒ निर्व॑पे॒द्यꣳ रक्षाꣳ॑सि॒		Rebuilt from the pada the text has अति where the saṃhitā has एद् (…आलंनिर्वपतियꣳरक्षाꣳस्… against …आलंनिर्वपेद्यꣳरक्षाꣳस्…). No proposal.
+2.2.8.5	pada	ऽपरु॒द्ध्यमा॑नो॒ वेन्द्र॑मे॒व		Rebuilt from the pada the text has nothing where the saṃhitā has द् (…द्धोवाऽपरुध्यमानोवेन्… against …द्धोवाऽपरुद्ध्यमानोवेन्…). No proposal.
+2.2.8.5	pada	ए॒वैनं॑ त्रायतेऽनपरु॒द्ध्यो भ॑व॒तीन्द्रो॒		Rebuilt from the pada the text has nothing where the saṃhitā has द् (…अतेऽनपरुध्योभवतीन्… against …अतेऽनपरुद्ध्योभवतीन्…). No proposal.
+2.2.12.1	pada	वे॒धसः॒ शश्व॑तस्क॒र्॒\mbox{}हस्ते॒ दधा॑नो॒~-		Rebuilt from the pada the text has ओ where the saṃhitā has अर् (…ःशश्वतःकोहस्तेदधान्… against …ःशश्वतस्कर्हस्तेदधान्…). No proposal.
+2.2.12.5	pada	वर्पो॑ अ॒स्मदप॑गूह ए॒तद्यद॒न्यरू॑पः समि॒थे		Rebuilt from the pada the text has ऐ where the saṃhitā has अए (…स्मदपगूहैतद्यदन्य… against …स्मदपगूहएतद्यदन्य…). No proposal.
+2.3.7.4	pada	दे॒वता॒ अन्न॑म॒दन्त्य॒दन्त्यु॑वे॒वास्य॑ मनु॒ष्याः᳚॥		Rebuilt from the pada the text has nothing where the saṃhitā has उ (…अन्त्यदन्त्य्वेवास्यमन्… against …अन्त्यदन्त्युवेवास्यमन्…). No proposal.
+2.3.12.1	pada	याव॒तोऽश्वा᳚न्प्रतिगृह्णी॒यात्ताव॑तो वारु॒णाञ्चतु॑ष्कपाला॒न्निर्व॑पे॒द्वरु॑णमे॒व स्वेन॑		Rebuilt from the pada the text has ꣴश् where the saṃhitā has ञ् (…वतोवारुणाꣴश्चतुष्कपाल्… against …वतोवारुणाञ्चतुष्कपाल्…). No proposal.
+2.3.14.6	pada	उज्ज॑भार॒ मध्या᳚न्नी॒चादु॒च्चा स्व॒धया॒ऽभि		Rebuilt from the pada the text has ओ where the saṃhitā has आदु (…अमध्यान्नीचोच्चास्वधया… against …अमध्यान्नीचादुच्चास्वधया…). No proposal.
+2.4.2.2	pada	आ॒त्मन्ननु॑ स॒मार॑म्भयत॒ भूत्यै॒		Rebuilt from the pada the text has ए where the saṃhitā has अ (…मारम्भयतेभूत्यैतांवा… against …मारम्भयतभूत्यैतांवा…). No proposal.
+2.4.5.1	pada	आ पू॒षा ए॒त्वा वसु॑॥		Rebuilt from the pada the text has ऐ where the saṃhitā has आए (…आरणतापूषैत्वावसुधात्… against …आरणतापूषाएत्वावसुधात्…). No proposal.
+2.4.7.1	pada	शर्ध॑ उ॒ग्रमव॑सृष्ट॒मेति॒ तद॑श्विना॒		Rebuilt from the pada the text has आ where the saṃhitā has एति (…मवसृष्टमातदश्विनाप्… against …मवसृष्टमेतितदश्विनाप्…). No proposal.
+2.4.14.4	pada	वि ज्योति॒षोदु॒ त्यं		Rebuilt from the pada the text has आउ where the saṃhitā has ओ (…वविज्योतिषाउदुत्यंजात… against …वविज्योतिषोदुत्यंजात…). No proposal.
+2.4.14.5	pada	द्यवि॒ ष्ठ। ये		Rebuilt from the pada the text has स्थ् where the saṃhitā has ष्ठ् (…यउपद्यविस्थयेऽग्निजिह्… against …यउपद्यविष्ठयेअग्निजिह्…). No proposal.
+2.5.3.7	pada	तद्भि॑ष॒ज्यन्तो॒ऽभि सम॑गच्छ॒न्तेति॑॥		Rebuilt from the pada the text has ꣳस where the saṃhitā has nothing (…यन्तोऽभिसꣳसमगच्छन्ते… against …यन्तोऽभिसमगच्छन्ते…). No proposal.
+2.5.6.3	pada	सा॒यं प्रा॑तरग्निहो॒त्रं जु॑होति॒		Rebuilt from the pada the text has ओऽ where the saṃhitā has अर (…ईसायम्प्रातोऽग्निहोत्रंज्… against …ईसायंप्रातरग्निहोत्रंज्…). No proposal.
+2.5.6.3	pada	यज॑ते दर्\mbox{}श\-पूर्ण\-मा॒सावह॑रहर्\mbox{}हविर्धा॒निनाꣳ॑ सु॒तो		Rebuilt from the pada the text has ओ where the saṃhitā has अर् (…आसावहरहोहविर्धानिन्… against …आसावहरहर्हविर्धानिन्…). No proposal.
+2.5.6.6	pada	संवथ्स॒रे वन॒स्पत॑य॒स्तस्मा॒दह॑रहर्मनु॒ष्या॑ अश॑नमिच्छन्तेऽर्धमा॒से		Rebuilt from the pada the text has ओ where the saṃhitā has अर् (…स्मादहरहोमनुष्याअश… against …स्मादहरहर्मनुष्याअश…). No proposal.
+2.6.8.3	pada	कल्प॑तां न इ॒दमिति॒ ते᳚ऽब्रुव॒न्थ्स्वि॑ष्टं॒		Rebuilt from the pada the text has ए where the saṃhitā has अइ (…अकल्पतांनेदमितितेऽब्… against …अकल्पतांनइदमितितेऽब्…). No proposal.
+2.6.8.7	pada	ब्रा᳚ह्म॒णस्यो॒दरं॒ किं च॒न		Rebuilt from the pada the text has अ where the saṃhitā has इ (…अस्योदरंकंचनहिनस्… against …अस्योदरंकिंचनहिनस्…). No proposal.
+2.6.12.1	pada	ह॒विषे॒ अत्त॑वे। त्वꣳ		Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…इतॄन्हविषेऽत्तवेत्वꣳस्… against …इतॄन्हविषेअत्तवेत्वꣳस्…). No proposal.
+2.6.12.3	pada	ते अ॑वन्त्व॒स्मान्। उदी॑रता॒मव॑र॒		Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…ब्रुवन्तुतेऽवन्त्वस्मान्… against …ब्रुवन्तुतेअवन्त्वस्मान्…). No proposal.
+3.1.10.1	pada	यस्ते॑ अ॒ꣳ॒शुर्बा॒हुच्यु॑तो धि॒षण॑योरु॒पस्था᳚त्		Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…न्दतियस्तेऽꣳशुर्बाहुच्य्… against …न्दतियस्तेअꣳशुर्बाहुच्य्…). No proposal.
+3.1.11.5	pada	सुप॒र्णा अ॑मिनन्त॒ एवैः᳚ कृ॒ष्णो		Rebuilt from the pada the text has ऐ where the saṃhitā has अए (…र्णाअमिनन्तैवैःकृष्णोनो… against …र्णाअमिनन्तएवैःकृष्णोनो…). No proposal.
+3.1.11.6	pada	यत्ते॑ अजर॒ वना॑		Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…आमहयत्तेऽजरवनावृ… against …आमाहयत्तेअजरवनावृ…). No proposal.
+3.2.5.2	pada	सव॑नस्य त्रि॒ष्टुप्छ॑न्दस॒ इन्द्र॑पीतस्य॒		Rebuilt from the pada the text has फ् where the saṃhitā has प् (…अस्यत्रिष्टुफ्छन्दसइन्द्… against …अस्यत्रिष्टुप्छन्दसइन्द्…). No proposal.
+3.2.8.4	pada	नये॒दैभ्यो॑ वृश्च्येत॒		Rebuilt from the pada the text has एित्ये where the saṃhitā has ऐ (…णांननयेदेित्येभ्योवृश्च्येत्… against …णांननयेदैभ्योवृश्च्येत्…). No proposal.
+3.2.9.2	pada	सव॑ने प॒शूꣴस्तृ॑तीयसव॒न इत्युक्थ॑शा॒		Rebuilt from the pada the text has न् where the saṃhitā has ꣴस् (…सवनेपशून्तृतीयसव… against …सवनेपशूꣴस्तृतीयसव…). No proposal.
+3.2.11.3	pada	स त्रीꣳरे॑काद॒शाꣳ इ॒ह		Rebuilt from the pada the text has न् where the saṃhitā has ꣳर् (…कविःसत्रीनेकादशानिह्… against …कविःसत्रीꣳरेकादशाꣳइह्…). No proposal.
+3.2.11.3	pada	नभ॑न्तामन्य॒के स॑मे। इन्द्रा॑विष्णू		Rebuilt from the pada the text has अ where the saṃhitā has ए (…मन्यकेसमइन्द्राविष्णू… against …मन्यकेसमेइन्द्राविष्णू…). No proposal.
+3.3.7.2	pada	प्राय॑च्छ॒त्तदनु॒ छन्दा॒ꣴ॒स्यपा᳚क्राम॒ञ्छन्दाꣳ॑सि य॒ज्ञस्ततो॑		Rebuilt from the pada the text has च् where the saṃhitā has nothing (…च्छत्तदनुच्छन्दाꣳस्यप्… against …च्छत्तदनुछन्दाꣴस्यप्…). No proposal.
+3.3.8.3	pada	रा॒यस्पोषꣳ॑ सु॒वीर्यꣳ॑ संवथ्स॒रीणाꣴ॑		Rebuilt from the pada the text has nothing where the saṃhitā has य् (…पोषꣳसुवीरꣳसंवथ्स… against …पोषꣳसुवीर्यꣳसंवथ्स…). No proposal.
+3.4.8.2	pada	रथाः॒ स्युस्तान्ब्रू॑याद्यु॒ङ्\mbox{}ध्वमिति॑ रा॒ष्ट्रमे॒वास्मै॑		Rebuilt from the pada the text has ग् where the saṃhitā has nothing (…न्ब्रूयाद्युङ्ग्ध्वमितिराष्… against …न्ब्रूयाद्युङ्ध्वमितिराष्…). No proposal.
+3.4.9.1	pada	करोति मिथु॒नी ए॒व		Rebuilt from the pada the text has य् where the saṃhitā has ई (…अरोतिमिथुन्येवतेनकर्… against …अरोतिमिथुनीएवतेनकर्…). No proposal.
+3.4.10.1	pada	यथ्सा॒यं प्रा॑तरग्निहो॒त्रं जु॒होत्या॑हुतीष्ट॒का		Rebuilt from the pada the text has ओऽ where the saṃhitā has अर (…थ्सायम्प्रातोऽग्निहोत्रंज्… against …थ्सायंप्रातरग्निहोत्रंज्…). No proposal.
+3.4.10.2	pada	आहि॑ताग्नि॒र्यथ्सा॒यं प्रा॑तर्जु॒होत्य॑होरा॒त्राण्ये॒वाऽऽप्त्वेष्ट॑काः कृ॒त्वोप॑		Rebuilt from the pada the text has ओ where the saṃhitā has अर् (…थ्सायम्प्रातोजुहोत्यहोर्… against …थ्सायंप्रातर्जुहोत्यहोर्…). No proposal.
+3.5.11.1	pada	योर॒भीवृ॑तो॒ घृणी॑वाञ्चेतति॒ त्मना᳚		Rebuilt from the pada the text has ꣴश् where the saṃhitā has ञ् (…वृतोघृणीवाꣴश्चेततित्मन्… against …वृतोघृणीवाञ्चेततित्मन्…). No proposal.
+3.5.11.4	pada	ई॑धे॒ अथ॑र्वणः। वृ॒त्र॒हणं॑		Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…इःपुत्रईधेऽथर्वणःवृ… against …इःपुत्रईधेअथर्वणःवृ…). No proposal.
+4.1.4.4	pada	व्यस्य॒न्विश्वा॒ अम॑ती॒ररा॑तीर्नि॒षीद॑न्नो॒ अप॑		Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…अस्यन्विश्वाऽमतीरराती… against …अस्यन्विश्वाअमतीरराती…). No proposal.
+4.1.7.3	pada	बृह॑स्पते सवितर्बो॒धयै॑न॒ꣳ॒ सꣳशि॑तं		Rebuilt from the pada the text has ओ where the saṃhitā has अर् (…स्पतेसवितोबोधयैनꣳस्… against …स्पतेसवितर्बोधयैनꣳस्…). No proposal.
+4.1.11.4	pada	पृथि॒वी इ॒मꣳ सि॒ध्रम॒द्य		Rebuilt from the pada the text has nothing where the saṃhitā has इ (…आनःपृथिवीमꣳसिध्रम… against …आनःपृथिवीइमꣳसिध्रम…). No proposal.
+4.2.11.3	pada	सधि॒ष्टव॒ सौष॑धी॒रनु॑ रुध्यसे		Rebuilt from the pada the text has अओ where the saṃhitā has औ (…सधिस्तवसओषधीरनुरु… against …सधिष्टवसौषधीरनुरु…). No proposal.
+4.3.1.1	pada	अ॒पां त्वेम᳚न्थ्सादयाम्य॒पां त्वोद्म᳚न्थ्सादयाम्य॒पां		Rebuilt from the pada the text has ऐ where the saṃhitā has ए (…अपांत्वैमन्थ्सादया… against …अपांत्वेमन्थ्सादया…). No proposal.
+4.3.1.1	pada	त्वेम᳚न्थ्सादयाम्य॒पां त्वोद्म᳚न्थ्सादयाम्य॒पां त्वा॒		Rebuilt from the pada the text has औ where the saṃhitā has ओ (…याम्यपांत्वौद्मन्थ्सादय्… against …याम्यपांत्वोद्मन्थ्सादय्…). No proposal.
+4.3.2.2	pada	सौ॒वꣳ श॒रच्छ्रौ॒त्र्य॑नु॒ष्टुप्छा॑र॒द्य॑नु॒ष्टुभः॑ स्वा॒रꣴ		Rebuilt from the pada the text has श् where the saṃhitā has छ् (…त्र्यनुष्टुप्शारद्यनुष्ट्… against …त्र्यनुष्टुप्छारद्यनुष्ट्…). No proposal.
+4.3.3.2	pada	स उ॑वेकवि॒ꣳ॒शव॑र्तनिस्त्रिव॒थ्सो वयो᳚		Rebuilt from the pada the text has nothing where the saṃhitā has उ (…अःस्तोमःसवेकविꣳशव्… against …अःस्तोमःसउवेकविꣳशव्…). No proposal.
+4.3.6.1	pada	भास्या पृ॑थि॒वीमोर्व॑न्तरि॑क्षम॒न्तरि॑क्षं यच्छा॒न्तरि॑क्षं		Rebuilt from the pada the text has एित्यु where the saṃhitā has ओ (…स्यापृथिवीमेित्युर्वन्तरिक्ष्… against …स्यापृथिवीमोर्वन्तरिक्ष्…). No proposal.
+4.3.13.2	pada	अन्नम्᳚। सैनाऽनी॑केन सुवि॒दत्रो॑		Rebuilt from the pada the text has अए where the saṃhitā has ऐ (…रूपेऽन्नम्सएनाऽनीकेनस्… against …रूपेअन्नम्सैनाऽनीकेनस्…). No proposal.
+4.3.13.4	pada	वि॒द्वाꣳ ऋ॒तूꣳर्\mbox{}ऋ॑तुपते यजे॒ह		Rebuilt from the pada the text has न् where the saṃhitā has ꣳर् (…अविद्वानृतूनृतुपतेयज्… against …अविद्वाꣳऋतूꣳर्ऋतुपतेयज्…). No proposal.
+4.3.13.5	pada	शोचे॒ वेष्ट्वꣳ हि		Rebuilt from the pada the text has स्त् where the saṃhitā has ष्ट् (…वकशोचेवेस्त्वꣳहियज्वा… against …वकशोचेवेष्ट्वꣳहियज्वा…). No proposal.
+4.3.13.6	pada	उप॒ यमेति॑ युव॒तिः		Rebuilt from the pada the text has आ where the saṃhitā has एति (…ध्वमुपयमायुवतिःसुद्… against …ध्वमुपयमेतियुवतिःसुद्…). No proposal.
+4.4.3.3	pada	यव॑से अवि॒ष्यन् य॒दा		Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…वोनयवसेऽविष्यन्यदा… against …वोनयवसेअविष्यन्यदा…). No proposal.
+4.4.12.1	pada	स्तोमो॒ अह्नाꣳ॑ समु॒द्रो		Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…ष्ठयास्तोमोऽह्नाꣳसमुद्र्… against …ष्ठयास्तोमोअह्नाꣳसमुद्र्…). No proposal.
+4.4.12.4	pada	नो॒ अह्ना᳚म्। रे॒वथ्सामाति॑च्छन्दा		Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…णसवितानोऽह्नाम्रेवथ्स्… against …णसवितानोअह्नाम्रेवथ्स्…). No proposal.
+4.5.1.1	pada	ते॒ नमः॑। या		Rebuilt from the pada the text has ओ where the saṃhitā has अः (…आमुततेनमोयातइषुःशि… against …आमुततेनमःयातइषुःशि…). No proposal.
+4.5.1.4	pada	परि॑ ब्भुज। नम॑स्ते		Rebuilt from the pada the text has nothing where the saṃhitā has ब् (…क्ष्मयापरिभुजनमस्त्… against …क्ष्मयापरिब्भुजनमस्त्…). No proposal.
+4.6.1.5	pada	र॒यिम्। सैनाऽनी॑केन सुवि॒दत्रो॑		Rebuilt from the pada the text has अए where the saṃhitā has ऐ (…सतेरयिम्सएनाऽनीकेनस्… against …सतेरयिम्सैनाऽनीकेनस्…). No proposal.
+4.6.3.3	pada	यत्र॑ ह॒व्यमेति॒ ततः॑		Rebuilt from the pada the text has आ where the saṃhitā has एति (…अत्रहव्यमाततःपावक्… against …अत्रहव्यमेतिततःपावक्…). No proposal.
+4.6.4.4	pada	परा॑ पत॒ शर॑व्ये॒		Rebuilt from the pada the text has ए where the saṃhitā has अ (…ष्टापरापतेशरव्येब्र… against …ष्टापरापतशरव्येब्र…). No proposal.
+4.6.5.3	pada	ज्योति॑षा॒ दिव॒मुत्त॑भान॒ तेज॑सा॒		Rebuilt from the pada the text has थ्स् where the saṃhitā has त् (…तिषादिवमुथ्स्तभानतेज… against …तिषादिवमुत्तभानतेज…). No proposal.
+4.6.6.6	pada	नाभिः॑। सेमां नो॑		Rebuilt from the pada the text has अइ where the saṃhitā has ए (…अस्यनाभिःसइमांनोहव्य… against …अस्यनाभिःसेमांनोहव्य…). No proposal.
+4.6.7.1	pada	त्रि॒त ए॑नमायुन॒गिन्द्र॑ एणं प्रथ॒मो		Rebuilt from the pada the text has ऐन् where the saṃhitā has अएण् (…आयुनगिन्द्रैनंप्रथमोऽ… against …आयुनगिन्द्रएणंप्रथमोअ…). No proposal.
+4.6.8.1	pada	ए॒ष च्छागः॑ पु॒रो		Rebuilt from the pada the text has nothing where the saṃhitā has च् (…तिपाथःएषछागःपुरोऽ… against …तिपाथःएषच्छागःपुरोअ…). No proposal.
+4.6.9.4	pada	वा उ॑ वे॒तन्म्रि॑यसे॒		Rebuilt from the pada the text has nothing where the saṃhitā has उ (…इथुकःनवावेतन्म्रिय… against …इथूकःनवाउवेतन्म्रिय…). No proposal.
+4.7.10.2	pada	मे वे॒हच्चमेऽन॒ड्वां च॑		Rebuilt from the pada the text has ꣴश् where the saṃhitā has ं (…चमेऽनड्वाꣴश्चमेधेनुश्च्… against …चमेऽनड्वांचमेधेनुश्च्…). No proposal.
+5.1.11.1	pada	समि॑द्धो अ॒ञ्जन्कृद॑रं मती॒नां		Rebuilt from the pada the text has ऽ where the saṃhitā has अ (…समिद्धोऽञ्जन्कृदर… against …समिद्धोअञ्जन्कृदर…). No proposal.
+5.2.3.4	pada	सु॑व॒र्गं लो॒कमा॑य॒ञ्चत॑स्रः॒ प्राची॒रुप॑		Rebuilt from the pada the text has ꣴश् where the saṃhitā has ञ् (…अंलोकमायꣴश्चतस्रःप्र्… against …अंलोकमायञ्चतस्रःप्र्…). No proposal.
+5.2.5.2	pada	व्यावृ॑त्त्यै षड्ग॒वेन॑ कृषति॒		Rebuilt from the pada the text has nothing where the saṃhitā has वे (…ऋत्त्यैषड्गनकृषतिष… against …ऋत्त्यैषड्गवेनकृषतिष…). No proposal.
+5.2.5.6	pada	दन॑वरुद्धस्याश्ञी॒यादव॑रुद्धेन॒ व्यृ॑द्ध्येत॒ ये		Rebuilt from the pada the text has nothing where the saṃhitā has द् (…रुद्धेनव्यृध्येतयेवन्… against …रुद्धेनव्यृद्ध्येतयेवन्…). No proposal.
+5.3.5.2	pada	षोड॒शो यदे॒ते इष्ट॑के		Rebuilt from the pada the text has अ where the saṃhitā has ए (…ओडशोयदेतइष्टकेउपद्… against …ओडशोयदेतेइष्टकेउपद्…). No proposal.
+5.3.5.4	pada	इष्ट॑का॒ निर॑मिम॒तेव॒श्छन्दो॒ वरि॑व॒श्छन्द॒		Rebuilt from the pada the text has ऐ where the saṃhitā has ए (…आनिरमिमतैवश्छन्दोव… against …आनिरमिमतेवश्छन्दोव…). No proposal.
+5.3.6.1	pada	इति॑ पि॒तॄꣴस्तन्तु॒रिति॑ प्र॒जाः		Rebuilt from the pada the text has न् where the saṃhitā has ꣴस् (…ओजइतिपितॄन्तन्तुरितिप्… against …ओजइतिपितॄꣴस्तन्तुरितिप्…). No proposal.
+5.3.6.2	pada	शृण्व॒तीर्न मि॑थु॒नी अ॑भव॒न्तासु॑		Rebuilt from the pada the text has य् where the saṃhitā has ई (…तीर्नमिथुन्यभवन्तासु… against …तीर्नमिथुनीअभवन्तासु…). No proposal.
+5.4.6.3	pada	दे॒वा ए॒तदप्र॑तिरथमपश्य॒न्तेन॒ वै ते᳚ऽप्र॒त्य-		Rebuilt from the pada the text has nothing where the saṃhitā has अव् (…अपश्यन्तेनैवतेऽप्रत्… against …अपश्यन्तेनवैतेऽप्रत्य…). No proposal.
+5.4.6.3	pada	वै ते᳚ऽप्र॒त्य-		Rebuilt from the pada the text has व where the saṃhitā has nothing (…पश्यन्तेनैवतेऽप्रत्यस्… against …श्यन्तेनवैतेऽप्रत्यस्…). No proposal.
+5.5.1.5	pada	अ॒मुष्मिँ॑ल्लो॒क आ᳚र्ध्नुवञ्च॒रुणा॒ऽस्मिन् यः		Rebuilt from the pada the text has ꣴश् where the saṃhitā has ञ् (…ओकआर्ध्नुवꣴश्चरुणाऽस्मि… against …ओकआर्ध्नुवञ्चरुणाऽस्मि…). No proposal.
+5.5.8.1	pada	श्यै॒तेन॑ श्ये॒ती अ॑कुरुत॒		Rebuilt from the pada the text has य् where the saṃhitā has ई (…यैतेनश्येत्यकुरुततच्… against …यैतेनश्येतीअकुरुततच्…). No proposal.
+5.6.1.3	pada	वः॒ शक्ति॑भिर्देवी॒स्तस्मा॒द्वार्णाम॑ वो		Rebuilt from the pada the text has न् where the saṃhitā has र्ण् (…ईस्तस्माद्वानामवोहितम्… against …ईस्तस्माद्वार्णामवोहितम्…). No proposal.
+5.6.4.1	pada	अरु॑णी॒ सूर्य॒ एत॑श इ॒मे		Rebuilt from the pada the text has ऐ where the saṃhitā has अए (…आअरुणीसूर्यैतशइमेअश्व्… against …आअरुणीसूर्यएतशइमेअश्व्…). No proposal.
+5.6.6.4	pada	ए॒तद्यज॑मानः॒ सꣴस्कु॑रुते॒ यद॒ग्निं		Rebuilt from the pada the text has ं where the saṃhitā has ꣴस् (…अजमानःसंकुरुतेयद… against …अजमानःसꣴस्कुरुतेयद…). No proposal.
+5.6.9.1	pada	नि॒रूहे॒द्योने॒र्गर्भं॒ निर्\mbox{}ह॑ण्या॒थ्षडु॑द्यामꣳ शि॒क्यं॑		Rebuilt from the pada the text has त् where the saṃhitā has थ् (…अंनिर्हन्यात्षडुद्यामꣳ… against …अंनिर्हण्याथ्षडुद्यामꣳ…). No proposal.
+5.7.5.7	pada	केन॑ न उ॒पैष्य॒थेति॑ भू॒म्नेत्य॑ब्रुव॒न्तां		Rebuilt from the pada the text has ओ where the saṃhitā has अउ (…आमेतिकेननोपैष्यथेतिभ्… against …आमेतिकेननउपैष्यथेतिभ्…). No proposal.
+5.7.12.1	pada	हनू᳚भ्याम॒प आ॒स्ये॑नाऽऽदि॒त्याञ्छ्मश्रु॑भिरुपया॒ममध॑रे॒णोष्ठे॑न॒ सदुत्त॑रे॒णान्त॑रेणानूका॒शं		Rebuilt from the pada the text has औ where the saṃhitā has ओ (…आममधरेणौष्ठेनसदुत्… against …आममधरेणोष्ठेनसदुत्…). No proposal.
+6.1.9.4	pada	दे॒वꣳ स॑वि॒तार॒मित्यति॑छन्दस॒र्चा मि॑मी॒तेऽति॑च्छन्दा॒		Rebuilt from the pada the text has च् where the saṃhitā has nothing (…आरमित्यतिच्छन्दसर्चा… against …आरमित्यतिछन्दसर्चा…). No proposal.
+6.1.11.5	pada	विश्वा॑नि॒ ह्ये᳚(१॒)षो॑ऽभि धामा॑नि		Rebuilt from the pada the text has nothing where the saṃhitā has (१) (…विश्वानिह्येषोऽभिधामान्… against …विश्वानिह्ये(१)षोऽभिधामान्…). No proposal.
+6.2.2.1	pada	विप्रि॑या आस॒न्ते᳚ऽ(१॒)न्यो᳚ऽन्यस्मै॒ ज्यैष्ठ्या॒याति॑ष्ठमानाः		Rebuilt from the pada the text has nothing where the saṃhitā has (१) (…इयाआसन्तेऽन्योऽन्यस्मै… against …इयाआसन्तेऽ(१)न्योऽन्यस्मै…). No proposal.
+6.2.2.2	pada	नः॑ प्रथ॒मो᳚ऽ(१॒)न्यो᳚ऽन्यस्मै॒ द्रुह्या॒दिति॒		Rebuilt from the pada the text has nothing where the saṃhitā has (१) (…अःप्रथमोऽन्योऽन्यस्मै… against …अःप्रथमोऽ(१)न्योऽन्यस्मै…). No proposal.
+6.2.2.6	pada	आप्या॑यित॒ एष्टा॒ रायः॒		Rebuilt from the pada the text has ओ where the saṃhitā has आ (…प्यायितएष्टोरायःप्रेषे… against …प्यायितएष्टारायःप्रेषे…). No proposal.
+6.3.3.1	pada	नान्यानुपा॑गा॒मित्या॒हाति॒ ह्य॑न्यानेति॒ ना		Rebuilt from the pada the text has आ where the saṃhitā has एति (…आतिह्यन्यानानान्यानुपैत्… against …आतिह्यन्यानेतिनान्यानुपैत्…). No proposal.
+6.3.4.2	pada	स्तृणाति पितृदेव॒त्या᳚(अ॒)ꣴ॒ ह्ये॑तद्यन्निखा॑तं॒		Rebuilt from the pada the text has nothing where the saṃhitā has आ( (…पितृदेवत्यꣳह्येतद्य… against …पितृदेवत्या(अ)ꣴह्येतद्य्…). No proposal.
+6.3.4.2	pada	स्तृणाति पितृदेव॒त्या᳚(अ॒)ꣴ॒ ह्ये॑तद्यन्निखा॑तं॒		Rebuilt from the pada the text has ꣳ where the saṃhitā has )ꣴ (…इतृदेवत्यꣳह्येतद्यन्न्… against …ऋदेवत्या(अ)ꣴह्येतद्यन्न्…). No proposal.
