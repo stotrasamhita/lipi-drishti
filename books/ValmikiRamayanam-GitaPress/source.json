@@ -1,0 +1,82 @@
+{
+ "repo": "https://github.com/stotrasamhita/ValmikiRamayanam-GitaPress",
+ "volumes": [
+  {
+   "name": "बालकाण्डः",
+   "sections": [
+    {
+     "title": "बालकाण्डः",
+     "files": [
+      "TeX/1-*/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "अयोध्याकाण्डः",
+   "sections": [
+    {
+     "title": "अयोध्याकाण्डः",
+     "files": [
+      "TeX/2-*/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "अरण्यकाण्डः",
+   "sections": [
+    {
+     "title": "अरण्यकाण्डः",
+     "files": [
+      "TeX/3-*/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "किष्किन्धाकाण्डः",
+   "sections": [
+    {
+     "title": "किष्किन्धाकाण्डः",
+     "files": [
+      "TeX/4-*/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "सुन्दरकाण्डः",
+   "sections": [
+    {
+     "title": "सुन्दरकाण्डः",
+     "files": [
+      "TeX/5-*/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "युद्धकाण्डः",
+   "sections": [
+    {
+     "title": "युद्धकाण्डः",
+     "files": [
+      "TeX/6-*/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "उत्तरकाण्डः",
+   "sections": [
+    {
+     "title": "उत्तरकाण्डः",
+     "files": [
+      "TeX/7-*/*.tex"
+     ]
+    }
+   ]
+  }
+ ]
+}

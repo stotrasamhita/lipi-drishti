@@ -1,0 +1,20 @@
+{
+ "flags": [
+  {
+   "id": "ce4be623",
+   "key": "12.01.006.b45",
+   "kind": "question",
+   "old": "तल्लिङ्ग",
+   "new": "तल्लिङ्गं",
+   "why": "यत् तद् लिङ्गं, “that sign”: has an anusvāra dropped out?"
+  },
+  {
+   "id": "dc9e4dd0",
+   "key": "12.01.006.b74",
+   "kind": "sandhi",
+   "old": "इवोपाधिनाव्यवधीयमानो",
+   "new": "इवोपाधिनाऽव्यवधीयमानो",
+   "why": "उपाधिना अव्यवधीयमानः: the avagraha is missing"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "schema": "lipi-drishti/book@1",
+ "id": "KarttikaMasaMahatmyam",
+ "kind": "spelling",
+ "title": "कार्तिकमासमाहात्म्यम्",
+ "lang": "sa",
+ "group": "stotrasamhita",
+ "about": "The Kārtika-māhātmya of puja-vidhanam. Round H1.",
+ "created": "2027-01-01T00:00:00+00:00",
+ "source": "https://github.com/stotrasamhita/puja-vidhanam",
+ "review": "text.html"
+}

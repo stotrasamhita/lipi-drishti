@@ -1,0 +1,60 @@
+{
+ "flags": [
+  {
+   "id": "176f7f50",
+   "key": "10.01.014.b9",
+   "kind": "sandhi",
+   "old": "विदधन्नमस्ते",
+   "new": "विदधन् नमस्ते",
+   "why": "the house form writes these words apart"
+  },
+  {
+   "id": "6f18cb97",
+   "key": "10.01.014.b11",
+   "kind": "sandhi",
+   "old": "त्वत् पृथगीश",
+   "new": "त्वत्पृथगीश",
+   "why": "the house form does not part a compound"
+  },
+  {
+   "id": "9b5ec431",
+   "key": "10.01.051.b65",
+   "kind": "sandhi",
+   "old": "परात्मन्-\nनभयम",
+   "new": "परात्मन्\nअभयम",
+   "why": "the doubled न् should go back to one: the word ends the line, and the next begins with its own vowel"
+  },
+  {
+   "id": "a6a0cce1",
+   "key": "10.01.070.b29",
+   "kind": "question",
+   "old": "शश्वद् भयेन",
+   "new": "शश्वद्भयेन",
+   "why": "one word, “with constant fear”, or two?"
+  },
+  {
+   "id": "9dc4124b",
+   "key": "10.01.087.b29",
+   "kind": "sandhi",
+   "old": "सन्न चासद",
+   "new": "सन् न चासद",
+   "why": "the house form writes these words apart"
+  },
+  {
+   "id": "5df3432c",
+   "key": "10.01.087.b44",
+   "kind": "sandhi",
+   "old": "भगवन्-\nननपगत",
+   "new": "भगवन्\nअनपगत",
+   "why": "the doubled न् should go back to one: the word ends the line, and the next begins with its own vowel"
+  },
+  {
+   "id": "07a23f0d",
+   "key": "10.01.090.b19",
+   "kind": "sandhi",
+   "old": "उदन्वन्-\nनलब्ध",
+   "new": "उदन्वन्\nअलब्ध",
+   "why": "the doubled न् should go back to one: the word ends the line, and the next begins with its own vowel"
+  }
+ ]
+}

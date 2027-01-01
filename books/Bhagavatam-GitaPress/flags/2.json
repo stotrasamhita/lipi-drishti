@@ -1,0 +1,20 @@
+{
+ "flags": [
+  {
+   "id": "c98f9897",
+   "key": "2.01.004.b20",
+   "kind": "slip",
+   "old": "सङ्ग व्युदस्य",
+   "new": "सङ्गं व्युदस्य",
+   "why": "the anusvāra is missing"
+  },
+  {
+   "id": "6694d5b4",
+   "key": "2.01.009.b37",
+   "kind": "sandhi",
+   "old": "तद्विद्याद",
+   "new": "तद् विद्याद",
+   "why": "the house form writes these words apart"
+  }
+ ]
+}

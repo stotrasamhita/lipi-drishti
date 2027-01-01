@@ -1,0 +1,1138 @@
+{
+ "flags": [
+  {
+   "id": "2ef8b33a",
+   "key": "1.01.001.b128",
+   "kind": "slip",
+   "old": "प्रपच्छुस्तां",
+   "new": "पप्रच्छुस्तां",
+   "why": "perfect of प्रच्छ्: पप्रच्छुः (“the daughters-in-law asked her”). · scan p. 129: तान् समासाद्य जगाम कृतकृत्यताम् । प्रणिपत्य स्नुषाः सर्वाः प्रपच्छु-",
+   "row": "G1-1"
+  },
+  {
+   "id": "09776925",
+   "key": "1.03.001.b25",
+   "kind": "slip",
+   "old": "तन्मध्ये अष्टदलं",
+   "new": "तन्मध्येऽष्टदलं",
+   "why": "e + a: तन्मध्येऽष्टदलं; the pāda then has 8 syllables (verse २०). · scan p. 32: तन्मध्येऽदलं पद्मं यवैर्वा तण्डुलेन वा ।",
+   "row": "G1-4"
+  },
+  {
+   "id": "d0efa81e",
+   "key": "1.02.001.b79",
+   "kind": "slip",
+   "old": "किं करोमि शक्तोऽहं",
+   "new": "किं करोम्यशक्तोऽहं",
+   "why": "“what can I do, I am unable”: करोम्यशक्तोऽहं restores the sense and the 8th syllable (the bull speaking; line 2 of the verse is fine). · scan p. 104: किं करोमि शक्तोऽहं भारवाहोऽद्य सुस्थितः ॥",
+   "row": "G1-5"
+  },
+  {
+   "id": "ae8c27ca",
+   "key": "1.01.001.b40",
+   "kind": "slip",
+   "old": "सस्वरम्",
+   "new": "सत्वरम्",
+   "why": "“tell me the reason quickly” (कारणं वद सत्वरम्); सस्वरम् “aloud” is possible but odd. Confirm. · scan p. 125: भूया इत्युदीर्य पुन: पुन: । आशीः प्रयुक्ता विप्रर्षे कारणं वद सस्व-",
+   "row": "G1-7"
+  },
+  {
+   "id": "21edef6a",
+   "key": "1.01.001.b46",
+   "kind": "slip",
+   "old": "अपायं वेत्सि",
+   "new": "उपायं वेत्सि",
+   "why": "“if you know a remedy, O brahmin, what shall I do”: उपाय (remedy), not अपाय (harm). Confirm. · scan p. 125: उपायनं वेत्सि विप्रेन्द्र वद शीघ्रं दयां कुरु ॥ ३६ ॥ अपायं वेत्सि चेद्विप्र",
+   "row": "G1-8"
+  },
+  {
+   "id": "2cba49c1",
+   "key": "1.01.001.b8",
+   "kind": "meter",
+   "old": "अश्वत्थाम्ना निर्दग्धस्तूत्तरागर्भसम्भवः\nअतो मे द्विगुणं दुःखं पिण्डविच्छेददर्शनात्",
+   "new": null,
+   "why": "line 1 is a syllable short. · anuṣṭup: line 1 has 15 syllables (expected 16) · pattern: GGGGGGGGLGGLGLL (15) | LGGLLGGGGLGGLGLG (16) · scan p. 123: शम् ।। ५ ।। अश्वत्थामात्रनिर्दग्धस्तूत्तरागर्भसंभवः । अतो मे",
+   "row": "G1-19"
+  },
+  {
+   "id": "6d6a2a8e",
+   "key": "1.01.001.b29",
+   "kind": "meter",
+   "old": "द्वारदेशमुपागत्य प्रयुयोज आशिषं तदा\nदेवस्वामिस्नुषास्सप्त समुत्थाय ससम्भ्रमम्",
+   "new": null,
+   "why": "प्रयुयोज आशिषं: hiatus, a syllable long (प्रयुयोजाशिषं?). · anuṣṭup: line 1 has 17 syllables (expected 16) · pattern: GLGLLGGGLLGLGLGLG (17) | GGGGLGGLLGGLLGLG (16) · scan p. 124: योजाशिषं तदा || २३ || देवस्वामिस्नुषास्सप्त समुत्थाय ससम्भ्रमम् ।",
+   "row": "G1-20"
+  },
+  {
+   "id": "cdec1a2d",
+   "key": "1.01.001.b50",
+   "kind": "meter",
+   "old": "का सा सोमा त्वया प्रोक्ता का जातिः कुत्र संस्थितिः\nयस्या आगमनमात्रेण भवेद्वैधव्यभञ्जनम्",
+   "new": null,
+   "why": "anuṣṭup: line 2 has 17 syllables (expected 16) · pattern: GGGGLGGGGGGGLGLG (16) | GGGLLLGGLLGGGLGLG (17) · scan p. 125: का सा सोमा त्वया प्रोक्ता का जातिः कुत्र संस्थितिः ॥ ३८ ॥ यस्या",
+   "row": "G1-21"
+  },
+  {
+   "id": "ef99d364",
+   "key": "1.01.001.b58",
+   "kind": "meter",
+   "old": "ज्ञातं मातस्तव स्वान्तं पुत्रीस्नेहवशङ्गतम्\nयातुं देशान्तरं मातर्दुष्करं प्रख्यापयसि",
+   "new": null,
+   "why": "anuṣṭup: line 2: even pāda syllables 5–7 are GLL (expected LGL) · pattern: GGGGLGGGGGGLLGLG (16) | GGGGLGGGGLGGGLLL (16) · scan p. 126: यितुं ध्रुवम् ॥४३॥ पुत्रा ऊचुः - ज्ञातं मातस्तव स्वान्तं पुत्री स्नेह-",
+   "row": "G1-22"
+  },
+  {
+   "id": "f0384ea0",
+   "key": "1.01.001.b85",
+   "kind": "meter",
+   "old": "एकैवाथ जगदुस्सर्वाः कृत्यमिदं हि नः\nततः कदाचिद्रजकी निभृता संस्थिता निशि",
+   "new": null,
+   "why": "line 1 is a syllable short (कृत्यमिदं हि नः). · anuṣṭup: line 1 has 15 syllables (expected 16) · pattern: GGGLLLGGGGLLGLG (15) | LGLGGLLGLLGGLGLL (16) · scan p. 127: कृत्यमिदं हि नः ॥ ततः कदाचिद्रजकी निभृता संस्थिता निशि",
+   "row": "G1-23"
+  },
+  {
+   "id": "fdb14c44",
+   "key": "1.01.001.b125",
+   "kind": "meter",
+   "old": "यदा प्रदक्षिणशतं कृतं शर्कराहस्तया\nतदा जीवितवन्तस्ते जामातृपतिपुत्रकाः",
+   "new": null,
+   "why": "anuṣṭup: line 1: even pāda syllables 5–7 are GGL (expected LGL) · pattern: LGLGLLLGLGGLGGLG (16) | LGGLLGGGGGLLLGLG (16) · scan p. 129: ॥ ९४ ॥ तदा जीवितवन्तस्ते जामातृपतिपुत्रकाः। नगरं श्रीसमाकीर्ण",
+   "row": "G1-24"
+  },
+  {
+   "id": "e2386e81",
+   "key": "1.01.001.b170",
+   "kind": "meter",
+   "old": "इदं विष्णविति मन्त्रेण हुत्वा च प्रणवेन च\nविष्ण्वष्टाक्षरमन्त्रेण शिवपञ्चाक्षरेण वा",
+   "new": null,
+   "why": "anuṣṭup: line 1 has 17 syllables (expected 16) · pattern: LGGLLLGGLGGGLLGLL (17) | GGGLLGGLLLGGLGLG (16) · scan p. 131: इदं विष्विति मन्त्रेण हुत्वा च प्रणवेन च। विष्ण्वष्टाक्षरमन्त्रेग शिव-",
+   "row": "G1-25"
+  },
+  {
+   "id": "50abb529",
+   "key": "1.03.001.b6",
+   "kind": "meter",
+   "old": "अग्निहोत्ररता नित्यम् अतिथीनां च पूजकाः\nऊर्ध्वबाहवो निरालम्बाः सर्वे मुनिगणास्तथा",
+   "new": null,
+   "why": "ऊर्ध्वबाहवो is a syllable long (ऊर्ध्वबाहू?). · anuṣṭup: line 2 has 17 syllables (expected 16) · pattern: GLGLLGGLLLGGLGLG (16) | GLGLGLGGGGGLLLGLG (17) · scan p. 31: ऊर्ध्वबाहु निरालम्बाः सर्वे मुनिगणास्तथा ॥",
+   "row": "G1-26"
+  },
+  {
+   "id": "722b35f5",
+   "key": "1.03.001.b29",
+   "kind": "meter",
+   "old": "नृत्यगीतैश्च वाद्यैश्च पुराणपठनादिभिः\nतर्पयेद्गणनाथं च विप्रान् दानेन श्रोत्रियान्",
+   "new": null,
+   "why": "anuṣṭup: line 2: even pāda syllables 5–7 are GGL (expected LGL) · pattern: GLGGLGGLLGLLLGLG (16) | GLGLLGGLGGGGGGLG (16) · scan p. 33: तर्पयेद्गणनाथं च विप्रान दानेन श्रोत्रियान् ।",
+   "row": "G1-27"
+  },
+  {
+   "id": "11fcf1c5",
+   "key": "1.03.001.b35",
+   "kind": "meter",
+   "old": "चीर्णमेतत् सर्वैस्तु पुराकल्पे षडानन\nइति पुत्राय शर्वेण षण्मुखायोदितं पुरा",
+   "new": null,
+   "why": "line 1 is a syllable short (चीर्णमेतत्तु सर्वैस्तु?). · anuṣṭup: line 1 has 15 syllables (expected 16) · pattern: GLGGGGLLGGGLGLL (15) | LLGGLGGLGLGGLGLG (16) · scan p. 33: इति पुत्राय शर्वेण पण्मुखायोदितं पुरा ।",
+   "row": "G1-28"
+  },
+  {
+   "id": "caf40fe3",
+   "key": "1.03.001.b42",
+   "kind": "meter",
+   "old": "शत्रून् निहत्य प्राप्तवान् राज्यमोजसा\nपूजयित्वा महाभागं गणेशं सिद्धिदायकम्",
+   "new": null,
+   "why": "line 1 has 13 syllables: words are missing. · lines have unequal lengths: 13 16 (closest known metre: Anuṣṭup (Śloka)) · pattern: GGLGGGLGGLGLG (13) | GLGGLGGGLGGGLGLG (16) · scan p. 34: पूजयित्वा महाभागं गणेशं सिद्धिदायकम् ।",
+   "row": "G1-29"
+  },
+  {
+   "id": "313f0cf4",
+   "key": "1.02.001.b4",
+   "kind": "meter",
+   "old": "शृणु राजन् प्रवक्ष्यामि व्रतानामुत्तमं व्रतम्\nऋषिपञ्चमीति विख्यातं सर्वपापहरं परम्",
+   "new": null,
+   "why": "anuṣṭup: line 2 has 17 syllables (expected 16) · pattern: LLGGLGGGLGGGLGLL (16) | LLGLGLGGGGLGLLGLG (17) · scan p. 98: शृणु राजन् प्रवक्ष्यामि व्रतानामुत्तमं व्रतम् ।",
+   "row": "G1-30"
+  },
+  {
+   "id": "811cb2ba",
+   "key": "1.02.001.b27",
+   "kind": "meter",
+   "old": "दर्शनादपि जन्तोरस्य द्विजानां निर्मले कुले\nजन्म युष्मद्विधानां हि जायते ब्रह्मतेजसाम्",
+   "new": null,
+   "why": "anuṣṭup: line 1 has 17 syllables (expected 16) · pattern: GLGLLGGGGLGGGLGLG (17) | GLGGLGGLGLGGLGLG (16) · scan p. 100: जन्म युष्मद्विधानां हि जायते ब्रह्मतेजसाम् ॥",
+   "row": "G1-32"
+  },
+  {
+   "id": "c5ddb37a",
+   "key": "1.02.001.b41",
+   "kind": "meter",
+   "old": "प्राप्नोति सा महापापं सर्वा ना रजस्वलाः\nशृणु तत्कारणं येन वर्जनीया रजस्वला",
+   "new": null,
+   "why": "सर्वा ना रजस्वलाः: a syllable short, and ना is odd (सर्वा नारी रजस्वला?). · anuṣṭup: line 1 has 15 syllables (expected 16) · pattern: GGLGLGGGGGGLGLG (15) | LLGGLGGLGLGGLGLG (16) · scan p. 101: प्राप्नोति सा महापापं सर्वा नाय रजस्वलाः ।",
+   "row": "G1-33"
+  },
+  {
+   "id": "2664a964",
+   "key": "1.02.001.b43",
+   "kind": "meter",
+   "old": "तया वै राजशार्दूल पीडितो वृत्रसूदनः\nब्रह्माणं समुपागच्छदात्मशुद्धिकारणात्",
+   "new": null,
+   "why": "समुपागच्छदात्मशुद्धिकारणात् is a syllable short. · anuṣṭup: line 2 has 15 syllables (expected 16) · pattern: LGGGLGGLGLGGLGLG (16) | GGGLLGGLGLGLGLG (15) · scan p. 102: ब्रह्माणं समुपागच्छदात्मनशुद्धिकारणात् ॥",
+   "row": "G1-34"
+  },
+  {
+   "id": "956d868e",
+   "key": "1.02.001.b105",
+   "kind": "meter",
+   "old": "विधाय नित्यकर्माणि गृहं गत्वा तान् ऋषीन्\nस्थापयेद्विधिवद्भक्त्या पञ्चामृतरसैश्शुभैः",
+   "new": null,
+   "why": "गृहं गत्वा तान् ऋषीन् reads as 7 syllables (तानृषीन्). · anuṣṭup: line 1 has 15 syllables (expected 16) · pattern: LGLGLGGLLGGGGLG (15) | GLGLLGGGGGLLLGLG (16) · scan p. 106: स्थापयेद्विधिवद्भक्त्या पञ्चामृतरसैश्शुभैः ।",
+   "row": "G1-35"
+  },
+  {
+   "id": "836ba639",
+   "key": "1.02.001.b107",
+   "kind": "meter",
+   "old": "समाच्छाद्य शुभैर्वस्त्रैस्सोपवीतैर्यथाविधि\nततो नैवेद्यसम्पन्नैर्दद्याच्छुभैः फलैः",
+   "new": null,
+   "why": "line 2 has 14 syllables: words are missing. · lines have unequal lengths: 16 14 (closest known metre: Anuṣṭup (Śloka)) · pattern: LGGLLGGGGLGGLGLL (16) | LGGGLGGGGGLGLG (14) · scan p. 106: समाच्छाद्य शुभैर्वत्रैस्सोपवीतैर्यथाविधि ॥",
+   "row": "G1-36"
+  },
+  {
+   "id": "c5cceff7",
+   "key": "1.01.001.b13",
+   "kind": "word",
+   "old": "कुर्यात्तस्मिन्",
+   "new": "कुर्यात् तस्मिन्",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 123: त्तरशतं कुर्यात्तस्मिन्वृक्षे प्रदक्षिणान् । तावत्संख्यान्युपादाय रत्न-",
+   "row": "G1-41"
+  },
+  {
+   "id": "9b44a606",
+   "key": "1.01.001.b28",
+   "kind": "word",
+   "old": "कश्चिद्भिक्षार्थं",
+   "new": "कश्चिद् भिक्षार्थं",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 124: रूपप्रियार्थिना । अत्रान्तरे द्विजः कश्चिद्धिक्षार्थं समुपागतः ।। २२ ।।",
+   "row": "G1-42"
+  },
+  {
+   "id": "fe6a79f1",
+   "key": "1.01.001.b46",
+   "kind": "word",
+   "old": "चेद्विप्र",
+   "new": "चेद् विप्र",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 125: उपायनं वेत्सि विप्रेन्द्र वद शीघ्रं दयां कुरु ॥ ३६ ॥ अपायं वेत्सि चेद्विप्र",
+   "row": "G1-43"
+  },
+  {
+   "id": "d22cd64f",
+   "key": "1.01.001.b106",
+   "kind": "word",
+   "old": "विधिवद्ददौ",
+   "new": "विधिवद् ददौ",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 128: विधिवद्ददौ मृत्युनिरासनम् । रुद्रशर्मापि तस्माच्च व्रतराजप्रभावतः ||",
+   "row": "G1-44"
+  },
+  {
+   "id": "a23010cd",
+   "key": "1.01.001.b108",
+   "kind": "word",
+   "old": "प्रायाद्गृहं",
+   "new": "प्रायाद् गृहं",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 128: निर्वर्त्य व्रतराजं निवेद्य च ॥ ८३ ॥ आमन्त्र्य तां धनवती सोमा",
+   "row": "G1-45"
+  },
+  {
+   "id": "207b8765",
+   "key": "1.01.001.b147",
+   "kind": "word",
+   "old": "पूजयेत्सर्वदेवांश्च",
+   "new": "पूजयेत् सर्वदेवांश्च",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 130: देवावै ब्रह्मज्ञानमित्यपि । पूजयेत्सर्वदेवांश्च विष्णुं सर्वात्मकं तथा",
+   "row": "G1-46"
+  },
+  {
+   "id": "5c57f58b",
+   "key": "1.01.001.b161",
+   "kind": "word",
+   "old": "लभेत्फलम्",
+   "new": "लभेत् फलम्",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 131: स्तथा भक्ष्यैर्वस्त्राद्यैरपि पांडव ।। १२४ ॥ कुर्यात्प्रदक्षिणावर्त सापि पूर्ण",
+   "row": "G1-47"
+  },
+  {
+   "id": "c5eeaa85",
+   "key": "1.01.001.b165",
+   "kind": "word",
+   "old": "कारयेत्सर्वतोभद्रं",
+   "new": "कारयेत् सर्वतोभद्रं",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 131: कारयेत्सर्वतोभद्रं तन्मध्ये कुंभमुत्तमम् ॥ वृक्षराजं सुवर्णस्य पञ्च-",
+   "row": "G1-48"
+  },
+  {
+   "id": "c15b1e26",
+   "key": "1.01.001.b169",
+   "kind": "word",
+   "old": "कुर्यात्प्रभाते",
+   "new": "कुर्यात् प्रभाते",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 131: धूपैश्च दीपैश्च परितः स्थितः ।। १३१ ।। रात्रौ जागरणं कुर्यात्प्रभाते",
+   "row": "G1-49"
+  },
+  {
+   "id": "d6deea37",
+   "key": "1.01.001.b172",
+   "kind": "word",
+   "old": "पूजयेत्पश्चाद्गां",
+   "new": "पूजयेत् पश्चाद् गां",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 131: मूर्तित्रयात्मकाश्वत्थवृक्षं पूर्णाहुतिं चरेत् || आचार्य पूजयेत्पश्चाद्गां च",
+   "row": "G1-50"
+  },
+  {
+   "id": "9f695c8b",
+   "key": "1.01.001.b174",
+   "kind": "word",
+   "old": "क्रमात्पूज्या",
+   "new": "क्रमात् पूज्या",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 131: ऋत्विजोऽत्र क्रमात्पूज्या घृतपायसभोजनैः ॥ १३७ ॥ उपवीतानि",
+   "row": "G1-51"
+  },
+  {
+   "id": "5d099c0b",
+   "key": "1.03.001.b2",
+   "kind": "word",
+   "old": "आसीत्पुरा",
+   "new": "आसीत् पुरा",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 31: लो. आसीत्पुरा चन्द्रवंशे राजा धर्म इति श्रुतः ।",
+   "row": "G1-52"
+  },
+  {
+   "id": "2b1c44f0",
+   "key": "1.03.001.b28",
+   "kind": "word",
+   "old": "कारयेत्सुत",
+   "new": "कारयेत् सुत",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 33: एवमन्यफला पूपैर्नैवेद्यं कारयेत्सुत ।",
+   "row": "G1-54"
+  },
+  {
+   "id": "15bc2911",
+   "key": "1.02.001.b13",
+   "kind": "word",
+   "old": "किञ्चिद्देवि",
+   "new": "किञ्चिद् देवि",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 99: न जानीमो वयं किञ्चिद्देवि साध्वी तथाविधा ।",
+   "row": "G1-55"
+  },
+  {
+   "id": "26e6a38a",
+   "key": "1.02.001.b110",
+   "kind": "word",
+   "old": "पूजयेत्सुसमाहितः",
+   "new": "पूजयेत् सुसमाहितः",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 107: मन्त्रेणानेन सप्तर्षीन् पूजयेत्सुसमाहितः ॥",
+   "row": "G1-56"
+  },
+  {
+   "id": "404ebacb",
+   "key": "1.02.001.b121",
+   "kind": "word",
+   "old": "भवेत्सुखभागिनी",
+   "new": "भवेत् सुखभागिनी",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 107: कुरुते या व्रतं नारी सा भवेत्सुखभागिनी ।",
+   "row": "G1-57"
+  },
+  {
+   "id": "8251d952",
+   "key": "1.02.001.b124",
+   "kind": "word",
+   "old": "दद्यात्पापप्रणाशनम्",
+   "new": "दद्यात् पापप्रणाशनम्",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 108: पठतां शृण्वतां चापि दद्यात्पापप्रणाशनम् ॥",
+   "row": "G1-58"
+  },
+  {
+   "id": "e82c1a7e",
+   "key": "1.02.001.b25",
+   "kind": "word",
+   "old": "एतत्ते",
+   "new": "एतत् ते",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 100: एतत्ते कथितं सर्वं कारणं दुष्कृतस्य च ॥",
+   "row": "G1-61"
+  },
+  {
+   "id": "36cdc0ee",
+   "key": "1.02.001.b122",
+   "kind": "word",
+   "old": "एतत्ते",
+   "new": "एतत् ते",
+   "why": "split at the consonant-final word (एतत् ते, कुर्यात् तस्य). · scan p. 108: एतत्ते कथितं राजन् व्रतानामुत्तमं व्रतम् ।",
+   "row": "G1-62"
+  },
+  {
+   "id": "fa6a45e5",
+   "key": "1.01.001.b4",
+   "kind": "word",
+   "old": "जिष्णुना",
+   "new": null,
+   "why": "flag: one edit from विष्णुना (×14) (suggestion विष्णुना) · scan p. 123: कोपिना । तथाऽपरेषु भूतेषु हतेषु युधि जिष्णुना ॥ २ ॥",
+   "row": "G1-64"
+  },
+  {
+   "id": "d62e4f23",
+   "key": "1.01.001.b7",
+   "kind": "word",
+   "old": "सुगतिः",
+   "new": null,
+   "why": "flag: सुमतिः is 9 bits likelier (gold word) · one edit from सुमतिः (×3) (suggestion सुमतिः) · scan p. 123: स्यान्मृतेन सुगतिः क्वचित् । दृष्ट्वा संततिविच्छेदं संतापो हृदयेऽनि-",
+   "row": "G1-65"
+  },
+  {
+   "id": "e9298655",
+   "key": "1.01.001.b13",
+   "kind": "word",
+   "old": "रत्नधातुफलानि",
+   "new": null,
+   "why": "flag: रत्नद्धातुफलानि is 6 bits likelier (suggestion रत्नद्धातुफलानि) · scan p. 123: त्तरशतं कुर्यात्तस्मिन्वृक्षे प्रदक्षिणान् । तावत्संख्यान्युपादाय रत्न-",
+   "row": "G1-66"
+  },
+  {
+   "id": "7f9e3583",
+   "key": "1.01.001.b15",
+   "kind": "word",
+   "old": "वेदवृक्षस्य",
+   "new": null,
+   "why": "flag: unseen trigram दवृ · scan p. 124: त्मकोऽश्वत्थः सर्वदेवमयस्तथा । पूजया वेदवृश्नस्य सर्वेष्टार्थानवा-",
+   "row": "G1-67"
+  },
+  {
+   "id": "65211a25",
+   "key": "1.01.001.b21",
+   "kind": "word",
+   "old": "रजताचलसङ्काशसौधसन्धैर्विराजिता",
+   "new": null,
+   "why": "flag: unseen trigram शसौ ौधस · scan p. 124: सर्वविख्याता कांची संज्ञा महापुरी ॥ रजताचलसंकाशसौधसंधैर्विरा-",
+   "row": "G1-68"
+  },
+  {
+   "id": "dc31c4bd",
+   "key": "1.01.001.b22",
+   "kind": "word",
+   "old": "सुवेषैर्नागरजनैर्नारीभिरुपसेविता",
+   "new": null,
+   "why": "flag: सुवेषैर्नागराजनैर्नारीभिरुपसेविता is 9 bits likelier (suggestion सुवेषैर्नागराजनैर्नारीभिरुपसेविता) · scan p. 124: जिता । सुवेषैर्नागरजनैर्नारीभिरुपसेविता ॥ ब्रह्मक्षत्रिय विट्छूद्वैः स्वस्व-",
+   "row": "G1-69"
+  },
+  {
+   "id": "8be9899c",
+   "key": "1.01.001.b22",
+   "kind": "word",
+   "old": "ब्रह्मक्षत्रियविट्शूद्रैः",
+   "new": null,
+   "why": "flag: unseen trigram ्शू · scan p. 124: जिता । सुवेषैर्नागरजनैर्नारीभिरुपसेविता ॥ ब्रह्मक्षत्रिय विट्छूद्वैः स्वस्व-",
+   "row": "G1-70"
+  },
+  {
+   "id": "1aa28847",
+   "key": "1.01.001.b29",
+   "kind": "word",
+   "old": "आशिषं",
+   "new": null,
+   "why": "flag: unseen trigram आशि · (occurs 2× in this file) · scan p. 124: दीप्यमानः स्वतेजोभिर्मूर्तिमानिव पावकः । द्वारदेशमुपागत्य प्रयु-",
+   "row": "G1-71"
+  },
+  {
+   "id": "79dce8e7",
+   "key": "1.01.001.b32",
+   "kind": "word",
+   "old": "आशिषं",
+   "new": null,
+   "why": "flag: unseen trigram आशि · (occurs 2× in this file) · scan p. 124: ददौ विप्रः शुभे धर्मवती भव ॥ २६ ॥ सा वैलक्ष्यं गुणवती श्रुत्वा",
+   "row": "G1-72"
+  },
+  {
+   "id": "c62eddfa",
+   "key": "1.01.001.b33",
+   "kind": "word",
+   "old": "वृत्वा",
+   "new": null,
+   "why": "flag: one edit from कृत्वा (×204) (suggestion कृत्वा) · scan p. 125: श्रुत्वा धनवती पुत्रीं करे वृत्वा समाययौ । प्रणतिं कारयामास पुन-",
+   "row": "G1-73"
+  },
+  {
+   "id": "ed9816a0",
+   "key": "1.01.001.b35",
+   "kind": "word",
+   "old": "सचिन्ता",
+   "new": null,
+   "why": "flag: one edit from चिन्ता (×2) (suggestion चिन्ता) · scan p. 125: श्रुत्वाऽशिषं धनवती सचिन्ता प्रत्युवाच ह ॥ २९ ॥ धनवती-",
+   "row": "G1-74"
+  },
+  {
+   "id": "99311ae0",
+   "key": "1.01.001.b38",
+   "kind": "word",
+   "old": "पुत्रसुखसौभाग्यदायकाः",
+   "new": null,
+   "why": "flag: unseen trigram खसौ · scan p. 125: दत्ता वराशिषः ॥ ३० ॥ अवैधव्यकराः पुत्रसुखसौभाग्यदायकाः ।",
+   "row": "G1-75"
+  },
+  {
+   "id": "b8f4b258",
+   "key": "1.01.001.b40",
+   "kind": "word",
+   "old": "धनवति",
+   "new": null,
+   "why": "flag: one edit from धावति (×5) (suggestion धावति) · scan p. 125: रम् ॥३२॥ धन्यासि त्वं धनवति प्रख्यातचरिता भुवि । यथायोग्यं",
+   "row": "G1-76"
+  },
+  {
+   "id": "609162a2",
+   "key": "1.01.001.b42",
+   "kind": "word",
+   "old": "मयाऽऽशीर्दुहितुस्तव",
+   "new": null,
+   "why": "flag: गयाऽऽशीर्दुहितुस्तव is 7 bits likelier (suggestion गयाऽऽशीर्दुहितुस्तव) · scan p. 125: प्रयुक्तेयं मयाऽऽशीर्दुहितुस्तव ॥ ३३ ॥ इयं सप्तपदीमध्ये वैधव्यं सम-",
+   "row": "G1-77"
+  },
+  {
+   "id": "abd25a7c",
+   "key": "1.01.001.b46",
+   "kind": "word",
+   "old": "अपायं",
+   "new": null,
+   "why": "flag: one edit from उपायं (×3) (suggestion उपायं) · scan p. 125: उपायनं वेत्सि विप्रेन्द्र वद शीघ्रं दयां कुरु ॥ ३६ ॥ अपायं वेत्सि चेद्विप्र",
+   "row": "G1-78"
+  },
+  {
+   "id": "75c77cba",
+   "key": "1.01.001.b53",
+   "kind": "word",
+   "old": "रजकी",
+   "new": null,
+   "why": "flag: unseen trigram रजक जकी · (occurs 4× in this file) (suggestion रजनी) · scan p. 125: रस्व मे ॥ ३९ ॥ द्विजः सोमा सा रजकी जात्या स्थितिस्तस्याच",
+   "row": "G1-79"
+  },
+  {
+   "id": "854fb81b",
+   "key": "1.01.001.b68",
+   "kind": "word",
+   "old": "तत्पादपतले",
+   "new": null,
+   "why": "flag: unseen trigram पतल · scan p. 126: राजस्य बालकाः ॥ ५१॥ तत्पादपतले स्थित्वा ताभ्यां नीतं तु तद्दि-",
+   "row": "G1-80"
+  },
+  {
+   "id": "f042963b",
+   "key": "1.01.001.b69",
+   "kind": "word",
+   "old": "जगृहुर्भृशम्",
+   "new": null,
+   "why": "flag: unseen trigram ृहु · scan p. 126: शाबका गृद्धाद्धोजनं जगृहुर्भृशम् । पप्रच्छ बालकान् गृद्धश्चिन्ता-",
+   "row": "G1-81"
+  },
+  {
+   "id": "f1e9857a",
+   "key": "1.01.001.b73",
+   "kind": "word",
+   "old": "अभुञ्जतोस्तयोरद्य",
+   "new": null,
+   "why": "flag: unseen trigram अभु · scan p. 126: एतद्वृक्षतले तात मानवावत्र तिष्ठतः । अभुञ्जतोस्तयोरद्य कथं भुञ्जा-",
+   "row": "G1-82"
+  },
+  {
+   "id": "ff684b35",
+   "key": "1.01.001.b78",
+   "kind": "word",
+   "old": "स्वसृवैधव्यनाशनम्",
+   "new": null,
+   "why": "flag: unseen trigram सृव ृवै · scan p. 126: सोमानयनमिच्छामि स्वसृवैधव्यनाशनम् ॥ ५८ ॥ गृद्धः - त्वामहं",
+   "row": "G1-83"
+  },
+  {
+   "id": "9098e14e",
+   "key": "1.01.001.b80",
+   "kind": "word",
+   "old": "प्रातरेव",
+   "new": null,
+   "why": "flag: प्रातिरेव is 5 bits likelier (suggestion प्रातिरेव) · scan p. 127: पारयिष्यामि जलधेः प्रातरेव हि।। सोमागृहमपि ब्रह्मन् दर्शयिष्यामि",
+   "row": "G1-84"
+  },
+  {
+   "id": "05730282",
+   "key": "1.01.001.b85",
+   "kind": "word",
+   "old": "कदाचिद्रजकी",
+   "new": null,
+   "why": "flag: unseen trigram रजक जकी · कदाचिद्राजकी is 6 bits likelier (suggestion कदाचिद्राजकी) · scan p. 127: कृत्यमिदं हि नः ॥ ततः कदाचिद्रजकी निभृता संस्थिता निशि",
+   "row": "G1-85"
+  },
+  {
+   "id": "5bf6d92c",
+   "key": "1.01.001.b86",
+   "kind": "word",
+   "old": "ब्राह्मणकन्यां",
+   "new": null,
+   "why": "flag: unseen trigram णकन · scan p. 127: ॥ ६४ ॥ ॥ ददर्श ब्राह्मण कन्यां मार्जयन्तीं गृहाङ्गणम्।। लिम्पन्तमङ्कणं",
+   "row": "G1-86"
+  },
+  {
+   "id": "90164996",
+   "key": "1.01.001.b89",
+   "kind": "word",
+   "old": "गृहमार्जकौ",
+   "new": null,
+   "why": "flag: unseen trigram जकौ · गृहमार्चकौ is 6 bits likelier (suggestion गृहमार्चकौ) · scan p. 127: सोमोवाच — दग्धास्मि ! बत ! नष्टास्मि !! ब्राह्मणौ गृहनार्ज कौ ॥ कां",
+   "row": "G1-87"
+  },
+  {
+   "id": "3675e1fd",
+   "key": "1.01.001.b90",
+   "kind": "word",
+   "old": "रजकी",
+   "new": null,
+   "why": "flag: unseen trigram रजक जकी · (occurs 4× in this file) (suggestion रजनी) · scan p. 127: ख्याता रजकी सर्वथा द्विज । कथं त्वं ब्राह्मणो भूत्वा विरुद्धं मे चिकी",
+   "row": "G1-88"
+  },
+  {
+   "id": "fb99114b",
+   "key": "1.01.001.b95",
+   "kind": "word",
+   "old": "आयामि",
+   "new": null,
+   "why": "flag: one edit from यामि (×7) (suggestion यामि) · scan p. 127: करोमि ते ॥ ७० ॥ सोमोवाच - इतः परं न कर्तव्यमायामि तव शास-",
+   "row": "G1-89"
+  },
+  {
+   "id": "d7b28082",
+   "key": "1.01.001.b101",
+   "kind": "word",
+   "old": "जगामोज्जयिनीं",
+   "new": null,
+   "why": "flag: जगामाज्जयिनीं is 10 bits likelier (suggestion जगामाज्जयिनीं) · scan p. 128: देशान्तरात्स्वसुः । सदृशं वरमानेतुं जगामोज्जयिनीं प्रति ।। ७६ ।।",
+   "row": "G1-90"
+  },
+  {
+   "id": "45eccb33",
+   "key": "1.01.001.b101",
+   "kind": "word",
+   "old": "आनिनाय",
+   "new": null,
+   "why": "flag: unseen trigram आनि · one edit from निनाय (×4) (suggestion निनाय) · scan p. 128: आनिनाय वरं तत्र देवशर्मसुतं सुधीः । ब्राह्मणं रुद्रशर्माणं गुणिनं",
+   "row": "G1-91"
+  },
+  {
+   "id": "aa2ee6d4",
+   "key": "1.01.001.b102",
+   "kind": "word",
+   "old": "रजकी",
+   "new": null,
+   "why": "flag: unseen trigram रजक जकी · (occurs 4× in this file) (suggestion रजनी) · scan p. 128: सदृशं स्वसुः ॥ ७७ ॥ ततः सा रजकी सोमा वैवाहिकमथाकरोत् ।",
+   "row": "G1-92"
+  },
+  {
+   "id": "04364fda",
+   "key": "1.01.001.b105",
+   "kind": "word",
+   "old": "महानासील्लोकानां",
+   "new": null,
+   "why": "flag: unseen trigram सील · महानासिल्लोकानां is 8 bits likelier (suggestion महानासिल्लोकानां) · scan p. 128: सोमा निराकुला ॥ ८० ॥ आक्रन्दश्च महानासील्लोकानां तत्र पश्यताम्।",
+   "row": "G1-93"
+  },
+  {
+   "id": "737f14aa",
+   "key": "1.01.001.b109",
+   "kind": "word",
+   "old": "रजकी",
+   "new": null,
+   "why": "flag: unseen trigram रजक जकी · (occurs 4× in this file) (suggestion रजनी) · scan p. 128: प्रायाद्गृहं प्रति । एवं सा रजकी सोमा जीवयित्वा मृतं द्विजम् ॥८४॥",
+   "row": "G1-94"
+  },
+  {
+   "id": "d96be59d",
+   "key": "1.01.001.b110",
+   "kind": "word",
+   "old": "मृताः",
+   "new": null,
+   "why": "flag: one edit from कृताः (×8) (suggestion कृताः) · scan p. 128: चचाल हर्षसंपूर्णा पूर्णकामा स्वमन्दिरम् । अत्रान्तरे गृहे तस्याः",
+   "row": "G1-95"
+  },
+  {
+   "id": "ac9ab37e",
+   "key": "1.01.001.b121",
+   "kind": "word",
+   "old": "तूलं",
+   "new": null,
+   "why": "flag: one edit from मूलं (×12) (suggestion मूलं) · scan p. 129: तीर्य क्षणं तिष्ठ सङ्के यास्याम्यहं तव । अद्य मूलं तथा तूलं न स्पृशामि",
+   "row": "G1-96"
+  },
+  {
+   "id": "a97085ab",
+   "key": "1.01.001.b122",
+   "kind": "word",
+   "old": "ततोऽश्वत्थतरुं",
+   "new": null,
+   "why": "flag: unseen trigram थतर · scan p. 129: कदाचन ॥ ९२ ॥ ततोऽश्वत्थतरुं प्राप्य नदीतीरभवं शुभम् । स्नात्वा",
+   "row": "G1-97"
+  },
+  {
+   "id": "dcbf280d",
+   "key": "1.01.001.b145",
+   "kind": "word",
+   "old": "विश्वरूपेऽसौ",
+   "new": null,
+   "why": "flag: विश्वरूपऽसौ is 8 bits likelier (suggestion विश्वरूपऽसौ) · scan p. 130: मूर्तित्रयात्मन्यश्वत्थनारायणसमाह्वये । पूजिते विश्वरूपेऽसौ पूज्यते",
+   "row": "G1-98"
+  },
+  {
+   "id": "0afc4b7d",
+   "key": "1.01.001.b146",
+   "kind": "word",
+   "old": "निषदनं",
+   "new": null,
+   "why": "flag: unseen trigram षदन · scan p. 130: भगवान् हरः ॥ १११॥ अश्वत्थे वो निषदनं त्वारात्ते अग्निरस्तु ते ।",
+   "row": "G1-99"
+  },
+  {
+   "id": "e6cebbff",
+   "key": "1.01.001.b146",
+   "kind": "word",
+   "old": "समगृभ्णीत",
+   "new": null,
+   "why": "flag: unseen trigram गृभ भ्ण · समगृम्णीत is 7 bits likelier (suggestion समगृम्णीत) · scan p. 130: समगृत्स्यते चोर्ध्वमूलं तद्विष्णोरिति मन्त्रतः ॥ ११२ ॥ आत्व वहन्तु",
+   "row": "G1-100"
+  },
+  {
+   "id": "80a42e12",
+   "key": "1.01.001.b151",
+   "kind": "word",
+   "old": "अशेषं",
+   "new": null,
+   "why": "flag: one edit from शेषं (×8) (suggestion शेषं) · scan p. 130: प्रिय ॥ ११६ ॥ अशेषं हर मे पापं वृक्षराज नमोऽस्तु ते । प्राणिसंजीव कं",
+   "row": "G1-101"
+  },
+  {
+   "id": "921679d9",
+   "key": "1.01.001.b153",
+   "kind": "word",
+   "old": "काञ्चनै",
+   "new": null,
+   "why": "flag: unseen trigram नै · काञ्चने is 12 bits likelier (gold word) (suggestion काञ्चने) · scan p. 130: मौक्तिकैः कांचनै रौप्यैहर कैर्मणिभिस्तथा । कांस्यपात्रैस्तानपात्रैः",
+   "row": "G1-102"
+  },
+  {
+   "id": "487b9e9c",
+   "key": "1.01.001.b154",
+   "kind": "word",
+   "old": "यावदष्टोत्तरं",
+   "new": null,
+   "why": "flag: unseen trigram वदष · यावदिष्टोत्तरं is 8 bits likelier (suggestion यावदिष्टोत्तरं) · scan p. 130: भक्ष्यपूर्णैः पृथक्पृथक् ।। ११९ ॥ गृहीत्वा भ्रमणं कार्यं यावदष्टोत्तरं",
+   "row": "G1-103"
+  },
+  {
+   "id": "00a133d8",
+   "key": "1.01.001.b159",
+   "kind": "word",
+   "old": "व्रतराजफलं",
+   "new": null,
+   "why": "flag: unseen trigram ाजफ जफल · व्रतराजत्फलं is 8 bits likelier (suggestion व्रतराजत्फलं) · scan p. 131: कृता ।। १२३ ।। सा कथं लभते पूर्णं व्रतराजफलं वद । फलैः पुष्पै-",
+   "row": "G1-104"
+  },
+  {
+   "id": "92dc49ed",
+   "key": "1.01.001.b162",
+   "kind": "word",
+   "old": "विष्णोर्विबुधगणस्य",
+   "new": null,
+   "why": "flag: unseen trigram ुधग · scan p. 131: लभेत्फलम् ॥१२५॥ व्रतमिदमखिलं नरेन्द्र विष्णोर्विबुधगणस्य च",
+   "row": "G1-105"
+  },
+  {
+   "id": "b75ae5da",
+   "key": "1.01.001.b166",
+   "kind": "word",
+   "old": "माषद्वयफलावधि",
+   "new": null,
+   "why": "flag: unseen trigram ाषद वयफ · मार्षद्वयफलावधि is 11 bits likelier (suggestion मार्षद्वयफलावधि) · scan p. 131: भुजाम्। लक्ष्मी वाहनसंयुक्तां माषद्वयफलावधि ॥ १२९ ॥ त्रहारुद्रादि-",
+   "row": "G1-106"
+  },
+  {
+   "id": "61b2a859",
+   "key": "1.01.001.b169",
+   "kind": "word",
+   "old": "पैप्पलाभिश्च",
+   "new": null,
+   "why": "flag: unseen trigram पैप · scan p. 131: होममाचरेत् । समिद्भिः पैप्पलाभिश्च पायसेन तिलैस्तथा ॥१३२॥",
+   "row": "G1-107"
+  },
+  {
+   "id": "fbe3b941",
+   "key": "1.01.001.b170",
+   "kind": "word",
+   "old": "शिवपञ्चाक्षरेण",
+   "new": null,
+   "why": "flag: unseen trigram षरे · scan p. 131: इदं विष्विति मन्त्रेण हुत्वा च प्रणवेन च। विष्ण्वष्टाक्षरमन्त्रेग शिव-",
+   "row": "G1-108"
+  },
+  {
+   "id": "97cac705",
+   "key": "1.01.001.b172",
+   "kind": "word",
+   "old": "दद्यात्पयस्विनीम्",
+   "new": null,
+   "why": "flag: दद्यापयस्विनीम् is 12 bits likelier (suggestion दद्यापयस्विनीम्) · scan p. 131: मूर्तित्रयात्मकाश्वत्थवृक्षं पूर्णाहुतिं चरेत् || आचार्य पूजयेत्पश्चाद्गां च",
+   "row": "G1-109"
+  },
+  {
+   "id": "a0ee0980",
+   "key": "1.01.001.b174",
+   "kind": "word",
+   "old": "घृतपायसभोजनैः",
+   "new": null,
+   "why": "flag: unseen trigram यसभ · scan p. 131: ऋत्विजोऽत्र क्रमात्पूज्या घृतपायसभोजनैः ॥ १३७ ॥ उपवीतानि",
+   "row": "G1-110"
+  },
+  {
+   "id": "86587c01",
+   "key": "1.01.001.b176",
+   "kind": "word",
+   "old": "सम्यग्व्रतराजफलं",
+   "new": null,
+   "why": "flag: unseen trigram ाजफ जफल · सम्यग्व्रतराजत्फलं is 8 bits likelier (suggestion सम्यग्व्रतराजत्फलं) · scan p. 132: ह्युद्यापनं सम्यग्व्रतराजफलं भवेत् ॥ १३९ ॥ सर्वे निवेदयेत्पीठ-",
+   "row": "G1-111"
+  },
+  {
+   "id": "037bf918",
+   "key": "1.03.001.b24",
+   "kind": "word",
+   "old": "स्वर्णरौप्यमयाकृतिम्",
+   "new": null,
+   "why": "flag: unseen trigram णरौ · स्वर्णरौप्यमायाकृतिम् is 6 bits likelier (suggestion स्वर्णरौप्यमायाकृतिम्) · scan p. 32: स्वशक्त्या गणनाथस्य स्वर्णरौप्यमयाकृतिम् ॥",
+   "row": "G1-112"
+  },
+  {
+   "id": "ad8a2b40",
+   "key": "1.03.001.b24",
+   "kind": "word",
+   "old": "मृण्मयं",
+   "new": null,
+   "why": "flag: मृन्मयं is 6 bits likelier (gold word) · one edit from मृन्मयं (×1) (suggestion मृन्मयं) · scan p. 35: कृतं । अथवा मृण्मयं कुर्याद्वित्तशाठ्यं न कारयेत् ॥ एकदन्तं शूर्पकर्णी",
+   "row": "G1-113"
+  },
+  {
+   "id": "e306b91a",
+   "key": "1.03.001.b25",
+   "kind": "word",
+   "old": "तण्डुलेन",
+   "new": null,
+   "why": "flag: unseen trigram डुल · scan p. 32: तन्मध्येऽदलं पद्मं यवैर्वा तण्डुलेन वा ।",
+   "row": "G1-114"
+  },
+  {
+   "id": "c41ba377",
+   "key": "1.03.001.b28",
+   "kind": "word",
+   "old": "रम्भाजम्बुकपित्थौघान्",
+   "new": null,
+   "why": "flag: unseen trigram थौघ · रम्भोजम्बुकपित्थौघान् is 4 bits likelier (suggestion रम्भोजम्बुकपित्थौघान्) · scan p. 33: रम्भाजम्बुकपित्थौघानिक्षुखण्डांश्च तावतः ||",
+   "row": "G1-115"
+  },
+  {
+   "id": "63ca4c9b",
+   "key": "1.03.001.b40",
+   "kind": "word",
+   "old": "कुष्ठव्याधियुतेनापि",
+   "new": null,
+   "why": "flag: unseen trigram ठव् · scan p. 34: कुष्ठव्याधियुतेनापि साम्बेनाराधितः पुरा ।",
+   "row": "G1-116"
+  },
+  {
+   "id": "37121003",
+   "key": "1.03.001.b44",
+   "kind": "word",
+   "old": "सुतान्",
+   "new": null,
+   "why": "flag: one edit from सुरान् (×7) (suggestion सुरान्) · scan p. 34: जयं च जयकामश्च पुत्रार्थी लभते सुतान् ।",
+   "row": "G1-117"
+  },
+  {
+   "id": "e633e970",
+   "key": "1.03.001.b46",
+   "kind": "word",
+   "old": "अर्भकश्चापि",
+   "new": null,
+   "why": "flag: unseen trigram भकश · scan p. 34: अर्भकञ्चापि भक्त्या च व्रतं कुर्याद्यथाविधि ।",
+   "row": "G1-118"
+  },
+  {
+   "id": "0ec5b9f6",
+   "key": "1.02.001.b5",
+   "kind": "word",
+   "old": "अत्रैवोदाहरन्तीममितिहासं",
+   "new": null,
+   "why": "flag: अत्रैवादाहरन्तीममितिहासं is 5 bits likelier (suggestion अत्रैवादाहरन्तीममितिहासं) · scan p. 99: अत्रैवोदाहरन्तीममितिहासं पुरातनम् ॥",
+   "row": "G1-119"
+  },
+  {
+   "id": "b65216ad",
+   "key": "1.02.001.b6",
+   "kind": "word",
+   "old": "वैदर्भे",
+   "new": null,
+   "why": "flag: unseen trigram ैदर · scan p. 99: वैदर्भे च द्विजवर उदको नाम नामतः ।",
+   "row": "G1-120"
+  },
+  {
+   "id": "e084c677",
+   "key": "1.02.001.b8",
+   "kind": "word",
+   "old": "नवोढात्वेऽपि",
+   "new": null,
+   "why": "flag: नवोढावेऽपि is 5 bits likelier (suggestion नवोढावेऽपि) · scan p. 99: नवोढात्वेऽपि सा दैवाद्वयैधव्यं प्राप सत्तमा |",
+   "row": "G1-121"
+  },
+  {
+   "id": "947959fd",
+   "key": "1.02.001.b9",
+   "kind": "word",
+   "old": "सतीत्वं",
+   "new": null,
+   "why": "flag: one edit from सत्त्वं (×17) (suggestion सत्त्वं) · scan p. 99: सतीत्वं पालयन्ती सा आस्ते निजपितुर्गृहे ।",
+   "row": "G1-122"
+  },
+  {
+   "id": "650978b0",
+   "key": "1.02.001.b16",
+   "kind": "word",
+   "old": "उरश्च",
+   "new": null,
+   "why": "flag: unseen trigram उरश · one edit from खरश्च (×2) (suggestion खरश्च) · scan p. 99: उरश्च ताडयामास सुतरां मोहमाप च ॥",
+   "row": "G1-123"
+  },
+  {
+   "id": "e7b1eb70",
+   "key": "1.02.001.b23",
+   "kind": "word",
+   "old": "रजकी",
+   "new": null,
+   "why": "flag: unseen trigram रजक जकी · (occurs 2× in this file) (suggestion रजनी) · scan p. 100: तृतीये रजकी प्रोक्ता चतुर्थेऽहनि शुद्ध्यति ॥",
+   "row": "G1-124"
+  },
+  {
+   "id": "fd1f0426",
+   "key": "1.02.001.b24",
+   "kind": "word",
+   "old": "द्विजकुलेऽमले",
+   "new": null,
+   "why": "flag: unseen trigram लेम · द्विजकुलऽमले is 7 bits likelier (suggestion द्विजकुलऽमले) · scan p. 100: दृष्टव्रतप्रभावेन जाता द्विजकुलेऽमले ॥",
+   "row": "G1-125"
+  },
+  {
+   "id": "2cee0297",
+   "key": "1.02.001.b42",
+   "kind": "word",
+   "old": "गृहतो",
+   "new": null,
+   "why": "flag: one edit from गृहीतो (×3) (suggestion गृहीतो) · scan p. 101: प्रोत्सार्या गृहतो दूरं चातुर्वर्ण्येन भारत ।",
+   "row": "G1-126"
+  },
+  {
+   "id": "7d8bd3ad",
+   "key": "1.02.001.b48",
+   "kind": "word",
+   "old": "रजकी",
+   "new": null,
+   "why": "flag: unseen trigram रजक जकी · (occurs 2× in this file) (suggestion रजनी) · scan p. 100: तृतीये रजकी प्रोक्ता चतुर्थेऽहनि शुद्ध्यति ॥",
+   "row": "G1-127"
+  },
+  {
+   "id": "0a74ae26",
+   "key": "1.02.001.b50",
+   "kind": "word",
+   "old": "ब्रह्मक्षत्रियविट्शूद्रस्त्रीभिः",
+   "new": null,
+   "why": "flag: unseen trigram ्शू · scan p. 102: ब्रह्मक्षत्रियविट्छूद्रस्त्रीभिः कार्या विशेषतः ॥",
+   "row": "G1-128"
+  },
+  {
+   "id": "d7fefaca",
+   "key": "1.02.001.b53",
+   "kind": "word",
+   "old": "श्येनजिन्नाम",
+   "new": null,
+   "why": "flag: श्येनाजिन्नाम is 9 bits likelier (suggestion श्येनाजिन्नाम) · scan p. 102: श्येनजिन्नाम राजर्षिचातुर्वर्ण्यानुपालकः ।",
+   "row": "G1-129"
+  },
+  {
+   "id": "a7d2f73f",
+   "key": "1.02.001.b56",
+   "kind": "word",
+   "old": "प्रावृट्काले",
+   "new": null,
+   "why": "flag: unseen trigram वृट · scan p. 103: अतिचिन्तान्विता सा च प्रावृट्काले सुमध्यमा ।",
+   "row": "G1-130"
+  },
+  {
+   "id": "a47dbd23",
+   "key": "1.02.001.b60",
+   "kind": "word",
+   "old": "स्वकर्मवशगौ",
+   "new": null,
+   "why": "flag: unseen trigram शगौ · स्वकर्मवशगो is 11 bits likelier (gold word) (suggestion स्वकर्मवशगो) · scan p. 103: एवं तौ दंपती राजन् स्वकर्मवशगौ तदा ॥",
+   "row": "G1-131"
+  },
+  {
+   "id": "965d6e7f",
+   "key": "1.02.001.b61",
+   "kind": "word",
+   "old": "तस्यास्सम्पर्कदोषेण",
+   "new": null,
+   "why": "flag: तस्याससम्पर्कदोषेण is 10 bits likelier (suggestion तस्याससम्पर्कदोषेण) · scan p. 103: तस्यास्संपर्कदोषेण बलीवर्दो बभूव सः ।",
+   "row": "G1-132"
+  },
+  {
+   "id": "7c958e9d",
+   "key": "1.02.001.b62",
+   "kind": "word",
+   "old": "जातिस्मरौ",
+   "new": null,
+   "why": "flag: unseen trigram मरौ · जातिस्मरो is 10 bits likelier (gold word) (suggestion जातिस्मरो) · scan p. 103: स्वधर्माचरणाज्जातावुभौ जातिस्मरौ तदा ||",
+   "row": "G1-133"
+  },
+  {
+   "id": "6b2c3905",
+   "key": "1.02.001.b65",
+   "kind": "word",
+   "old": "पैतृकश्रद्धयाऽन्वितः",
+   "new": null,
+   "why": "flag: unseen trigram ृकश · scan p. 103: भार्यां चन्द्रवतीं प्राप्य पैतृकश्रद्धयाऽन्वितः ॥",
+   "row": "G1-134"
+  },
+  {
+   "id": "69f66855",
+   "key": "1.02.001.b65",
+   "kind": "word",
+   "old": "साम्वत्सरदिनं",
+   "new": null,
+   "why": "flag: unseen trigram म्व · सामवत्सरदिनं is 13 bits likelier (suggestion सामवत्सरदिनं) · scan p. 103: अद्य सांवत्सरदिनं पितुर्मे चारुहासिनि ।",
+   "row": "G1-135"
+  },
+  {
+   "id": "1e192425",
+   "key": "1.02.001.b67",
+   "kind": "word",
+   "old": "पायसभाण्डे",
+   "new": null,
+   "why": "flag: unseen trigram यसभ · scan p. 104: मुक्तं पायसभाण्डे वै सर्पेण गरलं ततः ।।",
+   "row": "G1-136"
+  },
+  {
+   "id": "feaa9eaa",
+   "key": "1.02.001.b75",
+   "kind": "word",
+   "old": "मरिष्यन्ति",
+   "new": null,
+   "why": "flag: one edit from करिष्यन्ति (×7) (suggestion करिष्यन्ति) · scan p. 104: मया विचिन्त्य मनसा मरिष्यन्ति द्विजोत्तमाः ॥",
+   "row": "G1-137"
+  },
+  {
+   "id": "5223b678",
+   "key": "1.02.001.b78",
+   "kind": "word",
+   "old": "पापजं",
+   "new": null,
+   "why": "flag: unseen trigram पजं (suggestion पापं) · scan p. 104: ततः प्राह स चानड्डान् भद्रे ते पापजं फलम् ।",
+   "row": "G1-138"
+  },
+  {
+   "id": "0e99990d",
+   "key": "1.02.001.b79",
+   "kind": "word",
+   "old": "सुस्थितः",
+   "new": null,
+   "why": "flag: one edit from संस्थितः (×16) (suggestion संस्थितः) · scan p. 104: किं करोमि शक्तोऽहं भारवाहोऽद्य सुस्थितः ॥",
+   "row": "G1-139"
+  },
+  {
+   "id": "00152f24",
+   "key": "1.02.001.b79",
+   "kind": "word",
+   "old": "अद्याहमात्मजक्षेत्रे",
+   "new": null,
+   "why": "flag: unseen trigram मजक · अद्याहमात्मजाक्षेत्रे is 7 bits likelier (suggestion अद्याहमात्मजाक्षेत्रे) · scan p. 104: अद्याहमात्मजक्षेत्रे वाहितस्सकलं दिनम् ।",
+   "row": "G1-140"
+  },
+  {
+   "id": "5d887d64",
+   "key": "1.02.001.b89",
+   "kind": "word",
+   "old": "मुच्येते",
+   "new": null,
+   "why": "flag: one edit from मुच्यते (×36) (suggestion मुच्यते) · scan p. 105: इमामवस्थां संप्राप्तौ मुच्येते पातकात्कथम् ॥",
+   "row": "G1-141"
+  },
+  {
+   "id": "b5ccb9ec",
+   "key": "1.02.001.b96",
+   "kind": "word",
+   "old": "स्पर्शदोषेण",
+   "new": null,
+   "why": "flag: unseen trigram ्शद · स्पर्शादोषेण is 4 bits likelier (suggestion स्पर्शादोषेण) · scan p. 105: पिताऽपि स्पर्शदोषेण बलीवर्दो बभूव ह ॥",
+   "row": "G1-142"
+  },
+  {
+   "id": "89518b5d",
+   "key": "1.02.001.b98",
+   "kind": "word",
+   "old": "नीवारैश्श्यामकैस्तदा",
+   "new": null,
+   "why": "flag: निवारैश्श्यामकैस्तदा is 12 bits likelier (suggestion निवारैश्श्यामकैस्तदा) · scan p. 106: शाकाहारस्तु कर्तव्यो नीवारैश्श्यामकैस्तदा ।",
+   "row": "G1-143"
+  },
+  {
+   "id": "3c18bbc2",
+   "key": "1.02.001.b100",
+   "kind": "word",
+   "old": "कृत्वाऽपामार्गसमिधा",
+   "new": null,
+   "why": "flag: कृत्वाऽपामार्गसमिद्धा is 7 bits likelier (suggestion कृत्वाऽपामार्गसमिद्धा) · scan p. 106: कृत्वाऽपामार्गसमिधा दन्तधावनमादितः ||",
+   "row": "G1-144"
+  },
+  {
+   "id": "7302d684",
+   "key": "1.02.001.b101",
+   "kind": "word",
+   "old": "वर्चः",
+   "new": null,
+   "why": "flag: unseen trigram ्चः · वचः is 21 bits likelier (gold word) (suggestion वचः) · scan p. 106: 'आयुर्बलं यशो वर्चः प्रजाः पशुवसूनि च ।",
+   "row": "G1-145"
+  },
+  {
+   "id": "b183e75e",
+   "key": "1.02.001.b101",
+   "kind": "word",
+   "old": "पशुवसूनि",
+   "new": null,
+   "why": "flag: पशवसूनि is 10 bits likelier (suggestion पशवसूनि) · scan p. 106: 'आयुर्बलं यशो वर्चः प्रजाः पशुवसूनि च ।",
+   "row": "G1-146"
+  },
+  {
+   "id": "7a349b76",
+   "key": "1.02.001.b111",
+   "kind": "word",
+   "old": "ऋतुसम्पर्कजो",
+   "new": null,
+   "why": "flag: unseen trigram ्कज · scan p. 107: ऋतुसंपर्कजो दोषः क्षयं याति न संशयः ॥",
+   "row": "G1-147"
+  },
+  {
+   "id": "9455f5a6",
+   "key": "1.02.001.b122",
+   "kind": "word",
+   "old": "यायात्",
+   "new": null,
+   "why": "flag: ययात् is 5 bits likelier · one edit from ययात् (×1) (suggestion ययात्) · scan p. 108: इह लोके सुखं यायात् परत्र च परां गतिम् ।",
+   "row": "G1-148"
+  }
+ ]
+}

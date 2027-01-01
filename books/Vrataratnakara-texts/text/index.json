@@ -1,0 +1,17 @@
+{
+ "volumes": [
+  {
+   "vol": 1,
+   "name": "व्रत-कथाः",
+   "chapters": 3,
+   "blocks": 351
+  },
+  {
+   "vol": 2,
+   "name": "पूजाः",
+   "chapters": 31,
+   "blocks": 336
+  }
+ ],
+ "commit": "789659154dd31b553c22036ab94e5e961cc4b083"
+}

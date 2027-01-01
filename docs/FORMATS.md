@@ -137,6 +137,8 @@ block on `review/text.html` (the main page sends `?book=ID` to the manifest's `r
 the row's `key`; `lipi publish` uploads the manifest, rounds and text, `lipi pull` brings the decisions home.
 `books/deivattin-kural/README.md` describes the row and decision formats.
 
+The StotraSamhita texts are books of this kind too, made from their TeX by `lipi/texbook.py`: see `review/stotrasamhita/README.md`.
+
 ## sections.json (`lipi-drishti/sections@1`)
 
 ```json

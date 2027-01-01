@@ -1,0 +1,76 @@
+{
+ "flags": [
+  {
+   "id": "ab04bd75",
+   "key": "2.01.003.b24",
+   "kind": "sandhi",
+   "old": "सहासीनास",
+   "new": "सहाऽऽसीनास",
+   "why": "The avagraha was left unmarked because the split is open. One word, सहासीन, or सह + आसीनाः?"
+  },
+  {
+   "id": "040b998e",
+   "key": "2.01.005.b24",
+   "kind": "sandhi",
+   "old": "सहासीनाः",
+   "new": "सहाऽऽसीनाः",
+   "why": "The avagraha was left unmarked because the split is open. One word, सहासीन, or सह + आसीनाः?"
+  },
+  {
+   "id": "4b4b07f0",
+   "key": "2.01.014.b18",
+   "kind": "sandhi",
+   "old": "तथानन्दं",
+   "new": "तथाऽनन्दं",
+   "why": "The avagraha was left unmarked because the split is open. तथा + अनन्दम्, “and without joy”?"
+  },
+  {
+   "id": "1e5e2b0a",
+   "key": "2.01.032.b43",
+   "kind": "sandhi",
+   "old": "तदाशिषः",
+   "new": "तदाऽऽशिषः",
+   "why": "The avagraha was left unmarked because the split is open. तद् + आशिषः (then leave it), or तदा + आशिषः (then ऽऽ)?"
+  },
+  {
+   "id": "7acc5834",
+   "key": "2.01.036.b14",
+   "kind": "sandhi",
+   "old": "माहिते",
+   "new": "माऽऽहिते",
+   "why": "The avagraha was left unmarked because the split is open. मा + आहिते, “me, harnessed to the yoke”?"
+  },
+  {
+   "id": "ba5862c0",
+   "key": "2.01.074.b13",
+   "kind": "sandhi",
+   "old": "कौसल्यायात्मसम्भवम्",
+   "new": "कौसल्यायाऽऽत्मसम्भवम्",
+   "why": "The avagraha was left unmarked because the split is open. कौसल्यायाः + आत्मसम्भवम्, joined against the usual sandhi."
+  },
+  {
+   "id": "3f8fe841",
+   "key": "2.01.082.b8",
+   "kind": "sandhi",
+   "old": "कोट्यापरान्ताः",
+   "new": "कोट्याऽपरान्ताः",
+   "why": "The avagraha was left unmarked because the split is open. कोट्या + अपरान्ताः?"
+  },
+  {
+   "id": "7d10f36e",
+   "key": "2.01.116.b21",
+   "kind": "sandhi",
+   "old": "चायुक्तं",
+   "new": "चाऽऽयुक्तं",
+   "why": "The avagraha was left unmarked because the split is open. च + अयुक्तं (then leave it), or च + आयुक्तं?"
+  },
+  {
+   "id": "ae7759de",
+   "key": "2.01.118.b48",
+   "kind": "sandhi",
+   "old": "तदानम्य",
+   "new": "तदाऽऽनम्य",
+   "why": "The avagraha was left unmarked because the split is open. तद् + आनम्य (then leave it), or तदा + आनम्य (then ऽऽ)?"
+  }
+ ]
+}

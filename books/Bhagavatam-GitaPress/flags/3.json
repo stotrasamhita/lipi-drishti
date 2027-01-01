@@ -1,0 +1,52 @@
+{
+ "flags": [
+  {
+   "id": "36bf312f",
+   "key": "3.01.013.b44",
+   "kind": "sandhi",
+   "old": "स्रुक्तुण्ड",
+   "new": "स्रुक् तुण्ड",
+   "why": "the house form writes these words apart"
+  },
+  {
+   "id": "b5822d78",
+   "key": "3.01.013.b47",
+   "kind": "sandhi",
+   "old": "वैराग्यभक्त्याऽऽत्मजयाऽनुभावित-",
+   "new": "वैराग्यभक्त्यात्मजयानुभावित-",
+   "why": "the house form puts no avagraha inside a compound"
+  },
+  {
+   "id": "9290ae93",
+   "key": "3.01.016.b24",
+   "kind": "sandhi",
+   "old": "धन्याऽर्पिताङ्घ्रि",
+   "new": "धन्यार्पिताङ्घ्रि",
+   "why": "the house form puts no avagraha inside a compound"
+  },
+  {
+   "id": "60cfc551",
+   "key": "3.01.021.b22",
+   "kind": "question",
+   "old": "सिसृक्षया-\nद्वितीयया",
+   "new": "सिसृक्षया\nऽद्वितीयया",
+   "why": "अद्वितीयया, “without a second” (as the stotra book has it), or द्वितीयया, “as the second”?"
+  },
+  {
+   "id": "a694150c",
+   "key": "3.01.024.b39",
+   "kind": "sandhi",
+   "old": "परिव्रजत् पदवीम",
+   "new": "परिव्रजत्पदवीम",
+   "why": "the house form does not part a compound"
+  },
+  {
+   "id": "54514291",
+   "key": "3.01.028.b34",
+   "kind": "sandhi",
+   "old": "भासाऽरुणायित",
+   "new": "भासारुणायित",
+   "why": "the house form puts no avagraha inside a compound"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "flags": [
+  {
+   "id": "37805ea6",
+   "key": "1.01.026.b34",
+   "kind": "sandhi",
+   "old": "तदाश्रमपदं",
+   "new": "तदाऽऽश्रमपदं",
+   "why": "The avagraha was left unmarked because the split is open. तद् + आश्रमपदं (then leave it), or तदा + आश्रमपदं (then ऽऽ)?"
+  },
+  {
+   "id": "25bbb90a",
+   "key": "1.01.059.b9",
+   "kind": "sandhi",
+   "old": "तदाज्ञया",
+   "new": "तदाऽऽज्ञया",
+   "why": "The avagraha was left unmarked because the split is open. तद् + आज्ञया (then leave it), or तदा + आज्ञया (then ऽऽ)?"
+  }
+ ]
+}

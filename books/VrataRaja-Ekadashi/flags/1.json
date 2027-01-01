@@ -1,0 +1,5467 @@
+{
+ "flags": [
+  {
+   "id": "6c85bc1e",
+   "key": "1.01.012.b7",
+   "kind": "word",
+   "old": "व",
+   "new": "वै",
+   "why": "व alone is not a word (you rejected व → तु, as Padma). वै is a guess; edit, or mark correct to keep व.",
+   "row": "F1-1"
+  },
+  {
+   "id": "8efcf021",
+   "key": "1.01.017.b95",
+   "kind": "word",
+   "old": "प्राप्नुयादीप्सितानानन्ते",
+   "new": "प्राप्नुयादीप्सितान् कामानन्ते",
+   "why": "A syllable short; no parallel text. A guess from sense and metre.",
+   "row": "F1-2"
+  },
+  {
+   "id": "451d1aa1",
+   "key": "1.01.023.b28",
+   "kind": "word",
+   "old": "धर्मात्र",
+   "new": "धर्मैर्नात्र",
+   "why": "A syllable short. Padma 5863 has धर्मैर्नात्र; धर्मान्नात्र also scans and pairs with अधर्मेण in the line before. Edit the word to your choice.",
+   "row": "F1-3"
+  },
+  {
+   "id": "214d3813",
+   "key": "1.01.001.b26",
+   "kind": "word",
+   "old": "गोसहस्रे",
+   "new": "गोसहस्रेण",
+   "why": "[∅→ण] Padma Ekādaśī māhātmya (gold), line 1442 (Padma adhyāya 40, मार्गशीर्ष-कृष्ण-उत्पन्ना-एकादशी-कृत-मुरवधः, verse ४१): गोसहस्रेण यत् पुण्यं दत्त्वा वेदान्तपारगे  (the rest of the stretch differs: a variant)",
+   "row": "F1-4"
+  },
+  {
+   "id": "bc345a1f",
+   "key": "1.01.002.b21",
+   "kind": "word",
+   "old": "स्वपिता",
+   "new": "स्वपितरो",
+   "why": "[ा→रो] Padma Ekādaśī māhātmya (gold), line 1879 (Padma adhyāya 41, मार्गशीर्ष-शुक्ल-मोक्षदा-एकादशी-माहात्म्यम्, verse १८): मया स्वपितरो दृष्ट्वा नरकोपगता द्विजाः  (the rest of the stretch differs: a variant)",
+   "row": "F1-5"
+  },
+  {
+   "id": "6ab38ff3",
+   "key": "1.01.003.b44",
+   "kind": "word",
+   "old": "यावत्स",
+   "new": "यावत्",
+   "why": "[स→∅] Padma Ekādaśī māhātmya (gold), line 2170 (Padma adhyāya 42, पौष-कृष्ण-सफला-एकादशी-माहात्म्यम्, verse ३७): यावत् समागतस्तत्र तावदस्तं गतो रविः  (the rest of the stretch differs: a variant)",
+   "row": "F1-6"
+  },
+  {
+   "id": "7b26e1c2",
+   "key": "1.01.004.b22",
+   "kind": "word",
+   "old": "दुर्गातं",
+   "new": "दुर्गतिं",
+   "why": "[ा→∅ / ∅→ि] Padma Ekādaśī māhātmya (gold), line 2318 (Padma adhyāya 43, पौष-शुक्ल-पुत्रदा-एकादशी-माहात्म्यम्, verse २१): आत्मघाते दुर्गतिं च चिन्तयित्वा तदा नृपः",
+   "row": "F1-7"
+  },
+  {
+   "id": "e6cea653",
+   "key": "1.01.006.b30",
+   "kind": "word",
+   "old": "देहपातकरेण",
+   "new": "देहपातकजेन",
+   "why": "[र→ज / ण→न] Padma Ekādaśī māhātmya (gold), line 2854 (Padma adhyāya 45, माघ-शुक्ल-जया-एकादशी-माहात्म्यम्, verse २९): पीड्यमानौ निदाघेन देहपातकजेन च  (the rest of the stretch differs: a variant)",
+   "row": "F1-8"
+  },
+  {
+   "id": "3c8db73d",
+   "key": "1.01.007.b13",
+   "kind": "word",
+   "old": "रामोऽसौ",
+   "new": "रामोऽपि",
+   "why": "[सौ→पि] Padma Ekādaśī māhātmya (gold), line 3009 (Padma adhyāya 46, फाल्गुन-कृष्ण-विजया-एकादशी-माहात्म्यम्, verse ७): तेन दुःखेन रामोऽपि मोहमभ्यागतस्तदा",
+   "row": "F1-9"
+  },
+  {
+   "id": "3d50e8f7",
+   "key": "1.01.009.b18",
+   "kind": "word",
+   "old": "धनुष्कोटी",
+   "new": "धनुष्कोटिं",
+   "why": "[ी→िं] Padma Ekādaśī māhātmya (gold), line 3524 (Padma adhyāya 48, चैत्र-कृष्ण-पापमोचनी-एकादशी-माहात्म्यम्, verse १३): कृत्वा भ्रुवौ धनुष्कोटिं गुणं कृत्वा कटाक्षकम्",
+   "row": "F1-10"
+  },
+  {
+   "id": "feb0e0a8",
+   "key": "1.01.009.b65",
+   "kind": "word",
+   "old": "कुर्वन्तीह",
+   "new": "कुर्वन्ति",
+   "why": "[ीह→ि] Padma Ekādaśī māhātmya (gold), line 3679 (Padma adhyāya 48, चैत्र-कृष्ण-पापमोचनी-एकादशी-माहात्म्यम्, verse ४७): पापमोचनिकां राजन् ये कुर्वन्ति नरोत्तमाः  (the rest of the stretch differs: a variant)",
+   "row": "F1-11"
+  },
+  {
+   "id": "83a919bc",
+   "key": "1.01.009.b65",
+   "kind": "word",
+   "old": "पापमोचनिको",
+   "new": "पापमोचनिकां",
+   "why": "[ो→ां] Padma Ekādaśī māhātmya (gold), line 3679 (Padma adhyāya 48, चैत्र-कृष्ण-पापमोचनी-एकादशी-माहात्म्यम्, verse ४७): पापमोचनिकां राजन् ये कुर्वन्ति नरोत्तमाः",
+   "row": "F1-12"
+  },
+  {
+   "id": "f7f46aa3",
+   "key": "1.01.010.b40",
+   "kind": "word",
+   "old": "ललितावचनादेवं",
+   "new": "ललितावचनादेव",
+   "why": "[ं→∅] Padma Ekādaśī māhātmya (gold), line 3851 (Padma adhyāya 49, चैत्र-शुक्ल-कामदा-एकादशी-माहात्म्यम्, verse ३४): ललितावचनादेव वर्तमानोऽपि तत्क्षणे  (the rest of the stretch differs: a variant)",
+   "row": "F1-13"
+  },
+  {
+   "id": "adf1bb6c",
+   "key": "1.01.012.b30",
+   "kind": "word",
+   "old": "शरासने",
+   "new": "शरासनं",
+   "why": "[े→ं] Padma Ekādaśī māhātmya (gold), line 4120 (Padma adhyāya 51, वैशाख-शुक्ल-मोहिनी-एकादशी-माहात्म्यम्, verse २६): करे शरासनं कृत्वा निषङ्गं पृष्ठ सङ्गतम्  (the rest of the stretch differs: a variant)",
+   "row": "F1-14"
+  },
+  {
+   "id": "5ce88235",
+   "key": "1.01.014.b60",
+   "kind": "word",
+   "old": "उपानहीं",
+   "new": "उपानहौ",
+   "why": "[ीं→ौ] Padma Ekādaśī māhātmya (gold), line 4523 (Padma adhyāya 53, ज्येष्ठ-शुक्ल-निर्जला-एकादशी-माहात्म्यम्, verse ५४): उपानहौ यो ददाति पात्रभूते द्विजोत्तमे  (the rest of the stretch differs: a variant)",
+   "row": "F1-15"
+  },
+  {
+   "id": "64b8cc5b",
+   "key": "1.01.015.b31",
+   "kind": "word",
+   "old": "मार्कण्डेयेन",
+   "new": "मार्कण्डेयं",
+   "why": "[ेन→ं] Padma Ekādaśī māhātmya (gold), line 4677 (Padma adhyāya 54, आषाढ-कृष्ण-योगिनी-एकादशी-माहात्म्यम्, verse २२): इत्युक्तः स प्रत्युवाच मार्कण्डेयं महामुनिम्  (the rest of the stretch differs: a variant)",
+   "row": "F1-16"
+  },
+  {
+   "id": "df9f4c4a",
+   "key": "1.01.016.b28",
+   "kind": "word",
+   "old": "चचारि",
+   "new": "चचार",
+   "why": "[ि→∅] Padma Ekādaśī māhātmya (gold), line 5476 (Padma adhyāya 59, भाद्रपद-शुक्ल-पद्मा-एकादशी-माहात्म्यम्, verse २१): चचार मुनिमुख्यांश्च आश्रमान् तापसैः श्रितान्  (the rest of the stretch differs: a variant)",
+   "row": "F1-17"
+  },
+  {
+   "id": "d6ee90cf",
+   "key": "1.01.016.b42",
+   "kind": "word",
+   "old": "उपसर्गविनाशने",
+   "new": "उपसर्गविनाशनम्",
+   "why": "[े→म्] Padma Ekādaśī māhātmya (gold), line 5525 (Padma adhyāya 59, भाद्रपद-शुक्ल-पद्मा-एकादशी-माहात्म्यम्, verse ३२): धर्मोपदेशं कथय उपसर्गविनाशनम्",
+   "row": "F1-18"
+  },
+  {
+   "id": "2ec13d05",
+   "key": "1.01.018.b28",
+   "kind": "word",
+   "old": "पत्रों",
+   "new": "पत्रैः",
+   "why": "[ों→ैः] Padma Ekādaśī māhātmya (gold), line 4999 (Padma adhyāya 56, श्रावण-कृष्ण-कामिका-एकादशी-माहात्म्यम्, verse १९): तुलसीप्रभवैः पत्रैः यो नरः पूजयेद्धरिम्  (the rest of the stretch differs: a variant)",
+   "row": "F1-19"
+  },
+  {
+   "id": "47d719b8",
+   "key": "1.01.019.b12",
+   "kind": "word",
+   "old": "धर्मयुक्ते",
+   "new": "धर्मयुक्तं",
+   "why": "[े→ं] Padma Ekādaśī māhātmya (gold), line 5100 (Padma adhyāya 57, श्रावण-शुक्ल-पुत्रदा-एकादशी-माहात्म्यम्, verse १०): इत्येवं ब्रुवतो मार्गं धर्मयुक्तं द्विजोत्तमाः  (the rest of the stretch differs: a variant)",
+   "row": "F1-20"
+  },
+  {
+   "id": "298608f8",
+   "key": "1.01.019.b44",
+   "kind": "word",
+   "old": "यथान्याय्य",
+   "new": "यथान्यायं",
+   "why": "[्य→ं] Padma Ekādaśī māhātmya (gold), line 5206 (Padma adhyāya 57, श्रावण-शुक्ल-पुत्रदा-एकादशी-माहात्म्यम्, verse ३३): यथाविधि यथान्यायं कृतं तैर्जागरान्वितम्  (the rest of the stretch differs: a variant)",
+   "row": "F1-21"
+  },
+  {
+   "id": "84ecc1e0",
+   "key": "1.01.020.b8",
+   "kind": "word",
+   "old": "विक्रीय",
+   "new": "विक्रीतौ",
+   "why": "[य→तौ] Padma Ekādaśī māhātmya (gold), line 5294 (Padma adhyāya 58, भाद्रपद-कृष्णाजा-एकादशी-माहात्म्यम्, verse ६): विक्रीतौ वनितापुत्रौ स चकाराऽऽत्मविक्रयम्  (the rest of the stretch differs: a variant)",
+   "row": "F1-22"
+  },
+  {
+   "id": "02dec435",
+   "key": "1.01.021.b19",
+   "kind": "word",
+   "old": "पापहरी",
+   "new": "पापहरां",
+   "why": "[ी→ां] Padma Ekādaśī māhātmya (gold), line 4795 (Padma adhyāya 55, आषाढ-शुक्ल-शयनी-एकादशी-माहात्म्यम्, verse ११): श्रूयतां राजशार्दूल कथां पापहरां पराम्",
+   "row": "F1-23"
+  },
+  {
+   "id": "aac35632",
+   "key": "1.01.021.b37",
+   "kind": "word",
+   "old": "विविधैस्तु",
+   "new": "विविधैस्तथा",
+   "why": "[ु→था] Padma Ekādaśī māhātmya (gold), line 4836 (Padma adhyāya 55, आषाढ-शुक्ल-शयनी-एकादशी-माहात्म्यम्, verse २१): स्तुवन्तो वेदसम्भूतैः सूक्तैश्च विविधैस्तथा  (the rest of the stretch differs: a variant)",
+   "row": "F1-24"
+  },
+  {
+   "id": "e759f8a1",
+   "key": "1.01.021.b40",
+   "kind": "word",
+   "old": "रसातले",
+   "new": "रसातलं",
+   "why": "[े→ं] Padma Ekādaśī māhātmya (gold), line 4843 (Padma adhyāya 55, आषाढ-शुक्ल-शयनी-एकादशी-माहात्म्यम्, verse २३): गतो रसातलं राजन् दानवो मम पूजकः  (the rest of the stretch differs: a variant)",
+   "row": "F1-25"
+  },
+  {
+   "id": "252d6bff",
+   "key": "1.01.022.b5",
+   "kind": "word",
+   "old": "पापहरी",
+   "new": "पापहरां",
+   "why": "[ी→ां] Padma Ekādaśī māhātmya (gold), line 5594 (Padma adhyāya 60, आश्विन-कृष्णेन्दिरा-एकादशी-माहात्म्यम्, verse ३): शृणुष्वावहितो राजन् कथां पापहरां पराम्",
+   "row": "F1-26"
+  },
+  {
+   "id": "39307c47",
+   "key": "1.01.022.b22",
+   "kind": "word",
+   "old": "चान्तराये",
+   "new": "चान्तरायेण",
+   "why": "[∅→ण] Padma Ekādaśī māhātmya (gold), line 5651 (Padma adhyāya 60, आश्विन-कृष्णेन्दिरा-एकादशी-माहात्म्यम्, verse १६): केनापि चान्तरायेण पूर्वजन्मोद्भवेन च  (the rest of the stretch differs: a variant)",
+   "row": "F1-27"
+  },
+  {
+   "id": "244e716f",
+   "key": "1.01.024.b20",
+   "kind": "word",
+   "old": "यद्वै",
+   "new": "यद्धि",
+   "why": "[वै→धि] Padma Ekādaśī māhātmya (gold), line 5953 (Padma adhyāya 62, कार्त्तिक-कृष्ण-रमा-एकादशी-माहात्म्यम्, verse १६): दैवेन विहितं यद्धि तत् तथैव भविष्यति",
+   "row": "F1-28"
+  },
+  {
+   "id": "91c7451d",
+   "key": "1.01.024.b23",
+   "kind": "word",
+   "old": "शोभनस्यातिदुःसहा",
+   "new": "शोभनस्यातिदुःखदा",
+   "why": "[सह→खद] Padma Ekādaśī māhātmya (gold), line 5965 (Padma adhyāya 62, कार्त्तिक-कृष्ण-रमा-एकादशी-माहात्म्यम्, verse १९): बभूव नृपशार्दूल शोभनस्यातिदुःखदा",
+   "row": "F1-29"
+  },
+  {
+   "id": "15d4e93f",
+   "key": "1.01.024.b57",
+   "kind": "word",
+   "old": "पार्श्वे तो",
+   "new": "पार्श्वेतां",
+   "why": "[ →∅ / ो→ां] Padma Ekādaśī māhātmya (gold), line 6081 (Padma adhyāya 62, कार्त्तिक-कृष्ण-रमा-एकादशी-माहात्म्यम्, verse ४४): समाहूय स्वके वामे पार्श्वेतां सन्न्यवेशयत्",
+   "row": "F1-30"
+  },
+  {
+   "id": "7e6349e6",
+   "key": "1.01.025.b34",
+   "kind": "word",
+   "old": "सर्वकामफलप्रदः",
+   "new": "सर्वकामफलप्रदम्",
+   "why": "[ः→म्] Padma Ekādaśī māhātmya (gold), line 6299 (Padma adhyāya 63, कार्त्तिक-शुक्ल-प्रबोधिनी-एकादशी-माहात्म्यम्, verse ३९): उपसेवेत विप्रेन्द्र सर्वकामफलप्रदम्",
+   "row": "F1-31"
+  },
+  {
+   "id": "f05755d8",
+   "key": "1.01.001.b24",
+   "kind": "word",
+   "old": "पुण्यमेकादश्युपवासतः",
+   "new": "पुण्यमेकादश्युपवासिनः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 1445 (Padma adhyāya 40, मार्गशीर्ष-कृष्ण-उत्पन्ना-एकादशी-कृत-मुरवधः, verse ४२): तस्माच्छतगुणं पुण्यमेकादश्युपवासिनः  (the rest of the stretch differs: a variant)",
+   "row": "F1-32"
+  },
+  {
+   "id": "a492fe92",
+   "key": "1.01.001.b26",
+   "kind": "word",
+   "old": "वेदाङ्गपारगे",
+   "new": "वेदान्तपारगे",
+   "why": "Padma Ekādaśī māhātmya (gold), line 1442 (Padma adhyāya 40, मार्गशीर्ष-कृष्ण-उत्पन्ना-एकादशी-कृत-मुरवधः, verse ४१): गोसहस्रेण यत् पुण्यं दत्त्वा वेदान्तपारगे  (the rest of the stretch differs: a variant)",
+   "row": "F1-33"
+  },
+  {
+   "id": "bed14972",
+   "key": "1.01.001.b41",
+   "kind": "word",
+   "old": "मुरनामा हि",
+   "new": "मुरनामेति",
+   "why": "Padma Ekādaśī māhātmya (gold), line 1481 (Padma adhyāya 40, मार्गशीर्ष-कृष्ण-उत्पन्ना-एकादशी-कृत-मुरवधः, verse ५०): पुरा कृतयुगे पार्थ मुरनामेति दानवः",
+   "row": "F1-34"
+  },
+  {
+   "id": "6b487349",
+   "key": "1.01.001.b131",
+   "kind": "word",
+   "old": "विष्णुधर्मः समो",
+   "new": "विष्णुधर्मसमं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 1785 (Padma adhyāya 40, मार्गशीर्ष-कृष्ण-उत्पन्ना-एकादशी-कृत-मुरवधः, verse ११८): विष्णुधर्मसमं नास्ति गीतार्थं च नृपोत्तम",
+   "row": "F1-35"
+  },
+  {
+   "id": "b92f34a1",
+   "key": "1.01.002.b5",
+   "kind": "word",
+   "old": "स्वामिविस्तरेण",
+   "new": "स्वामिन् विस्तरेण",
+   "why": "Padma Ekādaśī māhātmya (gold), line 1816 (Padma adhyāya 41, मार्गशीर्ष-शुक्ल-मोक्षदा-एकादशी-माहात्म्यम्, verse ३): एतदाचक्ष्व मे स्वामिन् विस्तरेण यथातथम्",
+   "row": "F1-36"
+  },
+  {
+   "id": "f6f0b799",
+   "key": "1.01.002.b11",
+   "kind": "word",
+   "old": "चोत्पत्तिरिति",
+   "new": "उत्पत्तिरिति",
+   "why": "Padma Ekādaśī māhātmya (gold), line 1834 (Padma adhyāya 41, मार्गशीर्ष-शुक्ल-मोक्षदा-एकादशी-माहात्म्यम्, verse ७): मार्गशीर्षेऽसिते पक्षे उत्पत्तिरिति नामतः",
+   "row": "F1-37"
+  },
+  {
+   "id": "9ee5b599",
+   "key": "1.01.003.b35",
+   "kind": "word",
+   "old": "बहुलवार्षिकः",
+   "new": "बहुवार्षिकः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2134 (Padma adhyāya 42, पौष-कृष्ण-सफला-एकादशी-माहात्म्यम्, verse २८): अश्वत्थो वर्तते तत्र जीर्णश्च बहुवार्षिकः  (the rest of the stretch differs: a variant)",
+   "row": "F1-38"
+  },
+  {
+   "id": "8bd34d1a",
+   "key": "1.01.003.b44",
+   "kind": "word",
+   "old": "चागतस्तत्र",
+   "new": "समागतस्तत्र",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2170 (Padma adhyāya 42, पौष-कृष्ण-सफला-एकादशी-माहात्म्यम्, verse ३७): यावत् समागतस्तत्र तावदस्तं गतो रविः  (the rest of the stretch differs: a variant)",
+   "row": "F1-39"
+  },
+  {
+   "id": "59e15640",
+   "key": "1.01.003.b47",
+   "kind": "word",
+   "old": "सफलायां तथाऽनघ",
+   "new": "सफलायास्तथाऽनघ",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2182 (Padma adhyāya 42, पौष-कृष्ण-सफला-एकादशी-माहात्म्यम्, verse ४०): फलैस्तु पूजनं मेने सफलायास्तथाऽनघ",
+   "row": "F1-40"
+  },
+  {
+   "id": "f1d298e2",
+   "key": "1.01.004.b7",
+   "kind": "word",
+   "old": "नारायणोऽधिदेवोऽम्याः",
+   "new": "नारायणोऽधिदेवोऽस्या",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2254 (Padma adhyāya 43, पौष-शुक्ल-पुत्रदा-एकादशी-माहात्म्यम्, verse ५): नारायणोऽधिदेवोऽस्या कामदः सिद्धिदायकः",
+   "row": "F1-41"
+  },
+  {
+   "id": "64a0c6f3",
+   "key": "1.01.004.b15",
+   "kind": "word",
+   "old": "गजाश्वपदातयः",
+   "new": "गजाश्वाः पदातयः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2287 (Padma adhyāya 43, पौष-शुक्ल-पुत्रदा-एकादशी-माहात्म्यम्, verse १३): रोचयन्त्यस्य भूपस्य न गजाश्वाः पदातयः",
+   "row": "F1-42"
+  },
+  {
+   "id": "b65c7458",
+   "key": "1.01.004.b17",
+   "kind": "word",
+   "old": "नानृगित्वं",
+   "new": "नानृणत्वं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2295 (Padma adhyāya 43, पौष-शुक्ल-पुत्रदा-एकादशी-माहात्म्यम्, verse १५): पितृदेवमनुष्याणां नानृणत्वं सुतं विना",
+   "row": "F1-43"
+  },
+  {
+   "id": "aef67e08",
+   "key": "1.01.004.b18",
+   "kind": "word",
+   "old": "पुण्यकर्तृणां",
+   "new": "पुण्यकर्तॄणां",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2302 (Padma adhyāya 43, पौष-शुक्ल-पुत्रदा-एकादशी-माहात्म्यम्, verse १७): येषां तु पुण्यकर्तॄणां पुत्रजन्मगृहे भवेत्  (the rest of the stretch differs: a variant)",
+   "row": "F1-44"
+  },
+  {
+   "id": "b37d6338",
+   "key": "1.01.005.b9",
+   "kind": "word",
+   "old": "कार्यासं",
+   "new": "कार्पांसं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2526 (Padma adhyāya 44, माघ-कृष्ण-षट्तिला-एकादशी-माहात्म्यम्, verse ९): तिलान् प्रक्षिप्य कार्पांसं पिण्डिकाश्चैव कारयेत्  (the rest of the stretch differs: a variant)",
+   "row": "F1-45"
+  },
+  {
+   "id": "820858fa",
+   "key": "1.01.005.b9",
+   "kind": "word",
+   "old": "पिण्डकांश्चैव",
+   "new": "पिण्डिकाश्चैव",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2526 (Padma adhyāya 44, माघ-कृष्ण-षट्तिला-एकादशी-माहात्म्यम्, verse ९): तिलान् प्रक्षिप्य कार्पांसं पिण्डिकाश्चैव कारयेत्  (the rest of the stretch differs: a variant)",
+   "row": "F1-46"
+  },
+  {
+   "id": "e1e67c28",
+   "key": "1.01.005.b14",
+   "kind": "word",
+   "old": "चन्दनागुरुकर्परेनैवेद्यं",
+   "new": "चन्दनागुरुकर्पूरैर्नैवेद्यं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2545 (Padma adhyāya 44, माघ-कृष्ण-षट्तिला-एकादशी-माहात्म्यम्, verse १४): चन्दनागुरुकर्पूरैर्नैवेद्यं कृसरं तथा",
+   "row": "F1-47"
+  },
+  {
+   "id": "d8d73757",
+   "key": "1.01.005.b14",
+   "kind": "word",
+   "old": "संस्तुत्य",
+   "new": "संस्मृत्य",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2546 (Padma adhyāya 44, माघ-कृष्ण-षट्तिला-एकादशी-माहात्म्यम्, verse १४): संस्मृत्य नाम्ना च ततः कृष्णाख्येन पुनः पुनः",
+   "row": "F1-48"
+  },
+  {
+   "id": "6a8927f7",
+   "key": "1.01.005.b26",
+   "kind": "word",
+   "old": "षटतिलकादशीभूतं",
+   "new": "षट्तिलैकादशीभूतं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2589 (Padma adhyāya 44, माघ-कृष्ण-षट्तिला-एकादशी-माहात्म्यम्, verse २३): षट्तिलैकादशीभूतं कीदृशं फलमस्ति वै",
+   "row": "F1-49"
+  },
+  {
+   "id": "bf951240",
+   "key": "1.01.005.b32",
+   "kind": "word",
+   "old": "दीनानां",
+   "new": "देवानां",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2607 (Padma adhyāya 44, माघ-कृष्ण-षट्तिला-एकादशी-माहात्म्यम्, verse २५): देवानां ब्राह्मणानां च कुमारीणां च भक्तितः  (the rest of the stretch differs: a variant)",
+   "row": "F1-50"
+  },
+  {
+   "id": "60f9729a",
+   "key": "1.01.005.b37",
+   "kind": "word",
+   "old": "भिक्षा पात्रेण",
+   "new": "भिक्षापात्रे च",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2626 (Padma adhyāya 44, माघ-कृष्ण-षट्तिला-एकादशी-माहात्म्यम्, verse ३०): कापालं रूपमास्थाय भिक्षापात्रे च याचिता",
+   "row": "F1-51"
+  },
+  {
+   "id": "f2b6a789",
+   "key": "1.01.005.b43",
+   "kind": "word",
+   "old": "धान्यकोशविवर्जितम्",
+   "new": "धान्यराशिविवर्जितम्",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2642 (Padma adhyāya 44, माघ-कृष्ण-षट्तिला-एकादशी-माहात्म्यम्, verse ३४): सञ्जातं चैव विप्रर्षे धान्यराशिविवर्जितम्",
+   "row": "F1-52"
+  },
+  {
+   "id": "eea006cf",
+   "key": "1.01.005.b56",
+   "kind": "word",
+   "old": "षटतिलायाः प्रसादतः",
+   "new": "षट्तिलायाः प्रभावतः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2698 (Padma adhyāya 44, माघ-कृष्ण-षट्तिला-एकादशी-माहात्म्यम्, verse ४७): भवनं सर्वसम्पन्नं षट्तिलायाः प्रभावतः",
+   "row": "F1-53"
+  },
+  {
+   "id": "3c39e1c6",
+   "key": "1.01.006.b12",
+   "kind": "word",
+   "old": "रमन्त्यत्र",
+   "new": "रमन्तेऽत्र",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2778 (Padma adhyāya 45, माघ-शुक्ल-जया-एकादशी-माहात्म्यम्, verse १०): रमयन्ति रमन्तेऽत्र अप्सरोभिर्दिवौकसः  (the rest of the stretch differs: a variant)",
+   "row": "F1-54"
+  },
+  {
+   "id": "9d6f7d30",
+   "key": "1.01.006.b13",
+   "kind": "word",
+   "old": "पञ्चाशत्कोटिनायिकाः",
+   "new": "पञ्चाशत्कोटिनायकः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2782 (Padma adhyāya 45, माघ-शुक्ल-जया-एकादशी-माहात्म्यम्, verse ११): नर्तयामास वै हर्षात् पञ्चाशत्कोटिनायकः  (the rest of the stretch differs: a variant)",
+   "row": "F1-55"
+  },
+  {
+   "id": "bf54bb01",
+   "key": "1.01.006.b19",
+   "kind": "word",
+   "old": "शोभितौ",
+   "new": "शोभनौ",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2805 (Padma adhyāya 45, माघ-शुक्ल-जया-एकादशी-माहात्म्यम्, verse १७): कर्णौ तु शोभनौ तस्याः कुण्डलाभ्यां नृपोत्तम",
+   "row": "F1-56"
+  },
+  {
+   "id": "96903b64",
+   "key": "1.01.006.b22",
+   "kind": "word",
+   "old": "ईदृश्यां पुष्पवत्यां",
+   "new": "ईदृश्या पुष्पवत्या",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2817 (Padma adhyāya 45, माघ-शुक्ल-जया-एकादशी-माहात्म्यम्, verse २०): ईदृश्या पुष्पवत्या स माल्यवानतिमोहितः",
+   "row": "F1-57"
+  },
+  {
+   "id": "fbdf1b79",
+   "key": "1.01.006.b22",
+   "kind": "word",
+   "old": "माल्यवानपि मोहितः",
+   "new": "माल्यवानतिमोहितः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2817 (Padma adhyāya 45, माघ-शुक्ल-जया-एकादशी-माहात्म्यम्, verse २०): ईदृश्या पुष्पवत्या स माल्यवानतिमोहितः",
+   "row": "F1-58"
+  },
+  {
+   "id": "f23c0f63",
+   "key": "1.01.006.b27",
+   "kind": "word",
+   "old": "मृत्युलोकमनुप्राप्तौ",
+   "new": "मर्त्यलोकमनुप्राप्तौ",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2842 (Padma adhyāya 45, माघ-शुक्ल-जया-एकादशी-माहात्म्यम्, verse २६): मर्त्यलोकमनुप्राप्तौ भुञ्जानौ कर्मणः फलम्  (the rest of the stretch differs: a variant)",
+   "row": "F1-59"
+  },
+  {
+   "id": "07a2e025",
+   "key": "1.01.006.b47",
+   "kind": "word",
+   "old": "तो दृष्ट्रा",
+   "new": "तौ दृष्ट्वा",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2922 (Padma adhyāya 45, माघ-शुक्ल-जया-एकादशी-माहात्म्यम्, verse ४६): तथाविधौ तु तौ दृष्ट्वा मघवा विस्मितोऽब्रवीत्",
+   "row": "F1-60"
+  },
+  {
+   "id": "a897bd53",
+   "key": "1.01.006.b49",
+   "kind": "word",
+   "old": "शापवशं",
+   "new": "शापं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 2928 (Padma adhyāya 45, माघ-शुक्ल-जया-एकादशी-माहात्म्यम्, verse ४७): मम शापं च सम्प्राप्तौ केन देवेन मोचितौ  (the rest of the stretch differs: a variant)",
+   "row": "F1-61"
+  },
+  {
+   "id": "29433fe8",
+   "key": "1.01.007.b32",
+   "kind": "word",
+   "old": "त्वाहमुपागतः",
+   "new": "त्वाहमिहाऽऽगतः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3071 (Padma adhyāya 46, फाल्गुन-कृष्ण-विजया-एकादशी-माहात्म्यम्, verse २१): एतस्मात् कारणादेव द्रष्टुं त्वाहमिहाऽऽगतः",
+   "row": "F1-62"
+  },
+  {
+   "id": "d0fbd8c4",
+   "key": "1.01.007.b45",
+   "kind": "word",
+   "old": "सदैवतं",
+   "new": "सदेवं तं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3128 (Padma adhyāya 46, फाल्गुन-कृष्ण-विजया-एकादशी-माहात्म्यम्, verse ३३): दद्यात् सदेवं तं कुम्भं ब्राह्मणे वेदपारगे",
+   "row": "F1-63"
+  },
+  {
+   "id": "60b271c8",
+   "key": "1.01.008.b19",
+   "kind": "word",
+   "old": "दिव्यगधाधिवालितम्",
+   "new": "दिव्यगन्धाधिवासितम्",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3373 (Padma adhyāya 47, फाल्गुन-शुक्लामलक्येकादशी-माहात्म्यम्, verse ४६): पञ्चरत्नसमोपेतं दिव्यगन्धाधिवासितम्  (the rest of the stretch differs: a variant)",
+   "row": "F1-64"
+  },
+  {
+   "id": "a8bbc888",
+   "key": "1.01.009.b2",
+   "kind": "word",
+   "old": "साऽमलकी",
+   "new": "चाऽऽमलकी",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3469 (Padma adhyāya 48, चैत्र-कृष्ण-पापमोचनी-एकादशी-माहात्म्यम्, verse १): फाल्गुनस्य सिते पक्षे श्रुता चाऽऽमलकी तथा  (the rest of the stretch differs: a variant)",
+   "row": "F1-65"
+  },
+  {
+   "id": "12d96296",
+   "key": "1.01.009.b15",
+   "kind": "word",
+   "old": "विचिन्वती",
+   "new": "वितन्वती",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3512 (Padma adhyāya 48, चैत्र-कृष्ण-पापमोचनी-एकादशी-माहात्म्यम्, verse १०): मञ्जुघोषेति विख्याता भावं तस्य वितन्वती",
+   "row": "F1-66"
+  },
+  {
+   "id": "6151afd1",
+   "key": "1.01.009.b17",
+   "kind": "word",
+   "old": "तोमथालोक्य",
+   "new": "तामथाऽऽलोक्य",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3517 (Padma adhyāya 48, चैत्र-कृष्ण-पापमोचनी-एकादशी-माहात्म्यम्, verse ११): गायन्तीं तामथाऽऽलोक्य पुष्पचन्दनसेविताम्  (the rest of the stretch differs: a variant)",
+   "row": "F1-67"
+  },
+  {
+   "id": "7325366d",
+   "key": "1.01.009.b23",
+   "kind": "word",
+   "old": "रणद्रलयसंयुक्तां शिञ्जपुरमेखलाम्",
+   "new": "रणद्वलयसंयुक्तां शिञ्जन्नूपुरमेखलाम्",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3544 (Padma adhyāya 48, चैत्र-कृष्ण-पापमोचनी-एकादशी-माहात्म्यम्, verse १८): रणद्वलयसंयुक्तां शिञ्जन्नूपुरमेखलाम्",
+   "row": "F1-68"
+  },
+  {
+   "id": "f115c03c",
+   "key": "1.01.009.b27",
+   "kind": "word",
+   "old": "तदेहमुत्तमम्",
+   "new": "देहमुत्तमम्",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3560 (Padma adhyāya 48, चैत्र-कृष्ण-पापमोचनी-एकादशी-माहात्म्यम्, verse २२): तस्मिन्नेव ततो दृष्ट्वा तस्यास्तं देहमुत्तमम्  (the rest of the stretch differs: a variant)",
+   "row": "F1-69"
+  },
+  {
+   "id": "6c525b10",
+   "key": "1.01.009.b28",
+   "kind": "word",
+   "old": "मुनराचारलोपकः",
+   "new": "मुनेराचारलोपतः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3565 (Padma adhyāya 48, चैत्र-कृष्ण-पापमोचनी-एकादशी-माहात्म्यम्, verse २३): बहुवर्षं गतः कालो मुनेराचारलोपतः",
+   "row": "F1-70"
+  },
+  {
+   "id": "afa969c1",
+   "key": "1.01.009.b36",
+   "kind": "word",
+   "old": "दीयता ब्रह्मन",
+   "new": "दीयतां ब्रह्मन्",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3589 (Padma adhyāya 48, चैत्र-कृष्ण-पापमोचनी-एकादशी-माहात्म्यम्, verse २८): आदेशो दीयतां ब्रह्मन् गन्तव्यं स्वगृहे मया",
+   "row": "F1-71"
+  },
+  {
+   "id": "ff37e70d",
+   "key": "1.01.009.b39",
+   "kind": "word",
+   "old": "सुविस्मिता",
+   "new": "शुचिस्मिता",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3599 (Padma adhyāya 48, चैत्र-कृष्ण-पापमोचनी-एकादशी-माहात्म्यम्, verse ३०): स्मितं कृत्वा तु सा किञ्चित् प्रत्युवाच शुचिस्मिता  (the rest of the stretch differs: a variant)",
+   "row": "F1-72"
+  },
+  {
+   "id": "4a21246a",
+   "key": "1.01.009.b60",
+   "kind": "word",
+   "old": "पक्ष नाम्रा",
+   "new": "पक्षे नाम्ना",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3664 (Padma adhyāya 48, चैत्र-कृष्ण-पापमोचनी-एकादशी-माहात्म्यम्, verse ४४): चैत्रस्य चासिते पक्षे नाम्ना वै पापमोचनी",
+   "row": "F1-73"
+  },
+  {
+   "id": "eca48b56",
+   "key": "1.01.009.b63",
+   "kind": "word",
+   "old": "पिशाचत्वविनिर्मुक्ता",
+   "new": "पिशाचत्वाद् विनिर्मुक्ता",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3673 (Padma adhyāya 48, चैत्र-कृष्ण-पापमोचनी-एकादशी-माहात्म्यम्, verse ४६): पिशाचत्वाद् विनिर्मुक्ता पापमोचनिकाव्रतात्",
+   "row": "F1-74"
+  },
+  {
+   "id": "a2b8b96a",
+   "key": "1.01.010.b9",
+   "kind": "word",
+   "old": "पापन्नी",
+   "new": "पापघ्नीं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3731 (Padma adhyāya 49, चैत्र-शुक्ल-कामदा-एकादशी-माहात्म्यम्, verse ५): शृणु राजन् कथामेतां पापघ्नीं पुण्यदायिनीम्  (the rest of the stretch differs: a variant)",
+   "row": "F1-75"
+  },
+  {
+   "id": "449d8ae2",
+   "key": "1.01.010.b9",
+   "kind": "word",
+   "old": "पुत्रदायिनीम्",
+   "new": "पुण्यदायिनीम्",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3731 (Padma adhyāya 49, चैत्र-शुक्ल-कामदा-एकादशी-माहात्म्यम्, verse ५): शृणु राजन् कथामेतां पापघ्नीं पुण्यदायिनीम्  (the rest of the stretch differs: a variant)",
+   "row": "F1-76"
+  },
+  {
+   "id": "e22db360",
+   "key": "1.01.010.b10",
+   "kind": "word",
+   "old": "निवसान्त",
+   "new": "निवसन्ति",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3735 (Padma adhyāya 49, चैत्र-शुक्ल-कामदा-एकादशी-माहात्म्यम्, verse ६): पुण्डरीकमुखा नागा निवसन्ति महोत्कटाः  (the rest of the stretch differs: a variant)",
+   "row": "F1-77"
+  },
+  {
+   "id": "12a6f5c7",
+   "key": "1.01.010.b12",
+   "kind": "word",
+   "old": "वराप्सरा तु",
+   "new": "वराप्सरास्तु",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3742 (Padma adhyāya 49, चैत्र-शुक्ल-कामदा-एकादशी-माहात्म्यम्, verse ८): वराप्सरास्तु ललिता गन्धर्वो ललितस्तथा",
+   "row": "F1-78"
+  },
+  {
+   "id": "98e2e5c3",
+   "key": "1.01.010.b12",
+   "kind": "word",
+   "old": "संयुक्तौ",
+   "new": "संरक्तौ",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3743 (Padma adhyāya 49, चैत्र-शुक्ल-कामदा-एकादशी-माहात्म्यम्, verse ८): उभौ रागेण संरक्तौ दम्पती कामपीडितौ",
+   "row": "F1-79"
+  },
+  {
+   "id": "50ff4eba",
+   "key": "1.01.010.b15",
+   "kind": "word",
+   "old": "पदबन्धे स्खलजिह्वो",
+   "new": "पदबन्धस्खलज्जिह्वो",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3755 (Padma adhyāya 49, चैत्र-शुक्ल-कामदा-एकादशी-माहात्म्यम्, verse ११): पदबन्धस्खलज्जिह्वो बभूव ललितां स्मरन्",
+   "row": "F1-80"
+  },
+  {
+   "id": "fab9a71b",
+   "key": "1.01.010.b21",
+   "kind": "word",
+   "old": "चाधरौ",
+   "new": "अधरौ",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3779 (Padma adhyāya 49, चैत्र-शुक्ल-कामदा-एकादशी-माहात्म्यम्, verse १७): नासारन्ध्रे तु विवरे अधरौ योजनायतौ  (the rest of the stretch differs: a variant)",
+   "row": "F1-81"
+  },
+  {
+   "id": "e54f3bc6",
+   "key": "1.01.010.b22",
+   "kind": "word",
+   "old": "तमथालोक्य",
+   "new": "तथाऽऽलोक्य",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3786 (Padma adhyāya 49, चैत्र-शुक्ल-कामदा-एकादशी-माहात्म्यम्, verse १९): ललिता तु तथाऽऽलोक्य स्वपतिं विकृताकृतिम्  (the rest of the stretch differs: a variant)",
+   "row": "F1-82"
+  },
+  {
+   "id": "478cce0b",
+   "key": "1.01.010.b32",
+   "kind": "word",
+   "old": "में शापदोषेण",
+   "new": "मे पापदोषेण",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3820 (Padma adhyāya 49, चैत्र-शुक्ल-कामदा-एकादशी-माहात्म्यम्, verse २७): भर्ता मे पापदोषेण राक्षसोऽभून्महामुने",
+   "row": "F1-83"
+  },
+  {
+   "id": "97467233",
+   "key": "1.01.010.b37",
+   "kind": "word",
+   "old": "हर्विपाभवत्",
+   "new": "हर्षिताऽभवत्",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3839 (Padma adhyāya 49, चैत्र-शुक्ल-कामदा-एकादशी-माहात्म्यम्, verse ३१): इति श्रुत्वा मुनेर्वाक्यं ललिता हर्षिताऽभवत्",
+   "row": "F1-84"
+  },
+  {
+   "id": "81768729",
+   "key": "1.01.010.b41",
+   "kind": "word",
+   "old": "गन्धर्षतां",
+   "new": "गन्धर्वता",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3855 (Padma adhyāya 49, चैत्र-शुक्ल-कामदा-एकादशी-माहात्म्यम्, verse ३५): राक्षसत्वं गतं तस्य प्राप्ता गन्धर्वता पुनः  (the rest of the stretch differs: a variant)",
+   "row": "F1-85"
+  },
+  {
+   "id": "422b3b2a",
+   "key": "1.01.010.b45",
+   "kind": "word",
+   "old": "काचित्रैलोक्ये",
+   "new": "काचित् त्रैलोक्ये",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3870 (Padma adhyāya 49, चैत्र-शुक्ल-कामदा-एकादशी-माहात्म्यम्, verse ३९): नातः परतरा काचित् त्रैलोक्ये सचराचरे",
+   "row": "F1-86"
+  },
+  {
+   "id": "316b9058",
+   "key": "1.01.011.b4",
+   "kind": "word",
+   "old": "राजनिह लोके",
+   "new": "राजन्निहलोके",
+   "why": "Padma Ekādaśī māhātmya (gold), line 3897 (Padma adhyāya 50, वैशाख-कृष्ण-वरूथिनी-एकादशी-माहात्म्यम्, verse २): सौभाग्यदायिनी राजन्निहलोके परत्र च",
+   "row": "F1-87"
+  },
+  {
+   "id": "d763ba51",
+   "key": "1.01.012.b12",
+   "kind": "word",
+   "old": "मोहजालात्प्रमुच्येत",
+   "new": "मोहजालात् प्रमुच्यन्ते",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4047 (Padma adhyāya 51, वैशाख-शुक्ल-मोहिनी-एकादशी-माहात्म्यम्, verse ८): मोहजालात् प्रमुच्यन्ते पातकानां समूहतः",
+   "row": "F1-88"
+  },
+  {
+   "id": "db1cccba",
+   "key": "1.01.012.b19",
+   "kind": "word",
+   "old": "वारस्त्रीसङ्गनिरतो",
+   "new": "परस्त्रीसङ्गनिरतो",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4076 (Padma adhyāya 51, वैशाख-शुक्ल-मोहिनी-एकादशी-माहात्म्यम्, verse १५): परस्त्रीसङ्गनिरतो विटगोष्ठी विशारदः  (the rest of the stretch differs: a variant)",
+   "row": "F1-89"
+  },
+  {
+   "id": "b8ff734a",
+   "key": "1.01.012.b21",
+   "kind": "word",
+   "old": "अन्यायकर्ता",
+   "new": "अन्यायवर्ती",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4083 (Padma adhyāya 51, वैशाख-शुक्ल-मोहिनी-एकादशी-माहात्म्यम्, verse १७): अन्यायवर्ती दुष्टात्मा पितुर्द्रव्यक्षयङ्करः",
+   "row": "F1-90"
+  },
+  {
+   "id": "f0715b54",
+   "key": "1.01.012.b21",
+   "kind": "word",
+   "old": "पितृद्रव्यक्षयङ्करः",
+   "new": "पितुर्द्रव्यक्षयङ्करः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4083 (Padma adhyāya 51, वैशाख-शुक्ल-मोहिनी-एकादशी-माहात्म्यम्, verse १७): अन्यायवर्ती दुष्टात्मा पितुर्द्रव्यक्षयङ्करः",
+   "row": "F1-91"
+  },
+  {
+   "id": "6cf3a6f7",
+   "key": "1.01.012.b35",
+   "kind": "word",
+   "old": "तद्वस्त्रविन्दुस्पर्शन",
+   "new": "तद्वस्त्रबिन्दुस्पर्शेन",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4139 (Padma adhyāya 51, वैशाख-शुक्ल-मोहिनी-एकादशी-माहात्म्यम्, verse ३१): तद्वस्त्रबिन्दुस्पर्शेन गतपापो हताशुभः  (the rest of the stretch differs: a variant)",
+   "row": "F1-92"
+  },
+  {
+   "id": "05d36d53",
+   "key": "1.01.012.b39",
+   "kind": "word",
+   "old": "शृणुष्वकमना भूत्वा",
+   "new": "शृणुष्वैकमनाभूत्वा",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4151 (Padma adhyāya 51, वैशाख-शुक्ल-मोहिनी-एकादशी-माहात्म्यम्, verse ३३): शृणुष्वैकमनाभूत्वा येन पापक्षयस्तव",
+   "row": "F1-93"
+  },
+  {
+   "id": "65d3dce4",
+   "key": "1.01.012.b44",
+   "kind": "word",
+   "old": "किश्चित्रैलोक्ये",
+   "new": "किञ्चित् त्रैलोक्ये",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4172 (Padma adhyāya 51, वैशाख-शुक्ल-मोहिनी-एकादशी-माहात्म्यम्, verse ३८): नातः परतरं किञ्चित् त्रैलोक्ये सचराचरे",
+   "row": "F1-94"
+  },
+  {
+   "id": "17846e20",
+   "key": "1.01.013.b5",
+   "kind": "word",
+   "old": "लोक प्रसिद्धतां",
+   "new": "लोके प्रसिद्धितां",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4207 (Padma adhyāya 52, ज्येष्ठ-कृष्णापरा-एकादशी-माहात्म्यम्, verse ३): लोके प्रसिद्धितां याति अपरां यस्तु सेवते",
+   "row": "F1-95"
+  },
+  {
+   "id": "32708f3a",
+   "key": "1.01.013.b6",
+   "kind": "word",
+   "old": "परस्त्रीरसिकोपि",
+   "new": "परस्त्रीरतिकोऽपि",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4211 (Padma adhyāya 52, ज्येष्ठ-कृष्णापरा-एकादशी-माहात्म्यम्, verse ४): परापवादवादी च परस्त्रीरतिकोऽपि च",
+   "row": "F1-96"
+  },
+  {
+   "id": "5328ec6d",
+   "key": "1.01.013.b8",
+   "kind": "word",
+   "old": "कूटायुर्वेदको",
+   "new": "कूटायुर्वैदिको",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4219 (Padma adhyāya 52, ज्येष्ठ-कृष्णापरा-एकादशी-माहात्म्यम्, verse ६): ज्योतिषी गणकः कूटः कूटायुर्वैदिको भिषक्  (the rest of the stretch differs: a variant)",
+   "row": "F1-97"
+  },
+  {
+   "id": "3a719db8",
+   "key": "1.01.013.b18",
+   "kind": "word",
+   "old": "यत्फलमानोति",
+   "new": "यत् फलमाप्नोति",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4262 (Padma adhyāya 52, ज्येष्ठ-कृष्णापरा-एकादशी-माहात्म्यम्, verse १७): नरो यत् फलमाप्नोति अपराया व्रतेन तत्",
+   "row": "F1-98"
+  },
+  {
+   "id": "d9525564",
+   "key": "1.01.013.b19",
+   "kind": "word",
+   "old": "पापद्रुमकुठारोऽयं",
+   "new": "पापद्रुमकुठारीयं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4263 (Padma adhyāya 52, ज्येष्ठ-कृष्णापरा-एकादशी-माहात्म्यम्, verse १७): पापद्रुमकुठारीयं पापेन्धनदवानलः",
+   "row": "F1-99"
+  },
+  {
+   "id": "e6ab85fe",
+   "key": "1.01.014.b13",
+   "kind": "word",
+   "old": "यदानामि",
+   "new": "यदाऽश्नामि",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4373 (Padma adhyāya 53, ज्येष्ठ-शुक्ल-निर्जला-एकादशी-माहात्म्यम्, verse १७): अतिवेलं यदाऽश्नामि तदा समुपशाम्यति  (the rest of the stretch differs: a variant)",
+   "row": "F1-100"
+  },
+  {
+   "id": "ef626e6d",
+   "key": "1.01.014.b14",
+   "kind": "word",
+   "old": "श्रेयोइमाप्नुयाम्",
+   "new": "श्रेयोऽहमाप्नुयाम्",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4378 (Padma adhyāya 53, ज्येष्ठ-शुक्ल-निर्जला-एकादशी-माहात्म्यम्, verse १८): तदेकं वद निश्चित्य येन श्रेयोऽहमाप्नुयाम्",
+   "row": "F1-101"
+  },
+  {
+   "id": "c46fb4d4",
+   "key": "1.01.014.b17",
+   "kind": "word",
+   "old": "सुखोपायं चाल्पधनमल्पक्लेशं",
+   "new": "सुखोपायमल्पधनमल्पक्लेशं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4318 (Padma adhyāya 53, ज्येष्ठ-शुक्ल-निर्जला-एकादशी-माहात्म्यम्, verse ५): सुखोपायमल्पधनमल्पक्लेशं महाफलम्",
+   "row": "F1-102"
+  },
+  {
+   "id": "6adfd0ab",
+   "key": "1.01.014.b38",
+   "kind": "word",
+   "old": "अन्नकाले",
+   "new": "अन्तकालेन",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4439 (Padma adhyāya 53, ज्येष्ठ-शुक्ल-निर्जला-एकादशी-माहात्म्यम्, verse ३३): अन्तकालेन यन्त्येते वैष्णवान् वैष्णवीपुरीम्  (the rest of the stretch differs: a variant)",
+   "row": "F1-103"
+  },
+  {
+   "id": "94b7dd1e",
+   "key": "1.01.014.b42",
+   "kind": "word",
+   "old": "ह्यन्नं",
+   "new": "ह्यशनं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4451 (Padma adhyāya 53, ज्येष्ठ-शुक्ल-निर्जला-एकादशी-माहात्म्यम्, verse ३६): भोक्ष्येपरेऽह्नि देवेश ह्यशनं वासराद्धरेः  (the rest of the stretch differs: a variant)",
+   "row": "F1-104"
+  },
+  {
+   "id": "1189faa3",
+   "key": "1.01.014.b47",
+   "kind": "word",
+   "old": "प्रोक्तमेतत्कृष्णस्य भाषितम्",
+   "new": "प्राप्तमेतत्कृष्णप्रभाषितम्",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4471 (Padma adhyāya 53, ज्येष्ठ-शुक्ल-निर्जला-एकादशी-माहात्म्यम्, verse ४१): तत् सर्वं चाक्षयं प्राप्तमेतत्कृष्णप्रभाषितम्",
+   "row": "F1-105"
+  },
+  {
+   "id": "95c62c1a",
+   "key": "1.01.014.b48",
+   "kind": "word",
+   "old": "वापरण",
+   "new": "चापरेण",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4472 (Padma adhyāya 53, ज्येष्ठ-शुक्ल-निर्जला-एकादशी-माहात्म्यम्, verse ४१): किं चापरेण धर्मेण निर्जलैकादशीं विना",
+   "row": "F1-106"
+  },
+  {
+   "id": "6896ece3",
+   "key": "1.01.014.b53",
+   "kind": "word",
+   "old": "श्रद्धादमसमन्वितैः",
+   "new": "श्रद्धासमन्वितैः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4495 (Padma adhyāya 53, ज्येष्ठ-शुक्ल-निर्जला-एकादशी-माहात्म्यम्, verse ४७): यत् कर्तव्यं नरैः स्त्रीभिर्दानं श्रद्धासमन्वितैः  (the rest of the stretch differs: a variant)",
+   "row": "F1-107"
+  },
+  {
+   "id": "a0ce38a3",
+   "key": "1.01.014.b60",
+   "kind": "word",
+   "old": "निर्जलादिन",
+   "new": "निर्जला दिने",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4520 (Padma adhyāya 53, ज्येष्ठ-शुक्ल-निर्जला-एकादशी-माहात्म्यम्, verse ५३): कमण्डलुं तथा छत्रं दातव्यं निर्जला दिने",
+   "row": "F1-108"
+  },
+  {
+   "id": "5c809423",
+   "key": "1.01.015.b9",
+   "kind": "word",
+   "old": "तस्यासीत्पुष्पबदुको",
+   "new": "तस्याऽऽसीत् पुष्पबटुको",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4607 (Padma adhyāya 54, आषाढ-कृष्ण-योगिनी-एकादशी-माहात्म्यम्, verse ६): तस्याऽऽसीत् पुष्पबटुको हेममालीति नामतः",
+   "row": "F1-109"
+  },
+  {
+   "id": "6061f156",
+   "key": "1.01.015.b17",
+   "kind": "word",
+   "old": "तूर्ण बटुक",
+   "new": "तूर्णं बटुकं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4634 (Padma adhyāya 54, आषाढ-कृष्ण-योगिनी-एकादशी-माहात्म्यम्, verse १२): आह्वयामास तं तूर्णं बटुकं हेममालिनम्",
+   "row": "F1-110"
+  },
+  {
+   "id": "381a11da",
+   "key": "1.01.015.b23",
+   "kind": "word",
+   "old": "कुष्ठपीडितविग्रहः",
+   "new": "कुष्ठैः पीडितविग्रहः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4653 (Padma adhyāya 54, आषाढ-कृष्ण-योगिनी-एकादशी-माहात्म्यम्, verse १६): महादुःखाभिभूतश्च कुष्ठैः पीडितविग्रहः",
+   "row": "F1-111"
+  },
+  {
+   "id": "d25c557e",
+   "key": "1.01.015.b26",
+   "kind": "word",
+   "old": "पातकेन्नाभिभूतोऽपि",
+   "new": "पातकेनाभिभूतोऽपि",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4661 (Padma adhyāya 54, आषाढ-कृष्ण-योगिनी-एकादशी-माहात्म्यम्, verse १८): पातकेनाभिभूतोऽपि पूर्वं कर्म स्मरत्यसौ  (the rest of the stretch differs: a variant)",
+   "row": "F1-112"
+  },
+  {
+   "id": "623ad729",
+   "key": "1.01.015.b33",
+   "kind": "word",
+   "old": "मानसात्पुष्पनिचयमानीय",
+   "new": "मानसात् पद्मनिचयमानीय",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4683 (Padma adhyāya 54, आषाढ-कृष्ण-योगिनी-एकादशी-माहात्म्यम्, verse २३): मानसात् पद्मनिचयमानीय प्रत्यहं मुने",
+   "row": "F1-113"
+  },
+  {
+   "id": "28633a97",
+   "key": "1.01.015.b35",
+   "kind": "word",
+   "old": "पत्नीसौख्यप्रसक्तन कामव्याकुलचेतसा",
+   "new": "पत्नीसौख्यप्रसक्तेन शोकव्याकुलचेतसा",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4690 (Padma adhyāya 54, आषाढ-कृष्ण-योगिनी-एकादशी-माहात्म्यम्, verse २५): पत्नीसौख्यप्रसक्तेन शोकव्याकुलचेतसा",
+   "row": "F1-114"
+  },
+  {
+   "id": "6e146373",
+   "key": "1.01.015.b43",
+   "kind": "word",
+   "old": "ईटग्विधं",
+   "new": "ईदृग्विधं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4721 (Padma adhyāya 54, आषाढ-कृष्ण-योगिनी-एकादशी-माहात्म्यम्, verse ३२): ईदृग्विधं नृपश्रेष्ठ कथितं योगिनीव्रतम्",
+   "row": "F1-115"
+  },
+  {
+   "id": "1f719b52",
+   "key": "1.01.015.b45",
+   "kind": "word",
+   "old": "महापापप्रशमनी महापुण्यफलप्रदा",
+   "new": "महापापप्रशमनं महापुण्यफलप्रदम्",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4728 (Padma adhyāya 54, आषाढ-कृष्ण-योगिनी-एकादशी-माहात्म्यम्, verse ३४): महापापप्रशमनं महापुण्यफलप्रदम्",
+   "row": "F1-116"
+  },
+  {
+   "id": "810a7196",
+   "key": "1.01.016.b26",
+   "kind": "word",
+   "old": "पश्याम्यात्मकृतं",
+   "new": "पश्याम्यात्मकृतमेवं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5468 (Padma adhyāya 59, भाद्रपद-शुक्ल-पद्मा-एकादशी-माहात्म्यम्, verse १९): नाहं पश्याम्यात्मकृतमेवं बुद्ध्या विचारयन्  (the rest of the stretch differs: a variant)",
+   "row": "F1-117"
+  },
+  {
+   "id": "da85c679",
+   "key": "1.01.016.b29",
+   "kind": "word",
+   "old": "ब्रह्मसुतमृषिमगिरसं",
+   "new": "ब्रह्मसुतमृषिमाङ्गिरसं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5479 (Padma adhyāya 59, भाद्रपद-शुक्ल-पद्मा-एकादशी-माहात्म्यम्, verse २२): ददर्शाथ ब्रह्मसुतमृषिमाङ्गिरसं नृपः  (the rest of the stretch differs: a variant)",
+   "row": "F1-118"
+  },
+  {
+   "id": "ee93f0f6",
+   "key": "1.01.016.b39",
+   "kind": "word",
+   "old": "वृषलो यत्",
+   "new": "वृषलोऽयं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5515 (Padma adhyāya 59, भाद्रपद-शुक्ल-पद्मा-एकादशी-माहात्म्यम्, verse ३०): विषये तव राजेन्द्र वृषलोऽयं तपस्यति",
+   "row": "F1-119"
+  },
+  {
+   "id": "84aa6649",
+   "key": "1.01.018.b25",
+   "kind": "word",
+   "old": "कामिकात्रतसेवनात्",
+   "new": "कामिकाव्रतसेविनाम्",
+   "why": "Padma Ekādaśī māhātmya (gold), line 4987 (Padma adhyāya 56, श्रावण-कृष्ण-कामिका-एकादशी-माहात्म्यम्, verse १६): ततो बहुतरं विद्धि कामिकाव्रतसेविनाम्",
+   "row": "F1-120"
+  },
+  {
+   "id": "d676bdee",
+   "key": "1.01.018.b34",
+   "kind": "word",
+   "old": "दीको",
+   "new": "दीपको",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5024 (Padma adhyāya 56, श्रावण-कृष्ण-कामिका-एकादशी-माहात्म्यम्, verse २५): कृष्णाग्रे दीपको यस्य ज्वलत्येकादशीदिने  (the rest of the stretch differs: a variant)",
+   "row": "F1-121"
+  },
+  {
+   "id": "92a42db2",
+   "key": "1.01.019.b4",
+   "kind": "word",
+   "old": "कथा पापहरा",
+   "new": "कथां पापहरां",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5594 (Padma adhyāya 60, आश्विन-कृष्णेन्दिरा-एकादशी-माहात्म्यम्, verse ३): शृणुष्वावहितो राजन् कथां पापहरां पराम्",
+   "row": "F1-122"
+  },
+  {
+   "id": "51e7d930",
+   "key": "1.01.019.b5",
+   "kind": "word",
+   "old": "द्वापरल्य युगस्यादौ",
+   "new": "द्वापरस्य युगस्याऽऽदौ",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5071 (Padma adhyāya 57, श्रावण-शुक्ल-पुत्रदा-एकादशी-माहात्म्यम्, verse ३): द्वापरस्य युगस्याऽऽदौ पुरा माहिष्मती पुरे",
+   "row": "F1-123"
+  },
+  {
+   "id": "816fb5bb",
+   "key": "1.01.019.b8",
+   "kind": "word",
+   "old": "सदोगतः",
+   "new": "तदाऽऽगतः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5084 (Padma adhyāya 57, श्रावण-शुक्ल-पुत्रदा-एकादशी-माहात्म्यम्, verse ६): तदाऽऽगतः प्रजामध्ये इदं वचनमब्रवीत्  (the rest of the stretch differs: a variant)",
+   "row": "F1-124"
+  },
+  {
+   "id": "7db98f8e",
+   "key": "1.01.019.b38",
+   "kind": "word",
+   "old": "नृपोऽभवत्",
+   "new": "नृपो भवेत्",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5188 (Padma adhyāya 57, श्रावण-शुक्ल-पुत्रदा-एकादशी-माहात्म्यम्, verse ३०): कर्मणा तेन पापेन पुत्रहीनो नृपो भवेत्",
+   "row": "F1-125"
+  },
+  {
+   "id": "f7315c4d",
+   "key": "1.01.020.b6",
+   "kind": "word",
+   "old": "ह्येतेन्नासत्यं",
+   "new": "ह्येतन्नासत्यं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5286 (Padma adhyāya 58, भाद्रपद-कृष्णाजा-एकादशी-माहात्म्यम्, verse ४): सत्यमुक्तं मया ह्येतन्नासत्यं मम भाषितम्  (the rest of the stretch differs: a variant)",
+   "row": "F1-126"
+  },
+  {
+   "id": "36f918fd",
+   "key": "1.01.020.b13",
+   "kind": "word",
+   "old": "परोपकरणार्थाय निर्मितो",
+   "new": "परोपकारणार्थाय निर्मिता",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5313 (Padma adhyāya 58, भाद्रपद-कृष्णाजा-एकादशी-माहात्म्यम्, verse ११): परोपकारणार्थाय निर्मिता ब्रह्मणा द्विजाः",
+   "row": "F1-127"
+  },
+  {
+   "id": "c116dd1c",
+   "key": "1.01.020.b21",
+   "kind": "word",
+   "old": "यदुःखं",
+   "new": "दुःखं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5346 (Padma adhyāya 58, भाद्रपद-कृष्णाजा-एकादशी-माहात्म्यम्, verse १९): यद् दुःखं बहुभिर्वर्षैर्भोक्तव्यं तत् क्षयोभवेत्  (the rest of the stretch differs: a variant)",
+   "row": "F1-128"
+  },
+  {
+   "id": "afffd81b",
+   "key": "1.01.020.b21",
+   "kind": "word",
+   "old": "बहुभिर्वर्षेभोक्तव्यं",
+   "new": "बहुभिर्वर्षैर्भोक्तव्यं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5346 (Padma adhyāya 58, भाद्रपद-कृष्णाजा-एकादशी-माहात्म्यम्, verse १९): यद् दुःखं बहुभिर्वर्षैर्भोक्तव्यं तत् क्षयोभवेत्  (the rest of the stretch differs: a variant)",
+   "row": "F1-129"
+  },
+  {
+   "id": "8173a8b0",
+   "key": "1.01.022.b16",
+   "kind": "word",
+   "old": "ब्रह्मागमनकारणम्",
+   "new": "ब्रूह्यागमनकारणम्",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5629 (Padma adhyāya 60, आश्विन-कृष्णेन्दिरा-एकादशी-माहात्म्यम्, verse ११): प्रसादं कुरु देवर्षे ब्रूह्यागमनकारणम्  (the rest of the stretch differs: a variant)",
+   "row": "F1-130"
+  },
+  {
+   "id": "2d97c835",
+   "key": "1.01.022.b22",
+   "kind": "word",
+   "old": "केनलि",
+   "new": "केनापि",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5651 (Padma adhyāya 60, आश्विन-कृष्णेन्दिरा-एकादशी-माहात्म्यम्, verse १६): केनापि चान्तरायेण पूर्वजन्मोद्भवेन च  (the rest of the stretch differs: a variant)",
+   "row": "F1-131"
+  },
+  {
+   "id": "ea70d72f",
+   "key": "1.01.022.b37",
+   "kind": "word",
+   "old": "वाङ्ग्यतः",
+   "new": "वाग्यतः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5711 (Padma adhyāya 60, आश्विन-कृष्णेन्दिरा-एकादशी-माहात्म्यम्, verse ३०): बन्धुदौहित्रपुत्राद्यैः स्वयं भुञ्जीत वाग्यतः",
+   "row": "F1-132"
+  },
+  {
+   "id": "7ffb89bc",
+   "key": "1.01.022.b38",
+   "kind": "word",
+   "old": "राजकुरु",
+   "new": "राजन् कुरु",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5712 (Padma adhyāya 60, आश्विन-कृष्णेन्दिरा-एकादशी-माहात्म्यम्, verse ३०): अनेन विधिना राजन् कुरु व्रतमतन्द्रितः",
+   "row": "F1-133"
+  },
+  {
+   "id": "c08d1746",
+   "key": "1.01.022.b38",
+   "kind": "word",
+   "old": "विष्णुलो के",
+   "new": "विष्णुलोकं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5715 (Padma adhyāya 60, आश्विन-कृष्णेन्दिरा-एकादशी-माहात्म्यम्, verse ३१): विष्णुलोकं प्रयास्यन्ति पितरस्तव भूपते",
+   "row": "F1-134"
+  },
+  {
+   "id": "6c8d555a",
+   "key": "1.01.023.b5",
+   "kind": "word",
+   "old": "पाशाङ्कुशति",
+   "new": "पापाङ्कुशेति",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5763 (Padma adhyāya 61, आश्विन-शुक्ल-पापाङ्कुशा-एकादशी-माहात्म्यम्, verse ३): पापाङ्कुशेति विख्याता सर्वपापहरा परा",
+   "row": "F1-135"
+  },
+  {
+   "id": "7d5db6e9",
+   "key": "1.01.023.b14",
+   "kind": "word",
+   "old": "किञ्चित्रिषु",
+   "new": "किञ्चित् त्रिषु",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5798 (Padma adhyāya 61, आश्विन-शुक्ल-पापाङ्कुशा-एकादशी-माहात्म्यम्, verse ११): नेदृशं पावनं किञ्चित् त्रिषु लोकेषु विद्यते",
+   "row": "F1-136"
+  },
+  {
+   "id": "9423af7b",
+   "key": "1.01.023.b22",
+   "kind": "word",
+   "old": "पाशाकुशामुपोष्यैव",
+   "new": "पापाङ्कुशामुपोष्यैव",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5838 (Padma adhyāya 61, आश्विन-शुक्ल-पापाङ्कुशा-एकादशी-माहात्म्यम्, verse २१): पापाङ्कुशामुपोष्यैव आश्विनस्य सिते नरः  (the rest of the stretch differs: a variant)",
+   "row": "F1-137"
+  },
+  {
+   "id": "28db1f1e",
+   "key": "1.01.023.b25",
+   "kind": "word",
+   "old": "कुर्यादरिद्रोऽपि",
+   "new": "कुर्याद् दरिद्रोऽपि",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5850 (Padma adhyāya 61, आश्विन-शुक्ल-पापाङ्कुशा-एकादशी-माहात्म्यम्, verse २४): अवन्ध्यं दिवसं कुर्याद् दरिद्रोऽपि नृपोत्तम",
+   "row": "F1-138"
+  },
+  {
+   "id": "8b5a40cd",
+   "key": "1.01.024.b6",
+   "kind": "word",
+   "old": "यस्य मित्रत्वमभवनृप",
+   "new": "तस्य मित्रत्वमभवन्नृप",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5902 (Padma adhyāya 62, कार्त्तिक-कृष्ण-रमा-एकादशी-माहात्म्यम्, verse ४): देवेन्द्रेण समं तस्य मित्रत्वमभवन्नृप",
+   "row": "F1-139"
+  },
+  {
+   "id": "e268928d",
+   "key": "1.01.024.b10",
+   "kind": "word",
+   "old": "एकादशीव्रतमिदं",
+   "new": "एकादशीव्रतदिनं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5918 (Padma adhyāya 62, कार्त्तिक-कृष्ण-रमा-एकादशी-माहात्म्यम्, verse ८): एकादशीव्रतदिनं समायातं सुपुण्यदम्",
+   "row": "F1-140"
+  },
+  {
+   "id": "f964eb96",
+   "key": "1.01.024.b22",
+   "kind": "word",
+   "old": "हर्षविवर्धिनी",
+   "new": "हर्षविवर्धनी",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5961 (Padma adhyāya 62, कार्त्तिक-कृष्ण-रमा-एकादशी-माहात्म्यम्, verse १८): वैष्णवानां नराणां सा निशा हर्षविवर्धनी",
+   "row": "F1-141"
+  },
+  {
+   "id": "d03f739c",
+   "key": "1.01.024.b27",
+   "kind": "word",
+   "old": "अत् त्तममनाधृष्यमसङ्ख्येयगुणान्वितम्",
+   "new": "अनुत्तममनाधृष्यमसङ्ख्येयगुणान्वितम्",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5978 (Padma adhyāya 62, कार्त्तिक-कृष्ण-रमा-एकादशी-माहात्म्यम्, verse २२): अनुत्तममनाधृष्यमसङ्ख्येयगुणान्वितम्",
+   "row": "F1-142"
+  },
+  {
+   "id": "6634ad58",
+   "key": "1.01.024.b27",
+   "kind": "word",
+   "old": "सौधे रत्नवैदूर्यमण्डितैः",
+   "new": "सौधै रत्नवैडूर्यमण्डितैः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5981 (Padma adhyāya 62, कार्त्तिक-कृष्ण-रमा-एकादशी-माहात्म्यम्, verse २३): हेमस्तम्भमयैः सौधै रत्नवैडूर्यमण्डितैः",
+   "row": "F1-143"
+  },
+  {
+   "id": "2f79e0e1",
+   "key": "1.01.024.b28",
+   "kind": "word",
+   "old": "स्फाटिकार्वविधाकारोर्वचित्रैरुपशोभितम्",
+   "new": "स्फाटिकैर्विविधाकारैर्विचित्रैरुपशोभितैः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5982 (Padma adhyāya 62, कार्त्तिक-कृष्ण-रमा-एकादशी-माहात्म्यम्, verse २३): स्फाटिकैर्विविधाकारैर्विचित्रैरुपशोभितैः",
+   "row": "F1-144"
+  },
+  {
+   "id": "16e13719",
+   "key": "1.01.024.b30",
+   "kind": "word",
+   "old": "शोभः",
+   "new": "शोभनः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 5990 (Padma adhyāya 62, कार्त्तिक-कृष्ण-रमा-एकादशी-माहात्म्यम्, verse २५): शोभनः शोभते यत्र राजराजोपरो यथा",
+   "row": "F1-145"
+  },
+  {
+   "id": "5ef3e4b3",
+   "key": "1.01.024.b32",
+   "kind": "word",
+   "old": "नपश्य",
+   "new": "नृपस्य",
+   "why": "Padma Ekādaśī māhātmya (gold), line 6002 (Padma adhyāya 62, कार्त्तिक-कृष्ण-रमा-एकादशी-माहात्म्यम्, verse २८): चकार कुशलप्रश्नं श्वशुरस्य नृपस्य च  (the rest of the stretch differs: a variant)",
+   "row": "F1-146"
+  },
+  {
+   "id": "3b863394",
+   "key": "1.01.024.b43",
+   "kind": "word",
+   "old": "मयतद्विहितं",
+   "new": "मयैतद् विहितं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 6034 (Padma adhyāya 62, कार्त्तिक-कृष्ण-रमा-एकादशी-माहात्म्यम्, verse ३४): मयैतद् विहितं विप्र श्रद्धाहीनं व्रतोत्तमम्",
+   "row": "F1-147"
+  },
+  {
+   "id": "935609f6",
+   "key": "1.01.024.b54",
+   "kind": "word",
+   "old": "अभ्यषिञ्चञ्चन्द्रभागा वेदमन्त्ररैथोज्ज्वलाम्",
+   "new": "अभ्यषिञ्चच्चन्द्रभागां वेदमन्त्रैरथोज्ज्वलाम्",
+   "why": "Padma Ekādaśī māhātmya (gold), line 6070 (Padma adhyāya 62, कार्त्तिक-कृष्ण-रमा-एकादशी-माहात्म्यम्, verse ४१): अभ्यषिञ्चच्चन्द्रभागां वेदमन्त्रैरथोज्ज्वलाम्",
+   "row": "F1-148"
+  },
+  {
+   "id": "5921c825",
+   "key": "1.01.024.b56",
+   "kind": "word",
+   "old": "सहर्षः",
+   "new": "जहर्ष",
+   "why": "Padma Ekādaśī māhātmya (gold), line 6078 (Padma adhyāya 62, कार्त्तिक-कृष्ण-रमा-एकादशी-माहात्म्यम्, verse ४३): जहर्ष शोभनोऽतीव दृष्ट्वा कान्तां समागताम्",
+   "row": "F1-149"
+  },
+  {
+   "id": "cea98c6e",
+   "key": "1.01.025.b10",
+   "kind": "word",
+   "old": "यदुर्लभं",
+   "new": "यद् दुर्लभं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 6177 (Padma adhyāya 63, कार्त्तिक-शुक्ल-प्रबोधिनी-एकादशी-माहात्म्यम्, verse ८): यद् दुर्लभं यदप्राप्यं त्रैलोक्यस्य न गोचरम्",
+   "row": "F1-150"
+  },
+  {
+   "id": "889ded77",
+   "key": "1.01.025.b15",
+   "kind": "word",
+   "old": "न चाप्नोति",
+   "new": "तदाप्नोति",
+   "why": "Padma Ekādaśī māhātmya (gold), line 6202 (Padma adhyāya 63, कार्त्तिक-शुक्ल-प्रबोधिनी-एकादशी-माहात्म्यम्, verse १४): अणुमात्रं तदाप्नोति फलं धर्मस्य नारद",
+   "row": "F1-151"
+  },
+  {
+   "id": "b4a65b99",
+   "key": "1.01.025.b16",
+   "kind": "word",
+   "old": "मनोवृत्त्या",
+   "new": "मनोवृत्या",
+   "why": "Padma Ekādaśī māhātmya (gold), line 6205 (Padma adhyāya 63, कार्त्तिक-शुक्ल-प्रबोधिनी-एकादशी-माहात्म्यम्, verse १५): ये ध्यायन्ति मनोवृत्या ये करिष्यन्ति बोधिनीम्  (the rest of the stretch differs: a variant)",
+   "row": "F1-152"
+  },
+  {
+   "id": "a0c5513c",
+   "key": "1.01.025.b21",
+   "kind": "word",
+   "old": "हेरेः",
+   "new": "हरेः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 6219 (Padma adhyāya 63, कार्त्तिक-शुक्ल-प्रबोधिनी-एकादशी-माहात्म्यम्, verse १९): तत्फलं समवाप्नोति यत् कृत्वा जागरं हरेः",
+   "row": "F1-153"
+  },
+  {
+   "id": "0733df86",
+   "key": "1.01.025.b32",
+   "kind": "word",
+   "old": "कार्तिकवते",
+   "new": "कार्तिके",
+   "why": "Padma Ekādaśī māhātmya (gold), line 6291 (Padma adhyāya 63, कार्त्तिक-शुक्ल-प्रबोधिनी-एकादशी-माहात्म्यम्, verse ३७): वृथा भवति तत् सर्वमकृत्वा कार्तिके व्रतम्  (the rest of the stretch differs: a variant)",
+   "row": "F1-154"
+  },
+  {
+   "id": "f2c258b9",
+   "key": "1.01.025.b50",
+   "kind": "word",
+   "old": "झुपवासं",
+   "new": "उपवासं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 6583 (Padma adhyāya 64, पुरुषोत्तम-मासस्य शुक्ल-कमला-एकादशी-माहात्म्यम्, verse ३४): भक्तिभावेन तुष्टात्मा उपवासं समाचरेत्",
+   "row": "F1-155"
+  },
+  {
+   "id": "45e4e90a",
+   "key": "1.01.025.b54",
+   "kind": "word",
+   "old": "शङ्खतोयं",
+   "new": "शङ्खे तोयं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 6354 (Padma adhyāya 63, कार्त्तिक-शुक्ल-प्रबोधिनी-एकादशी-माहात्म्यम्, verse ५२): शङ्खे तोयं समादाय अर्घो देयो जनार्दने",
+   "row": "F1-156"
+  },
+  {
+   "id": "5c3cf2bf",
+   "key": "1.01.025.b55",
+   "kind": "word",
+   "old": "अगस्त्य कुसुमैर्देवं",
+   "new": "अगस्तिकुसुमैर्देवं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 6377 (Padma adhyāya 63, कार्त्तिक-शुक्ल-प्रबोधिनी-एकादशी-माहात्म्यम्, verse ५८): अगस्तिकुसुमैर्देवं पूजयेद्यो जनार्दनम्",
+   "row": "F1-157"
+  },
+  {
+   "id": "765f9934",
+   "key": "1.01.025.b77",
+   "kind": "word",
+   "old": "भोजनाच्छादनाभिः",
+   "new": "भोजनाच्छादनादिभिः",
+   "why": "Padma Ekādaśī māhātmya (gold), line 6361 (Padma adhyāya 63, कार्त्तिक-शुक्ल-प्रबोधिनी-एकादशी-माहात्म्यम्, verse ५४): गुरुपूजा ततः कार्या भोजनाच्छादनादिभिः",
+   "row": "F1-158"
+  },
+  {
+   "id": "f512efcc",
+   "key": "1.01.025.b77",
+   "kind": "word",
+   "old": "तुष्टयर्थ",
+   "new": "तुष्ट्यर्थं",
+   "why": "Padma Ekādaśī māhātmya (gold), line 6362 (Padma adhyāya 63, कार्त्तिक-शुक्ल-प्रबोधिनी-एकादशी-माहात्म्यम्, verse ५४): दक्षिणाभिश्च देवर्षे तुष्ट्यर्थं चक्रपाणिनः  (the rest of the stretch differs: a variant)",
+   "row": "F1-159"
+  },
+  {
+   "id": "b92d4d5e",
+   "key": "1.01.001.b9",
+   "kind": "word",
+   "old": "नियनश्चरेत्",
+   "new": "नियतश्चरेत्",
+   "why": "[→ नियतश्चरेत्] unseen trigram यनश · नियतश्चरेत् is 12 bits likelier",
+   "row": "F1-160"
+  },
+  {
+   "id": "40ce173d",
+   "key": "1.01.001.b69",
+   "kind": "word",
+   "old": "सर्वदेवतैः",
+   "new": "सर्वदैवतैः",
+   "why": "[→ सर्वदैवतैः] सर्वदैवतैः is 10 bits likelier (gold word) · one edit from सर्वदैवतैः (×3)",
+   "row": "F1-161"
+  },
+  {
+   "id": "186a85a9",
+   "key": "1.01.001.b82",
+   "kind": "word",
+   "old": "गाडुनन्दन",
+   "new": "गांडुनन्दन",
+   "why": "[→ गांडुनन्दन] unseen trigram गाड · गांडुनन्दन is 12 bits likelier",
+   "row": "F1-162"
+  },
+  {
+   "id": "be37fac1",
+   "key": "1.01.002.b5",
+   "kind": "word",
+   "old": "एतदाबश्व",
+   "new": "एतदावश्व",
+   "why": "[→ एतदावश्व] unseen trigram ाबश बश् · एतदावश्व is 9 bits likelier",
+   "row": "F1-163"
+  },
+  {
+   "id": "f8a4beaf",
+   "key": "1.01.003.b15",
+   "kind": "word",
+   "old": "तस्याःपूजाविध",
+   "new": "तस्यापूजाविध",
+   "why": "[→ तस्यापूजाविध] unseen trigram ाःप · तस्यापूजाविध is 29 bits likelier",
+   "row": "F1-164"
+  },
+  {
+   "id": "b5c418eb",
+   "key": "1.01.003.b23",
+   "kind": "word",
+   "old": "माहिष्मतव्य",
+   "new": "माहिष्मताव्य",
+   "why": "[→ माहिष्मताव्य] unseen trigram मतव · माहिष्मताव्य is 4 bits likelier · one edit from माहिष्मताव्य (×2)",
+   "row": "F1-165"
+  },
+  {
+   "id": "68f576e0",
+   "key": "1.01.003.b35",
+   "kind": "word",
+   "old": "तद्ने",
+   "new": "तने",
+   "why": "[→ तने] तने is 15 bits likelier · one edit from तने (×1)",
+   "row": "F1-166"
+  },
+  {
+   "id": "07a36a6a",
+   "key": "1.01.003.b42",
+   "kind": "word",
+   "old": "पडूगुवञ्चलितो",
+   "new": "षडूगुवञ्चलितो",
+   "why": "[→ षडूगुवञ्चलितो] unseen trigram पड पडू डूग ूगु · षडूगुवञ्चलितो is 13 bits likelier",
+   "row": "F1-167"
+  },
+  {
+   "id": "4bdadd46",
+   "key": "1.01.003.b53",
+   "kind": "word",
+   "old": "दिव्याभरणशोभाढयस्तातं",
+   "new": "दिव्याभरणशोभाढ्यस्तातं",
+   "why": "[→ दिव्याभरणशोभाढ्यस्तातं] unseen trigram ाढय ढयस · दिव्याभरणशोभाढ्यस्तातं is 7 bits likelier",
+   "row": "F1-168"
+  },
+  {
+   "id": "2cb58a96",
+   "key": "1.01.004.b26",
+   "kind": "word",
+   "old": "खजूरापनसांस्तथा",
+   "new": "खजूरपनसांस्तथा",
+   "why": "[→ खजूरपनसांस्तथा] unseen trigram खजू · खजूरपनसांस्तथा is 15 bits likelier",
+   "row": "F1-169"
+  },
+  {
+   "id": "03233aac",
+   "key": "1.01.005.b59",
+   "kind": "word",
+   "old": "भवढे",
+   "new": "भवदे",
+   "why": "[→ भवदे] unseen trigram भवढ वढे · भवदे is 17 bits likelier",
+   "row": "F1-170"
+  },
+  {
+   "id": "fd04bfb2",
+   "key": "1.01.007.b42",
+   "kind": "word",
+   "old": "तहिन",
+   "new": "तुहिन",
+   "why": "[→ तुहिन] unseen trigram तह · तुहिन is 10 bits likelier · one edit from तुहिन (×1)",
+   "row": "F1-171"
+  },
+  {
+   "id": "4afa1d84",
+   "key": "1.01.008.b42",
+   "kind": "word",
+   "old": "पौवाश्च",
+   "new": "पौर्वाश्च",
+   "why": "[→ पौर्वाश्च] unseen trigram पौव ौवा · पौर्वाश्च is 6 bits likelier · one edit from पौर्वाश्च (×3)",
+   "row": "F1-172"
+  },
+  {
+   "id": "f015b44e",
+   "key": "1.01.008.b45",
+   "kind": "word",
+   "old": "शेकुल्तेरयो",
+   "new": "शेकुलतेरयो",
+   "why": "[→ शेकुलतेरयो] unseen trigram ल्त · शेकुलतेरयो is 10 bits likelier",
+   "row": "F1-173"
+  },
+  {
+   "id": "10857050",
+   "key": "1.01.009.b38",
+   "kind": "word",
+   "old": "प्रातःकालोऽधुनेवारते",
+   "new": "प्रातःकालोद्ऽधुनेवारते",
+   "why": "[→ प्रातःकालोद्ऽधुनेवारते] unseen trigram लोध · प्रातःकालोद्ऽधुनेवारते is 9 bits likelier",
+   "row": "F1-174"
+  },
+  {
+   "id": "460908da",
+   "key": "1.01.012.b20",
+   "kind": "word",
+   "old": "पितॄश्चा",
+   "new": "पितॄंश्चा",
+   "why": "[→ पितॄंश्चा] unseen trigram तॄश ॄश् · पितॄंश्चा is 11 bits likelier",
+   "row": "F1-175"
+  },
+  {
+   "id": "2868b85f",
+   "key": "1.01.014.b63",
+   "kind": "word",
+   "old": "लभेन्मयम्तदस्याः",
+   "new": "लभेन्मयमतदस्याः",
+   "why": "[→ लभेन्मयमतदस्याः] m-before-stop: म् before a non-labial stop inside a word «म्त» · unseen trigram म्त · लभेन्मयमतदस्याः is 6 bits likelier",
+   "row": "F1-176"
+  },
+  {
+   "id": "5a637f7b",
+   "key": "1.01.014.b64",
+   "kind": "word",
+   "old": "ज्येष्ठशुक्लनिर्जलैकादशीमाहात्म्यं",
+   "new": "ज्येष्ठशुक्लानिर्जलैकादशीमाहात्म्यं",
+   "why": "[→ ज्येष्ठशुक्लानिर्जलैकादशीमाहात्म्यं] unseen trigram ठशु ्लन · ज्येष्ठशुक्लानिर्जलैकादशीमाहात्म्यं is 4 bits likelier",
+   "row": "F1-177"
+  },
+  {
+   "id": "133a7166",
+   "key": "1.01.016.b11",
+   "kind": "word",
+   "old": "ोकादशी",
+   "new": "एकादशी",
+   "why": "[→ एकादशी] starts-with-sign: word starts with a dependent sign «ो» · unseen trigram ोक · one edit from एकादशी (×74)",
+   "row": "F1-178"
+  },
+  {
+   "id": "35c097dd",
+   "key": "1.01.016.b18",
+   "kind": "word",
+   "old": "गावभूबुर्विषयास्तस्य",
+   "new": "गावभूवुर्विषयास्तस्य",
+   "why": "[→ गावभूवुर्विषयास्तस्य] unseen trigram भूब · गावभूवुर्विषयास्तस्य is 13 bits likelier",
+   "row": "F1-179"
+  },
+  {
+   "id": "c57a15fb",
+   "key": "1.01.016.b20",
+   "kind": "word",
+   "old": "भङ्गंवतस्तेन",
+   "new": "भङ्गवतस्तेन",
+   "why": "[→ भङ्गवतस्तेन] unseen trigram गंव · भङ्गवतस्तेन is 16 bits likelier",
+   "row": "F1-180"
+  },
+  {
+   "id": "91573bbc",
+   "key": "1.01.017.b26",
+   "kind": "word",
+   "old": "सितया",
+   "new": "सीतया",
+   "why": "[→ सीतया] सीतया is 11 bits likelier (gold word) · one edit from सीतया (×63)",
+   "row": "F1-181"
+  },
+  {
+   "id": "80699ec4",
+   "key": "1.01.017.b39",
+   "kind": "word",
+   "old": "हम्र्थे",
+   "new": "हमर्थे",
+   "why": "[→ हमर्थे] unseen trigram हम हम् · हमर्थे is 16 bits likelier",
+   "row": "F1-182"
+  },
+  {
+   "id": "d2ddf127",
+   "key": "1.01.017.b60",
+   "kind": "word",
+   "old": "यच्चानध्यायऽध्ययनं",
+   "new": "यच्चानध्यायुऽध्ययनं",
+   "why": "[→ यच्चानध्यायुऽध्ययनं] unseen trigram ायध · यच्चानध्यायुऽध्ययनं is 13 bits likelier",
+   "row": "F1-183"
+  },
+  {
+   "id": "f7ae2eb3",
+   "key": "1.01.017.b97",
+   "kind": "word",
+   "old": "यःकुर्याद्",
+   "new": "यकुर्याद्",
+   "why": "[→ यकुर्याद्] unseen trigram यःक · यकुर्याद् is 13 bits likelier",
+   "row": "F1-184"
+  },
+  {
+   "id": "db406af5",
+   "key": "1.01.017.b112",
+   "kind": "word",
+   "old": "इथवः",
+   "new": "इधवः",
+   "why": "[→ इधवः] unseen trigram इथ इथव · इधवः is 8 bits likelier",
+   "row": "F1-185"
+  },
+  {
+   "id": "b337ed85",
+   "key": "1.01.017.b125",
+   "kind": "word",
+   "old": "शक्स्या",
+   "new": "शक्रस्या",
+   "why": "[→ शक्रस्या] शक्रस्या is 13 bits likelier · one edit from शक्रस्या (×10)",
+   "row": "F1-186"
+  },
+  {
+   "id": "5d45ce71",
+   "key": "1.01.017.b128",
+   "kind": "word",
+   "old": "स्त्रीधातिव्रतघातकाः",
+   "new": "स्त्रीधातिव्रतिघातकाः",
+   "why": "[→ स्त्रीधातिव्रतिघातकाः] unseen trigram रतघ तघा · स्त्रीधातिव्रतिघातकाः is 14 bits likelier",
+   "row": "F1-187"
+  },
+  {
+   "id": "3027c5c1",
+   "key": "1.01.017.b135",
+   "kind": "word",
+   "old": "ब्राह्मणान्भोजयेत्पश्चाच्छिक्लो",
+   "new": "ब्राह्मणान्भोजयेत्पश्चाच्छक्लो",
+   "why": "[→ ब्राह्मणान्भोजयेत्पश्चाच्छक्लो] unseen trigram छिक · ब्राह्मणान्भोजयेत्पश्चाच्छक्लो is 8 bits likelier",
+   "row": "F1-188"
+  },
+  {
+   "id": "f397a4a3",
+   "key": "1.01.017.b167",
+   "kind": "word",
+   "old": "कटुतिक्ताम्लमधुरकषायलवणान्",
+   "new": "कटुतिक्ताम्लमधुरक्षायलवणान्",
+   "why": "[→ कटुतिक्ताम्लमधुरक्षायलवणान्] unseen trigram रकष कषा ायल यलव · कटुतिक्ताम्लमधुरक्षायलवणान् is 15 bits likelier",
+   "row": "F1-189"
+  },
+  {
+   "id": "e2bac445",
+   "key": "1.01.019.b46",
+   "kind": "word",
+   "old": "हषर्कोत्फुल्लविलोचनाः",
+   "new": "हषकोत्फुल्लविलोचनाः",
+   "why": "[→ हषकोत्फुल्लविलोचनाः] unseen trigram हष हषर · हषकोत्फुल्लविलोचनाः is 12 bits likelier",
+   "row": "F1-190"
+  },
+  {
+   "id": "b4834429",
+   "key": "1.01.021.b23",
+   "kind": "word",
+   "old": "देवऋषिभिः",
+   "new": "देवर्ऋषिभिः",
+   "why": "[→ देवर्ऋषिभिः] vowel-after-consonant: independent vowel inside a word (hiatus) «वऋ» · unseen trigram ेवऋ वऋष · देवर्ऋषिभिः is 7 bits likelier",
+   "row": "F1-191"
+  },
+  {
+   "id": "74e8c43b",
+   "key": "1.01.022.b34",
+   "kind": "word",
+   "old": "द्विजाछुद्वान्दक्षिणाभिः",
+   "new": "द्विजांछुद्वान्दक्षिणाभिः",
+   "why": "[→ द्विजांछुद्वान्दक्षिणाभिः] unseen trigram जाछ ाछु · द्विजांछुद्वान्दक्षिणाभिः is 9 bits likelier",
+   "row": "F1-192"
+  },
+  {
+   "id": "f92f0749",
+   "key": "1.01.023.b15",
+   "kind": "word",
+   "old": "एद्मनाभदिनं",
+   "new": "पद्मनाभदिनं",
+   "why": "[→ पद्मनाभदिनं] unseen trigram एद एद् · one edit from पद्मनाभदिनं (×1)",
+   "row": "F1-193"
+  },
+  {
+   "id": "20d88057",
+   "key": "1.01.023.b16",
+   "kind": "word",
+   "old": "सुकलप्रदा",
+   "new": "सुकुलप्रदा",
+   "why": "[→ सुकुलप्रदा] unseen trigram कलप · सुकुलप्रदा is 9 bits likelier",
+   "row": "F1-194"
+  },
+  {
+   "id": "aad4072c",
+   "key": "1.01.024.b25",
+   "kind": "word",
+   "old": "पिटवारिता",
+   "new": "पटवारिता",
+   "why": "[→ पटवारिता] unseen trigram पिट िटव · पटवारिता is 19 bits likelier",
+   "row": "F1-195"
+  },
+  {
+   "id": "0ca47cd6",
+   "key": "1.01.025.b77",
+   "kind": "word",
+   "old": "गौश्च",
+   "new": "गोश्च",
+   "why": "[→ गोश्च] unseen trigram गौश · गोश्च is 7 bits likelier · one edit from गोश्च (×5)",
+   "row": "F1-196"
+  },
+  {
+   "id": "93a56544",
+   "key": "1.01.025.b82",
+   "kind": "word",
+   "old": "तेलस्थाने",
+   "new": "तलस्थाने",
+   "why": "[→ तलस्थाने] unseen trigram तेल · तलस्थाने is 14 bits likelier",
+   "row": "F1-197"
+  },
+  {
+   "id": "e9f59312",
+   "key": "1.01.025.b82",
+   "kind": "word",
+   "old": "शालिगण्डुलाः",
+   "new": "शालिगण्डलाः",
+   "why": "[→ शालिगण्डलाः] unseen trigram डुल · शालिगण्डलाः is 9 bits likelier",
+   "row": "F1-198"
+  },
+  {
+   "id": "83e8142b",
+   "key": "1.01.026.b16",
+   "kind": "word",
+   "old": "भूमी",
+   "new": "भूमि",
+   "why": "[→ भूमि] unseen trigram ूमी · भूमि is 10 bits likelier (gold word)",
+   "row": "F1-199"
+  },
+  {
+   "id": "0c23d139",
+   "key": "1.01.026.b22",
+   "kind": "word",
+   "old": "स्वर्गमाषकृतं",
+   "new": "स्वर्गमापकृतं",
+   "why": "[→ स्वर्गमापकृतं] unseen trigram ाषक · स्वर्गमापकृतं is 9 bits likelier",
+   "row": "F1-200"
+  },
+  {
+   "id": "1f6b1453",
+   "key": "1.01.026.b35",
+   "kind": "word",
+   "old": "चतुथें",
+   "new": "चतुर्थें",
+   "why": "[→ चतुर्थें] unseen trigram तुथ ुथे · चतुर्थें is 23 bits likelier",
+   "row": "F1-201"
+  },
+  {
+   "id": "8e843f5f",
+   "key": "1.01.026.b71",
+   "kind": "word",
+   "old": "भर्तुर्वृहत्तरम्",
+   "new": "भर्तुर्बृहत्तरम्",
+   "why": "[→ भर्तुर्बृहत्तरम्] unseen trigram वृह · भर्तुर्बृहत्तरम् is 13 bits likelier",
+   "row": "F1-202"
+  },
+  {
+   "id": "2160f5c9",
+   "key": "1.01.001.b3",
+   "kind": "word",
+   "old": "भोगाननकांस्तु",
+   "new": "भोगाननुकांस्तु",
+   "why": "[→ भोगाननुकांस्तु] भोगाननुकांस्तु is 6 bits likelier",
+   "row": "F1-203"
+  },
+  {
+   "id": "8a7978da",
+   "key": "1.01.001.b10",
+   "kind": "word",
+   "old": "त्वधः",
+   "new": "वधः",
+   "why": "[→ वधः] वधः is 6 bits likelier (gold word)",
+   "row": "F1-204"
+  },
+  {
+   "id": "1175962f",
+   "key": "1.01.001.b12",
+   "kind": "word",
+   "old": "क्या",
+   "new": "कन्या",
+   "why": "[→ कन्या] one edit from कन्या (×15)",
+   "row": "F1-205"
+  },
+  {
+   "id": "7fa5c943",
+   "key": "1.01.001.b12",
+   "kind": "word",
+   "old": "हतेन",
+   "new": "तेन",
+   "why": "[→ तेन] one edit from तेन (×198)",
+   "row": "F1-206"
+  },
+  {
+   "id": "57fc5b0a",
+   "key": "1.01.001.b19",
+   "kind": "word",
+   "old": "कारयत्",
+   "new": "कारयेत्",
+   "why": "[→ कारयेत्] one edit from कारयेत् (×18)",
+   "row": "F1-207"
+  },
+  {
+   "id": "279126b0",
+   "key": "1.01.001.b21",
+   "kind": "word",
+   "old": "लक्षमें",
+   "new": "लक्षमं",
+   "why": "[→ लक्षमं] लक्षमं is 16 bits likelier",
+   "row": "F1-208"
+  },
+  {
+   "id": "f01dd0b5",
+   "key": "1.01.001.b33",
+   "kind": "word",
+   "old": "यमाः",
+   "new": "समाः",
+   "why": "[→ समाः] one edit from समाः (×12)",
+   "row": "F1-209"
+  },
+  {
+   "id": "cc85fc6f",
+   "key": "1.01.001.b33",
+   "kind": "word",
+   "old": "तावन्मखा",
+   "new": "तावन्मुखा",
+   "why": "[→ तावन्मुखा] तावन्मुखा is 11 bits likelier",
+   "row": "F1-210"
+  },
+  {
+   "id": "9025e513",
+   "key": "1.01.001.b34",
+   "kind": "word",
+   "old": "पिवेत्तोयं",
+   "new": "पिवत्तोयं",
+   "why": "[→ पिवत्तोयं] पिवत्तोयं is 5 bits likelier",
+   "row": "F1-211"
+  },
+  {
+   "id": "6f4d5d32",
+   "key": "1.01.001.b38",
+   "kind": "word",
+   "old": "उक्ता",
+   "new": "भक्ता",
+   "why": "[→ भक्ता] one edit from भक्ता (×15)",
+   "row": "F1-212"
+  },
+  {
+   "id": "ac8ff0e5",
+   "key": "1.01.001.b75",
+   "kind": "word",
+   "old": "प्रगुतान्दृष्ट्वा",
+   "new": "प्रगतान्दृष्ट्वा",
+   "why": "[→ प्रगतान्दृष्ट्वा] प्रगतान्दृष्ट्वा is 11 bits likelier",
+   "row": "F1-213"
+  },
+  {
+   "id": "3469963a",
+   "key": "1.01.001.b81",
+   "kind": "word",
+   "old": "योजनबादशायामः",
+   "new": "योजनवादशायामः",
+   "why": "[→ योजनवादशायामः] योजनवादशायामः is 9 bits likelier",
+   "row": "F1-214"
+  },
+  {
+   "id": "746b12c7",
+   "key": "1.01.001.b87",
+   "kind": "word",
+   "old": "केनेयं",
+   "new": "केनायं",
+   "why": "[→ केनायं] one edit from केनायं (×2)",
+   "row": "F1-215"
+  },
+  {
+   "id": "30cb2752",
+   "key": "1.01.001.b90",
+   "kind": "word",
+   "old": "ननकाङ्क्षया",
+   "new": "धनकाङ्क्षया",
+   "why": "[→ धनकाङ्क्षया] one edit from धनकाङ्क्षया (×1)",
+   "row": "F1-216"
+  },
+  {
+   "id": "02e5ac94",
+   "key": "1.01.001.b92",
+   "kind": "word",
+   "old": "विविशुद्धिषः",
+   "new": "विविशुद्धिपः",
+   "why": "[→ विविशुद्धिपः] विविशुद्धिपः is 13 bits likelier",
+   "row": "F1-217"
+  },
+  {
+   "id": "26b4f907",
+   "key": "1.01.001.b93",
+   "kind": "word",
+   "old": "नताम्",
+   "new": "तां",
+   "why": "[→ तां] one edit from तां (×153)",
+   "row": "F1-218"
+  },
+  {
+   "id": "ad82fefc",
+   "key": "1.01.001.b104",
+   "kind": "word",
+   "old": "प्रसन्नोस्म्यनचे",
+   "new": "प्रसन्नोस्म्यनुचे",
+   "why": "[→ प्रसन्नोस्म्यनुचे] unseen trigram यनच · प्रसन्नोस्म्यनुचे is 6 bits likelier",
+   "row": "F1-219"
+  },
+  {
+   "id": "5dcf8578",
+   "key": "1.01.001.b107",
+   "kind": "word",
+   "old": "दयो",
+   "new": "यो",
+   "why": "[→ यो] one edit from यो (×169)",
+   "row": "F1-220"
+  },
+  {
+   "id": "159ffd44",
+   "key": "1.01.001.b108",
+   "kind": "word",
+   "old": "उपवालस्य",
+   "new": "उपवासस्य",
+   "why": "[→ उपवासस्य] one edit from उपवासस्य (×2)",
+   "row": "F1-221"
+  },
+  {
+   "id": "20b9fdf1",
+   "key": "1.01.001.b110",
+   "kind": "word",
+   "old": "विविधान्भोगानुपवासी",
+   "new": "विविधानभोगानुपवासी",
+   "why": "[→ विविधानभोगानुपवासी] विविधानभोगानुपवासी is 9 bits likelier",
+   "row": "F1-222"
+  },
+  {
+   "id": "259f4382",
+   "key": "1.01.001.b123",
+   "kind": "word",
+   "old": "एकैव",
+   "new": "एषैव",
+   "why": "[→ एषैव] one edit from एषैव (×1)",
+   "row": "F1-223"
+  },
+  {
+   "id": "2542f4de",
+   "key": "1.01.001.b128",
+   "kind": "word",
+   "old": "शृणोनि",
+   "new": "शृणोति",
+   "why": "[→ शृणोति] शृणोति is 13 bits likelier (gold word)",
+   "row": "F1-224"
+  },
+  {
+   "id": "a35433e2",
+   "key": "1.01.001.b130",
+   "kind": "word",
+   "old": "नदयते",
+   "new": "नद्यते",
+   "why": "[→ नद्यते] नद्यते is 4 bits likelier · one edit from नद्यते (×1)",
+   "row": "F1-225"
+  },
+  {
+   "id": "967ceac3",
+   "key": "1.01.002.b10",
+   "kind": "word",
+   "old": "त्वद्ने",
+   "new": "त्वदने",
+   "why": "[→ त्वदने] त्वदने is 16 bits likelier",
+   "row": "F1-226"
+  },
+  {
+   "id": "ded8e4db",
+   "key": "1.01.002.b10",
+   "kind": "word",
+   "old": "कथिना",
+   "new": "कथिता",
+   "why": "[→ कथिता] कथिता is 10 bits likelier (gold word)",
+   "row": "F1-227"
+  },
+  {
+   "id": "9ca87d28",
+   "key": "1.01.002.b11",
+   "kind": "word",
+   "old": "मार्गशीर्षलितां",
+   "new": "मार्गशीर्षालितां",
+   "why": "[→ मार्गशीर्षालितां] unseen trigram षलि · मार्गशीर्षालितां is 7 bits likelier",
+   "row": "F1-228"
+  },
+  {
+   "id": "98fe2e17",
+   "key": "1.01.002.b15",
+   "kind": "word",
+   "old": "एतत्मात्कारणाद्",
+   "new": "एतन्मात्कारणाद्",
+   "why": "[→ एतन्मात्कारणाद्] एतन्मात्कारणाद् is 11 bits likelier",
+   "row": "F1-229"
+  },
+  {
+   "id": "e53b174e",
+   "key": "1.01.002.b16",
+   "kind": "word",
+   "old": "गोकुलै",
+   "new": "गोकुले",
+   "why": "[→ गोकुले] गोकुले is 9 bits likelier (gold word)",
+   "row": "F1-230"
+  },
+  {
+   "id": "904e3e80",
+   "key": "1.01.002.b20",
+   "kind": "word",
+   "old": "वाच",
+   "new": "उवाच",
+   "why": "[→ उवाच] one edit from उवाच (×845)",
+   "row": "F1-231"
+  },
+  {
+   "id": "20c3d473",
+   "key": "1.01.002.b25",
+   "kind": "word",
+   "old": "द्विसत्तम",
+   "new": "द्विजसत्तम",
+   "why": "[→ द्विजसत्तम] one edit from द्विजसत्तम (×2)",
+   "row": "F1-232"
+  },
+  {
+   "id": "42927063",
+   "key": "1.01.002.b30",
+   "kind": "word",
+   "old": "विषण्णो",
+   "new": "विष्णो",
+   "why": "[→ विष्णो] one edit from विष्णो (×21)",
+   "row": "F1-233"
+  },
+  {
+   "id": "2f68ebb9",
+   "key": "1.01.002.b30",
+   "kind": "word",
+   "old": "नत्र",
+   "new": "तत्र",
+   "why": "[→ तत्र] तत्र is 10 bits likelier (gold word) · one edit from तत्र (×364) · (occurs 2× in this file)",
+   "row": "F1-234"
+  },
+  {
+   "id": "41c49183",
+   "key": "1.01.002.b36",
+   "kind": "word",
+   "old": "प्रसादान्कुशलमङ्गेषु",
+   "new": "प्रसादानकुशलमङ्गेषु",
+   "why": "[→ प्रसादानकुशलमङ्गेषु] प्रसादानकुशलमङ्गेषु is 12 bits likelier",
+   "row": "F1-235"
+  },
+  {
+   "id": "e837aa6c",
+   "key": "1.01.002.b40",
+   "kind": "word",
+   "old": "विकमणः",
+   "new": "विकर्मणः",
+   "why": "[→ विकर्मणः] विकर्मणः is 10 bits likelier (gold word)",
+   "row": "F1-236"
+  },
+  {
+   "id": "8f28742a",
+   "key": "1.01.002.b50",
+   "kind": "word",
+   "old": "पुत्ररस्तदा",
+   "new": "पुत्रस्तदा",
+   "why": "[→ पुत्रस्तदा] पुत्रस्तदा is 11 bits likelier",
+   "row": "F1-237"
+  },
+  {
+   "id": "7f287c11",
+   "key": "1.01.002.b55",
+   "kind": "word",
+   "old": "पठनाच्छ्वणाचास्या",
+   "new": "पठनाच्छ्रवणाचास्या",
+   "why": "[→ पठनाच्छ्रवणाचास्या] पठनाच्छ्रवणाचास्या is 10 bits likelier",
+   "row": "F1-238"
+  },
+  {
+   "id": "1a5a4deb",
+   "key": "1.01.003.b8",
+   "kind": "word",
+   "old": "चै",
+   "new": "च",
+   "why": "[→ च] unseen trigram चै",
+   "row": "F1-239"
+  },
+  {
+   "id": "c4c641a8",
+   "key": "1.01.003.b9",
+   "kind": "word",
+   "old": "पौधे",
+   "new": "सौधे",
+   "why": "[→ सौधे] unseen trigram पौध · one edit from सौधे (×2)",
+   "row": "F1-240"
+  },
+  {
+   "id": "3f166461",
+   "key": "1.01.003.b14",
+   "kind": "word",
+   "old": "वर्तन्ते",
+   "new": "वर्तते",
+   "why": "[→ वर्तते] one edit from वर्तते (×33)",
+   "row": "F1-241"
+  },
+  {
+   "id": "8476ebd1",
+   "key": "1.01.003.b20",
+   "kind": "word",
+   "old": "नत्सदृशं",
+   "new": "तत्सदृशं",
+   "why": "[→ तत्सदृशं] तत्सदृशं is 9 bits likelier",
+   "row": "F1-242"
+  },
+  {
+   "id": "b0ddf3d2",
+   "key": "1.01.003.b23",
+   "kind": "word",
+   "old": "राजर्वेश्चन्वारश्वाभवन्सुताः",
+   "new": "राजर्वेश्चत्वारश्वाभवन्सुताः",
+   "why": "[→ राजर्वेश्चत्वारश्वाभवन्सुताः] राजर्वेश्चत्वारश्वाभवन्सुताः is 17 bits likelier",
+   "row": "F1-243"
+  },
+  {
+   "id": "10e1332d",
+   "key": "1.01.003.b24",
+   "kind": "word",
+   "old": "गमयामास",
+   "new": "रमयामास",
+   "why": "[→ रमयामास] one edit from रमयामास (×4)",
+   "row": "F1-244"
+  },
+  {
+   "id": "e09674f8",
+   "key": "1.01.003.b29",
+   "kind": "word",
+   "old": "भृत्वा",
+   "new": "कृत्वा",
+   "why": "[→ कृत्वा] one edit from कृत्वा (×204)",
+   "row": "F1-245"
+  },
+  {
+   "id": "66bd4d0c",
+   "key": "1.01.003.b29",
+   "kind": "word",
+   "old": "बने",
+   "new": "वने",
+   "why": "[→ वने] वने is 11 bits likelier (gold word) · one edit from वने (×72) · (occurs 2× in this file)",
+   "row": "F1-246"
+  },
+  {
+   "id": "f9c92c6c",
+   "key": "1.01.003.b39",
+   "kind": "word",
+   "old": "पीडयमानस्तु",
+   "new": "पीड्यमानस्तु",
+   "why": "[→ पीड्यमानस्तु] unseen trigram डयम · पीड्यमानस्तु is 5 bits likelier",
+   "row": "F1-247"
+  },
+  {
+   "id": "d83cbcf6",
+   "key": "1.01.003.b42",
+   "kind": "word",
+   "old": "प्रस्खलंश्च",
+   "new": "प्रस्खलांश्च",
+   "why": "[→ प्रस्खलांश्च] unseen trigram लंश · प्रस्खलांश्च is 5 bits likelier",
+   "row": "F1-248"
+  },
+  {
+   "id": "728abdfa",
+   "key": "1.01.003.b46",
+   "kind": "word",
+   "old": "लुपकश्च",
+   "new": "लुंपकश्च",
+   "why": "[→ लुंपकश्च] लुंपकश्च is 12 bits likelier",
+   "row": "F1-249"
+  },
+  {
+   "id": "57fa8378",
+   "key": "1.01.003.b48",
+   "kind": "word",
+   "old": "लुपकेन",
+   "new": "लुंपकेन",
+   "why": "[→ लुंपकेन] लुंपकेन is 9 bits likelier",
+   "row": "F1-250"
+  },
+  {
+   "id": "4e3019a3",
+   "key": "1.01.003.b51",
+   "kind": "word",
+   "old": "प्राप्तुहि",
+   "new": "प्राप्नुहि",
+   "why": "[→ प्राप्नुहि] प्राप्नुहि is 8 bits likelier (gold word) · one edit from प्राप्नुहि (×1)",
+   "row": "F1-251"
+  },
+  {
+   "id": "23f9b1b6",
+   "key": "1.01.003.b59",
+   "kind": "word",
+   "old": "तस्मिन्नन्मनि",
+   "new": "तस्मिन्नान्मनि",
+   "why": "[→ तस्मिन्नान्मनि] तस्मिन्नान्मनि is 6 bits likelier",
+   "row": "F1-252"
+  },
+  {
+   "id": "aded32b3",
+   "key": "1.01.004.b6",
+   "kind": "word",
+   "old": "पुत्रदेति",
+   "new": "पुत्रेति",
+   "why": "[→ पुत्रेति] one edit from पुत्रेति (×2)",
+   "row": "F1-253"
+  },
+  {
+   "id": "fe492420",
+   "key": "1.01.004.b9",
+   "kind": "word",
+   "old": "राज्ञोऽथ",
+   "new": "राज्ञो",
+   "why": "[→ राज्ञो] unseen trigram ञोथ",
+   "row": "F1-254"
+  },
+  {
+   "id": "725748be",
+   "key": "1.01.004.b11",
+   "kind": "word",
+   "old": "छ",
+   "new": "च",
+   "why": "[→ च] unseen trigram छ",
+   "row": "F1-255"
+  },
+  {
+   "id": "0f40f751",
+   "key": "1.01.004.b13",
+   "kind": "word",
+   "old": "कवोष्णमुपभुनते",
+   "new": "कवोष्णमुपभुतते",
+   "why": "[→ कवोष्णमुपभुतते] unseen trigram ुनत · कवोष्णमुपभुतते is 5 bits likelier",
+   "row": "F1-256"
+  },
+  {
+   "id": "2e6b280a",
+   "key": "1.01.004.b23",
+   "kind": "word",
+   "old": "प्रक्षीणमपुत्रत्वं",
+   "new": "प्रक्षिणमपुत्रत्वं",
+   "why": "[→ प्रक्षिणमपुत्रत्वं] unseen trigram ीणम · प्रक्षिणमपुत्रत्वं is 7 bits likelier",
+   "row": "F1-257"
+  },
+  {
+   "id": "1bfb49f2",
+   "key": "1.01.004.b30",
+   "kind": "word",
+   "old": "कान्",
+   "new": "तान्",
+   "why": "[→ तान्] one edit from तान् (×71)",
+   "row": "F1-258"
+  },
+  {
+   "id": "05dbe14d",
+   "key": "1.01.004.b34",
+   "kind": "word",
+   "old": "पश्यन्बभ्राम",
+   "new": "पश्यन्वभ्राम",
+   "why": "[→ पश्यन्वभ्राम] पश्यन्वभ्राम is 10 bits likelier",
+   "row": "F1-259"
+  },
+  {
+   "id": "f31b8e77",
+   "key": "1.01.005.b11",
+   "kind": "word",
+   "old": "गृहीयात्पुण्यफलदं",
+   "new": "गृहीत्यात्पुण्यफलदं",
+   "why": "[→ गृहीत्यात्पुण्यफलदं] गृहीत्यात्पुण्यफलदं is 8 bits likelier",
+   "row": "F1-260"
+  },
+  {
+   "id": "c127f56c",
+   "key": "1.01.005.b12",
+   "kind": "word",
+   "old": "एकादश्यामपोषितः",
+   "new": "एकादश्यामुपोषितः",
+   "why": "[→ एकादश्यामुपोषितः] एकादश्यामुपोषितः is 7 bits likelier",
+   "row": "F1-261"
+  },
+  {
+   "id": "6ea8f6c9",
+   "key": "1.01.005.b32",
+   "kind": "word",
+   "old": "नित्यमुपवासैस्तया",
+   "new": "नित्यमुपवासैस्तथा",
+   "why": "[→ नित्यमुपवासैस्तथा] unseen trigram सैस · नित्यमुपवासैस्तथा is 11 bits likelier",
+   "row": "F1-262"
+  },
+  {
+   "id": "8ba233f3",
+   "key": "1.01.005.b34",
+   "kind": "word",
+   "old": "ततःकालेन",
+   "new": "तातःकालेन",
+   "why": "[→ तातःकालेन] तातःकालेन is 7 bits likelier",
+   "row": "F1-263"
+  },
+  {
+   "id": "f5175a8c",
+   "key": "1.01.005.b36",
+   "kind": "word",
+   "old": "तृप्तिःपरा",
+   "new": "तृप्तिपरा",
+   "why": "[→ तृप्तिपरा] तृप्तिपरा is 17 bits likelier",
+   "row": "F1-264"
+  },
+  {
+   "id": "4227d210",
+   "key": "1.01.005.b36",
+   "kind": "word",
+   "old": "मृत्युलोकमुपेत्य",
+   "new": "मृत्यलोकमुपेत्य",
+   "why": "[→ मृत्यलोकमुपेत्य] मृत्यलोकमुपेत्य is 9 bits likelier",
+   "row": "F1-265"
+  },
+  {
+   "id": "c489ef9e",
+   "key": "1.01.005.b53",
+   "kind": "word",
+   "old": "समुदाय",
+   "new": "समादाय",
+   "why": "[→ समादाय] one edit from समादाय (×16)",
+   "row": "F1-266"
+  },
+  {
+   "id": "7d276a75",
+   "key": "1.01.006.b2",
+   "kind": "word",
+   "old": "अण्ड",
+   "new": "गण्ड",
+   "why": "[→ गण्ड] one edit from गण्ड (×3)",
+   "row": "F1-267"
+  },
+  {
+   "id": "31f45fad",
+   "key": "1.01.006.b2",
+   "kind": "word",
+   "old": "जाश्चैव",
+   "new": "गाश्चैव",
+   "why": "[→ गाश्चैव] one edit from गाश्चैव (×2)",
+   "row": "F1-268"
+  },
+  {
+   "id": "8b2b03c5",
+   "key": "1.01.006.b25",
+   "kind": "word",
+   "old": "मघवानवज्ञानं",
+   "new": "मघवानविज्ञानं",
+   "why": "[→ मघवानविज्ञानं] मघवानविज्ञानं is 8 bits likelier",
+   "row": "F1-269"
+  },
+  {
+   "id": "a1303618",
+   "key": "1.01.006.b30",
+   "kind": "word",
+   "old": "दाहेन",
+   "new": "देहेन",
+   "why": "[→ देहेन] one edit from देहेन (×5)",
+   "row": "F1-270"
+  },
+  {
+   "id": "3caf1389",
+   "key": "1.01.006.b43",
+   "kind": "word",
+   "old": "तयोव्रतप्रभावेण",
+   "new": "तयोर्व्रतप्रभावेण",
+   "why": "[→ तयोर्व्रतप्रभावेण] तयोर्व्रतप्रभावेण is 12 bits likelier",
+   "row": "F1-271"
+  },
+  {
+   "id": "d833e77f",
+   "key": "1.01.006.b45",
+   "kind": "word",
+   "old": "पूर्वालङ्कारसंयुनौ",
+   "new": "पूर्वालङ्कारसंयुतौ",
+   "why": "[→ पूर्वालङ्कारसंयुतौ] पूर्वालङ्कारसंयुतौ is 17 bits likelier",
+   "row": "F1-272"
+  },
+  {
+   "id": "0e140034",
+   "key": "1.01.006.b49",
+   "kind": "word",
+   "old": "वदतं",
+   "new": "वदनं",
+   "why": "[→ वदनं] वदनं is 8 bits likelier (gold word)",
+   "row": "F1-273"
+  },
+  {
+   "id": "2b746c0b",
+   "key": "1.01.007.b7",
+   "kind": "word",
+   "old": "मारदेन",
+   "new": "नारदेन",
+   "why": "[→ नारदेन] one edit from नारदेन (×2)",
+   "row": "F1-274"
+  },
+  {
+   "id": "d1820311",
+   "key": "1.01.007.b11",
+   "kind": "word",
+   "old": "चैवन",
+   "new": "चैवान",
+   "why": "[→ चैवान] unseen trigram ैवन · चैवान is 5 bits likelier",
+   "row": "F1-275"
+  },
+  {
+   "id": "703eff3c",
+   "key": "1.01.007.b12",
+   "kind": "word",
+   "old": "क्ष्मणः",
+   "new": "लक्ष्मणः",
+   "why": "[→ लक्ष्मणः] one edit from लक्ष्मणः (×30)",
+   "row": "F1-276"
+  },
+  {
+   "id": "231d2986",
+   "key": "1.01.007.b21",
+   "kind": "word",
+   "old": "नीमैः",
+   "new": "भीमैः",
+   "why": "[→ भीमैः] one edit from भीमैः (×1)",
+   "row": "F1-277"
+  },
+  {
+   "id": "fb733e61",
+   "key": "1.01.007.b24",
+   "kind": "word",
+   "old": "ब्रह्माणो",
+   "new": "ब्रह्मणो",
+   "why": "[→ ब्रह्मणो] one edit from ब्रह्मणो (×18)",
+   "row": "F1-278"
+  },
+  {
+   "id": "9812c8e6",
+   "key": "1.01.007.b30",
+   "kind": "word",
+   "old": "वरुणालयसनिधिम्",
+   "new": "वरुणालयसंनिधिम्",
+   "why": "[→ वरुणालयसंनिधिम्] वरुणालयसंनिधिम् is 9 bits likelier",
+   "row": "F1-279"
+  },
+  {
+   "id": "0b725ad2",
+   "key": "1.01.007.b35",
+   "kind": "word",
+   "old": "दीवी",
+   "new": "देवी",
+   "why": "[→ देवी] one edit from देवी (×61)",
+   "row": "F1-280"
+  },
+  {
+   "id": "008ee951",
+   "key": "1.01.007.b39",
+   "kind": "word",
+   "old": "सतधान्यान्य",
+   "new": "शतधान्यान्य",
+   "why": "[→ शतधान्यान्य] unseen trigram सतध · शतधान्यान्य is 10 bits likelier",
+   "row": "F1-281"
+  },
+  {
+   "id": "f8ab6dad",
+   "key": "1.01.007.b41",
+   "kind": "word",
+   "old": "गन्धैर्धपैस्तथा",
+   "new": "गन्धैर्धूपैस्तथा",
+   "why": "[→ गन्धैर्धूपैस्तथा] unseen trigram धपै · one edit from गन्धैर्धूपैस्तथा (×1)",
+   "row": "F1-282"
+  },
+  {
+   "id": "3e18ac75",
+   "key": "1.01.007.b43",
+   "kind": "word",
+   "old": "तब",
+   "new": "तव",
+   "why": "[→ तव] unseen trigram तब · तव is 19 bits likelier (gold word) · (occurs 2× in this file)",
+   "row": "F1-283"
+  },
+  {
+   "id": "0502446f",
+   "key": "1.01.008.b3",
+   "kind": "word",
+   "old": "सरहस्यं",
+   "new": "रहस्यं",
+   "why": "[→ रहस्यं] one edit from रहस्यं (×22)",
+   "row": "F1-284"
+  },
+  {
+   "id": "a11c362a",
+   "key": "1.01.008.b8",
+   "kind": "word",
+   "old": "शूद्रेश्च",
+   "new": "शूद्रश्च",
+   "why": "[→ शूद्रश्च] शूद्रश्च is 4 bits likelier · one edit from शूद्रश्च (×2)",
+   "row": "F1-285"
+  },
+  {
+   "id": "a4d80828",
+   "key": "1.01.008.b10",
+   "kind": "word",
+   "old": "शशिबिन्दवः",
+   "new": "शशबिन्दवः",
+   "why": "[→ शशबिन्दवः] शशबिन्दवः is 6 bits likelier",
+   "row": "F1-286"
+  },
+  {
+   "id": "146b871b",
+   "key": "1.01.008.b11",
+   "kind": "word",
+   "old": "धरां",
+   "new": "परां",
+   "why": "[→ परां] one edit from परां (×45)",
+   "row": "F1-287"
+  },
+  {
+   "id": "0c997070",
+   "key": "1.01.008.b18",
+   "kind": "word",
+   "old": "नत्र",
+   "new": "तत्र",
+   "why": "[→ तत्र] तत्र is 10 bits likelier (gold word) · one edit from तत्र (×364) · (occurs 2× in this file)",
+   "row": "F1-288"
+  },
+  {
+   "id": "48957197",
+   "key": "1.01.008.b22",
+   "kind": "word",
+   "old": "आमलकि",
+   "new": "आमलकी",
+   "why": "[→ आमलकी] आमलकी is 14 bits likelier (gold word)",
+   "row": "F1-289"
+  },
+  {
+   "id": "8968b790",
+   "key": "1.01.008.b22",
+   "kind": "word",
+   "old": "दकं",
+   "new": "कं",
+   "why": "[→ कं] one edit from कं (×19)",
+   "row": "F1-290"
+  },
+  {
+   "id": "c57eb156",
+   "key": "1.01.008.b23",
+   "kind": "word",
+   "old": "ग",
+   "new": "च",
+   "why": "[→ च] unseen trigram ग",
+   "row": "F1-291"
+  },
+  {
+   "id": "e333be0a",
+   "key": "1.01.008.b23",
+   "kind": "word",
+   "old": "सर्वनापहरा",
+   "new": "सर्वतापहरा",
+   "why": "[→ सर्वतापहरा] सर्वतापहरा is 7 bits likelier · one edit from सर्वतापहरा (×8)",
+   "row": "F1-292"
+  },
+  {
+   "id": "b9aeb349",
+   "key": "1.01.008.b23",
+   "kind": "word",
+   "old": "प्रदक्षिण",
+   "new": "प्रदक्षिणं",
+   "why": "[→ प्रदक्षिणं] प्रदक्षिणं is 9 bits likelier (gold word)",
+   "row": "F1-293"
+  },
+  {
+   "id": "adedeb1c",
+   "key": "1.01.008.b30",
+   "kind": "word",
+   "old": "विविशुनगरं",
+   "new": "विविशुर्नगरं",
+   "why": "[→ विविशुर्नगरं] विविशुर्नगरं is 10 bits likelier (gold word)",
+   "row": "F1-294"
+  },
+  {
+   "id": "37cbdac6",
+   "key": "1.01.008.b30",
+   "kind": "word",
+   "old": "गत्य",
+   "new": "आगत्य",
+   "why": "[→ आगत्य] one edit from आगत्य (×12)",
+   "row": "F1-295"
+  },
+  {
+   "id": "955af357",
+   "key": "1.01.008.b32",
+   "kind": "word",
+   "old": "सुमहच्चतुरङ्गवलाधिनम्",
+   "new": "सुमहच्चतुरङ्गवलाधनम्",
+   "why": "[→ सुमहच्चतुरङ्गवलाधनम्] सुमहच्चतुरङ्गवलाधनम् is 5 bits likelier",
+   "row": "F1-296"
+  },
+  {
+   "id": "804d46e1",
+   "key": "1.01.008.b32",
+   "kind": "word",
+   "old": "तब",
+   "new": "तव",
+   "why": "[→ तव] unseen trigram तब · तव is 19 bits likelier (gold word) · (occurs 2× in this file)",
+   "row": "F1-297"
+  },
+  {
+   "id": "effa93b6",
+   "key": "1.01.008.b32",
+   "kind": "word",
+   "old": "नीनाम",
+   "new": "ननाम",
+   "why": "[→ ननाम] one edit from ननाम (×14)",
+   "row": "F1-298"
+  },
+  {
+   "id": "74d57884",
+   "key": "1.01.008.b35",
+   "kind": "word",
+   "old": "पृथिवीलमः",
+   "new": "पृथिवीसमः",
+   "why": "[→ पृथिवीसमः] one edit from पृथिवीसमः (×1)",
+   "row": "F1-299"
+  },
+  {
+   "id": "a9722e35",
+   "key": "1.01.008.b41",
+   "kind": "word",
+   "old": "ततस्तस्थू",
+   "new": "ततस्तस्थु",
+   "why": "[→ ततस्तस्थु] unseen trigram थू · ततस्तस्थु is 9 bits likelier",
+   "row": "F1-300"
+  },
+  {
+   "id": "1f979b87",
+   "key": "1.01.008.b41",
+   "kind": "word",
+   "old": "वायं",
+   "new": "वयं",
+   "why": "[→ वयं] one edit from वयं (×71)",
+   "row": "F1-301"
+  },
+  {
+   "id": "2d56b52c",
+   "key": "1.01.008.b41",
+   "kind": "word",
+   "old": "हाला",
+   "new": "बाला",
+   "why": "[→ बाला] one edit from बाला (×10)",
+   "row": "F1-302"
+  },
+  {
+   "id": "1873bf2b",
+   "key": "1.01.008.b43",
+   "kind": "word",
+   "old": "खङ्गैर्बाणैर्धनुषि",
+   "new": "खड्गैर्बाणैर्धनुषि",
+   "why": "[→ खड्गैर्बाणैर्धनुषि] unseen trigram खंग · खड्गैर्बाणैर्धनुषि is 8 bits likelier",
+   "row": "F1-303"
+  },
+  {
+   "id": "3c131605",
+   "key": "1.01.008.b45",
+   "kind": "word",
+   "old": "कुण्ठता",
+   "new": "कुण्ठिता",
+   "why": "[→ कुण्ठिता] कुण्ठिता is 7 bits likelier",
+   "row": "F1-304"
+  },
+  {
+   "id": "80aac416",
+   "key": "1.01.008.b45",
+   "kind": "word",
+   "old": "तवेषां",
+   "new": "तेषां",
+   "why": "[→ तेषां] one edit from तेषां (×127)",
+   "row": "F1-305"
+  },
+  {
+   "id": "a025b059",
+   "key": "1.01.008.b48",
+   "kind": "word",
+   "old": "पता",
+   "new": "पिता",
+   "why": "[→ पिता] one edit from पिता (×68)",
+   "row": "F1-306"
+  },
+  {
+   "id": "72119c7c",
+   "key": "1.01.008.b48",
+   "kind": "word",
+   "old": "भृकुटीकुटिलानना",
+   "new": "भृत्कुटीकुटिलानना",
+   "why": "[→ भृत्कुटीकुटिलानना] unseen trigram भृक · भृत्कुटीकुटिलानना is 4 bits likelier",
+   "row": "F1-307"
+  },
+  {
+   "id": "aa12565b",
+   "key": "1.01.008.b49",
+   "kind": "word",
+   "old": "चक्रोद्यतकरा",
+   "new": "चक्रोद्यत्करा",
+   "why": "[→ चक्रोद्यत्करा] चक्रोद्यत्करा is 6 bits likelier",
+   "row": "F1-308"
+  },
+  {
+   "id": "456022a2",
+   "key": "1.01.008.b55",
+   "kind": "word",
+   "old": "तेशवत्",
+   "new": "तेऽभवत्",
+   "why": "[→ तेऽभवत्] one edit from तेऽभवत् (×1)",
+   "row": "F1-309"
+  },
+  {
+   "id": "4bc2dfab",
+   "key": "1.01.009.b13",
+   "kind": "word",
+   "old": "पन्ति",
+   "new": "सन्ति",
+   "why": "[→ सन्ति] one edit from सन्ति (×27)",
+   "row": "F1-310"
+  },
+  {
+   "id": "92f919d2",
+   "key": "1.01.009.b14",
+   "kind": "word",
+   "old": "मधुमाधवौ",
+   "new": "मधुमाधवो",
+   "why": "[→ मधुमाधवो] unseen trigram धवौ · मधुमाधवो is 12 bits likelier",
+   "row": "F1-311"
+  },
+  {
+   "id": "113b01e2",
+   "key": "1.01.009.b14",
+   "kind": "word",
+   "old": "वैस्तु",
+   "new": "वस्तु",
+   "why": "[→ वस्तु] one edit from वस्तु (×3)",
+   "row": "F1-312"
+  },
+  {
+   "id": "1911ecc4",
+   "key": "1.01.009.b15",
+   "kind": "word",
+   "old": "मजुयोति",
+   "new": "मजयोति",
+   "why": "[→ मजयोति] unseen trigram जुय · मजयोति is 8 bits likelier",
+   "row": "F1-313"
+  },
+  {
+   "id": "eac61c45",
+   "key": "1.01.009.b36",
+   "kind": "word",
+   "old": "तस्मिन्काले",
+   "new": "तस्मित्काले",
+   "why": "[→ तस्मित्काले] तस्मित्काले is 6 bits likelier",
+   "row": "F1-314"
+  },
+  {
+   "id": "ac23f916",
+   "key": "1.01.009.b42",
+   "kind": "word",
+   "old": "सध्यात्वा",
+   "new": "संध्यात्वा",
+   "why": "[→ संध्यात्वा] संध्यात्वा is 5 bits likelier · one edit from संध्यात्वा (×30)",
+   "row": "F1-315"
+  },
+  {
+   "id": "31d58732",
+   "key": "1.01.009.b42",
+   "kind": "word",
+   "old": "विप्रेन्द्रःप्रणाममकरोत्तदा",
+   "new": "विप्रेन्द्रप्रणाममकरोत्तदा",
+   "why": "[→ विप्रेन्द्रप्रणाममकरोत्तदा] विप्रेन्द्रप्रणाममकरोत्तदा is 16 bits likelier",
+   "row": "F1-316"
+  },
+  {
+   "id": "085bade4",
+   "key": "1.01.009.b44",
+   "kind": "word",
+   "old": "तदनया",
+   "new": "तदन्या",
+   "why": "[→ तदन्या] तदन्या is 7 bits likelier · one edit from तदन्या (×1)",
+   "row": "F1-317"
+  },
+  {
+   "id": "56d11e61",
+   "key": "1.01.009.b62",
+   "kind": "word",
+   "old": "तद्रूतमुत्तमम्",
+   "new": "तद्रुतमुत्तमम्",
+   "why": "[→ तद्रुतमुत्तमम्] तद्रुतमुत्तमम् is 12 bits likelier",
+   "row": "F1-318"
+  },
+  {
+   "id": "e9bc3557",
+   "key": "1.01.010.b6",
+   "kind": "word",
+   "old": "दतः",
+   "new": "ततः",
+   "why": "[→ ततः] one edit from ततः (×404)",
+   "row": "F1-319"
+  },
+  {
+   "id": "829870c0",
+   "key": "1.01.010.b16",
+   "kind": "word",
+   "old": "कोटो",
+   "new": "कोटि",
+   "why": "[→ कोटि] unseen trigram ोटो",
+   "row": "F1-320"
+  },
+  {
+   "id": "d953b6ec",
+   "key": "1.01.010.b18",
+   "kind": "word",
+   "old": "गायश्चैव",
+   "new": "गाश्चैव",
+   "why": "[→ गाश्चैव] one edit from गाश्चैव (×2)",
+   "row": "F1-321"
+  },
+  {
+   "id": "dbeb9a2b",
+   "key": "1.01.010.b42",
+   "kind": "word",
+   "old": "हेमरत्नसमाकीणों",
+   "new": "हेमरत्नसमाकीणां",
+   "why": "[→ हेमरत्नसमाकीणां] unseen trigram कीण · हेमरत्नसमाकीणां is 13 bits likelier",
+   "row": "F1-322"
+  },
+  {
+   "id": "af59fef3",
+   "key": "1.01.010.b44",
+   "kind": "word",
+   "old": "तबाने",
+   "new": "तवाने",
+   "why": "[→ तवाने] तवाने is 17 bits likelier",
+   "row": "F1-323"
+  },
+  {
+   "id": "4b889dad",
+   "key": "1.01.011.b8",
+   "kind": "word",
+   "old": "भगवान्भवः",
+   "new": "भगवानभवः",
+   "why": "[→ भगवानभवः] भगवानभवः is 5 bits likelier",
+   "row": "F1-324"
+  },
+  {
+   "id": "cde5815a",
+   "key": "1.01.011.b21",
+   "kind": "word",
+   "old": "मसूरानं",
+   "new": "मसूरांनं",
+   "why": "[→ मसूरांनं] मसूरांनं is 6 bits likelier (gold word) · one edit from मसूरांनं (×1)",
+   "row": "F1-325"
+  },
+  {
+   "id": "b902f55d",
+   "key": "1.01.011.b26",
+   "kind": "word",
+   "old": "यर्जनार्दनः",
+   "new": "यजनार्दनः",
+   "why": "[→ यजनार्दनः] यजनार्दनः is 8 bits likelier",
+   "row": "F1-326"
+  },
+  {
+   "id": "88fbb6b3",
+   "key": "1.01.012.b4",
+   "kind": "word",
+   "old": "धर्मनन्दन",
+   "new": "धर्मानन्दन",
+   "why": "[→ धर्मानन्दन] धर्मानन्दन is 8 bits likelier",
+   "row": "F1-327"
+  },
+  {
+   "id": "c6889470",
+   "key": "1.01.012.b13",
+   "kind": "word",
+   "old": "अतस्तु",
+   "new": "ततस्तु",
+   "why": "[→ ततस्तु] one edit from ततस्तु (×14)",
+   "row": "F1-328"
+  },
+  {
+   "id": "7cf315b9",
+   "key": "1.01.012.b20",
+   "kind": "word",
+   "old": "देवांश्चातिथीन्वृद्धान्",
+   "new": "देवांश्चातिथीनवृद्धान्",
+   "why": "[→ देवांश्चातिथीनवृद्धान्] देवांश्चातिथीनवृद्धान् is 7 bits likelier",
+   "row": "F1-329"
+  },
+  {
+   "id": "287133e8",
+   "key": "1.01.012.b22",
+   "kind": "word",
+   "old": "वेश्याकण्ठक्षिप्तवाहुर्धमदृष्टिश्चतुष्पथे",
+   "new": "वेश्याकण्ठक्षिप्तबाहुर्धमदृष्टिश्चतुष्पथे",
+   "why": "[→ वेश्याकण्ठक्षिप्तबाहुर्धमदृष्टिश्चतुष्पथे] वेश्याकण्ठक्षिप्तबाहुर्धमदृष्टिश्चतुष्पथे is 7 bits likelier",
+   "row": "F1-330"
+  },
+  {
+   "id": "0631df6c",
+   "key": "1.01.013.b9",
+   "kind": "word",
+   "old": "कूट",
+   "new": "कूटः",
+   "why": "[→ कूटः] unseen trigram ूट",
+   "row": "F1-331"
+  },
+  {
+   "id": "b6da5f47",
+   "key": "1.01.013.b20",
+   "kind": "word",
+   "old": "अपरैकादशी",
+   "new": "अप्रैकादशी",
+   "why": "[→ अप्रैकादशी] अप्रैकादशी is 5 bits likelier",
+   "row": "F1-332"
+  },
+  {
+   "id": "e8e4c20c",
+   "key": "1.01.014.b30",
+   "kind": "word",
+   "old": "रस्य",
+   "new": "तस्य",
+   "why": "[→ तस्य] one edit from तस्य (×388)",
+   "row": "F1-333"
+  },
+  {
+   "id": "5bf1dcff",
+   "key": "1.01.014.b39",
+   "kind": "word",
+   "old": "चकुः",
+   "new": "चकः",
+   "why": "[→ चकः] चकः is 11 bits likelier",
+   "row": "F1-334"
+  },
+  {
+   "id": "fa471d49",
+   "key": "1.01.014.b42",
+   "kind": "word",
+   "old": "जलवर्जमुपोषणम्",
+   "new": "जलवजमुपोषणम्",
+   "why": "[→ जलवजमुपोषणम्] जलवजमुपोषणम् is 8 bits likelier",
+   "row": "F1-335"
+  },
+  {
+   "id": "16900e60",
+   "key": "1.01.014.b57",
+   "kind": "word",
+   "old": "सायमनाचाररतं",
+   "new": "सोयमनाचाररतं",
+   "why": "[→ सोयमनाचाररतं] सोयमनाचाररतं is 5 bits likelier",
+   "row": "F1-336"
+  },
+  {
+   "id": "bbef7b38",
+   "key": "1.01.015.b2",
+   "kind": "word",
+   "old": "ज्येष्ठशुक्ने",
+   "new": "ज्येष्ठशुक्ते",
+   "why": "[→ ज्येष्ठशुक्ते] unseen trigram ठशु · ज्येष्ठशुक्ते is 15 bits likelier",
+   "row": "F1-337"
+  },
+  {
+   "id": "7be6506d",
+   "key": "1.01.015.b18",
+   "kind": "word",
+   "old": "कुबेरस्याप्रतःस्थितः",
+   "new": "कुबेरस्याप्रतस्थितः",
+   "why": "[→ कुबेरस्याप्रतस्थितः] कुबेरस्याप्रतस्थितः is 18 bits likelier",
+   "row": "F1-338"
+  },
+  {
+   "id": "6b99f16d",
+   "key": "1.01.016.b21",
+   "kind": "word",
+   "old": "वीष्ट",
+   "new": "विष्ट",
+   "why": "[→ विष्ट] विष्ट is 9 bits likelier",
+   "row": "F1-339"
+  },
+  {
+   "id": "0c8f03ee",
+   "key": "1.01.017.b5",
+   "kind": "word",
+   "old": "तब्रूहि",
+   "new": "ब्रूहि",
+   "why": "[→ ब्रूहि] one edit from ब्रूहि (×72)",
+   "row": "F1-340"
+  },
+  {
+   "id": "cc7f7a63",
+   "key": "1.01.017.b7",
+   "kind": "word",
+   "old": "कर्कराशिगते",
+   "new": "कर्कराशिर्गते",
+   "why": "[→ कर्कराशिर्गते] कर्कराशिर्गते is 9 bits likelier",
+   "row": "F1-341"
+  },
+  {
+   "id": "a8212ea4",
+   "key": "1.01.017.b11",
+   "kind": "word",
+   "old": "दधिक्षीरघृतक्षौद्रसिताजलैः",
+   "new": "दधिक्षीरघृतक्षौद्रसितजलैः",
+   "why": "[→ दधिक्षीरघृतक्षौद्रसितजलैः] unseen trigram रघृ · दधिक्षीरघृतक्षौद्रसितजलैः is 8 bits likelier",
+   "row": "F1-342"
+  },
+  {
+   "id": "551f78c6",
+   "key": "1.01.017.b17",
+   "kind": "word",
+   "old": "गृहीयानियमानेतान्",
+   "new": "गृहीत्यानियमानेतान्",
+   "why": "[→ गृहीत्यानियमानेतान्] गृहीत्यानियमानेतान् is 9 bits likelier",
+   "row": "F1-343"
+  },
+  {
+   "id": "4ab74aa3",
+   "key": "1.01.017.b18",
+   "kind": "word",
+   "old": "पौर्णिमा",
+   "new": "पौर्णमा",
+   "why": "[→ पौर्णमा] पौर्णमा is 7 bits likelier",
+   "row": "F1-344"
+  },
+  {
+   "id": "cd670491",
+   "key": "1.01.017.b20",
+   "kind": "word",
+   "old": "मौव्यं",
+   "new": "मौर्व्यं",
+   "why": "[→ मौर्व्यं] unseen trigram मौव · मौर्व्यं is 7 bits likelier",
+   "row": "F1-345"
+  },
+  {
+   "id": "a9c98b17",
+   "key": "1.01.017.b25",
+   "kind": "word",
+   "old": "कुर्याद्राह्मणभोजनम्",
+   "new": "कुर्याद्राह्मणाभोजनम्",
+   "why": "[→ कुर्याद्राह्मणाभोजनम्] कुर्याद्राह्मणाभोजनम् is 4 bits likelier",
+   "row": "F1-346"
+  },
+  {
+   "id": "d8d78dec",
+   "key": "1.01.017.b26",
+   "kind": "word",
+   "old": "दना",
+   "new": "जना",
+   "why": "[→ जना] one edit from जना (×16)",
+   "row": "F1-347"
+  },
+  {
+   "id": "4737124e",
+   "key": "1.01.017.b26",
+   "kind": "word",
+   "old": "चाज्येन",
+   "new": "राज्येन",
+   "why": "[→ राज्येन] one edit from राज्येन (×7)",
+   "row": "F1-348"
+  },
+  {
+   "id": "0800615a",
+   "key": "1.01.017.b40",
+   "kind": "word",
+   "old": "काश्चनेन",
+   "new": "काश्चानेन",
+   "why": "[→ काश्चानेन] काश्चानेन is 7 bits likelier",
+   "row": "F1-349"
+  },
+  {
+   "id": "1ef812b1",
+   "key": "1.01.017.b41",
+   "kind": "word",
+   "old": "धनवान्भोगी",
+   "new": "धनवानभोगी",
+   "why": "[→ धनवानभोगी] धनवानभोगी is 12 bits likelier",
+   "row": "F1-350"
+  },
+  {
+   "id": "7a750437",
+   "key": "1.01.017.b42",
+   "kind": "word",
+   "old": "काश्चनीम्",
+   "new": "कश्चनीम्",
+   "why": "[→ कश्चनीम्] कश्चनीम् is 7 bits likelier",
+   "row": "F1-351"
+  },
+  {
+   "id": "3a2722a8",
+   "key": "1.01.017.b53",
+   "kind": "word",
+   "old": "ब्राह्मणान्भोजयेत्पश्चाद्विष्णुमुद्दिश्य",
+   "new": "ब्राह्मणानभोजयेत्पश्चाद्विष्णुमुद्दिश्य",
+   "why": "[→ ब्राह्मणानभोजयेत्पश्चाद्विष्णुमुद्दिश्य] ब्राह्मणानभोजयेत्पश्चाद्विष्णुमुद्दिश्य is 8 bits likelier",
+   "row": "F1-352"
+  },
+  {
+   "id": "7f74c732",
+   "key": "1.01.017.b54",
+   "kind": "word",
+   "old": "प्रातर्वहेन्मूनि",
+   "new": "प्रातर्वहेन्मुनि",
+   "why": "[→ प्रातर्वहेन्मुनि] प्रातर्वहेन्मुनि is 10 bits likelier",
+   "row": "F1-353"
+  },
+  {
+   "id": "e735612f",
+   "key": "1.01.017.b54",
+   "kind": "word",
+   "old": "दूर्वे",
+   "new": "पूर्वे",
+   "why": "[→ पूर्वे] one edit from पूर्वे (×7)",
+   "row": "F1-354"
+  },
+  {
+   "id": "2977a7e7",
+   "key": "1.01.017.b55",
+   "kind": "word",
+   "old": "दक्षिणया",
+   "new": "दक्षिण्या",
+   "why": "[→ दक्षिण्या] unseen trigram िणय · दक्षिण्या is 10 bits likelier · (occurs 2× in this file)",
+   "row": "F1-355"
+  },
+  {
+   "id": "e8bd263b",
+   "key": "1.01.017.b62",
+   "kind": "word",
+   "old": "किल्बिः",
+   "new": "किल्बिष",
+   "why": "[→ किल्बिष] unseen trigram बिः",
+   "row": "F1-356"
+  },
+  {
+   "id": "1f385d2d",
+   "key": "1.01.017.b63",
+   "kind": "word",
+   "old": "व्याधिभिर्नामिभूयेत",
+   "new": "व्याधिभिर्नाभिभूयेत",
+   "why": "[→ व्याधिभिर्नाभिभूयेत] व्याधिभिर्नाभिभूयेत is 10 bits likelier",
+   "row": "F1-357"
+  },
+  {
+   "id": "4ac31373",
+   "key": "1.01.017.b64",
+   "kind": "word",
+   "old": "दद्याद्वासोयुगं",
+   "new": "दद्यावासोयुगं",
+   "why": "[→ दद्यावासोयुगं] दद्यावासोयुगं is 5 bits likelier",
+   "row": "F1-358"
+  },
+  {
+   "id": "91cc2d51",
+   "key": "1.01.017.b66",
+   "kind": "word",
+   "old": "दद्यात्सवत्सां",
+   "new": "दद्यासवत्सां",
+   "why": "[→ दद्यासवत्सां] दद्यासवत्सां is 7 bits likelier",
+   "row": "F1-359"
+  },
+  {
+   "id": "c204930f",
+   "key": "1.01.017.b67",
+   "kind": "word",
+   "old": "रोमसम्मितान्",
+   "new": "रामसम्मितान्",
+   "why": "[→ रामसम्मितान्] रामसम्मितान् is 10 bits likelier",
+   "row": "F1-360"
+  },
+  {
+   "id": "99ac0887",
+   "key": "1.01.017.b69",
+   "kind": "word",
+   "old": "विनराजप्रसादेन",
+   "new": "वनराजप्रसादेन",
+   "why": "[→ वनराजप्रसादेन] वनराजप्रसादेन is 10 bits likelier",
+   "row": "F1-361"
+  },
+  {
+   "id": "838a93f2",
+   "key": "1.01.017.b70",
+   "kind": "word",
+   "old": "विघ्नेशाकों",
+   "new": "विघ्नेशाको",
+   "why": "[→ विघ्नेशाको] विघ्नेशाको is 8 bits likelier",
+   "row": "F1-362"
+  },
+  {
+   "id": "f0da3097",
+   "key": "1.01.017.b73",
+   "kind": "word",
+   "old": "दद्याद",
+   "new": "दद्याद्",
+   "why": "[→ दद्याद्] दद्याद् is 6 bits likelier (gold word)",
+   "row": "F1-363"
+  },
+  {
+   "id": "bfb778b2",
+   "key": "1.01.017.b75",
+   "kind": "word",
+   "old": "गन्धपुष्पायेविष्णुमें",
+   "new": "गन्धपुष्पायेविष्णुमे",
+   "why": "[→ गन्धपुष्पायेविष्णुमे] गन्धपुष्पायेविष्णुमे is 11 bits likelier",
+   "row": "F1-364"
+  },
+  {
+   "id": "d54b5b95",
+   "key": "1.01.017.b79",
+   "kind": "word",
+   "old": "गुडम्",
+   "new": "गुहम्",
+   "why": "[→ गुहम्] गुहम् is 5 bits likelier (gold word)",
+   "row": "F1-365"
+  },
+  {
+   "id": "b192105a",
+   "key": "1.01.017.b79",
+   "kind": "word",
+   "old": "दक्षिणया",
+   "new": "दक्षिण्या",
+   "why": "[→ दक्षिण्या] unseen trigram िणय · दक्षिण्या is 10 bits likelier · (occurs 2× in this file)",
+   "row": "F1-366"
+  },
+  {
+   "id": "943b3d8c",
+   "key": "1.01.017.b81",
+   "kind": "word",
+   "old": "वित्तशाठयमकुर्वाणश्चतुष्पलमितानि",
+   "new": "वित्तशाठ्यमकुर्वाणश्चतुष्पलमितानि",
+   "why": "[→ वित्तशाठ्यमकुर्वाणश्चतुष्पलमितानि] unseen trigram ठयम · वित्तशाठ्यमकुर्वाणश्चतुष्पलमितानि is 5 bits likelier",
+   "row": "F1-367"
+  },
+  {
+   "id": "86cca1ba",
+   "key": "1.01.017.b86",
+   "kind": "word",
+   "old": "सुतान्",
+   "new": "सुरान्",
+   "why": "[→ सुरान्] one edit from सुरान् (×7)",
+   "row": "F1-368"
+  },
+  {
+   "id": "630e05fb",
+   "key": "1.01.017.b91",
+   "kind": "word",
+   "old": "मयों",
+   "new": "मयो",
+   "why": "[→ मयो] मयो is 11 bits likelier (gold word)",
+   "row": "F1-369"
+  },
+  {
+   "id": "938b3354",
+   "key": "1.01.017.b91",
+   "kind": "word",
+   "old": "दद्यात्कटुवयं",
+   "new": "दद्यात्कटवयं",
+   "why": "[→ दद्यात्कटवयं] दद्यात्कटवयं is 6 bits likelier",
+   "row": "F1-370"
+  },
+  {
+   "id": "975f406e",
+   "key": "1.01.017.b91",
+   "kind": "word",
+   "old": "नघ",
+   "new": "न",
+   "why": "[→ न] unseen trigram नघ",
+   "row": "F1-371"
+  },
+  {
+   "id": "ccbc3c3b",
+   "key": "1.01.017.b94",
+   "kind": "word",
+   "old": "स्वर्णमयों",
+   "new": "स्वर्णमयो",
+   "why": "[→ स्वर्णमयो] स्वर्णमयो is 11 bits likelier",
+   "row": "F1-372"
+  },
+  {
+   "id": "55e80867",
+   "key": "1.01.017.b98",
+   "kind": "word",
+   "old": "तुभगःप्राज्ञो",
+   "new": "तुभगप्राज्ञो",
+   "why": "[→ तुभगप्राज्ञो] unseen trigram गःप · तुभगप्राज्ञो is 7 bits likelier",
+   "row": "F1-373"
+  },
+  {
+   "id": "58b6ed97",
+   "key": "1.01.017.b103",
+   "kind": "word",
+   "old": "मुङ्क्त",
+   "new": "भुङ्क्त",
+   "why": "[→ भुङ्क्त] भुङ्क्त is 8 bits likelier · one edit from भुङ्क्त (×4)",
+   "row": "F1-374"
+  },
+  {
+   "id": "7e8d7b60",
+   "key": "1.01.017.b103",
+   "kind": "word",
+   "old": "भ",
+   "new": "च",
+   "why": "[→ च] unseen trigram भ",
+   "row": "F1-375"
+  },
+  {
+   "id": "9ec2d2db",
+   "key": "1.01.017.b103",
+   "kind": "word",
+   "old": "नार्या",
+   "new": "भार्या",
+   "why": "[→ भार्या] one edit from भार्या (×33)",
+   "row": "F1-376"
+  },
+  {
+   "id": "68b886d5",
+   "key": "1.01.017.b104",
+   "kind": "word",
+   "old": "देवीलोके",
+   "new": "देवलोके",
+   "why": "[→ देवलोके] one edit from देवलोके (×1)",
+   "row": "F1-377"
+  },
+  {
+   "id": "e81edcad",
+   "key": "1.01.017.b106",
+   "kind": "word",
+   "old": "हैमी",
+   "new": "हैमे",
+   "why": "[→ हैमे] unseen trigram ैमी",
+   "row": "F1-378"
+  },
+  {
+   "id": "96db7194",
+   "key": "1.01.017.b106",
+   "kind": "word",
+   "old": "दयादुद्यापने",
+   "new": "दयादुद्यापिने",
+   "why": "[→ दयादुद्यापिने] दयादुद्यापिने is 9 bits likelier",
+   "row": "F1-379"
+  },
+  {
+   "id": "e9bc5aed",
+   "key": "1.01.017.b106",
+   "kind": "word",
+   "old": "धेन्वा",
+   "new": "धन्वा",
+   "why": "[→ धन्वा] धन्वा is 10 bits likelier",
+   "row": "F1-380"
+  },
+  {
+   "id": "6f14804e",
+   "key": "1.01.017.b109",
+   "kind": "word",
+   "old": "दद्याट्विजातथे",
+   "new": "दद्याट्विजातये",
+   "why": "[→ दद्याट्विजातये] दद्याट्विजातये is 13 bits likelier",
+   "row": "F1-381"
+  },
+  {
+   "id": "bd64121b",
+   "key": "1.01.017.b109",
+   "kind": "word",
+   "old": "सन्निनोरयान्",
+   "new": "सन्निनोरथान्",
+   "why": "[→ सन्निनोरथान्] सन्निनोरथान् is 6 bits likelier",
+   "row": "F1-382"
+  },
+  {
+   "id": "d6e04460",
+   "key": "1.01.017.b110",
+   "kind": "word",
+   "old": "बने",
+   "new": "वने",
+   "why": "[→ वने] वने is 11 bits likelier (gold word) · one edit from वने (×72) · (occurs 2× in this file)",
+   "row": "F1-383"
+  },
+  {
+   "id": "6149f5e7",
+   "key": "1.01.017.b114",
+   "kind": "word",
+   "old": "पूर्णिमायां",
+   "new": "पूर्णमायां",
+   "why": "[→ पूर्णमायां] पूर्णमायां is 8 bits likelier",
+   "row": "F1-384"
+  },
+  {
+   "id": "b0618bac",
+   "key": "1.01.017.b114",
+   "kind": "word",
+   "old": "प्रतिभार्गववासरम्",
+   "new": "प्रतिभार्गविवासरम्",
+   "why": "[→ प्रतिभार्गविवासरम्] unseen trigram गवव · प्रतिभार्गविवासरम् is 4 bits likelier",
+   "row": "F1-385"
+  },
+  {
+   "id": "2f78f31b",
+   "key": "1.01.017.b115",
+   "kind": "word",
+   "old": "ददेव",
+   "new": "देव",
+   "why": "[→ देव] one edit from देव (×119)",
+   "row": "F1-386"
+  },
+  {
+   "id": "77c176a7",
+   "key": "1.01.017.b118",
+   "kind": "word",
+   "old": "मच्छति",
+   "new": "गच्छति",
+   "why": "[→ गच्छति] one edit from गच्छति (×33)",
+   "row": "F1-387"
+  },
+  {
+   "id": "76f2f373",
+   "key": "1.01.017.b120",
+   "kind": "word",
+   "old": "ब्राह्मणभोजनम्",
+   "new": "ब्राह्मणाभोजनम्",
+   "why": "[→ ब्राह्मणाभोजनम्] ब्राह्मणाभोजनम् is 4 bits likelier",
+   "row": "F1-388"
+  },
+  {
+   "id": "132a32b8",
+   "key": "1.01.017.b121",
+   "kind": "word",
+   "old": "वस्त्रकाञ्चनयुक्तानि",
+   "new": "वस्त्रकाञ्चनद्युक्तानि",
+   "why": "[→ वस्त्रकाञ्चनद्युक्तानि] वस्त्रकाञ्चनद्युक्तानि is 5 bits likelier",
+   "row": "F1-389"
+  },
+  {
+   "id": "478f22c2",
+   "key": "1.01.017.b130",
+   "kind": "word",
+   "old": "चतुःषष्टिपलैर्युतम्",
+   "new": "चतुःषष्टिपालैर्युतम्",
+   "why": "[→ चतुःषष्टिपालैर्युतम्] चतुःषष्टिपालैर्युतम् is 10 bits likelier",
+   "row": "F1-390"
+  },
+  {
+   "id": "d20e2159",
+   "key": "1.01.017.b132",
+   "kind": "word",
+   "old": "विलीप्य",
+   "new": "विलिप्य",
+   "why": "[→ विलिप्य] विलिप्य is 7 bits likelier (gold word) · one edit from विलिप्य (×2)",
+   "row": "F1-391"
+  },
+  {
+   "id": "02e08c66",
+   "key": "1.01.017.b132",
+   "kind": "word",
+   "old": "भुक्ते",
+   "new": "भुङ्क्ते",
+   "why": "[→ भुङ्क्ते] one edit from भुङ्क्ते (×9)",
+   "row": "F1-392"
+  },
+  {
+   "id": "d6e62c4a",
+   "key": "1.01.017.b132",
+   "kind": "word",
+   "old": "कृष्यां",
+   "new": "कृष्णां",
+   "why": "[→ कृष्णां] one edit from कृष्णां (×17)",
+   "row": "F1-393"
+  },
+  {
+   "id": "aa9fb749",
+   "key": "1.01.017.b139",
+   "kind": "word",
+   "old": "कुर्याद्राह्मणभोजनन्",
+   "new": "कुर्याद्राह्मणभोजनान्",
+   "why": "[→ कुर्याद्राह्मणभोजनान्] कुर्याद्राह्मणभोजनान् is 7 bits likelier",
+   "row": "F1-394"
+  },
+  {
+   "id": "49ee2cbc",
+   "key": "1.01.017.b140",
+   "kind": "word",
+   "old": "आषाढादिचतुर्मासान्वर्जयेन्नखकृन्तनम्",
+   "new": "आषाढादिचतुर्मासानवर्जयेन्नखकृन्तनम्",
+   "why": "[→ आषाढादिचतुर्मासानवर्जयेन्नखकृन्तनम्] आषाढादिचतुर्मासानवर्जयेन्नखकृन्तनम् is 5 bits likelier",
+   "row": "F1-395"
+  },
+  {
+   "id": "f9bf732b",
+   "key": "1.01.017.b143",
+   "kind": "word",
+   "old": "शाल्यन्नमेव",
+   "new": "शालयन्नमेव",
+   "why": "[→ शालयन्नमेव] शालयन्नमेव is 7 bits likelier",
+   "row": "F1-396"
+  },
+  {
+   "id": "eabfc7b5",
+   "key": "1.01.017.b147",
+   "kind": "word",
+   "old": "शाकदशकेन",
+   "new": "शोकदशकेन",
+   "why": "[→ शोकदशकेन] शोकदशकेन is 8 bits likelier",
+   "row": "F1-397"
+  },
+  {
+   "id": "3401c67f",
+   "key": "1.01.017.b148",
+   "kind": "word",
+   "old": "दद्यादक्षिणया",
+   "new": "दद्यादक्षिण्या",
+   "why": "[→ दद्यादक्षिण्या] unseen trigram िणय · दद्यादक्षिण्या is 10 bits likelier · (occurs 2× in this file)",
+   "row": "F1-398"
+  },
+  {
+   "id": "4081153c",
+   "key": "1.01.017.b151",
+   "kind": "word",
+   "old": "आषाढादिचतुर्मासान्वृन्ताकं",
+   "new": "आषाढादिचतुर्मासान्वृत्ताकं",
+   "why": "[→ आषाढादिचतुर्मासान्वृत्ताकं] आषाढादिचतुर्मासान्वृत्ताकं is 10 bits likelier",
+   "row": "F1-399"
+  },
+  {
+   "id": "948f4a65",
+   "key": "1.01.017.b151",
+   "kind": "word",
+   "old": "कारवेल्लफलं",
+   "new": "कारवल्लफलं",
+   "why": "[→ कारवल्लफलं] कारवल्लफलं is 5 bits likelier",
+   "row": "F1-400"
+  },
+  {
+   "id": "152e5759",
+   "key": "1.01.017.b153",
+   "kind": "word",
+   "old": "शक्तितः",
+   "new": "भक्तितः",
+   "why": "[→ भक्तितः] one edit from भक्तितः (×28)",
+   "row": "F1-401"
+  },
+  {
+   "id": "e1000b3b",
+   "key": "1.01.017.b153",
+   "kind": "word",
+   "old": "दद्यादक्षिणया",
+   "new": "दद्यादक्षिण्या",
+   "why": "[→ दद्यादक्षिण्या] unseen trigram िणय · दद्यादक्षिण्या is 10 bits likelier · (occurs 2× in this file)",
+   "row": "F1-402"
+  },
+  {
+   "id": "4c1e1ee4",
+   "key": "1.01.017.b158",
+   "kind": "word",
+   "old": "वृन्ताङ्क",
+   "new": "वृत्ताङ्क",
+   "why": "[→ वृत्ताङ्क] वृत्ताङ्क is 11 bits likelier",
+   "row": "F1-403"
+  },
+  {
+   "id": "9e83a0dd",
+   "key": "1.01.017.b159",
+   "kind": "word",
+   "old": "चिश्चिणी",
+   "new": "चिश्चिनी",
+   "why": "[→ चिश्चिनी] unseen trigram चिण · चिश्चिनी is 7 bits likelier",
+   "row": "F1-404"
+  },
+  {
+   "id": "36d816ad",
+   "key": "1.01.017.b159",
+   "kind": "word",
+   "old": "धात्रीमलाबु",
+   "new": "धात्रीमलांबु",
+   "why": "[→ धात्रीमलांबु] धात्रीमलांबु is 10 bits likelier",
+   "row": "F1-405"
+  },
+  {
+   "id": "33c9f62f",
+   "key": "1.01.017.b159",
+   "kind": "word",
+   "old": "विशेषाद्वदरी",
+   "new": "विशेषाद्बदरी",
+   "why": "[→ विशेषाद्बदरी] विशेषाद्बदरी is 8 bits likelier",
+   "row": "F1-406"
+  },
+  {
+   "id": "6053f0f2",
+   "key": "1.01.017.b161",
+   "kind": "word",
+   "old": "त्यजेनरः",
+   "new": "त्यजनरः",
+   "why": "[→ त्यजनरः] unseen trigram ेनर · त्यजनरः is 5 bits likelier",
+   "row": "F1-407"
+  },
+  {
+   "id": "dde2b8a1",
+   "key": "1.01.017.b161",
+   "kind": "word",
+   "old": "वृन्ताकं",
+   "new": "वृत्ताकं",
+   "why": "[→ वृत्ताकं] वृत्ताकं is 10 bits likelier",
+   "row": "F1-408"
+  },
+  {
+   "id": "c09e21c3",
+   "key": "1.01.017.b161",
+   "kind": "word",
+   "old": "कलिङ्गं",
+   "new": "लिङ्गं",
+   "why": "[→ लिङ्गं] one edit from लिङ्गं (×8)",
+   "row": "F1-409"
+  },
+  {
+   "id": "d28c378e",
+   "key": "1.01.017.b163",
+   "kind": "word",
+   "old": "यथाकुर्यात्सायम्प्रातरखण्डितम्",
+   "new": "यथाकुर्यात्सोयम्प्रातरखण्डितम्",
+   "why": "[→ यथाकुर्यात्सोयम्प्रातरखण्डितम्] यथाकुर्यात्सोयम्प्रातरखण्डितम् is 14 bits likelier",
+   "row": "F1-410"
+  },
+  {
+   "id": "02130d21",
+   "key": "1.01.017.b166",
+   "kind": "word",
+   "old": "कौसुम्भतैलसन्त्यागाच्छत्रुनाशमवाप्नुयात्",
+   "new": "कौसुम्भतैलसन्त्यागच्छत्रुनाशमवाप्नुयात्",
+   "why": "[→ कौसुम्भतैलसन्त्यागच्छत्रुनाशमवाप्नुयात्] unseen trigram भतै · कौसुम्भतैलसन्त्यागच्छत्रुनाशमवाप्नुयात् is 4 bits likelier",
+   "row": "F1-411"
+  },
+  {
+   "id": "ba2f6906",
+   "key": "1.01.017.b166",
+   "kind": "word",
+   "old": "मधूकतेलत्यागाच",
+   "new": "मधूकतलत्यागाच",
+   "why": "[→ मधूकतलत्यागाच] unseen trigram तेल · मधूकतलत्यागाच is 5 bits likelier",
+   "row": "F1-412"
+  },
+  {
+   "id": "f3877534",
+   "key": "1.01.017.b170",
+   "kind": "word",
+   "old": "दधिदुग्धपरित्यागी",
+   "new": "दधदुग्धपरित्यागी",
+   "why": "[→ दधदुग्धपरित्यागी] दधदुग्धपरित्यागी is 7 bits likelier",
+   "row": "F1-413"
+  },
+  {
+   "id": "adf9d313",
+   "key": "1.01.017.b172",
+   "kind": "word",
+   "old": "धारयेत्",
+   "new": "कारयेत्",
+   "why": "[→ कारयेत्] one edit from कारयेत् (×18)",
+   "row": "F1-414"
+  },
+  {
+   "id": "91c20ef0",
+   "key": "1.01.017.b173",
+   "kind": "word",
+   "old": "गायेति",
+   "new": "गायन्ति",
+   "why": "[→ गायन्ति] one edit from गायन्ति (×13)",
+   "row": "F1-415"
+  },
+  {
+   "id": "a73e44e9",
+   "key": "1.01.017.b176",
+   "kind": "word",
+   "old": "पातकै",
+   "new": "पातकैः",
+   "why": "[→ पातकैः] पातकैः is 6 bits likelier (gold word)",
+   "row": "F1-416"
+  },
+  {
+   "id": "d06c6adb",
+   "key": "1.01.017.b177",
+   "kind": "word",
+   "old": "क्षिपच्छयनं",
+   "new": "क्षिपच्छायनं",
+   "why": "[→ क्षिपच्छायनं] unseen trigram छयन · क्षिपच्छायनं is 4 bits likelier",
+   "row": "F1-417"
+  },
+  {
+   "id": "c9030de4",
+   "key": "1.01.017.b178",
+   "kind": "word",
+   "old": "भवत्",
+   "new": "भवेत्",
+   "why": "[→ भवेत्] one edit from भवेत् (×254)",
+   "row": "F1-418"
+  },
+  {
+   "id": "21e908df",
+   "key": "1.01.017.b179",
+   "kind": "word",
+   "old": "त्यजेदन्नादिभक्षणम्",
+   "new": "त्यजेदन्नादभक्षणम्",
+   "why": "[→ त्यजेदन्नादभक्षणम्] त्यजेदन्नादभक्षणम् is 4 bits likelier",
+   "row": "F1-419"
+  },
+  {
+   "id": "e68222a9",
+   "key": "1.01.017.b180",
+   "kind": "word",
+   "old": "राजन्क्षिपेन्मासचतुष्टयम्",
+   "new": "राजत्क्षिपेन्मासचतुष्टयम्",
+   "why": "[→ राजत्क्षिपेन्मासचतुष्टयम्] राजत्क्षिपेन्मासचतुष्टयम् is 12 bits likelier",
+   "row": "F1-420"
+  },
+  {
+   "id": "5cb54bbb",
+   "key": "1.01.017.b182",
+   "kind": "word",
+   "old": "एवमादिवतेः",
+   "new": "एवमादिवर्तेः",
+   "why": "[→ एवमादिवर्तेः] एवमादिवर्तेः is 15 bits likelier",
+   "row": "F1-421"
+  },
+  {
+   "id": "66fe2bc7",
+   "key": "1.01.017.b183",
+   "kind": "word",
+   "old": "तस्मिन्ननन्यमनसामुपवासमाजां",
+   "new": "तस्मिन्नानन्यमनसामुपवासमाजां",
+   "why": "[→ तस्मिन्नानन्यमनसामुपवासमाजां] unseen trigram ननन · तस्मिन्नानन्यमनसामुपवासमाजां is 6 bits likelier",
+   "row": "F1-422"
+  },
+  {
+   "id": "58b79db7",
+   "key": "1.01.018.b18",
+   "kind": "word",
+   "old": "म",
+   "new": "च",
+   "why": "[→ च] unseen trigram म",
+   "row": "F1-423"
+  },
+  {
+   "id": "8c855093",
+   "key": "1.01.018.b19",
+   "kind": "word",
+   "old": "कामिकानतकारी",
+   "new": "कामिकान्तकारी",
+   "why": "[→ कामिकान्तकारी] कामिकान्तकारी is 12 bits likelier",
+   "row": "F1-424"
+  },
+  {
+   "id": "86a943ea",
+   "key": "1.01.018.b21",
+   "kind": "word",
+   "old": "गन्धवारगपन्नगाः",
+   "new": "गन्धवोरगपन्नगाः",
+   "why": "[→ गन्धवोरगपन्नगाः] गन्धवोरगपन्नगाः is 8 bits likelier",
+   "row": "F1-425"
+  },
+  {
+   "id": "f4c79643",
+   "key": "1.01.018.b26",
+   "kind": "word",
+   "old": "गच्छनि",
+   "new": "गच्छति",
+   "why": "[→ गच्छति] गच्छति is 6 bits likelier (gold word)",
+   "row": "F1-426"
+  },
+  {
+   "id": "c6a22f0b",
+   "key": "1.01.018.b30",
+   "kind": "word",
+   "old": "रत्नमौक्तिकवैदूर्यप्रवालादिमिर्चितः",
+   "new": "रत्नमौक्तिकवैदूर्यप्रवालादिमर्चितः",
+   "why": "[→ रत्नमौक्तिकवैदूर्यप्रवालादिमर्चितः] unseen trigram कवै · रत्नमौक्तिकवैदूर्यप्रवालादिमर्चितः is 5 bits likelier",
+   "row": "F1-427"
+  },
+  {
+   "id": "c6d97d6d",
+   "key": "1.01.018.b33",
+   "kind": "word",
+   "old": "भयो",
+   "new": "यो",
+   "why": "[→ यो] one edit from यो (×169)",
+   "row": "F1-428"
+  },
+  {
+   "id": "50c730f7",
+   "key": "1.01.018.b33",
+   "kind": "word",
+   "old": "वेचि",
+   "new": "वचि",
+   "why": "[→ वचि] वचि is 8 bits likelier",
+   "row": "F1-429"
+  },
+  {
+   "id": "865e5d02",
+   "key": "1.01.019.b12",
+   "kind": "word",
+   "old": "व्रजते",
+   "new": "व्रते",
+   "why": "[→ व्रते] one edit from व्रते (×16)",
+   "row": "F1-430"
+  },
+  {
+   "id": "e8bfc18e",
+   "key": "1.01.019.b13",
+   "kind": "word",
+   "old": "समजाः",
+   "new": "समाः",
+   "why": "[→ समाः] one edit from समाः (×12)",
+   "row": "F1-431"
+  },
+  {
+   "id": "deeff6b2",
+   "key": "1.01.019.b20",
+   "kind": "word",
+   "old": "प्रणतान्दृष्ट्वा",
+   "new": "प्रणतानदृष्ट्वा",
+   "why": "[→ प्रणतानदृष्ट्वा] प्रणतानदृष्ट्वा is 9 bits likelier",
+   "row": "F1-432"
+  },
+  {
+   "id": "7edbcacb",
+   "key": "1.01.019.b41",
+   "kind": "word",
+   "old": "पुत्रोऽस्य",
+   "new": "पुत्रस्य",
+   "why": "[→ पुत्रस्य] one edit from पुत्रस्य (×7)",
+   "row": "F1-433"
+  },
+  {
+   "id": "5a09500a",
+   "key": "1.01.021.b4",
+   "kind": "word",
+   "old": "वामनैकादशी",
+   "new": "वामनेकादशी",
+   "why": "[→ वामनेकादशी] वामनेकादशी is 7 bits likelier",
+   "row": "F1-434"
+  },
+  {
+   "id": "ff039b02",
+   "key": "1.01.021.b5",
+   "kind": "word",
+   "old": "इमामेव",
+   "new": "मामेव",
+   "why": "[→ मामेव] one edit from मामेव (×10)",
+   "row": "F1-435"
+  },
+  {
+   "id": "ea72937c",
+   "key": "1.01.021.b36",
+   "kind": "word",
+   "old": "भगणो",
+   "new": "सगणो",
+   "why": "[→ सगणो] unseen trigram भगण · one edit from सगणो (×2)",
+   "row": "F1-436"
+  },
+  {
+   "id": "195154f6",
+   "key": "1.01.021.b38",
+   "kind": "word",
+   "old": "पृथ्वी",
+   "new": "पृथिवी",
+   "why": "[→ पृथिवी] one edit from पृथिवी (×12)",
+   "row": "F1-437"
+  },
+  {
+   "id": "c29bd271",
+   "key": "1.01.021.b39",
+   "kind": "word",
+   "old": "बलिः",
+   "new": "बहिः",
+   "why": "[→ बहिः] one edit from बहिः (×23)",
+   "row": "F1-438"
+  },
+  {
+   "id": "c716c671",
+   "key": "1.01.022.b7",
+   "kind": "word",
+   "old": "सराज्यं",
+   "new": "राज्यं",
+   "why": "[→ राज्यं] one edit from राज्यं (×103)",
+   "row": "F1-439"
+  },
+  {
+   "id": "1705c0be",
+   "key": "1.01.022.b10",
+   "kind": "word",
+   "old": "सदोगते",
+   "new": "सदागते",
+   "why": "[→ सदागते] सदागते is 9 bits likelier",
+   "row": "F1-440"
+  },
+  {
+   "id": "eac25313",
+   "key": "1.01.022.b13",
+   "kind": "word",
+   "old": "विष्णुभाक्तिरतिस्तथा",
+   "new": "विष्णुभक्तिरतिस्तथा",
+   "why": "[→ विष्णुभक्तिरतिस्तथा] विष्णुभक्तिरतिस्तथा is 16 bits likelier",
+   "row": "F1-441"
+  },
+  {
+   "id": "371aa065",
+   "key": "1.01.022.b24",
+   "kind": "word",
+   "old": "राजनिन्दिरावतमाचर",
+   "new": "राजनिन्दिरावर्तमाचर",
+   "why": "[→ राजनिन्दिरावर्तमाचर] राजनिन्दिरावर्तमाचर is 6 bits likelier",
+   "row": "F1-442"
+  },
+  {
+   "id": "cc496873",
+   "key": "1.01.022.b30",
+   "kind": "word",
+   "old": "कुर्याच्छ्रद्धासमविन्तः",
+   "new": "कुर्याच्छ्रद्धासमवित्तः",
+   "why": "[→ कुर्याच्छ्रद्धासमवित्तः] कुर्याच्छ्रद्धासमवित्तः is 12 bits likelier",
+   "row": "F1-443"
+  },
+  {
+   "id": "0bb95278",
+   "key": "1.01.022.b35",
+   "kind": "word",
+   "old": "समावाय",
+   "new": "समादाय",
+   "why": "[→ समादाय] one edit from समादाय (×16)",
+   "row": "F1-444"
+  },
+  {
+   "id": "5ccec249",
+   "key": "1.01.022.b43",
+   "kind": "word",
+   "old": "निखिलान्भोगाविष्णुलोके",
+   "new": "निखिलानभोगाविष्णुलोके",
+   "why": "[→ निखिलानभोगाविष्णुलोके] निखिलानभोगाविष्णुलोके is 5 bits likelier",
+   "row": "F1-445"
+  },
+  {
+   "id": "5cf7b7f3",
+   "key": "1.01.023.b14",
+   "kind": "word",
+   "old": "दिन",
+   "new": "दिने",
+   "why": "[→ दिने] दिने is 9 bits likelier (gold word)",
+   "row": "F1-446"
+  },
+  {
+   "id": "965c786a",
+   "key": "1.01.023.b15",
+   "kind": "word",
+   "old": "दहेऽस्मिन्",
+   "new": "देहेऽस्मिन्",
+   "why": "[→ देहेऽस्मिन्] one edit from देहेऽस्मिन् (×4)",
+   "row": "F1-447"
+  },
+  {
+   "id": "63d42c9f",
+   "key": "1.01.023.b15",
+   "kind": "word",
+   "old": "यावनोपोष्यते",
+   "new": "यावंनोपोष्यते",
+   "why": "[→ यावंनोपोष्यते] यावंनोपोष्यते is 9 bits likelier",
+   "row": "F1-448"
+  },
+  {
+   "id": "5131691b",
+   "key": "1.01.023.b24",
+   "kind": "word",
+   "old": "लोहकारभस्नेव",
+   "new": "लोहकारभस्तेव",
+   "why": "[→ लोहकारभस्तेव] लोहकारभस्तेव is 5 bits likelier",
+   "row": "F1-449"
+  },
+  {
+   "id": "bf82f486",
+   "key": "1.01.024.b8",
+   "kind": "word",
+   "old": "नपतिः",
+   "new": "निपतिः",
+   "why": "[→ निपतिः] निपतिः is 7 bits likelier · one edit from निपतिः (×27)",
+   "row": "F1-450"
+  },
+  {
+   "id": "ed7b1bd6",
+   "key": "1.01.024.b13",
+   "kind": "word",
+   "old": "पटहनियों",
+   "new": "पटहनियो",
+   "why": "[→ पटहनियो] पटहनियो is 12 bits likelier",
+   "row": "F1-451"
+  },
+  {
+   "id": "c619cc1f",
+   "key": "1.01.024.b14",
+   "kind": "word",
+   "old": "में",
+   "new": "मे",
+   "why": "[→ मे] मे is 13 bits likelier (gold word) · (occurs 2× in this file)",
+   "row": "F1-452"
+  },
+  {
+   "id": "80e5289d",
+   "key": "1.01.024.b32",
+   "kind": "word",
+   "old": "कुशलप",
+   "new": "कुशलं",
+   "why": "[→ कुशलं] unseen trigram लप",
+   "row": "F1-453"
+  },
+  {
+   "id": "16a34790",
+   "key": "1.01.024.b57",
+   "kind": "word",
+   "old": "मिय",
+   "new": "मित्य",
+   "why": "[→ मित्य] मित्य is 8 bits likelier",
+   "row": "F1-454"
+  },
+  {
+   "id": "1e4a09dd",
+   "key": "1.01.024.b65",
+   "kind": "word",
+   "old": "शृणुयानरः",
+   "new": "शृणुयांनरः",
+   "why": "[→ शृणुयांनरः] शृणुयांनरः is 7 bits likelier (gold word) · one edit from शृणुयांनरः (×1)",
+   "row": "F1-455"
+  },
+  {
+   "id": "527da2f4",
+   "key": "1.01.025.b14",
+   "kind": "word",
+   "old": "भवेञ्च",
+   "new": "भवेन्न",
+   "why": "[→ भवेन्न] unseen trigram ेंच",
+   "row": "F1-456"
+  },
+  {
+   "id": "e388f71d",
+   "key": "1.01.025.b18",
+   "kind": "word",
+   "old": "नारकेदुखेः",
+   "new": "नारकेदुखः",
+   "why": "[→ नारकेदुखः] unseen trigram खेः · नारकेदुखः is 9 bits likelier",
+   "row": "F1-457"
+  },
+  {
+   "id": "595eda95",
+   "key": "1.01.025.b29",
+   "kind": "word",
+   "old": "बनानेन",
+   "new": "वनानेन",
+   "why": "[→ वनानेन] वनानेन is 7 bits likelier · one edit from वनानेन (×1)",
+   "row": "F1-458"
+  },
+  {
+   "id": "f3d3fed8",
+   "key": "1.01.025.b37",
+   "kind": "word",
+   "old": "श्लोकाई",
+   "new": "श्लोकोई",
+   "why": "[→ श्लोकोई] vowel-after-consonant: independent vowel inside a word (hiatus) «ाई» · unseen trigram काई · श्लोकोई is 6 bits likelier",
+   "row": "F1-459"
+  },
+  {
+   "id": "ce0a3ae7",
+   "key": "1.01.025.b45",
+   "kind": "word",
+   "old": "चीर्णन",
+   "new": "चीर्णेन",
+   "why": "[→ चीर्णेन] unseen trigram णन · चीर्णेन is 8 bits likelier",
+   "row": "F1-460"
+  },
+  {
+   "id": "425ded87",
+   "key": "1.01.025.b47",
+   "kind": "word",
+   "old": "ब्राह्म",
+   "new": "ब्रह्म",
+   "why": "[→ ब्रह्म] one edit from ब्रह्म (×84)",
+   "row": "F1-461"
+  },
+  {
+   "id": "6215b1c1",
+   "key": "1.01.025.b47",
+   "kind": "word",
+   "old": "स्मानं",
+   "new": "स्नानं",
+   "why": "[→ स्नानं] one edit from स्नानं (×31)",
+   "row": "F1-462"
+  },
+  {
+   "id": "58a8f284",
+   "key": "1.01.025.b51",
+   "kind": "word",
+   "old": "कृष्णकां",
+   "new": "कृष्णां",
+   "why": "[→ कृष्णां] one edit from कृष्णां (×17)",
+   "row": "F1-463"
+  },
+  {
+   "id": "2dd25ff2",
+   "key": "1.01.025.b54",
+   "kind": "word",
+   "old": "ह्यों",
+   "new": "ह्यां",
+   "why": "[→ ह्यां] ह्यां is 14 bits likelier",
+   "row": "F1-464"
+  },
+  {
+   "id": "0355e75e",
+   "key": "1.01.025.b60",
+   "kind": "word",
+   "old": "सचिता",
+   "new": "सविता",
+   "why": "[→ सविता] one edit from सविता (×14)",
+   "row": "F1-465"
+  },
+  {
+   "id": "eb8dd73d",
+   "key": "1.01.025.b60",
+   "kind": "word",
+   "old": "यर्दिनदिने",
+   "new": "यदिनदिने",
+   "why": "[→ यदिनदिने] यदिनदिने is 8 bits likelier",
+   "row": "F1-466"
+  },
+  {
+   "id": "7134fc62",
+   "key": "1.01.025.b62",
+   "kind": "word",
+   "old": "आकल्पयुगसाहस्रं",
+   "new": "आकल्पयुगसहस्रं",
+   "why": "[→ आकल्पयुगसहस्रं] आकल्पयुगसहस्रं is 6 bits likelier",
+   "row": "F1-467"
+  },
+  {
+   "id": "84dc6904",
+   "key": "1.01.025.b66",
+   "kind": "word",
+   "old": "बकुलाशोककुसुक्र्येऽर्चयन्ति",
+   "new": "बकुलाशोककुसुक्येऽर्चयन्ति",
+   "why": "[→ बकुलाशोककुसुक्येऽर्चयन्ति] बकुलाशोककुसुक्येऽर्चयन्ति is 11 bits likelier",
+   "row": "F1-468"
+  },
+  {
+   "id": "61cf5b9b",
+   "key": "1.01.025.b74",
+   "kind": "word",
+   "old": "सजला",
+   "new": "सकला",
+   "why": "[→ सकला] one edit from सकला (×7)",
+   "row": "F1-469"
+  },
+  {
+   "id": "0b6db275",
+   "key": "1.01.025.b75",
+   "kind": "word",
+   "old": "जपित्वा",
+   "new": "जित्वा",
+   "why": "[→ जित्वा] one edit from जित्वा (×26)",
+   "row": "F1-470"
+  },
+  {
+   "id": "02d2d335",
+   "key": "1.01.025.b76",
+   "kind": "word",
+   "old": "ब्राह्मणान्भोजयेत्सुधीः",
+   "new": "ब्राह्मणानभोजयेत्सुधीः",
+   "why": "[→ ब्राह्मणानभोजयेत्सुधीः] ब्राह्मणानभोजयेत्सुधीः is 8 bits likelier",
+   "row": "F1-471"
+  },
+  {
+   "id": "7dd3d9bf",
+   "key": "1.01.025.b76",
+   "kind": "word",
+   "old": "क्षमापयेत्सुवचसा",
+   "new": "क्षमापयेत्सुवर्चसा",
+   "why": "[→ क्षमापयेत्सुवर्चसा] क्षमापयेत्सुवर्चसा is 9 bits likelier",
+   "row": "F1-472"
+  },
+  {
+   "id": "2a26f4d8",
+   "key": "1.01.025.b80",
+   "kind": "word",
+   "old": "अमांसाशी",
+   "new": "अमांसशी",
+   "why": "[→ अमांसशी] अमांसशी is 5 bits likelier",
+   "row": "F1-473"
+  },
+  {
+   "id": "fd1ab012",
+   "key": "1.01.025.b80",
+   "kind": "word",
+   "old": "सदक्षिणाम्",
+   "new": "दक्षिणां",
+   "why": "[→ दक्षिणां] one edit from दक्षिणां (×10)",
+   "row": "F1-474"
+  },
+  {
+   "id": "631ca523",
+   "key": "1.01.025.b82",
+   "kind": "word",
+   "old": "दीयन्ते",
+   "new": "दीयते",
+   "why": "[→ दीयते] one edit from दीयते (×7)",
+   "row": "F1-475"
+  },
+  {
+   "id": "63e99a27",
+   "key": "1.01.025.b83",
+   "kind": "word",
+   "old": "दद्याद्र्शयने",
+   "new": "दद्यादर्शयने",
+   "why": "[→ दद्यादर्शयने] दद्यादर्शयने is 17 bits likelier",
+   "row": "F1-476"
+  },
+  {
+   "id": "62023705",
+   "key": "1.01.025.b83",
+   "kind": "word",
+   "old": "सतूला",
+   "new": "स्तूला",
+   "why": "[→ स्तूला] स्तूला is 6 bits likelier",
+   "row": "F1-477"
+  },
+  {
+   "id": "8cf24e13",
+   "key": "1.01.025.b84",
+   "kind": "word",
+   "old": "मौने",
+   "new": "मुने",
+   "why": "[→ मुने] one edit from मुने (×36)",
+   "row": "F1-478"
+  },
+  {
+   "id": "d7591625",
+   "key": "1.01.025.b85",
+   "kind": "word",
+   "old": "प्रदातव्यावुपामत्परिवर्जनात्",
+   "new": "प्रदातव्यावुपमत्परिवर्जनात्",
+   "why": "[→ प्रदातव्यावुपमत्परिवर्जनात्] प्रदातव्यावुपमत्परिवर्जनात् is 4 bits likelier",
+   "row": "F1-479"
+  },
+  {
+   "id": "593437b5",
+   "key": "1.01.026.b4",
+   "kind": "word",
+   "old": "पोका",
+   "new": "लोका",
+   "why": "[→ लोका] unseen trigram पोक · one edit from लोका (×10)",
+   "row": "F1-480"
+  },
+  {
+   "id": "746955d3",
+   "key": "1.01.026.b4",
+   "kind": "word",
+   "old": "पशिनी",
+   "new": "शशिनी",
+   "why": "[→ शशिनी] one edit from शशिनी (×1)",
+   "row": "F1-481"
+  },
+  {
+   "id": "f0410e3c",
+   "key": "1.01.026.b17",
+   "kind": "word",
+   "old": "ब्रह्मष्ठीवनसम्भूता",
+   "new": "ब्रह्मेष्ठीवनसम्भूता",
+   "why": "[→ ब्रह्मेष्ठीवनसम्भूता] ब्रह्मेष्ठीवनसम्भूता is 7 bits likelier",
+   "row": "F1-482"
+  },
+  {
+   "id": "3467f3f7",
+   "key": "1.01.026.b20",
+   "kind": "word",
+   "old": "शुक्लं",
+   "new": "शुक्ल",
+   "why": "[→ शुक्ल] शुक्ल is 6 bits likelier (gold word)",
+   "row": "F1-483"
+  },
+  {
+   "id": "83e270a5",
+   "key": "1.01.026.b32",
+   "kind": "word",
+   "old": "दद्यान्नारिकेलार्घमुत्तमम्",
+   "new": "दद्यान्नारिकेलाघमुत्तमम्",
+   "why": "[→ दद्यान्नारिकेलाघमुत्तमम्] दद्यान्नारिकेलाघमुत्तमम् is 6 bits likelier",
+   "row": "F1-484"
+  },
+  {
+   "id": "e3ffeff1",
+   "key": "1.01.026.b33",
+   "kind": "word",
+   "old": "पूगै",
+   "new": "पूग",
+   "why": "[→ पूग] unseen trigram गै",
+   "row": "F1-485"
+  },
+  {
+   "id": "9d0198d2",
+   "key": "1.01.026.b35",
+   "kind": "word",
+   "old": "जापतो",
+   "new": "जातो",
+   "why": "[→ जातो] one edit from जातो (×28)",
+   "row": "F1-486"
+  },
+  {
+   "id": "3b850e7f",
+   "key": "1.01.026.b37",
+   "kind": "word",
+   "old": "हरेवतम्",
+   "new": "हरेर्वतम्",
+   "why": "[→ हरेर्वतम्] हरेर्वतम् is 6 bits likelier",
+   "row": "F1-487"
+  },
+  {
+   "id": "5dae0aed",
+   "key": "1.01.026.b38",
+   "kind": "word",
+   "old": "चामत्य",
+   "new": "चागत्य",
+   "why": "[→ चागत्य] चागत्य is 9 bits likelier · one edit from चागत्य (×1)",
+   "row": "F1-488"
+  },
+  {
+   "id": "adf96d95",
+   "key": "1.01.026.b44",
+   "kind": "word",
+   "old": "याचयित्वा",
+   "new": "याजयित्वा",
+   "why": "[→ याजयित्वा] याजयित्वा is 9 bits likelier",
+   "row": "F1-489"
+  },
+  {
+   "id": "8cd1ab74",
+   "key": "1.01.026.b45",
+   "kind": "word",
+   "old": "यथाभक्त्या",
+   "new": "यथाशक्त्या",
+   "why": "[→ यथाशक्त्या] one edit from यथाशक्त्या (×3)",
+   "row": "F1-490"
+  },
+  {
+   "id": "4989f491",
+   "key": "1.01.026.b62",
+   "kind": "word",
+   "old": "भगवान्भविष्यति",
+   "new": "भगवानभविष्यति",
+   "why": "[→ भगवानभविष्यति] भगवानभविष्यति is 7 bits likelier",
+   "row": "F1-491"
+  },
+  {
+   "id": "e15f6178",
+   "key": "1.01.026.b71",
+   "kind": "word",
+   "old": "द्य",
+   "new": "अद्य",
+   "why": "[→ अद्य] one edit from अद्य (×45)",
+   "row": "F1-492"
+  },
+  {
+   "id": "eff75a12",
+   "key": "1.01.026.b72",
+   "kind": "word",
+   "old": "मलिम्लुचो",
+   "new": "मलिमलुचो",
+   "why": "[→ मलिमलुचो] मलिमलुचो is 6 bits likelier",
+   "row": "F1-493"
+  },
+  {
+   "id": "fbd4a57b",
+   "key": "1.01.026.b81",
+   "kind": "word",
+   "old": "तस्मात्पराजितःसङ्ख्ये",
+   "new": "तस्मात्पराजितसङ्ख्ये",
+   "why": "[→ तस्मात्पराजितसङ्ख्ये] तस्मात्पराजितसङ्ख्ये is 17 bits likelier",
+   "row": "F1-494"
+  },
+  {
+   "id": "54145ba3",
+   "key": "1.01.026.b83",
+   "kind": "word",
+   "old": "मलिम्लुचप्रसादेन",
+   "new": "मलिमलुचप्रसादेन",
+   "why": "[→ मलिमलुचप्रसादेन] unseen trigram ुचप · मलिमलुचप्रसादेन is 6 bits likelier",
+   "row": "F1-495"
+  },
+  {
+   "id": "608e5da7",
+   "key": "1.01.026.b84",
+   "kind": "word",
+   "old": "प्रसनेनान्तरात्मना",
+   "new": "प्रसंनेनान्तरात्मना",
+   "why": "[→ प्रसंनेनान्तरात्मना] प्रसंनेनान्तरात्मना is 16 bits likelier",
+   "row": "F1-496"
+  },
+  {
+   "id": "21f3c1ae",
+   "key": "1.01.026.b92",
+   "kind": "word",
+   "old": "कादशी",
+   "new": "एकादशी",
+   "why": "[→ एकादशी] one edit from एकादशी (×74)",
+   "row": "F1-497"
+  },
+  {
+   "id": "bb8cad0e",
+   "key": "1.01.026.b93",
+   "kind": "word",
+   "old": "हरेनिवासम्",
+   "new": "हरनिवासम्",
+   "why": "[→ हरनिवासम्] हरनिवासम् is 12 bits likelier",
+   "row": "F1-498"
+  },
+  {
+   "id": "a4f09642",
+   "key": "1.01.027.b6",
+   "kind": "word",
+   "old": "काम्पिल्यनगरे",
+   "new": "कम्पिल्यनगरे",
+   "why": "[→ कम्पिल्यनगरे] कम्पिल्यनगरे is 14 bits likelier",
+   "row": "F1-499"
+  },
+  {
+   "id": "335711ae",
+   "key": "1.01.027.b18",
+   "kind": "word",
+   "old": "ब्रूयुः",
+   "new": "ब्रूयः",
+   "why": "[→ ब्रूयः] unseen trigram ूयु · ब्रूयः is 4 bits likelier",
+   "row": "F1-500"
+  },
+  {
+   "id": "f1deb1cc",
+   "key": "1.01.027.b23",
+   "kind": "word",
+   "old": "यच्छति",
+   "new": "गच्छति",
+   "why": "[→ गच्छति] one edit from गच्छति (×33)",
+   "row": "F1-501"
+  },
+  {
+   "id": "4d30d874",
+   "key": "1.01.027.b33",
+   "kind": "word",
+   "old": "याचितुं",
+   "new": "याचितं",
+   "why": "[→ याचितं] याचितं is 6 bits likelier (gold word)",
+   "row": "F1-502"
+  },
+  {
+   "id": "d8422569",
+   "key": "1.01.027.b33",
+   "kind": "word",
+   "old": "हेतुवाक्यमहत्तरैः",
+   "new": "हेतुर्वाक्यमहत्तरैः",
+   "why": "[→ हेतुर्वाक्यमहत्तरैः] हेतुर्वाक्यमहत्तरैः is 7 bits likelier",
+   "row": "F1-503"
+  },
+  {
+   "id": "114f4658",
+   "key": "1.01.027.b41",
+   "kind": "word",
+   "old": "क्रीतसुतेन",
+   "new": "क्रीतिसुतेन",
+   "why": "[→ क्रीतिसुतेन] क्रीतिसुतेन is 8 bits likelier",
+   "row": "F1-504"
+  },
+  {
+   "id": "91e4b0bd",
+   "key": "1.01.027.b64",
+   "kind": "word",
+   "old": "व्रतखण्डोदितानि",
+   "new": "व्रताखण्डोदितानि",
+   "why": "[→ व्रताखण्डोदितानि] unseen trigram रतख · व्रताखण्डोदितानि is 4 bits likelier",
+   "row": "F1-505"
+  },
+  {
+   "id": "8f7d4c31",
+   "key": "1.01.027.b67",
+   "kind": "word",
+   "old": "यैर्मलिम्लुचः",
+   "new": "यैर्मलम्लुचः",
+   "why": "[→ यैर्मलम्लुचः] यैर्मलम्लुचः is 6 bits likelier",
+   "row": "F1-506"
+  },
+  {
+   "id": "4d3764a7",
+   "key": "1.01.027.b69",
+   "kind": "word",
+   "old": "परमाया",
+   "new": "परमया",
+   "why": "[→ परमया] one edit from परमया (×9)",
+   "row": "F1-507"
+  },
+  {
+   "id": "3afaa6ac",
+   "key": "1.01.001.b9",
+   "kind": "word",
+   "old": "लइल्प",
+   "new": null,
+   "why": "[no suggestion: type the fix] vowel-after-consonant: independent vowel inside a word (hiatus) «लइ» · unseen trigram लइ लइल इल्",
+   "row": "F1-508"
+  },
+  {
+   "id": "189c3308",
+   "key": "1.01.001.b13",
+   "kind": "word",
+   "old": "पाखण्डिभिः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram डिभ",
+   "row": "F1-509"
+  },
+  {
+   "id": "070eca3e",
+   "key": "1.01.001.b35",
+   "kind": "word",
+   "old": "पृच्छसेऽर्जुन",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram सेर",
+   "row": "F1-510"
+  },
+  {
+   "id": "568d6ea0",
+   "key": "1.01.001.b48",
+   "kind": "word",
+   "old": "ईशस्य",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ईशस",
+   "row": "F1-511"
+  },
+  {
+   "id": "f279ab52",
+   "key": "1.01.001.b65",
+   "kind": "word",
+   "old": "महानासीन्नाडीजव",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram डीज",
+   "row": "F1-512"
+  },
+  {
+   "id": "b83fef9c",
+   "key": "1.01.001.b69",
+   "kind": "word",
+   "old": "स्वयमेवाऽऽसीदजेयः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ीदज",
+   "row": "F1-513"
+  },
+  {
+   "id": "0aa7084a",
+   "key": "1.01.001.b80",
+   "kind": "word",
+   "old": "परमशोजना",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram शोज",
+   "row": "F1-514"
+  },
+  {
+   "id": "71a7309e",
+   "key": "1.01.001.b93",
+   "kind": "word",
+   "old": "विस्मयोत्फुल्लनयनः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ्लन",
+   "row": "F1-515"
+  },
+  {
+   "id": "51e5c2a0",
+   "key": "1.01.001.b94",
+   "kind": "word",
+   "old": "समस्हणाः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram स्ह",
+   "row": "F1-516"
+  },
+  {
+   "id": "81ca4e46",
+   "key": "1.01.002.b4",
+   "kind": "word",
+   "old": "कीदृशश्च",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ृशश",
+   "row": "F1-517"
+  },
+  {
+   "id": "61d463ad",
+   "key": "1.01.002.b23",
+   "kind": "word",
+   "old": "महदसह्यमसुखं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram हदस",
+   "row": "F1-518"
+  },
+  {
+   "id": "005db260",
+   "key": "1.01.002.b54",
+   "kind": "word",
+   "old": "काचिन्मोझदा",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram मोझ ोझद झदा",
+   "row": "F1-519"
+  },
+  {
+   "id": "223ec0d3",
+   "key": "1.01.002.b56",
+   "kind": "word",
+   "old": "मार्गशीर्षशुक्लैकादश्या",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram षशु",
+   "row": "F1-520"
+  },
+  {
+   "id": "dc83546a",
+   "key": "1.01.003.b40",
+   "kind": "word",
+   "old": "सोऽगमयन्निशाम्",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram सोग",
+   "row": "F1-521"
+  },
+  {
+   "id": "3c9f598e",
+   "key": "1.01.003.b59",
+   "kind": "word",
+   "old": "राजसूयफलं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ूयफ",
+   "row": "F1-522"
+  },
+  {
+   "id": "e8a1bedb",
+   "key": "1.01.003.b60",
+   "kind": "word",
+   "old": "पौषकृष्ण",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ौषक",
+   "row": "F1-523"
+  },
+  {
+   "id": "fa5dc7ae",
+   "key": "1.01.004.b28",
+   "kind": "word",
+   "old": "स्खदिरानपि",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ्खद",
+   "row": "F1-524"
+  },
+  {
+   "id": "c7c8d6da",
+   "key": "1.01.004.b30",
+   "kind": "word",
+   "old": "क्रूराञ्शल्लकांश्चमरानपि",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram राञ ्शल",
+   "row": "F1-525"
+  },
+  {
+   "id": "311434b0",
+   "key": "1.01.004.b42",
+   "kind": "word",
+   "old": "चक्षुरपसव्यस्तथा",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram रपस",
+   "row": "F1-526"
+  },
+  {
+   "id": "923ba51d",
+   "key": "1.01.004.b66",
+   "kind": "word",
+   "old": "पौषशुक्लैकादश्याः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ौषश षशु",
+   "row": "F1-527"
+  },
+  {
+   "id": "5f0e2450",
+   "key": "1.01.005.b10",
+   "kind": "word",
+   "old": "ह्याषाढः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ाढः",
+   "row": "F1-528"
+  },
+  {
+   "id": "e917b67e",
+   "key": "1.01.005.b35",
+   "kind": "word",
+   "old": "कृच्छर्न",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram छर्",
+   "row": "F1-529"
+  },
+  {
+   "id": "4fee5df9",
+   "key": "1.01.005.b45",
+   "kind": "word",
+   "old": "कृछैच",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram कृछ ृछै छैच ैच",
+   "row": "F1-530"
+  },
+  {
+   "id": "47c93270",
+   "key": "1.01.006.b25",
+   "kind": "word",
+   "old": "संलोपात्तथा",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ंलो",
+   "row": "F1-531"
+  },
+  {
+   "id": "1a22b901",
+   "key": "1.01.006.b46",
+   "kind": "word",
+   "old": "गन्धर्वैस्तुम्बुरुप्रमुम्बैस्तथा",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram बैस",
+   "row": "F1-532"
+  },
+  {
+   "id": "03e3e9c8",
+   "key": "1.01.007.b21",
+   "kind": "word",
+   "old": "अगाधसलिलैः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram धसल",
+   "row": "F1-533"
+  },
+  {
+   "id": "6f2db42b",
+   "key": "1.01.007.b35",
+   "kind": "word",
+   "old": "लड़ां",
+   "new": null,
+   "why": "[no suggestion: type the fix] nukta: nukta (not used in Sanskrit) «़» · unseen trigram लड़ ड़ा ़ां",
+   "row": "F1-534"
+  },
+  {
+   "id": "0a6e1c02",
+   "key": "1.01.008.b2",
+   "kind": "word",
+   "old": "यधनुग्राह्यतो",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram यध",
+   "row": "F1-535"
+  },
+  {
+   "id": "c599adb8",
+   "key": "1.01.008.b5",
+   "kind": "word",
+   "old": "सर्ववतफलप्रदम्",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram वतफ",
+   "row": "F1-536"
+  },
+  {
+   "id": "061f5498",
+   "key": "1.01.008.b11",
+   "kind": "word",
+   "old": "तस्मिन्छासति",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram न्छ",
+   "row": "F1-537"
+  },
+  {
+   "id": "a0bfb765",
+   "key": "1.01.008.b19",
+   "kind": "word",
+   "old": "छोपानह",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram छो छोप नह",
+   "row": "F1-538"
+  },
+  {
+   "id": "0cbb9d1a",
+   "key": "1.01.008.b21",
+   "kind": "word",
+   "old": "मलकीतच्छाय",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram कीत",
+   "row": "F1-539"
+  },
+  {
+   "id": "eba26b47",
+   "key": "1.01.008.b26",
+   "kind": "word",
+   "old": "झुधान्वितः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram झु झुध",
+   "row": "F1-540"
+  },
+  {
+   "id": "44a6bbe8",
+   "key": "1.01.008.b27",
+   "kind": "word",
+   "old": "प्रातबाविस्मयं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram बाव",
+   "row": "F1-541"
+  },
+  {
+   "id": "1707c1ed",
+   "key": "1.01.008.b32",
+   "kind": "word",
+   "old": "विदूरथः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ूरथ",
+   "row": "F1-542"
+  },
+  {
+   "id": "9c4e622d",
+   "key": "1.01.008.b43",
+   "kind": "word",
+   "old": "एनपदुःस्वा",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram एनप",
+   "row": "F1-543"
+  },
+  {
+   "id": "7d0ad6f8",
+   "key": "1.01.008.b51",
+   "kind": "word",
+   "old": "म्लेच्छगणान्",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram छगण",
+   "row": "F1-544"
+  },
+  {
+   "id": "c6cbae86",
+   "key": "1.01.008.b58",
+   "kind": "word",
+   "old": "आमलक्याख्यफाल्गुनशुक्लैकादशीव्रतम्",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram यफा नशु",
+   "row": "F1-545"
+  },
+  {
+   "id": "d33ca8b0",
+   "key": "1.01.009.b6",
+   "kind": "word",
+   "old": "भगवञ्छोतुमिच्छामि",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram छोत",
+   "row": "F1-546"
+  },
+  {
+   "id": "00f76647",
+   "key": "1.01.009.b66",
+   "kind": "word",
+   "old": "क्षीणतां",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ीणत",
+   "row": "F1-547"
+  },
+  {
+   "id": "12edd091",
+   "key": "1.01.009.b68",
+   "kind": "word",
+   "old": "पापमोचनिकाख्यचैत्रकृष्णैकादशीमाहात्म्यं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram यचै",
+   "row": "F1-548"
+  },
+  {
+   "id": "b9a8fccd",
+   "key": "1.01.010.b6",
+   "kind": "word",
+   "old": "भगकछोतुमिच्छामि",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram भगक गकछ कछो छोत",
+   "row": "F1-549"
+  },
+  {
+   "id": "a1977a09",
+   "key": "1.01.010.b27",
+   "kind": "word",
+   "old": "बहुकौतुके",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ुकौ",
+   "row": "F1-550"
+  },
+  {
+   "id": "56ed3062",
+   "key": "1.01.011.b25",
+   "kind": "word",
+   "old": "क्षौर",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram षौर",
+   "row": "F1-551"
+  },
+  {
+   "id": "ccf1e546",
+   "key": "1.01.012.b17",
+   "kind": "word",
+   "old": "प्रपासवाद्यायतनतडागारामकारकः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram नतड",
+   "row": "F1-552"
+  },
+  {
+   "id": "0c882d94",
+   "key": "1.01.012.b26",
+   "kind": "word",
+   "old": "निगडैद्वैः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram डैद",
+   "row": "F1-553"
+  },
+  {
+   "id": "1322f6a4",
+   "key": "1.01.012.b29",
+   "kind": "word",
+   "old": "मृगसूकरचित्तलान्",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram गसू",
+   "row": "F1-554"
+  },
+  {
+   "id": "83794aa3",
+   "key": "1.01.013.b23",
+   "kind": "word",
+   "old": "ज्येष्ठकृष्णापराख्यकादशीमाहात्म्यं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ठकृ",
+   "row": "F1-555"
+  },
+  {
+   "id": "c738fdaa",
+   "key": "1.01.014.b45",
+   "kind": "word",
+   "old": "घटस्तेन",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram घटस",
+   "row": "F1-556"
+  },
+  {
+   "id": "4a51f260",
+   "key": "1.01.014.b58",
+   "kind": "word",
+   "old": "शान्तैनपरैश्चैव",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ैनप",
+   "row": "F1-557"
+  },
+  {
+   "id": "daad2639",
+   "key": "1.01.015.b28",
+   "kind": "word",
+   "old": "ऋषेब्रह्मसदः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram षेब",
+   "row": "F1-558"
+  },
+  {
+   "id": "5e669a9a",
+   "key": "1.01.015.b37",
+   "kind": "word",
+   "old": "कृतैनसम्",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ैनस",
+   "row": "F1-559"
+  },
+  {
+   "id": "306ee2e2",
+   "key": "1.01.016.b27",
+   "kind": "word",
+   "old": "परिमेयबलान्वितः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ेयब",
+   "row": "F1-560"
+  },
+  {
+   "id": "88e7c4c5",
+   "key": "1.01.016.b51",
+   "kind": "word",
+   "old": "विष्णुशयनव्रतं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ुशय",
+   "row": "F1-561"
+  },
+  {
+   "id": "279e25b4",
+   "key": "1.01.017.b2",
+   "kind": "word",
+   "old": "राजञ्छयनीत्यभिधीयते",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram छयन",
+   "row": "F1-562"
+  },
+  {
+   "id": "6aebd5c4",
+   "key": "1.01.017.b6",
+   "kind": "word",
+   "old": "उवाचशृणु",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram चशृ",
+   "row": "F1-563"
+  },
+  {
+   "id": "9c4c001c",
+   "key": "1.01.017.b18",
+   "kind": "word",
+   "old": "कर्कटाख्या",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram टाख",
+   "row": "F1-564"
+  },
+  {
+   "id": "03fa84ef",
+   "key": "1.01.017.b36",
+   "kind": "word",
+   "old": "द्विजदेवयोः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram जदे",
+   "row": "F1-565"
+  },
+  {
+   "id": "ef431e9e",
+   "key": "1.01.017.b38",
+   "kind": "word",
+   "old": "पिबेच्छ्राद्धासमन्वितः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram बेच",
+   "row": "F1-566"
+  },
+  {
+   "id": "2328d55d",
+   "key": "1.01.017.b39",
+   "kind": "word",
+   "old": "गायत्रीजपमाचरेत्",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram जपम",
+   "row": "F1-567"
+  },
+  {
+   "id": "cbf1d657",
+   "key": "1.01.017.b82",
+   "kind": "word",
+   "old": "दक्षिणाफलवासोभिः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram णाफ",
+   "row": "F1-568"
+  },
+  {
+   "id": "3a56e940",
+   "key": "1.01.017.b96",
+   "kind": "word",
+   "old": "अन्नवान्कीर्तिमाञ्छीमाञ्जायते",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram छीम",
+   "row": "F1-569"
+  },
+  {
+   "id": "1d02912d",
+   "key": "1.01.017.b112",
+   "kind": "word",
+   "old": "षड्सैः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ड्स",
+   "row": "F1-570"
+  },
+  {
+   "id": "f3f8ac13",
+   "key": "1.01.017.b122",
+   "kind": "word",
+   "old": "अनछुट्टयसंयुक्तं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram अनछ नछु छुट",
+   "row": "F1-571"
+  },
+  {
+   "id": "5368e4d4",
+   "key": "1.01.017.b127",
+   "kind": "word",
+   "old": "पलाशभोजी",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram शभो",
+   "row": "F1-572"
+  },
+  {
+   "id": "1b1f4d9e",
+   "key": "1.01.017.b134",
+   "kind": "word",
+   "old": "षडसं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram षडस",
+   "row": "F1-573"
+  },
+  {
+   "id": "9c050ac8",
+   "key": "1.01.017.b149",
+   "kind": "word",
+   "old": "गोधूमवर्जनं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ूमव",
+   "row": "F1-574"
+  },
+  {
+   "id": "d3415b16",
+   "key": "1.01.017.b157",
+   "kind": "word",
+   "old": "गृञ्जनं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram गृं ृंज",
+   "row": "F1-575"
+  },
+  {
+   "id": "81c93ca3",
+   "key": "1.01.017.b160",
+   "kind": "word",
+   "old": "मञ्चखट्या",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ंचख चखट",
+   "row": "F1-576"
+  },
+  {
+   "id": "965474ef",
+   "key": "1.01.017.b161",
+   "kind": "word",
+   "old": "बिल्वोदुम्बरभिस्सष्टाः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ्सष सष्",
+   "row": "F1-577"
+  },
+  {
+   "id": "7e4c5def",
+   "key": "1.01.017.b164",
+   "kind": "word",
+   "old": "गुडवर्जनात्",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram डवर",
+   "row": "F1-578"
+  },
+  {
+   "id": "43c109ec",
+   "key": "1.01.017.b167",
+   "kind": "word",
+   "old": "वैरूप्यं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ैरू",
+   "row": "F1-579"
+  },
+  {
+   "id": "c33d2e27",
+   "key": "1.01.017.b174",
+   "kind": "word",
+   "old": "लक्षदक्षिगाभिः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram षदक",
+   "row": "F1-580"
+  },
+  {
+   "id": "00d27581",
+   "key": "1.01.019.b9",
+   "kind": "word",
+   "old": "इहजन्मनि",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram इहज हजन",
+   "row": "F1-581"
+  },
+  {
+   "id": "3d9a2055",
+   "key": "1.01.019.b32",
+   "kind": "word",
+   "old": "मुनिख़त्वा",
+   "new": null,
+   "why": "[no suggestion: type the fix] nukta: nukta (not used in Sanskrit) «़» · unseen trigram िख़ ख़त ़त्",
+   "row": "F1-582"
+  },
+  {
+   "id": "3a135c61",
+   "key": "1.01.019.b36",
+   "kind": "word",
+   "old": "सद्यःसूता",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ःसू",
+   "row": "F1-583"
+  },
+  {
+   "id": "97e95f0e",
+   "key": "1.01.019.b46",
+   "kind": "word",
+   "old": "लोमशवचस्तं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram मशव शवच",
+   "row": "F1-584"
+  },
+  {
+   "id": "78c60646",
+   "key": "1.01.019.b46",
+   "kind": "word",
+   "old": "लोमशभाषितम्",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram मशभ",
+   "row": "F1-585"
+  },
+  {
+   "id": "26ddace3",
+   "key": "1.01.019.b51",
+   "kind": "word",
+   "old": "पुत्रदाख्यश्रावणशुक्कैकादशीमाहात्म्यं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram णशु",
+   "row": "F1-586"
+  },
+  {
+   "id": "f6f7b450",
+   "key": "1.01.020.b6",
+   "kind": "word",
+   "old": "राजैल्लोकद्वयहितावहा",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram जैल",
+   "row": "F1-587"
+  },
+  {
+   "id": "66c17e84",
+   "key": "1.01.021.b21",
+   "kind": "word",
+   "old": "देवलोकमजीजयत्",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram कमज",
+   "row": "F1-588"
+  },
+  {
+   "id": "8b695088",
+   "key": "1.01.022.b37",
+   "kind": "word",
+   "old": "बन्धुदौहित्रपुत्राद्यैः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ुदौ",
+   "row": "F1-589"
+  },
+  {
+   "id": "3bf6ae5d",
+   "key": "1.01.023.b30",
+   "kind": "word",
+   "old": "आश्विनशुक्लैकादश्याः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram नशु",
+   "row": "F1-590"
+  },
+  {
+   "id": "7bc141a7",
+   "key": "1.01.024.b5",
+   "kind": "word",
+   "old": "प्रसअतो",
+   "new": null,
+   "why": "[no suggestion: type the fix] vowel-after-consonant: independent vowel inside a word (hiatus) «सअ» · unseen trigram रसअ सअत",
+   "row": "F1-591"
+  },
+  {
+   "id": "5a6e5470",
+   "key": "1.01.024.b14",
+   "kind": "word",
+   "old": "ब्रूझुपायं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram रूझ ूझु झुप",
+   "row": "F1-592"
+  },
+  {
+   "id": "4e27536b",
+   "key": "1.01.024.b30",
+   "kind": "word",
+   "old": "देवराडपरो",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ाडप",
+   "row": "F1-593"
+  },
+  {
+   "id": "bbd44c58",
+   "key": "1.01.024.b30",
+   "kind": "word",
+   "old": "सोमशमॆति",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram शमॆ मॆत ॆति",
+   "row": "F1-594"
+  },
+  {
+   "id": "50587bb2",
+   "key": "1.01.024.b34",
+   "kind": "word",
+   "old": "राजञ्छशुरस्य",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram छशु",
+   "row": "F1-595"
+  },
+  {
+   "id": "82611aef",
+   "key": "1.01.025.b24",
+   "kind": "word",
+   "old": "तुष्टयर्थ",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram टयर · (occurs 2× in this file)",
+   "row": "F1-596"
+  },
+  {
+   "id": "07e5d68c",
+   "key": "1.01.025.b42",
+   "kind": "word",
+   "old": "पुनरबवीत्",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram रबव",
+   "row": "F1-597"
+  },
+  {
+   "id": "d148762b",
+   "key": "1.01.025.b53",
+   "kind": "word",
+   "old": "वित्तशाष्ठचं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ठचं",
+   "row": "F1-598"
+  },
+  {
+   "id": "eff28c74",
+   "key": "1.01.025.b63",
+   "kind": "word",
+   "old": "प्रसादाचकपाणिनः",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram चकप",
+   "row": "F1-599"
+  },
+  {
+   "id": "18951121",
+   "key": "1.01.025.b93",
+   "kind": "word",
+   "old": "लभेगोदान",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram भेग",
+   "row": "F1-600"
+  },
+  {
+   "id": "6e686d1b",
+   "key": "1.01.026.b10",
+   "kind": "word",
+   "old": "अक्षारलवणं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram रलव",
+   "row": "F1-601"
+  },
+  {
+   "id": "a82f4c85",
+   "key": "1.01.026.b20",
+   "kind": "word",
+   "old": "सम्मार्जयेगात्रं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram येग",
+   "row": "F1-602"
+  },
+  {
+   "id": "eab5f863",
+   "key": "1.01.026.b59",
+   "kind": "word",
+   "old": "लेभेऽथापि",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram भेथ",
+   "row": "F1-603"
+  },
+  {
+   "id": "eb3838ae",
+   "key": "1.01.026.b68",
+   "kind": "word",
+   "old": "यथोक्तमनसूयया",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram ूयय",
+   "row": "F1-604"
+  },
+  {
+   "id": "e0dc34f8",
+   "key": "1.01.026.b93",
+   "kind": "word",
+   "old": "तेऽप्यशभाजो",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram यशभ",
+   "row": "F1-605"
+  },
+  {
+   "id": "896e8f68",
+   "key": "1.01.027.b30",
+   "kind": "word",
+   "old": "सुविष्टरं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram टरं",
+   "row": "F1-606"
+  },
+  {
+   "id": "d938cc54",
+   "key": "1.01.027.b50",
+   "kind": "word",
+   "old": "पञ्चदिनं",
+   "new": null,
+   "why": "[no suggestion: type the fix] unseen trigram चदि",
+   "row": "F1-607"
+  }
+ ]
+}

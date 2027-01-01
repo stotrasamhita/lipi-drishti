@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>StotraSamhita texts · lipi-dṛṣṭi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;600&display=swap">
+<style>
+/* One row per text: what is open, what is done, when somebody last worked on it. ?book=ID goes straight to the text. */
+:root {
+  --paper: #f5f3f0; --surface: #ffffff; --ink: #231c17; --muted: #6b6058; --line: #e3ddd6;
+  --accent: #8a3a12; --accent-ink: #ffffff; --hover: #efe9e2;
+  --ok: #1d7a4b; --no: #b3322e; --no-bg: #f9e4e2; --doubt: #7d45b0; --doubt-bg: #f4ecfb;
+  --del: #f6d9d6; --del-ink: #8a1f1a; --ins: #d7efe1; --ins-ink: #145c36;
+  --tamil: "Noto Serif Tamil", "Latha", "Noto Serif Devanagari", serif;
+  --deva: "Noto Serif Devanagari", serif;
+  --ui: "IBM Plex Sans", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #17130f; --surface: #211b16; --ink: #efe8e1; --muted: #a9998b; --line: #3a312a;
+    --accent: #f0a070; --accent-ink: #17130f; --hover: #2a231d;
+    --ok: #67cf96; --no: #ff8279; --no-bg: #3a1b1a; --doubt: #c39ae9; --doubt-bg: #2a2034;
+    --del: #4a2422; --del-ink: #ffc9c3; --ins: #1b3f2c; --ins-ink: #bff0d3;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #17130f; --surface: #211b16; --ink: #efe8e1; --muted: #a9998b; --line: #3a312a;
+  --accent: #f0a070; --accent-ink: #17130f; --hover: #2a231d;
+  --ok: #67cf96; --no: #ff8279; --no-bg: #3a1b1a; --doubt: #c39ae9; --doubt-bg: #2a2034;
+  --del: #4a2422; --del-ink: #ffc9c3; --ins: #1b3f2c; --ins-ink: #bff0d3;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.5 var(--ui); }
+.top { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13.5px; color: var(--muted); border-bottom: 1px solid var(--line); background: var(--surface);
+  padding-block: calc(10px + env(safe-area-inset-top, 0px)) 10px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.top a { color: inherit; }
+main { max-width: 860px; margin: 0 auto; padding-block: 22px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1 { font-size: 22px; margin: 0 0 4px; }
+.muted { color: var(--muted); }
+p { max-width: 68ch; margin: 0 0 14px; }
+ul { list-style: none; margin: 18px 0; padding: 0; border-top: 1px solid var(--line); }
+li { border-bottom: 1px solid var(--line); padding: 14px 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 20px; }
+li h2 { font: 600 20px/1.5 var(--deva); margin: 0; }
+li h2 a { color: var(--ink); text-decoration-color: var(--line); text-underline-offset: 4px; }
+li h2 a:hover { text-decoration-color: var(--accent); }
+li p { margin: 0; font-size: 13.5px; color: var(--muted); }
+.n { text-align: right; font-variant-numeric: tabular-nums; }
+.n b { font-size: 20px; font-weight: 600; }
+.n span { display: block; font-size: 12.5px; color: var(--muted); }
+.bar { grid-column: 1 / -1; height: 4px; background: var(--line); border-radius: 2px; overflow: hidden; margin: 6px 0 2px; }
+.bar i { display: block; height: 100%; background: var(--ok); }
+.more { grid-column: 1 / -1; font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 2px 14px; }
+.more a { color: var(--accent); }
+.bad { color: var(--no); }
+</style>
+</head>
+<body>
+<div class="top"><a href="../">lipi-dṛṣṭi</a><span>·</span><span>StotraSamhita texts</span></div>
+<main>
+  <h1>StotraSamhita texts</h1>
+  <p class="muted">Each text opens with its chapters beside it, and the open questions under the verses they are about. Anyone can read; signing in with GitHub is needed only to decide.</p>
+  <p id="msg" class="bad" hidden></p>
+  <ul id="list"></ul>
+</main>
+<script src="../config.js"></script>
+<script src="../lipi-shared.js"></script>
+<script>
+"use strict";
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const params = new URLSearchParams(location.search);
+const RAW = params.get('src') || 'https://raw.githubusercontent.com/stotrasamhita/lipi-drishti/main/books/';
+const get = async u => { const r = await fetch(u, { cache: 'no-store' }); if (!r.ok) throw new Error(`${r.status} ${u}`); return r.json(); };
+const when = s => new Date(s).toLocaleDateString([], { day: 'numeric', month: 'short', year: 'numeric' });
+const text = id => `../text.html?book=${encodeURIComponent(id)}${params.get('src') ? '&src=' + encodeURIComponent(RAW + id + '/') : ''}`;
+
+function row(b) {
+  const li = document.createElement('li');
+  li.innerHTML = `<div><h2 lang="sa"><a href="${text(b.id)}">${esc(b.title)}</a></h2><p>${esc(b.about || '')}</p></div><div class="n">…</div>`;
+  return li;
+}
+async function fill(b, li, api) {
+  const idx = await get(`${RAW}${b.id}/flags/index.json`);
+  const flags = (await Promise.all(idx.volumes.filter(v => v.flags).map(v => get(`${RAW}${b.id}/flags/${v.vol}.json`)))).flatMap(d => d.flags);
+  const rows = api ? (await api.load(b.id)).rows : [], dec = {};
+  rows.forEach(r => { if (!r.deleted) dec[r.key] = r.doc; });
+  // open: no decision on the note, and no edit that has already taken its words out (as text.html has it)
+  const open = flags.filter(f => { const t = dec[f.key]; return !dec[`${f.key}.x${f.id}`] && !(t && t.kind === 'text' && t.status === 'fix' && t.new != null && !t.new.includes(f.old)); }).length;
+  const all = Object.values(dec), edits = all.filter(d => d.kind === 'text' && d.status === 'fix').length, doubts = all.filter(d => d.kind === 'text' && d.status === 'doubt').length;
+  const read = new Set(all.filter(d => d.kind === 'read').map(d => d.chapter)).size, chapters = idx.outline.reduce((n, v) => n + v.sections.reduce((m, s) => m + s.chapters.length, 0), 0);
+  const last = rows.reduce((m, r) => r.updated_at > m ? r.updated_at : m, '');
+  li.querySelector('.n').innerHTML = `<b>${open}</b><span>${b.parked ? 'open, parked' : 'open'}</span>`;
+  li.insertAdjacentHTML('beforeend', `<div class="bar"><i style="width:${flags.length ? Math.round(100 * (flags.length - open) / flags.length) : 0}%"></i></div>
+    <div class="more"><span>${flags.length - open} of ${flags.length} notes settled</span><span>${edits} edits</span>${doubts ? `<span>${doubts} marked doubtful</span>` : ''}
+    <span>${read} of ${chapters} chapters read</span>${last ? `<span>last worked on ${when(last)}</span>` : ''}<a href="${text(b.id)}&view=progress">Progress</a><a href="${esc(b.source)}">Source</a></div>`);
+}
+(async () => {
+  if (params.get('book')) return location.replace(text(params.get('book')) + (params.get('ch') ? '&ch=' + encodeURIComponent(params.get('ch')) : ''));
+  const { books } = await get('books.json');
+  const lis = books.map(row); document.querySelector('#list').append(...lis);
+  let api = null;
+  const say = m => { const p = document.querySelector('#msg'); p.hidden = false; p.textContent = m; };
+  try { api = await LipiShared.create(window.LIPI_CONFIG || {}); } catch (e) { say(`The shared database is unavailable (${e.message}); the counts below leave out every decision.`); }
+  await Promise.all(books.map((b, i) => fill(b, lis[i], api).catch(e => { lis[i].querySelector('.n').textContent = '?'; say(`Could not count ${b.id}: ${e.message}`); })));
+})();
+</script>
+</body>
+</html>

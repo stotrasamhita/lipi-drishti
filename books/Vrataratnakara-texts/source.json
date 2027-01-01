@@ -1,0 +1,75 @@
+{
+ "repo": "https://github.com/stotrasamhita/puja-vidhanam",
+ "volumes": [
+  {
+   "name": "व्रत-कथाः",
+   "sections": [
+    {
+     "title": "सोमवती-अमावास्या-व्रत-कथा",
+     "files": [
+      "kathas/amavasya-somavara-vratam/amavasya-somavara-vrata-katha.tex"
+     ]
+    },
+    {
+     "title": "ऋषिपञ्चमी-व्रत-कथा",
+     "files": [
+      "kathas/rishi-panchami/rishi-panchami-vrata-katha.tex"
+     ]
+    },
+    {
+     "title": "विनायक-व्रत-कल्पः",
+     "files": [
+      "kathas/chaturthi/vrataratnakara/vinayaka-vrata-kalpa.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "पूजाः",
+   "sections": [
+    {
+     "title": "ऋषिपञ्चमी-पूजा",
+     "files": [
+      "pujas/rishi-panchami-puja.tex"
+     ]
+    },
+    {
+     "title": "प्रदोष-पूजा",
+     "files": [
+      "pujas/pradosha-puja.tex"
+     ]
+    },
+    {
+     "title": "अमावास्या-सोमवार-पूजा",
+     "files": [
+      "pujas/amavasya-somavara-puja.tex"
+     ]
+    },
+    {
+     "title": "अखण्ड-दीप-पूजा",
+     "files": [
+      "pujas/akhanda-deepa-puja.tex"
+     ]
+    },
+    {
+     "title": "शुक्लषष्ठी-पूजा",
+     "files": [
+      "pujas/shukla-shashthi-puja.tex"
+     ]
+    },
+    {
+     "title": "रथसप्तमी-स्नानम्",
+     "files": [
+      "pujas/ratha-saptami-snana.tex"
+     ]
+    },
+    {
+     "title": "माघ-स्नानम्",
+     "files": [
+      "pujas/magha-snana.tex"
+     ]
+    }
+   ]
+  }
+ ]
+}

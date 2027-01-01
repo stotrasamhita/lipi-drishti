@@ -1,0 +1,13 @@
+{
+ "schema": "lipi-drishti/book@1",
+ "id": "VrataRaja-Ekadashi",
+ "kind": "spelling",
+ "title": "व्रतराज-एकादशी-माहात्म्यम्",
+ "lang": "sa",
+ "group": "stotrasamhita",
+ "about": "The Vrata-rāja Ekādaśī chapters of puja-vidhanam. The OCR is poor: read each chapter against the mūlam. Round F1.",
+ "parked": true,
+ "created": "2027-01-01T00:00:00+00:00",
+ "source": "https://github.com/stotrasamhita/puja-vidhanam",
+ "review": "text.html"
+}

@@ -343,7 +343,8 @@ async function boot() {
         $("#loader").style.display = "none";
         const base = api.bookBase(bookId);
         try {                                     // a spelling book (no OCR) has its own page
-          const man = await fetchJSON(base + "manifest.json");
+          const man = await fetchJSON(base + "manifest.json")
+            .catch(() => fetchJSON(`https://raw.githubusercontent.com/stotrasamhita/lipi-drishti/main/books/${encodeURIComponent(bookId)}/manifest.json`));   // a book kept only in the repository
           if (man.kind === "spelling") return location.replace((man.review || "spelling.html") + location.search);
         } catch (e) {}
         const ocr = await fetchJSON(base + "ocr.json.gz");
@@ -361,8 +362,10 @@ async function boot() {
         const dec = await S.store.fetch(ocr);
         return start(ocr, sus, dec);
       }
-      const books = await api.books();
-      $("#booklist").innerHTML = books.length ? `<h2 style="font-size:15px">Books to review together</h2><ul>${books.map(b => `<li><a href="?book=${encodeURIComponent(b.id)}">${esc(b.title || b.id)}</a></li>`).join("")}</ul><p class="muted">Or open a book's files from your computer:</p>` : "";
+      let own = [];                               // the StotraSamhita texts have a page of their own
+      try { own = (await fetchJSON("stotrasamhita/books.json")).books.map(b => b.id); } catch (e) {}
+      const books = (await api.books()).filter(b => !own.includes(b.id));
+      $("#booklist").innerHTML = (own.length ? `<p><a href="stotrasamhita/">StotraSamhita texts</a>: Bhāgavata, Rāmāyaṇa, pūjās and kathās</p>` : "") + (books.length ? `<h2 style="font-size:15px">Books to review together</h2><ul>${books.map(b => `<li><a href="?book=${encodeURIComponent(b.id)}">${esc(b.title || b.id)}</a></li>`).join("")}</ul><p class="muted">Or open a book's files from your computer:</p>` : "");
     } catch (e) {
       $("#loadmsg").textContent = `shared review unavailable: ${e.message}`;
     }

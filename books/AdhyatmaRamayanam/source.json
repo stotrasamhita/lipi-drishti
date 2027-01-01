@@ -1,0 +1,93 @@
+{
+ "repo": "https://github.com/stotrasamhita/AdhyatmaRamayanam",
+ "volumes": [
+  {
+   "name": "बालकाण्डः",
+   "sections": [
+    {
+     "title": "बालकाण्डः",
+     "files": [
+      "TeX/BalaKanda.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "अयोध्याकाण्डः",
+   "sections": [
+    {
+     "title": "अयोध्याकाण्डः",
+     "files": [
+      "TeX/AyodhyaKanda.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "अरण्यकाण्डः",
+   "sections": [
+    {
+     "title": "अरण्यकाण्डः",
+     "files": [
+      "TeX/AranyaKanda.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "किष्किन्धाकाण्डः",
+   "sections": [
+    {
+     "title": "किष्किन्धाकाण्डः",
+     "files": [
+      "TeX/KishkindhaKanda.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "सुन्दरकाण्डः",
+   "sections": [
+    {
+     "title": "सुन्दरकाण्डः",
+     "files": [
+      "TeX/SundaraKanda.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "युद्धकाण्डः",
+   "sections": [
+    {
+     "title": "युद्धकाण्डः",
+     "files": [
+      "TeX/YuddhaKanda.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "उत्तरकाण्डः",
+   "sections": [
+    {
+     "title": "उत्तरकाण्डः",
+     "files": [
+      "TeX/UttaraKanda.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "माहात्म्यम्",
+   "sections": [
+    {
+     "title": "माहात्म्यम्",
+     "files": [
+      "TeX/Mahatmyam.tex"
+     ]
+    }
+   ]
+  }
+ ]
+}

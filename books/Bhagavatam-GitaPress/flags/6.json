@@ -1,0 +1,12 @@
+{
+ "flags": [
+  {
+   "id": "0b5f220f",
+   "key": "6.01.008.b31",
+   "kind": "sandhi",
+   "old": "भगवन् नामरूप",
+   "new": "भगवन्नामरूप",
+   "why": "the house form does not part a compound"
+  }
+ ]
+}

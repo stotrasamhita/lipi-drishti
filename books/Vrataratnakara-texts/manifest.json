@@ -1,0 +1,12 @@
+{
+ "schema": "lipi-drishti/book@1",
+ "id": "Vrataratnakara-texts",
+ "kind": "spelling",
+ "title": "व्रतरत्नाकरः: दश ग्रन्थाः",
+ "lang": "sa",
+ "group": "stotrasamhita",
+ "about": "Three kathās and seven pūjās of puja-vidhanam taken from the Vrataratnākara. Round G1.",
+ "created": "2027-01-01T00:00:00+00:00",
+ "source": "https://github.com/stotrasamhita/puja-vidhanam",
+ "review": "text.html"
+}
