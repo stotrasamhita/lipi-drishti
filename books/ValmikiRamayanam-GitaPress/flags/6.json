@@ -6,7 +6,9 @@
    "kind": "sandhi",
    "old": "तदापतन्तं",
    "new": "तदाऽऽपतन्तं",
-   "why": "The avagraha was left unmarked because the split is open. तद् + आपतन्तं (then leave it), or तदा + आपतन्तं (then ऽऽ)?"
+   "why": "The avagraha was left unmarked because the split is open. तद् + आपतन्तं (then leave it), or तदा + आपतन्तं (then ऽऽ)?",
+   "verse": "6-67-23",
+   "in": "सप्तषष्टितमः सर्गः — कुम्भकर्णवधः"
   },
   {
    "id": "0904e36a",
@@ -14,7 +16,9 @@
    "kind": "sandhi",
    "old": "तदापतन्तं",
    "new": "तदाऽऽपतन्तं",
-   "why": "The avagraha was left unmarked because the split is open. तद् + आपतन्तं (then leave it), or तदा + आपतन्तं (then ऽऽ)?"
+   "why": "The avagraha was left unmarked because the split is open. तद् + आपतन्तं (then leave it), or तदा + आपतन्तं (then ऽऽ)?",
+   "verse": "6-67-47",
+   "in": "सप्तषष्टितमः सर्गः — कुम्भकर्णवधः"
   },
   {
    "id": "bb276071",
@@ -22,7 +26,9 @@
    "kind": "sandhi",
    "old": "तदागतम्",
    "new": "तदाऽऽगतम्",
-   "why": "The avagraha was left unmarked because the split is open. तद् + आगतम् (then leave it), or तदा + आगतम् (then ऽऽ)?"
+   "why": "The avagraha was left unmarked because the split is open. तद् + आगतम् (then leave it), or तदा + आगतम् (then ऽऽ)?",
+   "verse": "6-111-66",
+   "in": "एकादशाधिकशततमः सर्गः — मन्दोदरीविलापः"
   }
  ]
 }

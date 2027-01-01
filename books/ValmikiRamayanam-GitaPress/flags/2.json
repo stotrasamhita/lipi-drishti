@@ -6,7 +6,9 @@
    "kind": "sandhi",
    "old": "सहासीनास",
    "new": "सहाऽऽसीनास",
-   "why": "The avagraha was left unmarked because the split is open. One word, सहासीन, or सह + आसीनाः?"
+   "why": "The avagraha was left unmarked because the split is open. One word, सहासीन, or सह + आसीनाः?",
+   "verse": "2-3-24",
+   "in": "तृतीयः सर्गः — पुत्रानुशासनम्"
   },
   {
    "id": "040b998e",
@@ -14,7 +16,9 @@
    "kind": "sandhi",
    "old": "सहासीनाः",
    "new": "सहाऽऽसीनाः",
-   "why": "The avagraha was left unmarked because the split is open. One word, सहासीन, or सह + आसीनाः?"
+   "why": "The avagraha was left unmarked because the split is open. One word, सहासीन, or सह + आसीनाः?",
+   "verse": "2-5-24",
+   "in": "पञ्चमः सर्गः — व्रतचर्याविधानम्"
   },
   {
    "id": "4b4b07f0",
@@ -22,7 +26,9 @@
    "kind": "sandhi",
    "old": "तथानन्दं",
    "new": "तथाऽनन्दं",
-   "why": "The avagraha was left unmarked because the split is open. तथा + अनन्दम्, “and without joy”?"
+   "why": "The avagraha was left unmarked because the split is open. तथा + अनन्दम्, “and without joy”?",
+   "verse": "2-14-18",
+   "in": "चतुर्दशः सर्गः — कैकेय्युपालम्भः"
   },
   {
    "id": "1e5e2b0a",
@@ -30,7 +36,9 @@
    "kind": "sandhi",
    "old": "तदाशिषः",
    "new": "तदाऽऽशिषः",
-   "why": "The avagraha was left unmarked because the split is open. तद् + आशिषः (then leave it), or तदा + आशिषः (then ऽऽ)?"
+   "why": "The avagraha was left unmarked because the split is open. तद् + आशिषः (then leave it), or तदा + आशिषः (then ऽऽ)?",
+   "verse": "2-32-43",
+   "in": "द्वात्रिंशः सर्गः — वित्तविश्राणनम्"
   },
   {
    "id": "7acc5834",
@@ -38,7 +46,9 @@
    "kind": "sandhi",
    "old": "माहिते",
    "new": "माऽऽहिते",
-   "why": "The avagraha was left unmarked because the split is open. मा + आहिते, “me, harnessed to the yoke”?"
+   "why": "The avagraha was left unmarked because the split is open. मा + आहिते, “me, harnessed to the yoke”?",
+   "verse": "2-36-14",
+   "in": "षट्त्रिंशः सर्गः — सिद्धार्थप्रतिबोधनम्"
   },
   {
    "id": "ba5862c0",
@@ -46,7 +56,9 @@
    "kind": "sandhi",
    "old": "कौसल्यायात्मसम्भवम्",
    "new": "कौसल्यायाऽऽत्मसम्भवम्",
-   "why": "The avagraha was left unmarked because the split is open. कौसल्यायाः + आत्मसम्भवम्, joined against the usual sandhi."
+   "why": "The avagraha was left unmarked because the split is open. कौसल्यायाः + आत्मसम्भवम्, joined against the usual sandhi.",
+   "verse": "2-74-13",
+   "in": "चतुःसप्ततितमः सर्गः — कैकेय्याक्रोशः"
   },
   {
    "id": "3f8fe841",
@@ -54,7 +66,9 @@
    "kind": "sandhi",
    "old": "कोट्यापरान्ताः",
    "new": "कोट्याऽपरान्ताः",
-   "why": "The avagraha was left unmarked because the split is open. कोट्या + अपरान्ताः?"
+   "why": "The avagraha was left unmarked because the split is open. कोट्या + अपरान्ताः?",
+   "verse": "2-82-8",
+   "in": "द्व्यशीतितमः सर्गः — सेनाप्रस्थापनम्"
   },
   {
    "id": "7d10f36e",
@@ -62,7 +76,9 @@
    "kind": "sandhi",
    "old": "चायुक्तं",
    "new": "चाऽऽयुक्तं",
-   "why": "The avagraha was left unmarked because the split is open. च + अयुक्तं (then leave it), or च + आयुक्तं?"
+   "why": "The avagraha was left unmarked because the split is open. च + अयुक्तं (then leave it), or च + आयुक्तं?",
+   "verse": "2-116-21",
+   "in": "षोडशाधिकशततमः सर्गः — खरविप्रकरणकथनम्"
   },
   {
    "id": "ae7759de",
@@ -70,7 +86,9 @@
    "kind": "sandhi",
    "old": "तदानम्य",
    "new": "तदाऽऽनम्य",
-   "why": "The avagraha was left unmarked because the split is open. तद् + आनम्य (then leave it), or तदा + आनम्य (then ऽऽ)?"
+   "why": "The avagraha was left unmarked because the split is open. तद् + आनम्य (then leave it), or तदा + आनम्य (then ऽऽ)?",
+   "verse": "2-118-48",
+   "in": "अष्टादशाधिकशततमः सर्गः — दिव्यालङ्कारग्रहणम्"
   }
  ]
 }

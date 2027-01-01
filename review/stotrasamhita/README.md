@@ -4,7 +4,7 @@
 https://stotrasamhita.github.io/lipi-drishti/stotrasamhita/
 
 One page per text, opened with `?book=ID` (https://stotrasamhita.github.io/lipi-drishti/stotrasamhita/?book=Bhagavatam-GitaPress).
-The whole text is there to read, and each question stands under its verse, with **Accept**, **Edit it** and **Keep**.
+It opens on the list of its open questions. The whole text is there to read, and each question stands under its verse, with **Accept**, **Edit it** and **Keep**.
 Decisions are shared and live (GitHub sign-in, reviewers list: `docs/COLLABORATE.md`).
 
 StotraSamhita's own working rules for these reviews (what to ask, what not to ask again) are in the private notes repository

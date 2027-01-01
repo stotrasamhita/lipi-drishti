@@ -6,7 +6,9 @@
    "kind": "slip",
    "old": "सङ्ग व्युदस्य",
    "new": "सङ्गं व्युदस्य",
-   "why": "the anusvāra is missing"
+   "why": "the anusvāra is missing",
+   "verse": "2-4-16",
+   "in": "चतुर्थोऽध्यायः"
   },
   {
    "id": "6694d5b4",
@@ -14,7 +16,9 @@
    "kind": "sandhi",
    "old": "तद्विद्याद",
    "new": "तद् विद्याद",
-   "why": "the house form writes these words apart"
+   "why": "the house form writes these words apart",
+   "verse": "2-9-33",
+   "in": "नवमोऽध्यायः"
   }
  ]
 }

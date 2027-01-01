@@ -138,12 +138,14 @@ def fid(f):
 def notes(book, chs):
     """Notes from notes.tsv and rounds/*.json, each tied to its block; and the rows that found no place."""
     flags, lost = [], []
-    by_num, by_line = {}, {}
+    by_num, by_line, where = {}, {}, {}                     # where: what the page's list of questions calls the place
     for c in chs:
         if c["tline"] is not None:
             by_line[c["file"], c["tline"] + 1] = (c["id"] + ".t", {"text": c["title"]})
+        where[c["id"] + ".t"] = {"verse": "", "in": c["title"]}
         for n, b in enumerate(c["blocks"], 1):
             at = (f"{c['id']}.b{n}", b)
+            where[at[0]] = {"verse": ", ".join(b["num"]), "in": c["title"]}
             for k in b["num"]:
                 by_num.setdefault(k, at)
                 by_num.setdefault(f"{c['vol']}:{k}", at)     # numbers that begin again in each volume
@@ -183,7 +185,7 @@ def notes(book, chs):
                               old=r["current"], new=new, why=why, row=f"{r['round']}-{r['id']}"))
     out = {}
     for f in flags:
-        f = {"id": fid(f), **f}
+        f = {"id": fid(f), **f, **where[f["key"]]}
         out.setdefault(f["id"], f)
     return list(out.values()), lost
 

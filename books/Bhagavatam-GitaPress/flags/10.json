@@ -6,7 +6,9 @@
    "kind": "sandhi",
    "old": "विदधन्नमस्ते",
    "new": "विदधन् नमस्ते",
-   "why": "the house form writes these words apart"
+   "why": "the house form writes these words apart",
+   "verse": "10-14-8",
+   "in": "चतुर्दशोऽध्यायः"
   },
   {
    "id": "6f18cb97",
@@ -14,7 +16,9 @@
    "kind": "sandhi",
    "old": "त्वत् पृथगीश",
    "new": "त्वत्पृथगीश",
-   "why": "the house form does not part a compound"
+   "why": "the house form does not part a compound",
+   "verse": "10-14-10",
+   "in": "चतुर्दशोऽध्यायः"
   },
   {
    "id": "9b5ec431",
@@ -22,7 +26,9 @@
    "kind": "sandhi",
    "old": "परात्मन्-\nनभयम",
    "new": "परात्मन्\nअभयम",
-   "why": "the doubled न् should go back to one: the word ends the line, and the next begins with its own vowel"
+   "why": "the doubled न् should go back to one: the word ends the line, and the next begins with its own vowel",
+   "verse": "10-51-58",
+   "in": "एकपञ्चाशत्तमोऽध्यायः"
   },
   {
    "id": "a6a0cce1",
@@ -30,7 +36,9 @@
    "kind": "question",
    "old": "शश्वद् भयेन",
    "new": "शश्वद्भयेन",
-   "why": "one word, “with constant fear”, or two?"
+   "why": "one word, “with constant fear”, or two?",
+   "verse": "10-70-28",
+   "in": "सप्ततितमोऽध्यायः"
   },
   {
    "id": "9dc4124b",
@@ -38,7 +46,9 @@
    "kind": "sandhi",
    "old": "सन्न चासद",
    "new": "सन् न चासद",
-   "why": "the house form writes these words apart"
+   "why": "the house form writes these words apart",
+   "verse": "10-87-24",
+   "in": "सप्ताशीतितमोऽध्यायः"
   },
   {
    "id": "5df3432c",
@@ -46,7 +56,9 @@
    "kind": "sandhi",
    "old": "भगवन्-\nननपगत",
    "new": "भगवन्\nअनपगत",
-   "why": "the doubled न् should go back to one: the word ends the line, and the next begins with its own vowel"
+   "why": "the doubled न् should go back to one: the word ends the line, and the next begins with its own vowel",
+   "verse": "10-87-39",
+   "in": "सप्ताशीतितमोऽध्यायः"
   },
   {
    "id": "07a23f0d",
@@ -54,7 +66,9 @@
    "kind": "sandhi",
    "old": "उदन्वन्-\nनलब्ध",
    "new": "उदन्वन्\nअलब्ध",
-   "why": "the doubled न् should go back to one: the word ends the line, and the next begins with its own vowel"
+   "why": "the doubled न् should go back to one: the word ends the line, and the next begins with its own vowel",
+   "verse": "10-90-17",
+   "in": "नवतितमोऽध्यायः"
   }
  ]
 }

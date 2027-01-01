@@ -6,7 +6,9 @@
    "kind": "question",
    "old": "महाकाष्ठचयं कृत्वा ज्वालयित्वा हुताशनम्",
    "new": null,
-   "why": "The line after this, रामपार्श्वमुपागम्य तस्थौ तूष्णीमरिन्दमः, stands outside any verse, and the numbers from here to 83 sit in the middle of the verses. Is 78 a verse of three lines? To say yes, flag the verse with a note."
+   "why": "The line after this, रामपार्श्वमुपागम्य तस्थौ तूष्णीमरिन्दमः, stands outside any verse, and the numbers from here to 83 sit in the middle of the verses. Is 78 a verse of three lines? To say yes, flag the verse with a note.",
+   "verse": "12-78",
+   "in": "द्वादशः सर्गः"
   }
  ]
 }

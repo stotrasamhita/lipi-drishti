@@ -49,6 +49,7 @@ def test_build(tmp_path):
     assert c["id"] == "1.01.001" and c["labels"] == ["", "1-1", "1-2", "1-3", ""]
     assert c["blocks"][1] == "```verse sa\nरामो राजमणिः सदा विजयते\nतस्मै नमः\n```"
     assert c["blocks"][2] == "ॐ नमो भगवते"
+    assert (flags[0]["verse"], flags[0]["in"]) == ("1-3", "प्रथमः सर्गः")
     assert [f["key"] for f in flags] == ["1.01.001.b4"] and lost == ["9-9 x"]
     assert read_json(book / "flags/index.json")["volumes"] == [{"vol": 1, "flags": 1}]
 

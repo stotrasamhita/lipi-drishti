@@ -6,7 +6,9 @@
    "kind": "question",
    "old": "तल्लिङ्ग",
    "new": "तल्लिङ्गं",
-   "why": "यत् तद् लिङ्गं, “that sign”: has an anusvāra dropped out?"
+   "why": "यत् तद् लिङ्गं, “that sign”: has an anusvāra dropped out?",
+   "verse": "12-6-39",
+   "in": "षष्ठोऽध्यायः"
   },
   {
    "id": "dc9e4dd0",
@@ -14,7 +16,9 @@
    "kind": "sandhi",
    "old": "इवोपाधिनाव्यवधीयमानो",
    "new": "इवोपाधिनाऽव्यवधीयमानो",
-   "why": "उपाधिना अव्यवधीयमानः: the avagraha is missing"
+   "why": "उपाधिना अव्यवधीयमानः: the avagraha is missing",
+   "verse": "12-6-67",
+   "in": "षष्ठोऽध्यायः"
   }
  ]
 }

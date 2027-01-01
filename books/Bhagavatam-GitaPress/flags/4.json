@@ -6,7 +6,9 @@
    "kind": "sandhi",
    "old": "प्रेयान्न ते",
    "new": "प्रेयान् न ते",
-   "why": "the house form writes these words apart"
+   "why": "the house form writes these words apart",
+   "verse": "4-7-38",
+   "in": "सप्तमोऽध्यायः"
   },
   {
    "id": "1128abb6",
@@ -14,7 +16,9 @@
    "kind": "sandhi",
    "old": "पृथग्य आत्मनः",
    "new": "पृथग् य आत्मनः",
-   "why": "the house form writes these words apart"
+   "why": "the house form writes these words apart",
+   "verse": "4-7-38",
+   "in": "सप्तमोऽध्यायः"
   },
   {
    "id": "3943d201",
@@ -22,7 +26,9 @@
    "kind": "sandhi",
    "old": "तदसद् गुणेषु",
    "new": "तदसद्गुणेषु",
-   "why": "the house form does not part a compound"
+   "why": "the house form does not part a compound",
+   "verse": "4-9-7",
+   "in": "नवमोऽध्यायः"
   },
   {
    "id": "bcf9995c",
@@ -30,7 +36,9 @@
    "kind": "sandhi",
    "old": "सदसद् विशेषम्",
    "new": "सदसद्विशेषम्",
-   "why": "the house form does not part a compound"
+   "why": "the house form does not part a compound",
+   "verse": "4-9-13",
+   "in": "नवमोऽध्यायः"
   },
   {
    "id": "ea285602",
@@ -38,7 +46,9 @@
    "kind": "sandhi",
    "old": "यद्बुद्ध्य",
    "new": "यद् बुद्ध्य",
-   "why": "the house form writes these words apart"
+   "why": "the house form writes these words apart",
+   "verse": "4-9-15",
+   "in": "नवमोऽध्यायः"
   },
   {
    "id": "a64eb945",
@@ -46,7 +56,9 @@
    "kind": "sandhi",
    "old": "तद्ब्रह्म",
    "new": "तद् ब्रह्म",
-   "why": "the house form writes these words apart"
+   "why": "the house form writes these words apart",
+   "verse": "4-9-16",
+   "in": "नवमोऽध्यायः"
   },
   {
    "id": "e3d2fe39",
@@ -54,7 +66,9 @@
    "kind": "sandhi",
    "old": "भगवन्न विद्महे",
    "new": "भगवन् न विद्महे",
-   "why": "the house form writes these words apart"
+   "why": "the house form writes these words apart",
+   "verse": "4-20-29",
+   "in": "विंशोऽध्यायः"
   }
  ]
 }
