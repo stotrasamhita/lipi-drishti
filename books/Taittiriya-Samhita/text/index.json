@@ -1,0 +1,47 @@
+{
+ "volumes": [
+  {
+   "vol": 1,
+   "name": "काण्डम् १",
+   "chapters": 146,
+   "blocks": 505
+  },
+  {
+   "vol": 2,
+   "name": "काण्डम् २",
+   "chapters": 75,
+   "blocks": 472
+  },
+  {
+   "vol": 3,
+   "name": "काण्डम् ३",
+   "chapters": 55,
+   "blocks": 272
+  },
+  {
+   "vol": 4,
+   "name": "काण्डम् ४",
+   "chapters": 82,
+   "blocks": 376
+  },
+  {
+   "vol": 5,
+   "name": "काण्डम् ५",
+   "chapters": 120,
+   "blocks": 530
+  },
+  {
+   "vol": 6,
+   "name": "काण्डम् ६",
+   "chapters": 66,
+   "blocks": 412
+  },
+  {
+   "vol": 7,
+   "name": "काण्डम् ७",
+   "chapters": 107,
+   "blocks": 362
+  }
+ ],
+ "commit": "50d26cdfb7e4bed9286aa38c7389245fdb35c5f2"
+}

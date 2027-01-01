@@ -1,0 +1,44 @@
+# The StotraSamhita texts on the review site: takes each text from its own repository and the decisions from the site, finds
+# the places of the notes, and commits what the page reads (text/, flags/, decisions.json, answers.tsv, applied.json).
+# It runs when a question is pushed, and once a day, so that a chat need only push its notes file.
+name: texts
+on:
+  push:
+    branches: [main]
+    paths: ["books/*/notes.tsv", "books/*/notes/**", "books/*/rounds/**", "books/*/source.json", "review/stotrasamhita/books.json", "lipi/texbook.py"]
+  schedule:
+    - cron: '17 20 * * *'    # before 2 in the morning in India: after the corrections went into the texts, before the stotra books take their verses
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: texts, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Build every text
+        id: build
+        run: |
+          code=0
+          python -m lipi.texbook refresh --clones "$RUNNER_TEMP/texts" > "$RUNNER_TEMP/report" || code=1
+          cat "$RUNNER_TEMP/report"
+          { echo '```'; cat "$RUNNER_TEMP/report"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+      - name: Commit
+        run: |
+          git add books
+          if git diff --cached --quiet; then echo 'nothing has changed'; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m 'StotraSamhita texts and questions brought up to date'
+          for i in 1 2 3; do git push && exit 0; git pull -q --rebase; done
+          exit 1
+      - name: Did a text fail?
+        if: steps.build.outputs.code != '0'
+        run: |
+          echo '::error::A text could not be built: see the summary of this run'
+          exit 1

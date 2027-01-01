@@ -1,0 +1,91 @@
+{
+ "repo": "https://github.com/stotrasamhita/vedamantra-book",
+ "form": "veda",
+ "volumes": [
+  {
+   "name": "तैत्तिरीयारण्यकम्",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः --- अरुणप्रश्नः",
+     "files": [
+      "aranyakas/ArunaPrashnah.tex"
+     ],
+     "sect": 1,
+     "ref": "1"
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "aranyakas/SahaVai.tex"
+     ],
+     "sect": 1,
+     "ref": "2"
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "aranyakas/Chittissruk.tex"
+     ],
+     "sect": 1,
+     "ref": "3"
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "aranyakas/NamoVache.tex"
+     ],
+     "sect": 1,
+     "ref": "4"
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "aranyakas/DevaVai.tex"
+     ],
+     "sect": 1,
+     "ref": "5"
+    },
+    {
+     "title": "षष्ठः प्रश्नः",
+     "files": [
+      "aranyakas/PareyuvaMsam.tex"
+     ],
+     "sect": 1,
+     "ref": "6"
+    },
+    {
+     "title": "सप्तमः प्रश्नः --- शीक्षावल्ली",
+     "files": [
+      "aranyakas/Taittiriyopanishat.tex"
+     ],
+     "sect": 1,
+     "ref": "7"
+    },
+    {
+     "title": "अष्टमः प्रश्नः --- ब्रह्मानन्दवल्ली",
+     "files": [
+      "aranyakas/Taittiriyopanishat.tex"
+     ],
+     "sect": 2,
+     "ref": "8"
+    },
+    {
+     "title": "नवमः प्रश्नः --- भृगुवल्ली",
+     "files": [
+      "aranyakas/Taittiriyopanishat.tex"
+     ],
+     "sect": 3,
+     "ref": "9"
+    },
+    {
+     "title": "दशमः प्रश्नः --- महानारायणोपनिषत्",
+     "files": [
+      "aranyakas/Mahanarayanopanishat.tex"
+     ],
+     "sect": 1,
+     "ref": "10"
+    }
+   ]
+  }
+ ]
+}

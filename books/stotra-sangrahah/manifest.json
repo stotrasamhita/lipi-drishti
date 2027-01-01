@@ -1,0 +1,11 @@
+{
+ "schema": "lipi-drishti/book@1",
+ "id": "stotra-sangrahah",
+ "title": "स्तोत्रमहोदधिः",
+ "kind": "spelling",
+ "lang": "sa",
+ "group": "stotrasamhita",
+ "review": "text.html",
+ "created": "2027-01-01T00:00:00+00:00",
+ "source": "https://github.com/stotrasamhita/stotra-sangrahah"
+}

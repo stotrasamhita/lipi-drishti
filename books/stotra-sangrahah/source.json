@@ -1,0 +1,146 @@
+{
+ "repo": "https://github.com/stotrasamhita/stotra-sangrahah",
+ "volumes": [
+  {
+   "name": "लघु स्तोत्राणि",
+   "sections": [
+    {
+     "title": "ध्यानम्",
+     "files": [
+      "stotras/dhyanam/*.tex"
+     ]
+    },
+    {
+     "title": "गणेशस्तोत्राणि",
+     "files": [
+      "stotras/ganesha/*.tex"
+     ]
+    },
+    {
+     "title": "वेङ्कटेशस्तोत्राणि",
+     "files": [
+      "stotras/venkatesha/*.tex"
+     ]
+    },
+    {
+     "title": "रामस्तोत्राणि",
+     "files": [
+      "stotras/rama/*.tex"
+     ]
+    },
+    {
+     "title": "हनुमत्-स्तोत्राणि",
+     "files": [
+      "stotras/hanuman/*.tex"
+     ]
+    },
+    {
+     "title": "कृष्णस्तोत्राणि",
+     "files": [
+      "stotras/krishna/*.tex"
+     ]
+    },
+    {
+     "title": "विष्णुस्तोत्राणि",
+     "files": [
+      "stotras/vishnu/*.tex"
+     ]
+    },
+    {
+     "title": "शिवस्तोत्राणि",
+     "files": [
+      "stotras/shiva/*.tex"
+     ]
+    },
+    {
+     "title": "गुरुस्तोत्राणि",
+     "files": [
+      "stotras/guru/*.tex"
+     ]
+    },
+    {
+     "title": "शक्तिस्तोत्राणि",
+     "files": [
+      "stotras/shakti/*.tex"
+     ]
+    },
+    {
+     "title": "लक्ष्मीस्तोत्राणि",
+     "files": [
+      "stotras/lakshmi/*.tex"
+     ]
+    },
+    {
+     "title": "सरस्वतीस्तोत्राणि",
+     "files": [
+      "stotras/saraswati/*.tex"
+     ]
+    },
+    {
+     "title": "सुब्रह्मण्यस्तोत्राणि",
+     "files": [
+      "stotras/subrahmanya/*.tex"
+     ]
+    },
+    {
+     "title": "शास्तृस्तोत्राणि",
+     "files": [
+      "stotras/shasta/*.tex"
+     ]
+    },
+    {
+     "title": "नवग्रहस्तोत्राणि",
+     "files": [
+      "stotras/navagraha/*.tex"
+     ]
+    },
+    {
+     "title": "नदीस्तोत्राणि",
+     "files": [
+      "stotras/nadi/*.tex"
+     ]
+    },
+    {
+     "title": "इतरस्तोत्राणि",
+     "files": [
+      "stotras/other/*.tex"
+     ]
+    },
+    {
+     "title": "पूर्तिः",
+     "files": [
+      "stotras/purti/*.tex"
+     ]
+    },
+    {
+     "title": "अध्यात्मरामायणस्तोत्राणि",
+     "files": [
+      "stotras/adhyatma-ramayana-stotras/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "शतनामस्तोत्राणि",
+   "sections": [
+    {
+     "title": "शतनामस्तोत्राणि",
+     "files": [
+      "stotras/shatanama/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "बृहत्-स्तोत्राणि",
+   "sections": [
+    {
+     "title": "बृहत्-स्तोत्राणि",
+     "files": [
+      "stotras/big/*.tex"
+     ]
+    }
+   ]
+  }
+ ]
+}

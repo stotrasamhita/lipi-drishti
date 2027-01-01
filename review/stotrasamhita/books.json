@@ -36,6 +36,48 @@
    "about": "The Vrata-rāja Ekādaśī chapters of puja-vidhanam. The OCR is poor: read each chapter against the mūlam. Round F1.",
    "source": "https://github.com/stotrasamhita/puja-vidhanam",
    "parked": true
+  },
+  {
+   "id": "stotra-sangrahah",
+   "title": "स्तोत्रमहोदधिः",
+   "about": "The stotras of stotra-sangrahah, every file. Verses taken from the full texts are corrected there.",
+   "source": "https://github.com/stotrasamhita/stotra-sangrahah"
+  },
+  {
+   "id": "namavali-manjari",
+   "title": "नामावलिमञ्जरी",
+   "about": "The name lists, one name to a line.",
+   "source": "https://github.com/stotrasamhita/namavali-manjari"
+  },
+  {
+   "id": "Taittiriya-Samhita",
+   "title": "तैत्तिरीयसंहिता",
+   "about": "By anuvāka and pañcāśat.",
+   "source": "https://github.com/stotrasamhita/vedamantra-book"
+  },
+  {
+   "id": "Taittiriya-Pada",
+   "title": "तैत्तिरीयसंहिता · पदपाठः",
+   "about": "The pada pāṭha, by the same numbers.",
+   "source": "https://github.com/stotrasamhita/vedamantra-book"
+  },
+  {
+   "id": "Taittiriya-Brahmana",
+   "title": "तैत्तिरीयब्राह्मणम्",
+   "about": "With the Kāṭhaka.",
+   "source": "https://github.com/stotrasamhita/vedamantra-book"
+  },
+  {
+   "id": "Taittiriya-Aranyaka",
+   "title": "तैत्तिरीयारण्यकम्",
+   "about": "With the Upaniṣads.",
+   "source": "https://github.com/stotrasamhita/vedamantra-book"
+  },
+  {
+   "id": "Taittiriya-Mantras",
+   "title": "मन्त्राः",
+   "about": "Rudram, sūktas and the mantras of the rites.",
+   "source": "https://github.com/stotrasamhita/vedamantra-book"
   }
  ]
 }

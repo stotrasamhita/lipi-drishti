@@ -1,0 +1,349 @@
+{
+ "repo": "https://github.com/stotrasamhita/vedamantra-book",
+ "form": "pada",
+ "volumes": [
+  {
+   "name": "काण्डम् १",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "1.1"
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "1.2"
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "1.3"
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "1.4"
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "1.5"
+    },
+    {
+     "title": "षष्ठः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "1.6"
+    },
+    {
+     "title": "सप्तमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "1.7"
+    },
+    {
+     "title": "अष्टमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "1.8"
+    }
+   ]
+  },
+  {
+   "name": "काण्डम् २",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "2.1"
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "2.2"
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "2.3"
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "2.4"
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "2.5"
+    },
+    {
+     "title": "षष्ठः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "2.6"
+    }
+   ]
+  },
+  {
+   "name": "काण्डम् ३",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "3.1"
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "3.2"
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "3.3"
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "3.4"
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "3.5"
+    }
+   ]
+  },
+  {
+   "name": "काण्डम् ४",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "4.1"
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "4.2"
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "4.3"
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "4.4"
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "4.5"
+    },
+    {
+     "title": "षष्ठः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "4.6"
+    },
+    {
+     "title": "सप्तमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "4.7"
+    }
+   ]
+  },
+  {
+   "name": "काण्डम् ५",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "5.1"
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "5.2"
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "5.3"
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "5.4"
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "5.5"
+    },
+    {
+     "title": "षष्ठः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "5.6"
+    },
+    {
+     "title": "सप्तमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "5.7"
+    }
+   ]
+  },
+  {
+   "name": "काण्डम् ६",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "6.1"
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "6.2"
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "6.3"
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "6.4"
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "6.5"
+    },
+    {
+     "title": "षष्ठः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "6.6"
+    }
+   ]
+  },
+  {
+   "name": "काण्डम् ७",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "7.1"
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "7.2"
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "7.3"
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "7.4"
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "kandas-pada/TaittiriyaSamhita-pada.tsv"
+     ],
+     "sect": "7.5"
+    }
+   ]
+  }
+ ]
+}

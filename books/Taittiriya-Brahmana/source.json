@@ -1,0 +1,225 @@
+{
+ "repo": "https://github.com/stotrasamhita/vedamantra-book",
+ "form": "veda",
+ "volumes": [
+  {
+   "name": "अष्टकम् १",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 1
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 2
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 3
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 4
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 5
+    },
+    {
+     "title": "षष्ठः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 6
+    },
+    {
+     "title": "सप्तमः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 7
+    },
+    {
+     "title": "अष्टमः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 8
+    }
+   ]
+  },
+  {
+   "name": "अष्टकम् २",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 9
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 10
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 11
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 12
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 13
+    },
+    {
+     "title": "षष्ठः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 14
+    },
+    {
+     "title": "सप्तमः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 15
+    },
+    {
+     "title": "अष्टमः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 16
+    }
+   ]
+  },
+  {
+   "name": "अष्टकम् ३",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 17
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 18
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 19
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 20
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 21
+    },
+    {
+     "title": "षष्ठः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 22
+    },
+    {
+     "title": "सप्तमः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 23
+    },
+    {
+     "title": "अष्टमः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 24
+    },
+    {
+     "title": "नवमः प्रश्नः",
+     "files": [
+      "ashtakas/TaittiriyaBrahmanam-Ashtakams.tex"
+     ],
+     "sect": 25
+    }
+   ]
+  },
+  {
+   "name": "काठकम्",
+   "sections": [
+    {
+     "title": "दशमः प्रश्नः",
+     "files": [
+      "aranyakas/Kathaka.tex"
+     ],
+     "sect": 1,
+     "ref": "3-10"
+    },
+    {
+     "title": "एकादशः प्रश्नः",
+     "files": [
+      "aranyakas/Kathaka.tex"
+     ],
+     "sect": 2,
+     "ref": "3-11"
+    },
+    {
+     "title": "द्वादशः प्रश्नः",
+     "files": [
+      "aranyakas/Kathaka.tex"
+     ],
+     "sect": 3,
+     "ref": "3-12"
+    }
+   ]
+  }
+ ]
+}

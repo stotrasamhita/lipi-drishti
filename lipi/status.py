@@ -6,11 +6,12 @@ It only reads: the decisions through the site's public address and public key (r
 """
 import argparse
 import datetime
+import json
 import re
 import sys
+import urllib.parse
+import urllib.request
 from pathlib import Path
-
-import requests
 
 from .book import read_json
 
@@ -28,11 +29,11 @@ def select(table, **params):
     url, key = site_config()
     out = []
     while True:
-        r = requests.get(f"{url}/rest/v1/{table}", params={**params, "offset": len(out), "limit": 1000},
-                         headers={"apikey": key}, timeout=60)
-        r.raise_for_status()
-        out += r.json()
-        if len(r.json()) < 1000:
+        q = urllib.parse.urlencode({**params, "offset": len(out), "limit": 1000})
+        with urllib.request.urlopen(urllib.request.Request(f"{url}/rest/v1/{table}?{q}", headers={"apikey": key, "User-Agent": "lipi-drishti"}), timeout=60) as r:
+            page = json.load(r)
+        out += page
+        if len(page) < 1000:
             return out
 
 
@@ -47,13 +48,17 @@ def text_book(root, dec):
             blocks[c["id"] + ".t"] = c["title"]
             blocks.update({f"{c['id']}.b{n}": b for n, b in enumerate(c["blocks"], 1)})
 
+    p = root / "applied.json"
+    applied = read_json(p) if p.exists() else {}
+    past = {k for k, d in dec.items() if d.get("at") and applied.get(k) == d["at"]}       # edits already in the text
+
     def is_open(f):
-        t = dec.get(f["key"], {})
+        t = {} if f["key"] in past else dec.get(f["key"], {})
         gone = f["old"] not in blocks.get(f["key"], "")
         fixed = t.get("kind") == "text" and t.get("status") == "fix" and t.get("new") is not None and f["old"] not in t["new"]
         return not gone and not fixed and f"{f['key']}.x{f['id']}" not in dec
 
-    edits = [(k, d) for k, d in dec.items() if d.get("kind") == "text"]
+    edits = [(k, d) for k, d in dec.items() if d.get("kind") == "text" and k not in past]
     return {"open": sum(map(is_open, flags)), "total": len(flags), "chapters": chapters,
             "read": len({d["chapter"] for d in dec.values() if d.get("kind") == "read"}),
             "waiting": sum(d["status"] == "fix" and d.get("new") not in (None, blocks.get(k)) for k, d in edits),

@@ -18,6 +18,10 @@
    "about": "a word the proofreader does not know; a proposal is given only where there is one"
   }
  ],
+ "lost": [
+  "G1-31 kathas/rishi-panchami/rishi-panchami-vrata-katha.tex:88 'तदा तया सखीसङ्घातं दृष्ट्वाऽवमानितम्\\nदृष्टव्रतप्रभावेन जाता द्विजकुलेऽमले'",
+  "G1-53 kathas/chaturthi/vrataratnakara/vinayaka-vrata-kalpa.tex:86 'कारयेत्ततः'"
+ ],
  "volumes": [
   {
    "vol": 1,

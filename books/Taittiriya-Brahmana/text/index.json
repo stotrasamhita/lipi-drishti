@@ -1,0 +1,29 @@
+{
+ "volumes": [
+  {
+   "vol": 1,
+   "name": "अष्टकम् १",
+   "chapters": 78,
+   "blocks": 515
+  },
+  {
+   "vol": 2,
+   "name": "अष्टकम् २",
+   "chapters": 96,
+   "blocks": 569
+  },
+  {
+   "vol": 3,
+   "name": "अष्टकम् ३",
+   "chapters": 116,
+   "blocks": 641
+  },
+  {
+   "vol": 4,
+   "name": "काठकम्",
+   "chapters": 30,
+   "blocks": 171
+  }
+ ],
+ "commit": "50d26cdfb7e4bed9286aa38c7389245fdb35c5f2"
+}

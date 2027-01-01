@@ -273,7 +273,7 @@ const BOOK = params.get('book') || 'deivattin-kural';
 const LANG = { 'sa-taml': 'Sanskrit, in Tamil script', ta: 'Tamil verse', sa: 'Sanskrit' };
 
 let api = null, user = null, bases = [], vols = [], volCache = {}, vol = null, chap = null, items = {}, editing = null;
-let man = {}, SA = false;                                             // the manifest; a Sanskrit book of StotraSamhita
+let man = {}, SA = false, applied = {};                                             // the manifest; a Sanskrit book of StotraSamhita
 let flagIdx = null, flagCache = {}, kindLabel = {}, fromFlag = null;   // machine notes (flags/<vol>.json)
 const SUB = 12;                                                       // chapters per sub-section in a long section
 
@@ -285,6 +285,11 @@ const textItems = () => Object.entries(items).filter(([k, d]) => d && d.kind ===
 const me = () => user ? user.name.toLowerCase() : '';
 const readKey = (cid, who) => `${cid}.read.${who}`;
 const readers = cid => Object.entries(items).filter(([k, d]) => d && d.kind === 'read' && d.chapter === cid).map(([, d]) => d.who || '?');
+
+// What only the typesetting needs is left out when a StotraSamhita text is read; the edit box has the line as it is.
+const tidy = s => !SA || s == null ? s : s.replace(/\\-/g, '').replace(/\\mbox\{\}/g, '\u200c').replace(/\\ip(?![a-zA-Z])%?/g, '')
+  .replace(/\{?\\anuvakamend\[\{?([^\]]*?)\}?\]\}?/g, ' [$1]').replace(/\\anuvakamend/g, '').replace(/\\\\/g, '').replace(/~/g, ' ');
+const inText = (key, d) => !!(d && d.at && applied[key] === d.at);     // applied.json: an edit that has gone into the text is history
 
 // ---------------------------------------------------------------- machine notes
 // A flag {id, key, kind, old, new, why}: old is text in block `key`. Its decision '<key>.x<id>' is
@@ -322,7 +327,7 @@ function flagsHTML(c, b) {
     const sv = f.new != null ? textbookVerse(f.new) : null;
     const sug = f.new == null || done ? '' : sv
       ? `<div class="sug"><pre lang="sa">${esc(sv)}</pre></div>`
-      : `<div class="sug">${f.old.length < 300 ? diffHTML(f.old, f.new) : esc(f.new)}</div>`;
+      : `<div class="sug">${f.old.length < 300 ? diffHTML(tidy(f.old), tidy(f.new)) : esc(tidy(f.new))}</div>`;
     const state = st === 'ok' ? (SA ? `kept by @${esc(d.who || '?')}` : `checked by @${esc(d.who || '?')}: not a mistake`) : st === 'used' ? `used by @${esc(d.who || '?')}` : st === 'fixed' ? 'fixed in the edit above' : '';
     const acts = SA && !done
       ? `${f.new != null ? '<button class="btn primary" data-do="flagtake">Accept</button><button class="btn" data-do="flaguse">Edit it</button>' : '<button class="btn" data-do="flagedit">Edit</button>'}
@@ -365,7 +370,7 @@ function blockHTML(src, html, label) {   // html: an already-marked-up rendering
   const f = src.match(/^\[\^(\d+)\]:\s*([\s\S]*)$/);
   if (f) return `<p class="fn"><b>${f[1]}</b>${html != null ? html : inline(f[2])}</p>`;
   if (src.trim() === '* * *') return '<p class="sep">* * *</p>';
-  return `<p class="txt">${html != null ? html : inline(src)}</p>`;
+  return `${SA && label ? `<div class="vlabel">${esc(label)}</div>` : ''}<p class="txt">${html != null ? html : inline(src)}</p>`;
 }
 function blockView(c, b) {
   const src = b === 't' ? c.title : c.blocks[b], key = keyOf(c, b), d = items[key];
@@ -379,8 +384,8 @@ function blockView(c, b) {
       <button class="btn" data-do="cancel">Cancel</button><span class="hint"><kbd>Ctrl</kbd>+<kbd>Enter</kbd> save · <kbd>Esc</kbd> cancel</span></div></div>`;
   } else {
     const shown = d && d.new != null && d.new !== src;
-    const inner = shown ? (b === 't' ? diffHTML(src, d.new) : diffHTML(src, d.new)) : null;
-    body = b === 't' ? `<h1 class="txt">${inner != null ? inner : esc(src)}</h1>` : blockHTML(src, inner, c.labels ? c.labels[b] : null);
+    const inner = shown ? diffHTML(tidy(src), tidy(d.new)) : null;
+    body = b === 't' ? `<h1 class="txt">${inner != null ? inner : esc(src)}</h1>` : blockHTML(tidy(src), inner, c.labels ? c.labels[b] : null);
     if (d) {
       const stale = d.old != null && d.old !== src;
       body += `<div class="by"><span>${d.status === 'doubt' ? 'flagged' : 'edited'} by @${esc(d.who || '?')}${d.whoAt ? ' · ' + esc(when(d.whoAt)) : ''}</span>
@@ -457,7 +462,7 @@ function renderList() {
   $('#drawcount').textContent = `${t.length}`;
   $('#edlist').innerHTML = t.length ? t.map(([k, d]) => `<a href="?book=${encodeURIComponent(BOOK)}&ch=${esc(d.chapter)}" data-key="${esc(k)}" class="${d.status}">
       <div class="m">${esc(d.chapter)} · ${d.block === 't' ? 'title' : 'block ' + esc(d.block)} · @${esc(d.who || '?')} ${esc(when(d.whoAt || d.at))}${d.note ? ' · “' + esc(d.note) + '”' : ''}</div>
-      <div class="d" lang="${SA ? 'sa' : 'ta'}">${d.new != null && d.new !== d.old ? diffHTML(d.old || '', d.new) : esc(d.old || '')}</div></a>`).join('')
+      <div class="d" lang="${SA ? 'sa' : 'ta'}">${d.new != null && d.new !== d.old ? diffHTML(tidy(d.old || ''), tidy(d.new)) : esc(tidy(d.old || ''))}</div></a>`).join('')
     : '<p class="empty">No edits yet.</p>';
 }
 
@@ -563,7 +568,7 @@ function renderQuestions() {
   const row = f => { const d = items[flagDecKey(f)];
     return `<a class="q" href="?book=${encodeURIComponent(BOOK)}&ch=${f.key.replace(/\.(t|b\d+)$/, '')}" data-q="${esc(f.id)}">
       <div class="m"><b>${esc(f.verse || '')}</b>${esc(f.in || '')} · ${esc(kindLabel[f.kind] || f.kind)}${d ? ` · ${d.status === 'used' ? 'accepted' : 'kept'} by @${esc(d.who || '?')}` : decided(f) ? ' · edited' : ''}</div>
-      <div class="d" lang="sa">${f.new != null ? diffHTML(f.old, f.new) : esc(f.old)}</div><div class="w">${esc(f.why)}</div></a>`; };
+      <div class="d" lang="sa">${f.new != null ? diffHTML(tidy(f.old), tidy(f.new)) : esc(tidy(f.old))}</div><div class="w">${esc(f.why)}</div></a>`; };
   const groups = l => vols.map(v => { const x = l.filter(f => +f.key.split('.')[0] === v.vol); return x.length ? `<h2 lang="sa">${esc(v.name || 'Volume ' + v.vol)}</h2>${x.map(row).join('')}` : ''; }).join('');
   $('#questions').innerHTML = `<h1>${open.length ? `${open.length} open question${open.length > 1 ? 's' : ''}` : 'No open questions'}</h1>
     <p class="intro">Choose one to see it under its verse and answer it there, or press <kbd>n</kbd> to take them in order.${shut.length ? ` ${shut.length} answered.` : ''}</p>
@@ -751,6 +756,7 @@ function onRow(row) {
   const mine = user && row.updated_by && row.updated_by.toLowerCase() === user.name.toLowerCase();
   if (mine) { if (items[row.key] && !row.deleted) { items[row.key].who = row.updated_by; items[row.key].whoAt = row.updated_at; } return; }
   const was = items[row.key];
+  if (inText(row.key, row.doc)) return;
   if (row.deleted) { if (!was) return; delete items[row.key]; }
   else items[row.key] = { ...row.doc, who: row.updated_by, whoAt: row.updated_at };
   const d = items[row.key] || was;
@@ -791,6 +797,8 @@ async function start() {
     document.documentElement.lang = 'sa';
     $('#home').hidden = $('#homesep').hidden = man.group !== 'stotrasamhita';
     $('#tospell').hidden = true; showProgress(false);
+    if (man.unlisted) document.head.insertAdjacentHTML('beforeend', '<meta name="robots" content="noindex">');
+    try { const r = await fetch(bases[0] + 'applied.json', { cache: 'no-store' }); if (r.ok) applied = await r.json(); } catch (e) {}
   }
   try {
     const r = await fetch(bases[0] + 'flags/index.json', { cache: 'no-store' });
@@ -801,7 +809,7 @@ async function start() {
   if (api) {
     try {
       const { rows } = await api.load(BOOK);
-      for (const r of rows) if (!r.deleted) items[r.key] = { ...r.doc, who: r.updated_by, whoAt: r.updated_at };
+      for (const r of rows) if (!r.deleted && !inText(r.key, r.doc)) items[r.key] = { ...r.doc, who: r.updated_by, whoAt: r.updated_at };
       api.subscribe(BOOK, onRow);
       showStore(true);
     } catch (e) { notice(`Could not read the edits (${e.message}). Reload the page to try again.`); }

@@ -1,0 +1,29 @@
+{
+ "volumes": [
+  {
+   "vol": 1,
+   "name": "सहस्रनामावल्यः",
+   "chapters": 8,
+   "blocks": 8068
+  },
+  {
+   "vol": 2,
+   "name": "त्रिशतीनामावल्यः",
+   "chapters": 3,
+   "blocks": 740
+  },
+  {
+   "vol": 3,
+   "name": "शतनामावल्यः",
+   "chapters": 45,
+   "blocks": 5029
+  },
+  {
+   "vol": 4,
+   "name": "लघु-नामावल्यः",
+   "chapters": 1,
+   "blocks": 28
+  }
+ ],
+ "commit": "29d2477d68e1637edc7b32b251451937f801c704"
+}

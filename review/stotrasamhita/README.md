@@ -12,66 +12,73 @@ StotraSamhita's own working rules for these reviews (what to ask, what not to as
 
 ## What a text is made of
 
-`books/<ID>/`, with `<ID>` the name of its repository where there is one:
+`books/<ID>/`:
 
 | file | made by | |
 |---|---|---|
-| `manifest.json` | by hand | title; `"kind": "spelling"`, `"lang": "sa"`, `"group": "stotrasamhita"`, `"review": "text.html"`; `"parked": true` for a text set aside |
-| `source.json` | by hand | the repository, and which TeX files make each volume and section |
-| `notes.tsv` | by hand or by a chat | questions by verse number |
-| `rounds/<ROUND>.json` | the proofreader | its round files (`{"round", "title", "rows": […]}`), by file and line |
-| `text/`, `flags/` | `python3 -m lipi.texbook build` | the text and the notes as the page reads them. Never edited by hand |
-| `decisions.json` | `lipi pull` | **the work** |
+| `manifest.json`, `source.json` | by hand | the title; the repository, and which files make each volume and section (`lipi/texbook.py` has the options) |
+| `notes/<topic>.tsv` (or `notes.tsv`) | a chat, or by hand | **the questions**. One file for each check, so that chats working side by side never touch each other's |
+| `rounds/<ROUND>.json` | the proofreader | its round files, by file and line |
+| `answers.tsv` | the daily workflow | **every question already answered**: kept, accepted or edited, by whom, when. Read it before asking |
+| `decisions.json` | the daily workflow | everything decided on the page |
+| `text/`, `flags/`, `applied.json` | the daily workflow | what the page reads |
 
-The page reads these files from this repository's `main`, so a push is all it takes to publish a question. `lipi publish` is not needed for
-these texts, and should not be used: the site would then show the uploaded copy and no longer `main`.
+Only the first three are written by people or chats. The workflow `texts` makes the rest: whenever a question is pushed to `main`, and once a day.
+`lipi publish` is not for these texts.
 
 ## To ask something
 
-1. Add a line to `notes.tsv`. The columns are separated by tabs: `verse  kind  old  new  why`.
-   - `verse`: the number in the TeX comment, `3-21-19`. Where numbers begin again in each volume, `6:12-78` (volume 6).
-   - `kind`: `question`, `sandhi`, `slip`, `meter` or `word`.
-   - `old`: words exactly as they stand in the verse, occurring there once; `\n` where they run over a line.
+1. Read `answers.tsv`, and the open questions (`notes*`, `flags/`). Ask nothing twice. A question whose answer was **Keep** is dropped by the build if it is asked again.
+2. Write `books/<ID>/notes/<topic>.tsv`. The first line is the heading `verse  kind  old  new  why`; the columns are separated by tabs.
+   - `verse`: the number in the TeX comment, `3-21-19` or `1.1.3.2`. Where numbers begin again in each volume, `6:12-78` (volume 6).
+     Where verses have no number, the file: `stotras/rama/NamaRamayanam.tex`; `old` must then stand in one place in it.
+   - `kind`: `question`, `sandhi`, `slip`, `meter`, `svara`, `pada` or `word`.
+   - `old`: words exactly as they stand in the verse, occurring there once; `\n` where they run over a line. `\-` may be left out.
    - `new`: the proposal; empty when there is none.
    - `why`: one plain sentence in English, with the evidence.
-
-   Many rows from the proofreader (`proof.py round`) go in as `rounds/<ROUND>.json` instead. Never renumber a published round.
-2. Build, from the branch of the text that is being reviewed:
+3. Check that every question finds its place. Nothing is written by this:
 
    ```bash
-   python3 -m lipi.texbook build books/<ID> --repo <clone of the text> --commit $(git -C <clone of the text> rev-parse HEAD)
+   python3 -m lipi.texbook check books/<ID> --repo <clone of the text>
    ```
 
-   It lists each note it found no place for: a typing slip in `old`, or a place already corrected. None should be left unexplained.
-3. Commit `books/<ID>/` and push to `main`. The page shows it within about five minutes.
+4. Commit that one file and push it to `main`. The workflow does the rest; the page shows the questions some minutes later.
 
-A note keeps its id while its verse, kind, `old` and `new` stay the same, so a decision survives a new build.
-Keys go by position (`<volume>.<section>.<chapter>.b<N>`): **take the decisions home before adding or removing a verse**, or changing the files in `source.json`.
+A note keeps its id while its verse, kind, `old` and `new` stay the same. Leave answered lines in the file.
 
-## To take the decisions home
+## To take the corrections into the text
 
-```bash
-lipi pull books/<ID>
-```
+They go by themselves, once a day: the workflow `Apply corrections` in the text's own repository runs `itihaasa-styles/apply_corrections.py`,
+writes the edits, makes the files that depend on them, and pushes. "Run workflow" on its page does it at once. By hand, in a clone of the text:
 
 ```bash
-python3 -m lipi.texbook apply books/<ID> --repo <clone of the text>
+python3 ../itihaasa-styles/apply_corrections.py
 ```
 
-`lipi pull` only reads; it needs `LIPI_SUPABASE_URL` and, as `LIPI_SUPABASE_ANON_KEY`, the public key, both in `review/config.js`. `apply` shows every change;
-add `--write` to make them. It changes only the line an edit came from. An edit whose verse has changed since is listed as BY HAND and left alone.
-Edits marked doubtful are never applied. Then commit in the text's own repository, build again here, and push both.
+It shows every change; `--write` makes them. What it will not do by itself, it lists:
+- **BY HAND**: the line has changed since; the edit changes TeX commands or the number of lines; the file is made by a script; or the verse is copied from
+  a full text, and must be corrected on that text's page.
+- **WAITS FOR THE EDITOR**: another reviewer's edit. It goes in when the editor saves it too.
 
-**Keep** means the text is right as it stands: do not ask it again. Leave the line in `notes.tsv`, so the answer stays with the question.
+Edits marked doubtful are never applied. An edit that has gone in is noted in `applied.json` and is not looked at again, whatever becomes of the line later.
+
+Keys go by position (`<volume>.<section>.<chapter>.b<N>`). A chapter keeps its number when files are added. When verses are added within a chapter, an edit
+is still found by its words; an answer of **Keep** on a later verse of that chapter stays in `answers.tsv`.
+Do not reorder volumes or sections in `source.json`: add new ones at the end.
 
 ## A new text
 
-1. Write `manifest.json` and `source.json` (copy those of a text like it), build, and add it to `books.json` in this folder.
+1. Write `manifest.json` and `source.json` (copy those of a text like it), run `check`, add it to `books.json` in this folder, and push.
+   First look whether its files are already in another book: a file belongs to one book only.
 2. Give it a row in the shared table, once; until then the page can be read but not decided on. The editor runs this in the Supabase SQL editor:
 
    ```sql
    insert into books (id, title) values ('<ID>', '<title>') on conflict (id) do nothing;
    ```
+3. Put `.github/workflows/apply-corrections.yml` into its repository (copy it from `namavali-manjari`; `after:` names the scripts to run on a changed text,
+   as in `vedamantra-book`).
+
+The Taittirīya books are `"unlisted": true`: search engines are asked to pass them over. Do not link to them from other sites.
 
 ## Where things stand
 

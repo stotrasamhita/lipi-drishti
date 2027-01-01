@@ -1,0 +1,280 @@
+{
+ "repo": "https://github.com/stotrasamhita/vedamantra-book",
+ "volumes": [
+  {
+   "name": "मन्त्राः",
+   "sections": [
+    {
+     "title": "लघुन्यासः",
+     "files": [
+      "mantras/LaghuNyasah.tex"
+     ]
+    },
+    {
+     "title": "रुद्रप्रश्नः",
+     "files": [
+      "mantras/RudraPrashnah.tex"
+     ]
+    },
+    {
+     "title": "चमकप्रश्नः",
+     "files": [
+      "mantras/ChamakaPrashnah.tex"
+     ]
+    },
+    {
+     "title": "पुरुषसूक्तम्",
+     "files": [
+      "mantras/PurushaSuktam.tex"
+     ]
+    },
+    {
+     "title": "नारायणसूक्तम्",
+     "files": [
+      "mantras/NarayanaSuktam.tex"
+     ]
+    },
+    {
+     "title": "विष्णुसूक्तम्",
+     "files": [
+      "mantras/VishnuSuktam.tex"
+     ]
+    },
+    {
+     "title": "भूसूक्तम्",
+     "files": [
+      "mantras/BhuSuktam.tex"
+     ]
+    },
+    {
+     "title": "दुर्गा सूक्तम्",
+     "files": [
+      "mantras/DurgaSuktam.tex"
+     ]
+    },
+    {
+     "title": "श्रीसूक्तम्",
+     "files": [
+      "mantras/ShriSuktam.tex"
+     ]
+    },
+    {
+     "title": "मेधासूक्तम्",
+     "files": [
+      "mantras/MedhaSuktam.tex"
+     ]
+    },
+    {
+     "title": "रुद्रसूक्तम्",
+     "files": [
+      "mantras/RudraSuktam.tex"
+     ]
+    },
+    {
+     "title": "वरुणसूक्तम्",
+     "files": [
+      "mantras/VarunaSuktam.tex"
+     ]
+    },
+    {
+     "title": "ब्रह्मसूक्तम्",
+     "files": [
+      "mantras/BrahmaSuktam.tex"
+     ]
+    },
+    {
+     "title": "भाग्यसूक्तम्",
+     "files": [
+      "mantras/BhagyaSuktam.tex"
+     ]
+    },
+    {
+     "title": "पवमानसूक्तम्",
+     "files": [
+      "mantras/PavamanaSuktam.tex"
+     ]
+    },
+    {
+     "title": "आयुष्यसूक्तम्",
+     "files": [
+      "mantras/AyushyaSuktam.tex"
+     ]
+    },
+    {
+     "title": "नवग्रहसूक्तम्",
+     "files": [
+      "mantras/NavagrahaSuktam.tex"
+     ]
+    },
+    {
+     "title": "नक्षत्रसूक्तम्",
+     "files": [
+      "mantras/NakshatraSuktam.tex"
+     ]
+    },
+    {
+     "title": "गणपत्यथर्वशीर्षोपनिषत्",
+     "files": [
+      "mantras/Ganapatyatharvashirsham.tex"
+     ]
+    },
+    {
+     "title": "मृत्युञ्जयहोम-मन्त्राः",
+     "files": [
+      "mantras/MrtyunjayaJapaMantrah.tex"
+     ]
+    },
+    {
+     "title": "महान्यासः",
+     "files": [
+      "mantras/MahaNyasah.tex"
+     ]
+    },
+    {
+     "title": "रुद्रपदपाठः",
+     "files": [
+      "mantras/RudraPadaPatha.tex"
+     ]
+    },
+    {
+     "title": "मन्त्रपुष्पम्",
+     "files": [
+      "mantras/MantraPushpam.tex"
+     ]
+    },
+    {
+     "title": "दशशान्तयः",
+     "files": [
+      "mantras/DashaShantayah.tex"
+     ]
+    },
+    {
+     "title": "अभिश्रवण-मन्त्राः",
+     "files": [
+      "mantras/AbhishravanaMantrah.tex"
+     ]
+    },
+    {
+     "title": "अघमर्षणसूक्तम्",
+     "files": [
+      "mantras/AghamarshanaSuktam.tex"
+     ]
+    },
+    {
+     "title": "आशीर्वाद-मन्त्राः",
+     "files": [
+      "mantras/AshirvadaMantrah.tex"
+     ]
+    },
+    {
+     "title": "औपासनम्",
+     "files": [
+      "mantras/Aupasanam.tex"
+     ]
+    },
+    {
+     "title": "ब्रह्मयज्ञः",
+     "files": [
+      "mantras/Brahmayajna.tex"
+     ]
+    },
+    {
+     "title": "घोष-शान्तिः",
+     "files": [
+      "mantras/GhoshaShanti.tex"
+     ]
+    },
+    {
+     "title": "जयादि-होमः",
+     "files": [
+      "mantras/JayadiHomah.tex"
+     ]
+    },
+    {
+     "title": "क्रिमि-नाशन-मन्त्राः",
+     "files": [
+      "mantras/KriminashanaMantrah.tex"
+     ]
+    },
+    {
+     "title": "कूष्माण्ड-होम-मन्त्राः",
+     "files": [
+      "mantras/KushmandaHomaMantrah.tex"
+     ]
+    },
+    {
+     "title": "मृत्युञ्जयहोम-मन्त्राः",
+     "files": [
+      "mantras/MrtyunjayaHomaMantrah.tex"
+     ]
+    },
+    {
+     "title": "प्रतिसर-बन्धन-मन्त्राः",
+     "files": [
+      "mantras/PratisaraBandhanaMantrah.tex"
+     ]
+    },
+    {
+     "title": "समिदाधानम्",
+     "files": [
+      "mantras/Samidadhanam.tex"
+     ]
+    },
+    {
+     "title": "प्रातः सन्ध्यावन्दनम् प्राशनम्",
+     "files": [
+      "mantras/SandhyavandanaMantrah.tex"
+     ]
+    },
+    {
+     "title": "सन्ध्यावन्दनम्",
+     "files": [
+      "mantras/SandhyavandanaPrayoga.tex"
+     ]
+    },
+    {
+     "title": "प्रातः सन्ध्यावन्दनम्",
+     "files": [
+      "mantras/Sandhyavandanam.tex"
+     ]
+    },
+    {
+     "title": "सन्ध्योपासन-मन्त्राः",
+     "files": [
+      "mantras/SandhyopasthanaMantrah.tex"
+     ]
+    },
+    {
+     "title": "शान्ति-पञ्चकम्",
+     "files": [
+      "mantras/ShantiPanchakam.tex"
+     ]
+    },
+    {
+     "title": "त्रिसुपर्णमन्त्राः",
+     "files": [
+      "mantras/TrisuparnaMantrah.tex"
+     ]
+    },
+    {
+     "title": "उदकशान्ति-मन्त्राः",
+     "files": [
+      "mantras/UdakaShanti.tex"
+     ]
+    },
+    {
+     "title": "वैश्वदेवमन्त्राः",
+     "files": [
+      "mantras/VaishvadevaMantrah.tex"
+     ]
+    },
+    {
+     "title": "यजुर्वेद-उपाकर्म",
+     "files": [
+      "mantras/YajurUpakarma.tex"
+     ]
+    }
+   ]
+  }
+ ]
+}

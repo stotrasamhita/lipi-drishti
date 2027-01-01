@@ -1,0 +1,11 @@
+{
+ "volumes": [
+  {
+   "vol": 1,
+   "name": "तैत्तिरीयारण्यकम्",
+   "chapters": 249,
+   "blocks": 707
+  }
+ ],
+ "commit": "50d26cdfb7e4bed9286aa38c7389245fdb35c5f2"
+}

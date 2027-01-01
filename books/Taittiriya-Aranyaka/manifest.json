@@ -1,0 +1,12 @@
+{
+ "schema": "lipi-drishti/book@1",
+ "id": "Taittiriya-Aranyaka",
+ "title": "तैत्तिरीयारण्यकम्",
+ "kind": "spelling",
+ "lang": "sa",
+ "group": "stotrasamhita",
+ "review": "text.html",
+ "created": "2027-01-01T00:00:00+00:00",
+ "source": "https://github.com/stotrasamhita/vedamantra-book",
+ "unlisted": true
+}

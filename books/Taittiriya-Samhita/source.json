@@ -1,0 +1,349 @@
+{
+ "repo": "https://github.com/stotrasamhita/vedamantra-book",
+ "form": "veda",
+ "volumes": [
+  {
+   "name": "काण्डम् १",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 1
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 2
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 3
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 4
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 5
+    },
+    {
+     "title": "षष्ठः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 6
+    },
+    {
+     "title": "सप्तमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 7
+    },
+    {
+     "title": "अष्टमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 8
+    }
+   ]
+  },
+  {
+   "name": "काण्डम् २",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 9
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 10
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 11
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 12
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 13
+    },
+    {
+     "title": "षष्ठः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 14
+    }
+   ]
+  },
+  {
+   "name": "काण्डम् ३",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 15
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 16
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 17
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 18
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 19
+    }
+   ]
+  },
+  {
+   "name": "काण्डम् ४",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 20
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 21
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 22
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 23
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 24
+    },
+    {
+     "title": "षष्ठः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 25
+    },
+    {
+     "title": "सप्तमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 26
+    }
+   ]
+  },
+  {
+   "name": "काण्डम् ५",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 27
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 28
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 29
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 30
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 31
+    },
+    {
+     "title": "षष्ठः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 32
+    },
+    {
+     "title": "सप्तमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 33
+    }
+   ]
+  },
+  {
+   "name": "काण्डम् ६",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 34
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 35
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 36
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 37
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 38
+    },
+    {
+     "title": "षष्ठः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 39
+    }
+   ]
+  },
+  {
+   "name": "काण्डम् ७",
+   "sections": [
+    {
+     "title": "प्रथमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 40
+    },
+    {
+     "title": "द्वितीयः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 41
+    },
+    {
+     "title": "तृतीयः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 42
+    },
+    {
+     "title": "चतुर्थः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 43
+    },
+    {
+     "title": "पञ्चमः प्रश्नः",
+     "files": [
+      "kandas/TaittiriyaSamhita-Kandas.R0.tex"
+     ],
+     "sect": 44
+    }
+   ]
+  }
+ ]
+}

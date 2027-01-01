@@ -1,0 +1,53 @@
+{
+ "repo": "https://github.com/stotrasamhita/namavali-manjari",
+ "form": "names",
+ "by_hand": [
+  "1000/Ganga_1000.tex"
+ ],
+ "volumes": [
+  {
+   "name": "सहस्रनामावल्यः",
+   "sections": [
+    {
+     "title": "सहस्रनामावल्यः",
+     "files": [
+      "1000/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "त्रिशतीनामावल्यः",
+   "sections": [
+    {
+     "title": "त्रिशतीनामावल्यः",
+     "files": [
+      "300/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "शतनामावल्यः",
+   "sections": [
+    {
+     "title": "शतनामावल्यः",
+     "files": [
+      "100/*.tex"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "लघु-नामावल्यः",
+   "sections": [
+    {
+     "title": "लघु-नामावल्यः",
+     "files": [
+      "small/*.tex"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -21,8 +21,10 @@ Read README.md, docs/FORMATS.md, docs/SUSPECTS.md and docs/PLAN.md before changi
 - The shared store (docs/COLLABORATE.md) is the reviewers' work: `lipi pull` before changing decisions.json
   for a published book; never bulk-write the shared table without the editor's OK.
 - Never send the editor's email address anywhere.
-- Proofreading questions on a StotraSamhita text go on its page on the site (`review/stotrasamhita/README.md`), never on
-  a page made in a chat.
+- Proofreading questions on a StotraSamhita text go on its page on the site (`review/stotrasamhita/README.md`), never on a page made in a
+  chat: one file, `books/<ID>/notes/<topic>.tsv`. Read `answers.tsv` there first. A chat whose editor has said so may push that file to
+  `main` without asking; the workflow `texts` builds the rest and is the only thing that writes those books' `text/`, `flags/`, `answers.tsv`,
+  `applied.json` and `decisions.json`.
 - **No machine paths.** Nothing may depend on where a checkout sits on a machine: find files from the
   repository (`proofreader.index.tool_dir/repo_dir/root_dir`), `PROOF_ROOT`, or a command-line option.
   No absolute or home-directory path, and no `../` sibling path, in any README or doc.

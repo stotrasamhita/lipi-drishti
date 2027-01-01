@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
 <title>StotraSamhita texts · lipi-dṛṣṭi</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -89,7 +90,8 @@ async function fill(b, li, api) {
   const idx = await get(`${RAW}${b.id}/flags/index.json`);
   const flags = (await Promise.all(idx.volumes.filter(v => v.flags).map(v => get(`${RAW}${b.id}/flags/${v.vol}.json`)))).flatMap(d => d.flags);
   const rows = api ? (await api.load(b.id)).rows : [], dec = {};
-  rows.forEach(r => { if (!r.deleted) dec[r.key] = r.doc; });
+  const past = await get(`${RAW}${b.id}/applied.json`).catch(() => ({}));          // edits that have gone into the text
+  rows.forEach(r => { if (!r.deleted && !(r.doc.at && past[r.key] === r.doc.at)) dec[r.key] = r.doc; });
   // open: no decision on the note, and no edit that has already taken its words out (as text.html has it)
   const open = flags.filter(f => { const t = dec[f.key]; return !dec[`${f.key}.x${f.id}`] && !(t && t.kind === 'text' && t.status === 'fix' && t.new != null && !t.new.includes(f.old)); }).length;
   const all = Object.values(dec), edits = all.filter(d => d.kind === 'text' && d.status === 'fix').length, doubts = all.filter(d => d.kind === 'text' && d.status === 'doubt').length;

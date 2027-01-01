@@ -1,0 +1,23 @@
+{
+ "volumes": [
+  {
+   "vol": 1,
+   "name": "लघु स्तोत्राणि",
+   "chapters": 279,
+   "blocks": 4598
+  },
+  {
+   "vol": 2,
+   "name": "शतनामस्तोत्राणि",
+   "chapters": 35,
+   "blocks": 903
+  },
+  {
+   "vol": 3,
+   "name": "बृहत्-स्तोत्राणि",
+   "chapters": 16,
+   "blocks": 2406
+  }
+ ],
+ "commit": "712de6377cc6c765652015affe8fcc97e44b973d"
+}
