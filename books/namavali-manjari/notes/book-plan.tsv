@@ -1,0 +1,13 @@
+#title: Which files go into the book, and with which stotra
+#about: Questions from the Step 1 inventory of the book (namavali-manjari CLAUDE.md, "Open questions"), put to the editor on 2026-10-22 and not yet answered. They are about the plan of the book, not its spelling, so each stands on the first name of its file (the second, where the first already carries another question). Keep = leave it as it is now; Flag with a note = anything else. Two more questions have no file to stand on and stay in the notes: whether the 12 short nāma-stotras get nāmāvalīs, and the order of the deities.
+verse	kind	old	new	why
+100/Durga_108.tex	question	सत्यै		Not in the book now: should it come in? It is also a different recension from the Durgā stotram (81.5% of names found): follow the nāmāvalī or the stotram?
+100/Ganesha_108.tex	question	गजाननाय		Not in the book now (Gaṇapati-2, no stotram yet): should it come in?
+100/Ganga_108_2.tex	question	विष्णु-पादाब्ज-सम्भूतायै		Not in the book now (Gaṅgā-2, used by puja-vidhanam; no stotram yet): should it come in?
+100/Kamakshi_108.tex	question	कालकण्ठ्यै		Not in the book now (used by puja-vidhanam; no stotram yet): should it come in?
+100/Kaveri_108.tex	question	अर्कपुष्कर-सेवितायै		Not in the book now (used by puja-vidhanam; no stotram yet): should it come in?
+100/Vyasa_108.tex	question	ॐ नारायणपराय		Not in the book now (used by puja-vidhanam): should it come in?
+300/Rudra_300.tex	question	हिर॑ण्यबाहवे॒		Not in the book now: should it come in, and is the Rudra-praśna of vedamantra-book its stotra, to be printed with it?
+300/Rudra_300_compact.tex	question	हिर॑ण्यबाहवे॒		Not in the book now (the compact layout of the Rudra Triśatī, used by puja-vidhanam): should it come in as well, or only one of the two?
+small/SundaraHanuman_27.tex	question	ॐ अञ्जनासूनवे		Not in the book now (27 names, titled हनुमदष्टोत्तरशतनामावलिः): should it come in, and under which title?
+100/LakshmiNrisimha_108.tex	question	हिरण्यक-निषूदनाय		This list matches the Nṛsiṃha aṣṭottaraśatanāma stotram only in part (55%, out of order): print it with that stotram, or with none?
