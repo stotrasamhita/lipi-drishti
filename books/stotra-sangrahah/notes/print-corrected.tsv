@@ -1,0 +1,7 @@
+#title: Places where the print was corrected: is that right?
+#about: Four places in the two Sūrya stotras from the Bṛhat-stotra-ratnākara, vol. 2, where the text already differs from the print. Keep means the correction stands; to go back to the print, Edit it.
+verse	kind	old	new	why
+stotras/navagraha/YudhishthiraKrtaSuryaStuti.tex	question	महाघनाः		The print has महाधनाः; Mahābhārata 3.3.39 (Kumbhakonam) has महाघनाः, “great clouds”.
+stotras/navagraha/YudhishthiraKrtaSuryaStuti.tex	question	दातुमभितः		The print has दातुममितः; Mahābhārata 3.3.48 has अभितः.
+stotras/navagraha/YudhishthiraKrtaSuryaStuti.tex	question	क्षुभया सहिता		The print has सहितो; Mahābhārata 3.3.50 has सहिता, which agrees with मैत्री.
+stotras/navagraha/SuryaStotram(Saptashvam).tex	question	सप्तकोटिषु		The print has सप्तकोटिसु, which is only a wrong sibilant.

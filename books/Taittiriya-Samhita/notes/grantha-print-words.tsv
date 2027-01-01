@@ -1,0 +1,15 @@
+#title: Grantha print: words more or fewer
+#about: Places where the printed Grantha book has a word more, a word fewer, or another word. Many are in the lines of opening words at the end of an anuvāka. Found by machine reading and comparison; they may be differences between editions rather than slips, so please decide from the print.
+verse	kind	old	new	why
+1.4	question	सु॒शर्मा॒ विश्वे᳚भ्यस्त्वा	सु॒शर्मा॑ऽसि॒ विश्वे᳚भ्यस्त्वा	The print has सु॒शर्मा॑ऽसि॒. Two separate readings of the print agree. Printed book, Saṃhitā 1.4, PDF page 17, line 15.
+1.4	question	त्रीन्दे॒वाय॑		The print seems to read वा॒मं त्रीणि॑ दे॒…; the end of the word was not read for certain. Please look. Printed book, Saṃhitā 1.4, PDF page 17, line 14.
+2.4	question	शर्मण्या॒स्त्वष्टा॑	शर्मण्याः॒ सर्वा॑णि॒ त्वष्टा॑	The print has शर्मण्याः॒ सर्वा॑णि॒ त्वष्टा॑. Printed book, Saṃhitā 2.4, PDF page 18, line 11.
+4.2	question	हिꣳसीद्ध्रु॒वा\-ऽस्या॑दि॒त्यङ्गर्भ॒मिन्द्रा᳚ग्नी	हिꣳसीद॒भ्य॑स्थाद्ध्रु॒वा\-ऽस्या॑दि॒त्यङ्गर्भ॒मिन्द्रा᳚ग्नी	The print has हिꣳसीद॒भ्य॑स्थाद्ध्रु॒वाऽस्या॑दि॒त्यङ्गर्भ॒मिन्द्रा᳚ग्नी. Printed book, Saṃhitā 4.2, PDF page 19, line 2.
+4.7	question	चा॒ग्निश्चा॒\-ऽꣳ॒शुश्चे॒ध्मश्चा॒ग्निश्च॒	चा॒ग्निश्चा॒\-ऽꣳ॒शुश्चे॒ध्मश्चा॒ग्निश्च॑ घ॒र्मो	The print has चा॒ग्निश्चा॒ऽꣳ॒शुश्चे॒ध्मश्चा॒ग्निश्च॑ घ॒र्मो. Printed book, Saṃhitā 4.7, PDF page 13, line 17.
+4.7	question	नो॒ग्निं	नो अ॒ग्निं	The print has नो अ॒ग्निं. Two separate readings of the print agree. Printed book, Saṃhitā 4.7, PDF page 13, line 17.
+4.7	question	स॑ङ्ग्रा॒मꣳ	स॑ङ्ग्रा॒ममिन्द्र॒ꣳ॒	The print has स॑ङ्ग्रा॒ममिन्द्र॒ꣳ॒. Printed book, Saṃhitā 4.7, PDF page 13, line 10.
+5.2	question	श्रवो॒	श्रवो॒ वयो॒	The print has श्रवो॒ वयो॒. Printed book, Saṃhitā 5.2, PDF page 24, line 18.
+kandas/TaittiriyaSamhita-Kandas.R0.tex	question	वि॒द्वान्ध्या॑ये॒ द्यं	वि॒द्वान्ध्या॑येद्भवति॒ यं	The print has वि॒द्वान्ध्या॑येद्भवति॒ यं. Two separate readings of the print agree. Printed book, Saṃhitā 1.7, PDF page 3, line 18.
+kandas/TaittiriyaSamhita-Kandas.R0.tex	question	एका॑\-दश॒	एका॑\-दश प्रा॒तः	The print has एका॑दश प्रा॒तः. Printed book, Saṃhitā 5.6, PDF page 20, line 12.
+kandas/TaittiriyaSamhita-Kandas.R0.tex	question	वि॒द्यु॒थ्सनि॑र्द्यु॒त्वैका॒न्नत्रि॒ꣳ॒शच्च॑	वि॒द्यु॒थ्सनि॑र्द्यु॒ते त्वैका॒न्नत्रि॒ꣳ॒शच्च॑	The print has वि॒द्यु॒थ्सनि॑र्द्यु॒ते त्वैका॒न्नत्रि॒ꣳ॒शच्च॑. Two separate readings of the print agree. Printed book, Saṃhitā 4.4, PDF page 9, line 11.
+kandas/TaittiriyaSamhita-Kandas.R0.tex	question	उ॒प॒या॒मगृ॑हीतो॒ द्वाविꣳ॑शतिः	उ॒प॒या॒मगृ॑हीतो॒ऽसीन्द्रा॑य॒ द्वाविꣳ॑शतिः	The print has उ॒प॒या॒मगृ॑हीतो॒ऽसीन्द्रा॑य॒. Two separate readings of the print agree. Printed book, Saṃhitā 1.4, PDF page 5, line 11.

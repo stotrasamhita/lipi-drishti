@@ -1,0 +1,15 @@
+#title: Grantha print: svaras
+#about: Places where the svara in the printed Grantha book differs and fits the accent of the word better. Found by reading the print by machine, several times over, and comparing; each was then looked at in the scan. Most should be real, but small marks can be misread: look at the print where in doubt.
+verse	kind	old	new	why
+2.6.7.3	svara	सवा॒तरौ॒	स॒वातरौ॒	The print has स॒वातरौ॒. Printed book, Brāhmaṇa 2.6, PDF page 13, line 15.
+3.8.20.2	svara	एक॑वि॒ꣳ॒शः	ए॑कवि॒ꣳ॒शः	The print has ए॑कवि॒ꣳ॒शः. The same phrase is written so in 5 other places of the text. Printed book, Brāhmaṇa 3.8, PDF page 32, line 9.
+3.9.16.4	svara	इत्या॑हा॒भि॑जित्या	इत्या॑हा॒भिजि॑त्या	The print has इत्या॑हा॒भिजि॑त्या. Printed book, Brāhmaṇa 3.9, PDF page 25, line 3.
+3.10.8.10	svara	पु॒नराकू॑त॒मागा᳚त्	पुन॒राकू॑त॒मागा᳚त्	The print has पुन॒राकू॑त॒मागा᳚त्. The same phrase is written so in 1 other place of the text. Printed book, Kāṭhaka 1, PDF page 8, line 16.
+3.10.9.12	svara	वेद॑	वे॑द	The print has वे॑द. Printed book, Kāṭhaka 1, PDF page 12, line 7.
+3.10.11.2	svara	है॒वैत॒मग्निꣳ	है॒वैतम॒ग्निꣳ	The print has है॒वैतम॒ग्निꣳ. The same phrase is written so in 1 other place of the text. Printed book, Kāṭhaka 1, PDF page 16, line 19.
+3.11.6.1	svara	आ॒दि॒त्यास्त॒दङ्गि॑रसश्चिन्वन्तु	आ॒दि॒त्यास्तदङ्गि॑रसश्चिन्वन्तु	The print has आ॒दि॒त्यास्तदङ्गि॑रसश्चिन्वन्तु. The same phrase is written so in 1 other place of the text. Printed book, Kāṭhaka 2, PDF page 11, line 17.
+3.11.6.1	svara	भूया॑ꣴश्चास्यग्ने	भूयाꣴ॑श्चास्यग्ने	The print has भूयाꣴ॑श्चास्यग्ने. The same phrase is written so in 2 other places of the text. Printed book, Kāṭhaka 2, PDF page 11, line 19.
+3.12.4.1	svara	तमिष्टिभि॒\-रन्वै᳚च्छत्	तमिष्टि॑भि॒\-रन्वै᳚च्छत्	The print has तमिष्टि॑भि॒रन्वै᳚च्छत्. The same phrase is written so in 7 other places of the text. Printed book, Kāṭhaka 3, PDF page 8, line 19.
+3.12.4.6	svara	प्र॒जाप॑त॒ये	प्र॒जाप॑तये॒	The print has प्र॒जाप॑तये॒. The same phrase is written so in 16 other places of the text. Printed book, Kāṭhaka 3, PDF page 12, line 2.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	svara	सा॒ङ्ग्रह॒ण्या	सा॒ङ्ग्र॒ह॒ण्या	The print has सा॒ङ्ग्र॒ह॒ण्या. The same phrase is written so in 3 other places of the text. Printed book, Brāhmaṇa 3.8, PDF page 37, line 16.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	svara	विष्णु॑स्त्रिकपा॒लमहि॒र्भूमि॑कपालम॒श्विनौ᳚	विष्णु॑स्त्रिकपाल॒महि॒र्भूमि॑कपालम॒श्विनौ᳚	The print has विष्णु॑स्त्रिकपाल॒महि॒र्भूमि॑कपालम॒श्विनौ᳚. Printed book, Brāhmaṇa 3.1, PDF page 25, line 12.

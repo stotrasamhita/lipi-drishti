@@ -1,0 +1,59 @@
+#title: Accent differs at the end of the word, or accented against unaccented
+#about: The word decodes to a different accent from most of its other places, at the last syllable or as a whole (accented here, unaccented elsewhere). Found by comparing every word of the Brāhmaṇa and Saṃhitā. Verbs, vocatives and words alike in letters explain most. Low priority.
+verse	kind	old	new	why
+1.2.1.27	svara	अग्नयः		Elsewhere अ॒ग्नयः॑ (2 of 5 places, 2 in the Saṃhitā). Probably right; no proposal.
+1.2.5.4	svara	द्वौ॑		Elsewhere द्वौ (18 of 20 places, 17 in the Saṃhitā). Probably right; no proposal.
+1.2.6.7	svara	श्री॑णाति		Elsewhere श्री॒णाति॑ (2 of 5 places, 4 in the Saṃhitā). Probably right; no proposal.
+1.4.8.6	svara	पु॑नन्तु		Elsewhere पु॒नन्तु॑ (8 of 11 places, 1 in the Saṃhitā). Probably right; no proposal.
+1.5.8.2	svara	युजा᳚		Elsewhere यु॒जा (3 of 4 places, 2 in the Saṃhitā). Probably right; no proposal.
+1.5.8.3	svara	सौ॒म्यः॑		Elsewhere सौ॒म्यः (3 of 5 places, 2 in the Saṃhitā). Probably right; no proposal.
+1.6.3.5	svara	पृ॑ष्ठं		Elsewhere पृ॒ष्ठं (10 of 12 places, 8 in the Saṃhitā). Probably right; no proposal.
+1.7.10.6	svara	प॒रः॒		Elsewhere परः॑ (7 of 11 places, 1 in the Saṃhitā). Probably right; no proposal.
+1.8.7.2	svara	अ॒न्तः॒		Elsewhere अ॒न्तः (3 of 4 places). Probably right; no proposal.
+2.1.2.2	svara	स॑न्ति		Elsewhere सन्ति॑ (8 of 9 places, 5 in the Saṃhitā). Probably right; no proposal.
+2.1.3.9	svara	प॑रि॒		Elsewhere परि॑ (160 of 161 places, 119 in the Saṃhitā). Probably right; no proposal.
+2.1.6.2	svara	क॒		Elsewhere क (11 of 12 places, 3 in the Saṃhitā). Probably right; no proposal.
+2.2.10.1	svara	हर॑		Elsewhere ह॑र॒ (3 of 4 places, 3 in the Saṃhitā). Probably right; no proposal.
+2.4.1.11	svara	गो॒पा॒य		Elsewhere गोपाय (7 of 9 places). Probably right; no proposal.
+2.4.3.7	svara	विप्रा		Elsewhere विप्रा॒ (7 of 10 places, 7 in the Saṃhitā). Probably right; no proposal.
+2.4.3.11	svara	जग्मुः		Elsewhere ज॒ग्मुः (3 of 4 places, 2 in the Saṃhitā). Probably right; no proposal.
+2.4.4.1	svara	न॒क्तं॒		Elsewhere नक्तं॑ (13 of 14 places, 6 in the Saṃhitā). Probably right; no proposal.
+2.4.5.7	svara	वि॒वेश॑		Elsewhere वि॑वेश (5 of 6 places, 4 in the Saṃhitā). Probably right; no proposal.
+2.4.5.7	svara	जु॑षेथाम्		Elsewhere जु॒षेथा᳚म् (4 of 5 places, 2 in the Saṃhitā). Probably right; no proposal.
+2.4.6.8	svara	आसन्॑		Elsewhere आसन् (19 of 21 places, 1 in the Saṃhitā). Probably right; no proposal.
+2.4.7.7	svara	पीतये		Elsewhere पी॒तये᳚ (6 of 7 places, 3 in the Saṃhitā). Probably right; no proposal.
+2.4.7.9	svara	स॑हस्व		Elsewhere सह॑स्व॒ (5 of 8 places, 5 in the Saṃhitā). Probably right; no proposal.
+2.5.1.3	svara	दि॒शः		Elsewhere दिशः॑ (22 of 23 places, 12 in the Saṃhitā). Probably right; no proposal.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	svara	ब॒र्॒\mbox{}हिः॒ स॒प्त		Elsewhere ब॒र्॒हिः (31 of 42 places, 12 in the Saṃhitā). Probably right; no proposal.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	svara	द्वाद॑श त्रयोदश		Elsewhere त्रयो॑दश (3 of 4 places, 3 in the Saṃhitā). Probably right; no proposal.
+2.6.13.2	svara	द॒धुः		Elsewhere द॑धुः (15 of 16 places). Probably right; no proposal.
+2.7.12.2	svara	धापयेते		Elsewhere धा॒पये॑ते॒ (3 of 4 places, 3 in the Saṃhitā). Probably right; no proposal.
+2.7.15.1	svara	पित्रे		Elsewhere पि॒त्रे (5 of 7 places, 2 in the Saṃhitā). Probably right; no proposal.
+2.7.18.1	svara	सꣴ॑		Elsewhere सꣴ (5 of 6 places, 5 in the Saṃhitā). Probably right; no proposal.
+2.8.5.2	svara	यं॒		Elsewhere यं (135 of 137 places, 110 in the Saṃhitā). Probably right; no proposal.
+2.8.5.4	svara	धि॒यं॒		Elsewhere धियं॑ (9 of 10 places, 4 in the Saṃhitā). Probably right; no proposal.
+2.8.6.4	svara	दधा॑तन॒		Elsewhere दधातन (4 of 6 places, 5 in the Saṃhitā). Probably right; no proposal.
+2.8.6.7	svara	गोपा		Elsewhere गो॒पा (5 of 8 places, 7 in the Saṃhitā). Probably right; no proposal.
+2.8.8.13	svara	गा॑वो		Elsewhere गावो॒ (10 of 11 places, 5 in the Saṃhitā). Probably right; no proposal.
+3.1.1.1	svara	भान्ति॑		Elsewhere भा᳚न्ति॒ (2 of 4 places, 3 in the Saṃhitā). Probably right; no proposal.
+3.1.1.2	svara	जीवे॑म		Elsewhere जी॑वेम (4 of 5 places). Probably right; no proposal.
+3.1.1.7	svara	अ॑नु		Elsewhere अनु॑ (78 of 79 places, 46 in the Saṃhitā). Probably right; no proposal.
+3.1.4.5	svara	भू᳚त्यै॒		Elsewhere भूत्यै॒ (6 of 7 places, 6 in the Saṃhitā). Probably right; no proposal.
+3.3.8.11	svara	शं॒ योर्ब्रू॒हीत्या॑ह।		Elsewhere शं (45 of 46 places, 20 in the Saṃhitā). Probably right; no proposal.
+3.5.3.1	svara	ब्राह्मण		Elsewhere ब्रा᳚ह्म॒ण (3 of 8 places, 3 in the Saṃhitā). Probably right; no proposal.
+3.5.7.3	svara	इन्द्रा॒		Elsewhere इन्द्राऽऽ (4 of 5 places, 1 in the Saṃhitā). Probably right; no proposal.
+3.6.1.3	svara	स्रु॑चः		Elsewhere स्रुचः॑ (4 of 5 places). Probably right; no proposal.
+3.6.2.2	svara	क॑व॒ष्यो		Elsewhere क॒व॒ष्यो॑ (2 of 4 places). Probably right; no proposal.
+3.7.2.7	svara	त॑मो॒		Elsewhere तमो॑ (11 of 12 places, 8 in the Saṃhitā). Probably right; no proposal.
+3.7.4.1	svara	विन्दत		Elsewhere वि॒न्दत॒ (4 of 6 places, 3 in the Saṃhitā). Probably right; no proposal.
+3.7.4.15	svara	गावः		Elsewhere गावः॑ (4 of 5 places, 1 in the Saṃhitā). Probably right; no proposal.
+3.7.5.10	svara	गार्\mbox{}हपत्य		Elsewhere गार्ह॑पत्य (7 of 8 places, 3 in the Saṃhitā). Probably right; no proposal.
+3.7.6.21	svara	महः		Elsewhere महः॑ (3 of 6 places, 2 in the Saṃhitā). Probably right; no proposal.
+3.7.10.3	svara	वावृ॒धे		Elsewhere वावृधे (4 of 5 places, 3 in the Saṃhitā). Probably right; no proposal.
+3.7.11.4	svara	तन्न॑		Elsewhere तन्न (3 of 4 places, 3 in the Saṃhitā). Probably right; no proposal.
+3.7.13.4	svara	भज॑ति		Elsewhere भ॑जति॒ (2 of 4 places, 2 in the Saṃhitā). Probably right; no proposal.
+3.8.5.4	svara	च॒तुः॒		Elsewhere चतुः॑ (6 of 8 places, 1 in the Saṃhitā). Probably right; no proposal.
+3.8.9.4	svara	रक्ष॑न्ति		Elsewhere र॑क्षन्ति॒ (2 of 6 places, 2 in the Saṃhitā). Probably right; no proposal.
+3.8.9.5	svara	च॒तुः॒		Elsewhere चतुः॑ (6 of 8 places, 1 in the Saṃhitā). Probably right; no proposal.
+3.8.12.1	svara	सव॒नम्		Elsewhere सव॑नम् (3 of 4 places). Probably right; no proposal.
+3.8.13.3	svara	आऽस्य		Elsewhere आऽस्य॑ (11 of 12 places, 2 in the Saṃhitā). Probably right; no proposal.

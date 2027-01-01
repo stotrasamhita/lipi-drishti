@@ -1,0 +1,13 @@
+#title: Grantha print: svaras
+#about: Places where the svara in the printed Grantha book differs and fits the accent of the word better. Found by reading the print by machine, several times over, and comparing; each was then looked at in the scan. Most should be real, but small marks can be misread: look at the print where in doubt.
+verse	kind	old	new	why
+1.4	svara	महे॒न्द्राय॑	म॑हे॒न्द्राय॑	The print has म॑हे॒न्द्राय॑. Printed book, Saṃhitā 1.4, PDF page 17, line 13.
+1.4	svara	ओमा॒सो	ओमा॑सो	The print has ओमा॑सो. Printed book, Saṃhitā 1.4, PDF page 18, line 13.
+4.3.2.3	svara	त्रि॑णवत्रयस्त्रिꣳ॒शौ	त्रि॑णवत्रयस्त्रि॒ꣳ॒शौ	The print has त्रि॑णवत्रयस्त्रि॒ꣳ॒शौ. The same phrase is written so in 1 other place of the text. Printed book, Saṃhitā 4.3, PDF page 3, line 5.
+4.7	svara	मुञ्चत॒मꣳहसो॒	मुञ्चत॒मꣳह॑सो॒	The print has मुञ्चत॒मꣳह॑सो॒. Printed book, Saṃhitā 4.7, PDF page 13, line 14.
+4.7	svara	षडाग॑सश्च॒तुरेनसो॒	षडाग॑सश्च॒तुरेन॑सो॒	The print has षडाग॑सश्च॒तुरेन॑सो॒. Printed book, Saṃhitā 4.7, PDF page 13, line 15.
+5.4.12.1	svara	पर॑मेणै॒वैनं॑	प॑र॒मेणै॒वैनं॑	The print has प॑र॒मेणै॒वैनं॑. Printed book, Saṃhitā 5.4, PDF page 21, line 10.
+5.6.14.1	svara	शिति॒पाच्छि॒त्योष्ठः॑	शि॑ति॒पाच्छि॒त्योष्ठः॑	The print has शि॑ति॒पाच्छि॒त्योष्ठः॑. Printed book, Saṃhitā 5.6, PDF page 18, line 4.
+kandas/TaittiriyaSamhita-Kandas.R0.tex	svara	विꣳ॑शति॒श्च॑	विꣳ॑श॒तिश्च॑	The print has विꣳ॑श॒तिश्च॑. Printed book, Saṃhitā 2.4, PDF page 9, line 9.
+kandas/TaittiriyaSamhita-Kandas.R0.tex	svara	सद॑सि पञ्च॑दश	सद॑सि॒ पञ्च॑दश	The print has सद॑सि॒. Printed book, Saṃhitā 1.1, PDF page 9, line 14.
+kandas/TaittiriyaSamhita-Kandas.R0.tex	svara	य॒ज्ञमेवा॒व॑\-रुन्धे॒	य॒ज्ञमे॒वाव॑\-रुन्धे॒	The print has य॒ज्ञमे॒वाव॑रुन्धे॒. The same phrase is written so in 9 other places of the text. Printed book, Saṃhitā 2.6, PDF page 3, line 12.

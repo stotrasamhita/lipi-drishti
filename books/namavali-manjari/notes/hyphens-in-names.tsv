@@ -1,0 +1,13 @@
+#title: Hyphens inside names
+#about: Ten files join the members of a compound with a visible hyphen (श्री-गङ्गायै, अनन्त-गुण-गम्भीरायै), while most files write compounds solid; \- is only a line break and is not counted. Found by counting hyphens in every file (20 to 120 names in each of these ten; eight other files have one to fifteen). Asked in chat on 2026-11-14, not yet answered. One question per file, on its first hyphenated name: Keep = the file keeps its hyphens; Flag with a note = write the names solid.
+verse	kind	old	new	why
+300/Lalita_300.tex	question	कन्दर्प-जनकापाङ्ग-वीक्षणायै		120 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?
+100/Kaveri_108.tex	question	अनन्त-गुण-गम्भीरायै		106 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?
+100/Mrtyunjaya_108.tex	question	महा-मृत्युञ्जयाय		108 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?
+100/Rama_Ramarahasya_108.tex	question	रावण-संहार-कृत-मानुष-विग्रहाय		89 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?
+100/Ganga_108_2.tex	question	श्री-गङ्गायै		81 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?
+100/Anjaneya_Ramarahasya_108.tex	question	अञ्जना-सूनवे		77 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?
+100/Sita_Ramarahasya_108.tex	question	सीर-ध्वज-सुतायै		75 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?
+100/Jagadanandakaraka_100.tex	question	सदा~सकल-जगदानन्दकारकाय		50 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?
+100/Goda_108.tex	question	चम्पकाशोक-पुन्नाग-मालती-विलसत्-कचायै		25 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?
+100/ChandrashekharendraSaraswati_108.tex	question	श्री-काञ्ची-कामकोटि-पीठाधीश्वराय		23 names in this file have hyphens between the members of a compound, where most of the book writes them solid: keep the hyphens here, or write the names solid?

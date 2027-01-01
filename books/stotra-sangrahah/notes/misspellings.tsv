@@ -1,0 +1,10 @@
+#title: Misspelt words seen while indexing
+#about: Found by eye while reading the stotras for the phala index, not by a check, so there will be others. Each is a letter wrong or missing where the word itself is plain; the print was not looked at.
+verse	kind	old	new	why
+stotras/shatanama/KrishnaAshtottaraShatanamaStotram.tex	slip	कृष्णसायुज्यमाप्युनात्	कृष्णसायुज्यमाप्नुयात्	आप्नुयात्, “would attain”, with two letters exchanged.
+stotras/other/KartaviryarjunaStotram.tex	slip	वाञ्चितार्थप्रदं	वाञ्छितार्थप्रदं	वाञ्छित, “wished for”, has छ.
+stotras/lakshmi/MahalakshmiStuti.tex	slip	विच्छदो	विच्छेदो	विच्छेदः, “a break” in the line of children; an e-sign is missing.
+stotras/shakti/GayatriStotram.tex	slip	महासिद्धिविदायकम्	महासिद्धिविधायकम्	विधायक, “bringing about”; विदायक is not a usual word.
+stotras/rama/RamaDwadashaNamaStotram.tex	slip	पठेछ्रद्धयान्वितः	पठेच्छ्रद्धयान्वितः	पठेत् + श्रद्धया gives च्छ्र; the च् is missing.
+stotras/shakti/ShashthiDeviStotram.tex	slip	ब्रह्मण् यः	ब्रह्मन् यः	The vocative is ब्रह्मन्, with न्.
+stotras/subrahmanya/SubrahmanyaShodashaNamaStotram.tex	slip	एतट्षोडशनामानि	एतत् षोडशनामानि	एतत् keeps its त् before ष, and the house form writes the words apart.

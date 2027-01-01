@@ -1,0 +1,8 @@
+#title: Grantha print: another reading, unsure
+#about: Places where the printed Grantha book reads otherwise and both readings make sense. Found by machine reading and comparison. About half may be right as they stand.
+verse	kind	old	new	why
+2.2.9.10	question	तेऽन्नं॒	तेभ्योऽन्नं॒	The print has तेभ्योऽन्नं॒. Printed book, Brāhmaṇa 2.2, PDF page 21, line 8.
+3.6.2.2	question	को॑षधावनी॒रुदाता॑भी॒र्जिह॑तां॒	को॑षधावनी॒रुदाता॑भि॒र्जिह॑तां॒	The print has को॑षधावनी॒रुदाता॑भि॒र्जिह॑तां॒. Printed book, Brāhmaṇa 3.6, PDF page 3, line 8.
+3.6.13.1	question	यु॒यव॒दान्याव॑क्ष॒द्वसु॒	यू॒यव॒दान्याव॑क्ष॒द्वसु॒	The print has यू॒यव॒दान्याव॑क्ष॒द्वसु॒. Two separate readings of the print agree. Printed book, Brāhmaṇa 3.6, PDF page 15, line 3.
+3.9.5.2	question	द्यौर्वै		The print has this pair of sentences in another order: सोमो॒ वै वृष्णो॒ अश्व॑स्य comes here, and द्यौर्वै वृष्टिः॑ later. Which order is right? The same phrase is written so in 1 other place of the text. Two separate readings of the print agree. Printed book, Brāhmaṇa 3.9, PDF page 9, line 3.
+ashtakas/TaittiriyaBrahmanam-Ashtakams.tex	question	पुन॒रा नो॑	पुन॑र्न॒ आ नो॑	The print has पुन॑र्न॒ आ नो॑. Printed book, Brāhmaṇa 2.5, PDF page 18, line 4.

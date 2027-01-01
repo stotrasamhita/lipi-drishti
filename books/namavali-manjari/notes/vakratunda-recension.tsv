@@ -1,0 +1,4 @@
+#title: Vakratuṇḍa 1000: which text to follow
+#about: Vakratuṇḍa 1000 set against its sahasranāma stotram in stotra-sangrahah (namalign.py, Phase D2). About 200 names follow another recension than the stotram. This is a choice of source, not a slip, so one question stands for all of them, on the first such name. Asked in chat on 2026-11-14 and not yet answered. The list of differences (281 lines, some only grammar) is kept with the Phase D files.
+verse	kind	old	new	why
+1000/VakratundaMahaganapati_1000.tex	question	एकदंष्ट्राय		The nāmāvalī has एकदंष्ट्र where its stotram has एकदन्त, and about 200 names differ like this (रक्षोरक्षाकर against राज्यरक्षाकर, फलहस्त against फणिहस्त); which text is the authority? Keep = the nāmāvalī stays as it is; Flag with a note = follow the stotram, and a list of every difference comes next.

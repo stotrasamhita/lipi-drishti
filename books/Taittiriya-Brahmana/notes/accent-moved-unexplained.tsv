@@ -1,0 +1,17 @@
+#title: Accent on another syllable, with no reason found
+#about: The udātta sits on a different syllable from every other place that has the word (Brāhmaṇa and Saṃhitā), and no reason was found: not a verb accented in a subordinate clause, not a vocative, not a different word. Found by comparing every word of the text. Worth checking against the print; some will still be right.
+verse	kind	old	new	why
+1.2.1.13	svara	एतं॑		94 times elsewhere ए॒तं; could be the verb (ā + itam).
+1.4.9.1	svara	ऊर्ज॒मवा॑रुन्धत		Twice written this way, 5 times ऊर्ज॑म॒वारु॑न्धत.
+1.4.9.3	svara	ऊर्ज॒मवा॑रुन्धत		Twice written this way, 5 times ऊर्ज॑म॒वारु॑न्धत.
+1.6.6.5	svara	सा॑मिधे॒नीर॒न्वाह॑		Main clause after न: elsewhere सामिधे॒नीरन्वा॑ह॒.
+1.6.7.4	svara	भ्रातृव्य॑स्य	भ्रातृ॑व्यस्य	Bhrā́tṛvya: 13 times elsewhere भ्रातृ॑व्यस्य.
+2.4.2.5	svara	यमं॑		Elsewhere य॒मं.
+2.4.6.2	svara	वी॒हि		Elsewhere वीहि॑ (7 times).
+2.8.7.3	svara	हि॒मा		Elsewhere हिमा᳚.
+2.8.7.9	svara	अ॒ग्नीषोमा॑		Elsewhere अग्नी॑षोमा॒ (7 times).
+3.1.1.3	svara	प्रथ॑मा		Elsewhere प्र॑थ॒मा (20 times).
+3.1.1.5	svara	दि॒शोऽनु॒		Accusative plural here (… सर्वाः), and 11 times elsewhere दिशोऽनु॒.
+3.7.7.1	svara	र॒मतिः॒		Elsewhere रम॑तिः॒.
+3.7.9.1	svara	ऋत॑स्य		Ṛtásya: 32 times elsewhere ऋ॒तस्य॒.
+3.7.9.5	svara	परो॑		Elsewhere प॒रो (7 times).

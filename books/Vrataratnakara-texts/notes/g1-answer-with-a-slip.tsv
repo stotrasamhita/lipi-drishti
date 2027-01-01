@@ -1,0 +1,4 @@
+#title: Round G1: an answer typed with a slip
+#about: Answers from the old claude.ai page of round G1 (November 2026) were read back on 2027-01-01. Ten of its twelve corrections are in the text now, and all 17 from H1; the other G1 row held back (8, उपायं, which row 78 contradicts) is still in the G1 list. This one had a typing slip, so it was held back rather than guessed. The metre count and the house rule are certain; what you meant is the question.
+verse	kind	old	new	why
+kathas/amavasya-somavara-vratam/amavasya-somavara-vrata-katha.tex	question	प्रयुयोज आशिषं	प्रयुयोजाऽऽशिषं	On the old page you accepted this pāda as प्रयुयोजऽऽशिषं (verse २४), with no ā before the avagraha; the pāda needs eight syllables and a+ā is written ाऽऽ, so प्रयुयोजाऽऽशिषं looks like what you meant (the second line of the verse, स्नुषाः सप्त, is already in the text).
