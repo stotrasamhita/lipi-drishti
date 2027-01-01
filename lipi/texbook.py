@@ -356,6 +356,8 @@ def notes(book, chs):
         k = (f["key"], f["old"], f["new"])
         if f["id"] in out or k in same:                     # two checks with one question: it stands once, in both lists
             other = out[f["id"] if f["id"] in out else same[k]]
+            whys = other["why"] if f["why"] in other["why"] else f["why"] if other["why"] in f["why"] else f"{other['why']} · {f['why']}"
+            other["why"] = f["why"] = whys                  # they may ask about different words of the passage
             f["lists"] = [*other["lists"], *(x for x in f["lists"] if x not in other["lists"])]
             if other["id"] == f["id"] or not (f["id"] in was and other["id"] not in was):       # the one already on the page stays
                 other["lists"] = f["lists"]
