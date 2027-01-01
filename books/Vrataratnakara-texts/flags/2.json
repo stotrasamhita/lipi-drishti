@@ -337,6 +337,19 @@
    "in": "प्रत्येक-ऋषि-पूजा"
   },
   {
+   "id": "92955f8b",
+   "key": "2.01.003.b5",
+   "kind": "question",
+   "old": "ऋषेर्मन्त्रकृतां स्तोमैः",
+   "new": "ऋषे मन्त्रकृतां स्तोमैः",
+   "why": "Ṛgveda 9.114.2 has the vocative ऋषे, and The Grantha Vrata Chudamani (p. 93 of the scan) has ऋषे; the pratīka two lines above (ऋषेर्मन्त्रकृतामित्यस्य) would change with it.",
+   "lists": [
+    "grantha-print-rishi-panchami-unsure"
+   ],
+   "verse": "",
+   "in": "प्रत्येक-ऋषि-पूजा"
+  },
+  {
    "id": "5c79b197",
    "key": "2.01.003.b5",
    "kind": "word",
@@ -388,6 +401,19 @@
    "row": "G1-272",
    "lists": [
     "G1-5"
+   ],
+   "verse": "",
+   "in": "प्रत्येक-ऋषि-पूजा"
+  },
+  {
+   "id": "1e6b7ad0",
+   "key": "2.01.003.b7",
+   "kind": "question",
+   "old": "कविजनकाय",
+   "new": "रविजनकाय",
+   "why": "The Grantha Vrata Chudamani (p. 94 of the scan) has रविजनकाय; Kaśyapa is the father of the Sun, and is called सूर्यजनक among the upacāras; the Vrataratnakara scan has कवि.",
+   "lists": [
+    "grantha-print-rishi-panchami-unsure"
    ],
    "verse": "",
    "in": "प्रत्येक-ऋषि-पूजा"
@@ -995,6 +1021,19 @@
    "in": "प्रत्येक-ऋषि-पूजा"
   },
   {
+   "id": "262876ca",
+   "key": "2.01.003.b51",
+   "kind": "question",
+   "old": "ऋतुदक्षिणायै",
+   "new": "क्रतुदक्षिणायै",
+   "why": "The Grantha Vrata Chudamani (p. 100 of the scan) has क्रतुदक्षिणायै, \"whose dakṣiṇā is the sacrifice\", and the name is said while giving dakṣiṇā; the Vrataratnakara scan has ऋतु.",
+   "lists": [
+    "grantha-print-rishi-panchami-unsure"
+   ],
+   "verse": "",
+   "in": "प्रत्येक-ऋषि-पूजा"
+  },
+  {
    "id": "0840c53b",
    "key": "2.01.003.b54",
    "kind": "word",
@@ -1032,6 +1071,32 @@
    "row": "G1-310",
    "lists": [
     "G1-5"
+   ],
+   "verse": "",
+   "in": "सामूहिक सप्तर्षि-अरुन्धती-पूजा"
+  },
+  {
+   "id": "498fb4f4",
+   "key": "2.01.004.b3",
+   "kind": "question",
+   "old": "प्रसादं कुर्वतां",
+   "new": "प्रसादं कुरुत",
+   "why": "The Grantha Vrata Chudamani (p. 101 of the scan) has कुरुत, \"be gracious\"; कुर्वतां would have to be कुर्वन्तु or कुर्वतां in the middle voice.",
+   "lists": [
+    "grantha-print-rishi-panchami-unsure"
+   ],
+   "verse": "",
+   "in": "सामूहिक सप्तर्षि-अरुन्धती-पूजा"
+  },
+  {
+   "id": "6f9042cb",
+   "key": "2.01.004.b4",
+   "kind": "question",
+   "old": "दहन्तु पापं मे सर्वे",
+   "new": "दहन्तु पापं मे सर्वं",
+   "why": "The Grantha Vrata Chudamani (p. 101 of the scan) has सर्वं (\"all my sin\"); सर्वे (\"may all of them burn\") is also good sense.",
+   "lists": [
+    "grantha-print-rishi-panchami-unsure"
    ],
    "verse": "",
    "in": "सामूहिक सप्तर्षि-अरुन्धती-पूजा"
@@ -1088,6 +1153,19 @@
    "row": "G1-39",
    "lists": [
     "G1-3"
+   ],
+   "verse": "",
+   "in": "सामूहिक सप्तर्षि-अरुन्धती-पूजा"
+  },
+  {
+   "id": "c35cde15",
+   "key": "2.01.004.b7",
+   "kind": "question",
+   "old": "कृष्णा-नर्मदा-गोदाभ्यः",
+   "new": "कृष्णामरुद्वृधानर्मदाभ्यः",
+   "why": "The Grantha Vrata Chudamani (p. 101 of the scan) and the scanned Vrataratnakara both have कृष्णामरुद्वृधानर्मदाभ्यः; the Godāvarī is already in the first line (गौतमी).",
+   "lists": [
+    "grantha-print-rishi-panchami"
    ],
    "verse": "",
    "in": "सामूहिक सप्तर्षि-अरुन्धती-पूजा"
@@ -1191,6 +1269,19 @@
    "in": "सामूहिक सप्तर्षि-अरुन्धती-पूजा"
   },
   {
+   "id": "15560daf",
+   "key": "2.01.004.b15",
+   "kind": "question",
+   "old": "अष्टाङ्गयोगेभ्यो",
+   "new": "अष्टाङ्गयोगिभ्यो",
+   "why": "The name is of the ṛṣis, so योगिभ्यो (\"yogis\") and not योगेभ्यो (\"yogas\"); the Grantha Vrata Chudamani (p. 102 of the scan) has the vowel i, though the ग is misprinted.",
+   "lists": [
+    "grantha-print-rishi-panchami"
+   ],
+   "verse": "",
+   "in": "सामूहिक सप्तर्षि-अरुन्धती-पूजा"
+  },
+  {
    "id": "1b7e7a87",
    "key": "2.01.004.b15",
    "kind": "word",
@@ -1247,6 +1338,19 @@
    "in": "सामूहिक सप्तर्षि-अरुन्धती-पूजा"
   },
   {
+   "id": "1d97c1f6",
+   "key": "2.01.004.b16",
+   "kind": "question",
+   "old": "आत्रेयस्सर्वदेवानां",
+   "new": "आघ्रेयस्सर्वदेवानां",
+   "why": "The Grantha Vrata Chudamani (p. 103 of the scan) has आघ्रेयः, \"to be smelt by all the gods\", the usual dhūpa verse.",
+   "lists": [
+    "grantha-print-rishi-panchami"
+   ],
+   "verse": "",
+   "in": "सामूहिक सप्तर्षि-अरुन्धती-पूजा"
+  },
+  {
    "id": "26a05a44",
    "key": "2.01.004.b19",
    "kind": "meter",
@@ -1256,6 +1360,19 @@
    "row": "G1-40",
    "lists": [
     "G1-3"
+   ],
+   "verse": "",
+   "in": "सामूहिक सप्तर्षि-अरुन्धती-पूजा"
+  },
+  {
+   "id": "bc3b0236",
+   "key": "2.01.004.b19",
+   "kind": "question",
+   "old": "रसैस्सप्तभिस्समन्वितम्",
+   "new": "रसैष्षड्भिस्समन्वितम्",
+   "why": "There are six tastes, and the pāda has a syllable too many now; The Grantha Vrata Chudamani (p. 103 of the scan) and the scanned Vrataratnakara both have षड्भिः, though the Grantha letters are damaged.",
+   "lists": [
+    "grantha-print-rishi-panchami"
    ],
    "verse": "",
    "in": "सामूहिक सप्तर्षि-अरुन्धती-पूजा"
@@ -1452,6 +1569,19 @@
    "row": "G1-338",
    "lists": [
     "G1-5"
+   ],
+   "verse": "",
+   "in": "उद्यापन-विधिः"
+  },
+  {
+   "id": "87771a9e",
+   "key": "2.01.006.b1",
+   "kind": "question",
+   "old": "\"सहस्रोमा\"",
+   "new": "\"सहस्तोमा\"",
+   "why": "The mantra meant is सहस्तोमाः सहछन्दसः (Ṛgveda 10.130.7), which names the seven ṛṣis; The Grantha Vrata Chudamani (p. 111 of the scan) has सहस्तोमाः, and the Vrataratnakara agrees.",
+   "lists": [
+    "grantha-print-rishi-panchami"
    ],
    "verse": "",
    "in": "उद्यापन-विधिः"

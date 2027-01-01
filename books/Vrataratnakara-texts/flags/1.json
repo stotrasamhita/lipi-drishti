@@ -937,6 +937,19 @@
    "in": "ऋषिपञ्चमी-व्रत-कथा"
   },
   {
+   "id": "30f3837b",
+   "key": "1.02.001.b6",
+   "kind": "question",
+   "old": "द्विजवर उदको नाम",
+   "new": "द्विजवर उदङ्को नाम",
+   "why": "The Grantha Vrata Chudamani (p. 104 of the scan) has उदङ्को, the known name of a ṛṣi; the Vrataratnakara may differ, so this may be a true variant.",
+   "lists": [
+    "grantha-print-rishi-panchami-unsure"
+   ],
+   "verse": "",
+   "in": "ऋषिपञ्चमी-व्रत-कथा"
+  },
+  {
    "id": "e084c677",
    "key": "1.02.001.b8",
    "kind": "word",
@@ -993,6 +1006,19 @@
    "in": "ऋषिपञ्चमी-व्रत-कथा"
   },
   {
+   "id": "429181b9",
+   "key": "1.02.001.b21",
+   "kind": "question",
+   "old": "प्राणीयं सप्तमेऽतीते",
+   "new": "प्रागियं सप्तमेऽतीते",
+   "why": "The Grantha Vrata Chudamani (p. 105 of the scan) has प्रागियं: \"formerly, in her seventh birth back, she was a Brahmin woman\"; प्राणीयं gives no sense.",
+   "lists": [
+    "grantha-print-rishi-panchami"
+   ],
+   "verse": "",
+   "in": "ऋषिपञ्चमी-व्रत-कथा"
+  },
+  {
    "id": "e7b1eb70",
    "key": "1.02.001.b23",
    "kind": "word",
@@ -1002,6 +1028,19 @@
    "row": "G1-124",
    "lists": [
     "G1-5"
+   ],
+   "verse": "",
+   "in": "ऋषिपञ्चमी-व्रत-कथा"
+  },
+  {
+   "id": "b9c85694",
+   "key": "1.02.001.b24",
+   "kind": "question",
+   "old": "सखीसङ्घातं दृष्ट्वाऽवमानितम्",
+   "new": "सखीसङ्घाद्व्रतं दृष्ट्वाऽवमानितम्",
+   "why": "The Grantha Vrata Chudamani (p. 105 of the scan) has सखीसङ्घाद्व्रतं; the line is one syllable short now, and the next lines speak of the slighted vrata (अवमानाद्व्रतस्यास्य).",
+   "lists": [
+    "grantha-print-rishi-panchami"
    ],
    "verse": "",
    "in": "ऋषिपञ्चमी-व्रत-कथा"
@@ -1049,6 +1088,32 @@
    "in": "ऋषिपञ्चमी-व्रत-कथा"
   },
   {
+   "id": "57a1b540",
+   "key": "1.02.001.b27",
+   "kind": "question",
+   "old": "जन्तोरस्य द्विजानां",
+   "new": "जन्तोः स्याद्विप्राणां",
+   "why": "The Grantha Vrata Chudamani (p. 105 of the scan) and the scanned Vrataratnakara both have जन्तोः स्याद्विप्राणां; the sentence needs the verb स्यात्, and the line has a syllable too many now.",
+   "lists": [
+    "grantha-print-rishi-panchami"
+   ],
+   "verse": "",
+   "in": "ऋषिपञ्चमी-व्रत-कथा"
+  },
+  {
+   "id": "a9b20d53",
+   "key": "1.02.001.b30",
+   "kind": "question",
+   "old": "व्रतं नामोत्तमं व्रतम्",
+   "new": "व्रतानामुत्तमं व्रतम्",
+   "why": "The Grantha Vrata Chudamani (p. 105 of the scan) and the scanned Vrataratnakara both have व्रतानामुत्तमं व्रतम्, the phrase used elsewhere in this kathā.",
+   "lists": [
+    "grantha-print-rishi-panchami"
+   ],
+   "verse": "",
+   "in": "ऋषिपञ्चमी-व्रत-कथा"
+  },
+  {
    "id": "c5ddb37a",
    "key": "1.02.001.b41",
    "kind": "meter",
@@ -1058,6 +1123,19 @@
    "row": "G1-33",
    "lists": [
     "G1-3"
+   ],
+   "verse": "",
+   "in": "ऋषिपञ्चमी-व्रत-कथा"
+  },
+  {
+   "id": "ef46db6a",
+   "key": "1.02.001.b41",
+   "kind": "question",
+   "old": "सर्वा ना रजस्वलाः",
+   "new": "सर्वा नार्यो रजस्वलाः",
+   "why": "The Grantha Vrata Chudamani (p. 106 of the scan) and the scanned Vrataratnakara both have सर्वा नार्यो रजस्वलाः; the pāda is one syllable short now.",
+   "lists": [
+    "grantha-print-rishi-panchami"
    ],
    "verse": "",
    "in": "ऋषिपञ्चमी-व्रत-कथा"
@@ -1086,6 +1164,32 @@
    "row": "G1-34",
    "lists": [
     "G1-3"
+   ],
+   "verse": "",
+   "in": "ऋषिपञ्चमी-व्रत-कथा"
+  },
+  {
+   "id": "18d74fd1",
+   "key": "1.02.001.b43",
+   "kind": "question",
+   "old": "समुपागच्छदात्मशुद्धिकारणात्",
+   "new": "समुपागच्छदात्मनः शुद्धिकारणात्",
+   "why": "The Grantha Vrata Chudamani (p. 106 of the scan) and the scanned Vrataratnakara both have आत्मनः शुद्धिकारणात्; the line is one syllable short now.",
+   "lists": [
+    "grantha-print-rishi-panchami"
+   ],
+   "verse": "",
+   "in": "ऋषिपञ्चमी-व्रत-कथा"
+  },
+  {
+   "id": "dd6e1816",
+   "key": "1.02.001.b47",
+   "kind": "question",
+   "old": "ब्राह्मणशासनात्पार्थ",
+   "new": "ब्रह्मणः शासनात्पार्थ",
+   "why": "The Grantha Vrata Chudamani (p. 106 of the scan) and the scanned Vrataratnakara both have ब्रह्मणः शासनात्; it was Brahmā who divided the sin in the verses just before.",
+   "lists": [
+    "grantha-print-rishi-panchami"
    ],
    "verse": "",
    "in": "ऋषिपञ्चमी-व्रत-कथा"
@@ -1189,6 +1293,32 @@
    "in": "ऋषिपञ्चमी-व्रत-कथा"
   },
   {
+   "id": "c18dca3b",
+   "key": "1.02.001.b64",
+   "kind": "question",
+   "old": "कालक्षयाहे सम्प्राप्ते",
+   "new": "अथ क्षयाहे सम्प्राप्ते",
+   "why": "The Grantha Vrata Chudamani (p. 107 of the scan) has अथ क्षयाहे, \"when the day of his father's death came\"; the Vrataratnakara scan seems to have कथं क्षयाहे.",
+   "lists": [
+    "grantha-print-rishi-panchami-unsure"
+   ],
+   "verse": "",
+   "in": "ऋषिपञ्चमी-व्रत-कथा"
+  },
+  {
+   "id": "dbb89761",
+   "key": "1.02.001.b65",
+   "kind": "question",
+   "old": "चन्द्रवतीं प्राप्य",
+   "new": "चन्द्रवतीं प्राह",
+   "why": "The Grantha Vrata Chudamani (p. 107 of the scan) has प्राह; the next verse is what he says to his wife, and the sentence has no other verb.",
+   "lists": [
+    "grantha-print-rishi-panchami"
+   ],
+   "verse": "",
+   "in": "ऋषिपञ्चमी-व्रत-कथा"
+  },
+  {
    "id": "6b2c3905",
    "key": "1.02.001.b65",
    "kind": "word",
@@ -1212,6 +1342,19 @@
    "row": "G1-135",
    "lists": [
     "G1-5"
+   ],
+   "verse": "",
+   "in": "ऋषिपञ्चमी-व्रत-कथा"
+  },
+  {
+   "id": "d274e3a5",
+   "key": "1.02.001.b66",
+   "kind": "question",
+   "old": "पाकशुद्धिस्सुमते शासनाद्गृहे",
+   "new": "पाकशुद्धिः सुमतेः शासनाद्गृहे",
+   "why": "The Grantha Vrata Chudamani (p. 107 of the scan) has सुमतेश्शासनात् (its first letter is misprinted); \"at Sumati's bidding\" needs the genitive.",
+   "lists": [
+    "grantha-print-rishi-panchami"
    ],
    "verse": "",
    "in": "ऋषिपञ्चमी-व्रत-कथा"
@@ -1245,6 +1388,19 @@
    "in": "ऋषिपञ्चमी-व्रत-कथा"
   },
   {
+   "id": "e96cf4c9",
+   "key": "1.02.001.b78",
+   "kind": "question",
+   "old": "भद्रे ते पापजं फलम्",
+   "new": "ततः प्राह स चानड्वान् भद्रे ते पापजं फलम्",
+   "why": "The Grantha Vrata Chudamani (p. 108 of the scan) and the scanned Vrataratnakara both have ततः प्राह स चानड्वान् भद्रे ते पापजं फलम्. If you left out the first half because बलीवर्द उवाच now says it, answer no.",
+   "lists": [
+    "grantha-print-rishi-panchami-unsure"
+   ],
+   "verse": "",
+   "in": "ऋषिपञ्चमी-व्रत-कथा"
+  },
+  {
    "id": "5223b678",
    "key": "1.02.001.b78",
    "kind": "word",
@@ -1254,6 +1410,19 @@
    "row": "G1-138",
    "lists": [
     "G1-5"
+   ],
+   "verse": "",
+   "in": "ऋषिपञ्चमी-व्रत-कथा"
+  },
+  {
+   "id": "f032dbac",
+   "key": "1.02.001.b79",
+   "kind": "question",
+   "old": "किं करोम्यशक्तोऽहं",
+   "new": "किं करोमि ह्यशक्तोऽहं",
+   "why": "Round G1 already changed किं करोमि शक्तोऽहं to this on 2027-01-01. The Grantha Vrata Chudamani (p. 108 of the scan) has किं करोमि ह्यशक्तोऽहं, which keeps करोमि and gives the eighth syllable; the pāda has seven now.",
+   "lists": [
+    "grantha-print-rishi-panchami-unsure"
    ],
    "verse": "",
    "in": "ऋषिपञ्चमी-व्रत-कथा"
@@ -1385,6 +1554,19 @@
    "in": "ऋषिपञ्चमी-व्रत-कथा"
   },
   {
+   "id": "0e90fff3",
+   "key": "1.02.001.b105",
+   "kind": "question",
+   "old": "गृहं गत्वा तान् ऋषीन्",
+   "new": "गत्वा द्वारवतीमृषीन्",
+   "why": "The Grantha Vrata Chudamani (p. 109 of the scan) and the scanned Vrataratnakara both have गत्वा द्वारवतीमृषीन्, and the Grantha print explains the word: द्वारवतीम् अग्निहोत्रशालाम्.",
+   "lists": [
+    "grantha-print-rishi-panchami"
+   ],
+   "verse": "",
+   "in": "ऋषिपञ्चमी-व्रत-कथा"
+  },
+  {
    "id": "836ba639",
    "key": "1.02.001.b107",
    "kind": "meter",
@@ -1394,6 +1576,19 @@
    "row": "G1-36",
    "lists": [
     "G1-3"
+   ],
+   "verse": "",
+   "in": "ऋषिपञ्चमी-व्रत-कथा"
+  },
+  {
+   "id": "b1a011ab",
+   "key": "1.02.001.b107",
+   "kind": "question",
+   "old": "नैवेद्यसम्पन्नैर्दद्याच्छुभैः फलैः",
+   "new": "नैवेद्यसम्पन्नैरर्घ्यं दद्याच्छुभैः फलैः",
+   "why": "The Grantha Vrata Chudamani (p. 109 of the scan) and the scanned Vrataratnakara both have अर्घ्यं दद्यात्; the line is two syllables short now and has no object.",
+   "lists": [
+    "grantha-print-rishi-panchami"
    ],
    "verse": "",
    "in": "ऋषिपञ्चमी-व्रत-कथा"

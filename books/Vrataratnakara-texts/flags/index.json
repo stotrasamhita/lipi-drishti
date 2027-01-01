@@ -35,6 +35,16 @@
    "about": "Two G1 metre questions (rows 23 and 37) that were never answered. Each verse had a correction in its other line on 2027-01-01, so the round's row no longer matches the text; the question is asked again here, unchanged. The syllable counts come from the metre checker and are reliable; the fix needs the print."
   },
   {
+   "id": "grantha-print-rishi-panchami-unsure",
+   "title": "Grantha print: Ṛṣi-pañcamī, perhaps variants",
+   "about": "From the same reading. Here the Grantha print looks better, but the present reading may be the Vrataratnakara's own or your choice. Check the print before accepting."
+  },
+  {
+   "id": "grantha-print-rishi-panchami",
+   "title": "Grantha print: Ṛṣi-pañcamī, likely slips",
+   "about": "The pūjā and the kathā were read on 2027-01-01 against the Ṛṣi-pañcamī chapter of the Grantha Vrata Chudamani, a second printed edition, and against a scan of the Vrataratnakara. These are places where the other print has better sense or metre. Mostly safe; plain variants between the editions were left out."
+  },
+  {
    "id": "G1-1",
    "title": "Clear slips: fix proposed",
    "about": ""
@@ -81,11 +91,11 @@
  "volumes": [
   {
    "vol": 1,
-   "flags": 119
+   "flags": 134
   },
   {
    "vol": 2,
-   "flags": 227
+   "flags": 237
   }
  ],
  "outline": [
