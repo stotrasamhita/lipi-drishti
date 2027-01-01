@@ -209,6 +209,19 @@
    "in": "अनुवाकः १९"
   },
   {
+   "id": "4d5bb719",
+   "key": "1.02.020.b1",
+   "kind": "svara",
+   "old": "नमः॒ प्राच्यै॑",
+   "new": null,
+   "why": "The accent differs from 111 other places that have this word. Right by the rule as far as I can see: the syllable before an udātta is marked ॒. No proposal.",
+   "lists": [
+    "unusual-accent"
+   ],
+   "verse": "2-20-1",
+   "in": "अनुवाकः २०"
+  },
+  {
    "id": "4a730a66",
    "key": "1.02.020.b1",
    "kind": "svara",

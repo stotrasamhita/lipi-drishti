@@ -58,7 +58,7 @@
    "kind": "svara",
    "old": "का॒मये॑त॒ भ्रातृ॑व्यमस्मै जनयेय॒मित्य॒न्यत॒स्तस्या॒\\-ऽऽहृत्याव॑ दध्याथ्सा॒क्षादे॒वास्मै॒ भ्रातृ॑व्यं",
    "new": null,
-   "why": "The pada has अ॒न्यतः॑ (अ॒न्यतः॑): mid vowel: pada anudātta, saṃhitā udātta; last vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "why": "The pada has अ॒न्यतः॑ (अ॒न्यतः॑): mid vowel: pada anudātta, saṃhitā udātta; last vowel: pada udātta, saṃhitā anudātta. No proposal. · The pada has तस्य॑ (तस्य॑): first vowel: pada anudātta, saṃhitā udātta; last vowel: pada udātta, saṃhitā anudātta. No proposal.",
    "lists": [
     "pada-accent-shifted"
    ],
@@ -903,7 +903,7 @@
    "kind": "pada",
    "old": "नि॒रूहे॒द्योने॒र्गर्भं॒ निर्\\mbox{}ह॑ण्या॒थ्षडु॑द्यामꣳ शि॒क्यं॑",
    "new": null,
-   "why": "Rebuilt from the pada the text has त् where the saṃhitā has थ् (…अंनिर्हन्यात्षडुद्यामꣳ… against …अंनिर्हण्याथ्षडुद्यामꣳ…). No proposal.",
+   "why": "Rebuilt from the pada the text has त् where the saṃhitā has थ् (…अंनिर्हन्यात्षडुद्यामꣳ… against …अंनिर्हण्याथ्षडुद्यामꣳ…). No proposal. · Rebuilt from the pada the text has न् where the saṃhitā has ण् (…अर्भंनिर्हन्यात्षडुद्या… against …अर्भंनिर्हण्याथ्षडुद्या…). No proposal.",
    "lists": [
     "pada-letters",
     "pada-visarga-nasal"

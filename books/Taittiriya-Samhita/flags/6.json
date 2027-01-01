@@ -331,7 +331,7 @@
    "kind": "pada",
    "old": "स्तृणाति पितृदेव॒त्या᳚(अ॒)ꣴ॒ ह्ये॑तद्यन्निखा॑तं॒",
    "new": null,
-   "why": "Rebuilt from the pada the text has nothing where the saṃhitā has आ( (…पितृदेवत्यꣳह्येतद्य… against …पितृदेवत्या(अ)ꣴह्येतद्य्…). No proposal.",
+   "why": "Rebuilt from the pada the text has nothing where the saṃhitā has आ( (…पितृदेवत्यꣳह्येतद्य… against …पितृदेवत्या(अ)ꣴह्येतद्य्…). No proposal. · Rebuilt from the pada the text has ꣳ where the saṃhitā has )ꣴ (…इतृदेवत्यꣳह्येतद्यन्न्… against …ऋदेवत्या(अ)ꣴह्येतद्यन्न्…). No proposal.",
    "lists": [
     "pada-letters"
    ],
@@ -578,7 +578,7 @@
    "kind": "svara",
    "old": "इन्द्धे॒ निर्वा दहत्येकवि॒ꣳ॒शꣴ स्तो॒त्रं भ॑वति॒",
    "new": null,
-   "why": "The pada has द॒ह॒ति॒ (द॒ह॒ति॒): first vowel: pada udātta, saṃhitā anudātta; mid vowel: pada udātta, saṃhitā anudātta. No proposal.",
+   "why": "The pada has द॒ह॒ति॒ (द॒ह॒ति॒): first vowel: pada udātta, saṃhitā anudātta; mid vowel: pada udātta, saṃhitā anudātta. No proposal. · The pada has ए॒क॒वि॒ꣳ॒शम् (ए॒क॒वि॒ꣳ॒शमित्ये॑क-वि॒ꣳ॒शम्): first vowel: pada udātta, saṃhitā anudātta; mid vowel: pada udātta, saṃhitā anudātta. No proposal.",
    "lists": [
     "pada-accent-shifted"
    ],

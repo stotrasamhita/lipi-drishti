@@ -272,7 +272,7 @@
    "kind": "word",
    "old": "शुभतिथौ",
    "new": null,
-   "why": "flag: unseen trigram भति · (occurs 2× in this file)",
+   "why": "flag: unseen trigram भति · (occurs 2× in this file) · scan p. 77: र्भावसंभूतरजोदर्शनादारभ्य रजोनिवृत्तिपर्यन्तं मध्यवर्तिनि काले",
    "row": "G1-262",
    "lists": [
     "G1-5"
@@ -1560,7 +1560,7 @@
    "kind": "word",
    "old": "शुभतिथौ",
    "new": null,
-   "why": "flag: unseen trigram भति · (occurs 2× in this file) · scan p. 142: पप्रच्छ शिवपूजाविधेः क्रमम् ॥ शाण्डिल्य उवाच – पक्षद्वये त्रयो-",
+   "why": "flag: unseen trigram भति · (occurs 2× in this file) · scan p. 142: पप्रच्छ शिवपूजाविधेः क्रमम् ॥ शाण्डिल्य उवाच – पक्षद्वये त्रयो- · flag: unseen trigram भति · (occurs 2× in this file) · scan p. 142: दश्यां निराहारो भवेद्दिवा । घटीत्रयादस्तमयात् पूर्व स्नानं समाचरेत् ।।",
    "row": "G1-208",
    "lists": [
     "G1-5"
