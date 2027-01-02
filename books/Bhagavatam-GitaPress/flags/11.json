@@ -1,3 +1,56 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "23015e08",
+   "key": "11.01.006.b51",
+   "kind": "sandhi",
+   "old": "प्रत्यहन्न यदीश्वरः",
+   "new": "प्रत्यहन् न यदीश्वरः",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "11-6-42",
+   "in": "षष्ठोऽध्यायः"
+  },
+  {
+   "id": "72da27b0",
+   "key": "11.01.007.b44",
+   "kind": "sandhi",
+   "old": "विद्वान्न चलेन्मार्गादन्वशिक्षं",
+   "new": "विद्वान् न चलेन्मार्गादन्वशिक्षं",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "11-7-37",
+   "in": "सप्तमोऽध्यायः"
+  },
+  {
+   "id": "18c87e3c",
+   "key": "11.01.029.b7",
+   "kind": "sandhi",
+   "old": "विधुन्वन्-\nनाऽऽचार्यचैत्यवपुषा",
+   "new": "विधुन्वन्ना-\nचार्यचैत्यवपुषा",
+   "why": "The print has one run of letters, विधुन्वन्नाचार्य. It is विधुन्वन् + आचार्य, not न + आचार्य, with the न् doubled before the vowel; the second न् was taken for the start of the next word. Written as in 10-90-17.",
+   "lists": [
+    "doubled-n"
+   ],
+   "verse": "11-29-6",
+   "in": "एकोनत्रिंशोऽध्यायः"
+  },
+  {
+   "id": "c74459bc",
+   "key": "11.01.029.b53",
+   "kind": "sandhi",
+   "old": "बिभ्रन्नमस्कृत्य",
+   "new": "बिभ्रन् नमस्कृत्य",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "11-29-46",
+   "in": "एकोनत्रिंशोऽध्यायः"
+  }
+ ]
 }

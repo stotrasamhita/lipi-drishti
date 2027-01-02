@@ -46,7 +46,7 @@
    "vol": 8,
    "name": "अष्टमः स्कन्धः",
    "chapters": 24,
-   "blocks": 1058
+   "blocks": 1057
   },
   {
    "vol": 9,
@@ -85,5 +85,5 @@
    "blocks": 243
   }
  ],
- "commit": "6d119467181d90fbac94492749ec38d9baf831d8"
+ "commit": "0db48f03e266c17b00758058537c271add108823"
 }

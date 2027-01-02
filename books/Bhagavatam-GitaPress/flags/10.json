@@ -1,6 +1,19 @@
 {
  "flags": [
   {
+   "id": "a127412d",
+   "key": "10.01.014.b64",
+   "kind": "sandhi",
+   "old": "गृणन्नेति",
+   "new": "गृणन् नेति",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "10-14-60",
+   "in": "चतुर्दशोऽध्यायः"
+  },
+  {
    "id": "8d5a875f",
    "key": "10.01.016.b40",
    "kind": "meter",
@@ -38,6 +51,19 @@
    ],
    "verse": "10-33-22",
    "in": "त्रयस्त्रिंशोऽध्यायः"
+  },
+  {
+   "id": "1a59fa7a",
+   "key": "10.01.039.b3",
+   "kind": "sandhi",
+   "old": "राजन्न हि",
+   "new": "राजन् न हि",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "10-39-2",
+   "in": "एकोनचत्वारिंशोऽध्यायः"
   },
   {
    "id": "6f427ab2",

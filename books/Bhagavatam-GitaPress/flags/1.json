@@ -1,6 +1,32 @@
 {
  "flags": [
   {
+   "id": "3ca087c6",
+   "key": "1.01.006.b31",
+   "kind": "sandhi",
+   "old": "ब्रह्मन् नसक्तस्यामलात्मनः",
+   "new": "ब्रह्मन्नसक्तस्यामलात्मनः",
+   "why": "The print has one run of letters, ब्रह्मन्नसक्तस्य. It is ब्रह्मन् + असक्तस्य, with the न् doubled before the vowel; the second न् was taken for the start of the next word.",
+   "lists": [
+    "doubled-n"
+   ],
+   "verse": "1-6-28",
+   "in": "षष्ठोऽध्यायः"
+  },
+  {
+   "id": "d6212e06",
+   "key": "1.01.008.b5",
+   "kind": "sandhi",
+   "old": "दर्शयन् नप्रतिक्रियाम्",
+   "new": "दर्शयन्नप्रतिक्रियाम्",
+   "why": "The print has one run of letters, दर्शयन्नप्रतिक्रियाम्. It is दर्शयन् + अप्रतिक्रियाम्, with the न् doubled before the vowel; the second न् was taken for the start of the next word.",
+   "lists": [
+    "doubled-n"
+   ],
+   "verse": "1-8-4",
+   "in": "अष्टमोऽध्यायः"
+  },
+  {
    "id": "1dcb5f24",
    "key": "1.01.009.b42",
    "kind": "question",
@@ -12,6 +38,19 @@
    ],
    "verse": "1-9-39",
    "in": "नवमोऽध्यायः"
+  },
+  {
+   "id": "a359bbe4",
+   "key": "1.01.014.b46",
+   "kind": "sandhi",
+   "old": "कृतवान्न यदक्षमम्",
+   "new": "कृतवान् न यदक्षमम्",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "1-14-43",
+   "in": "चतुर्दशोऽध्यायः"
   }
  ]
 }

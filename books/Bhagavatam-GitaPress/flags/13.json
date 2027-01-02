@@ -1,3 +1,30 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "805000c2",
+   "key": "13.01.002.b55",
+   "kind": "sandhi",
+   "old": "युष्मान्न बाधते",
+   "new": "युष्मान् न बाधते",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "",
+   "in": "द्वितीयोऽध्यायः"
+  },
+  {
+   "id": "08bd3209",
+   "key": "13.01.004.b22",
+   "kind": "sandhi",
+   "old": "कामास्तयोरासन्न सुखाय",
+   "new": "कामास्तयोरासन् न सुखाय",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "",
+   "in": "चतुर्थोऽध्यायः"
+  }
+ ]
 }

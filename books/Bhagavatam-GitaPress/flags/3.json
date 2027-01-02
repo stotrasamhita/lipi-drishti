@@ -1,3 +1,43 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "67fe7607",
+   "key": "3.01.001.b10",
+   "kind": "sandhi",
+   "old": "पुष्णन् नधर्मेण",
+   "new": "पुष्णन्नधर्मेण",
+   "why": "The print has one run of letters, पुष्णन्नधर्मेण. It is पुष्णन् + अधर्मेण, with the न् doubled before the vowel; the second न् was taken for the start of the next word.",
+   "lists": [
+    "doubled-n"
+   ],
+   "verse": "3-1-6",
+   "in": "प्रथमोऽध्यायः"
+  },
+  {
+   "id": "09494ef1",
+   "key": "3.01.027.b19",
+   "kind": "sandhi",
+   "old": "प्रकृतिर्ब्रह्मन्न विमुञ्चति",
+   "new": "प्रकृतिर्ब्रह्मन् न विमुञ्चति",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "3-27-17",
+   "in": "सप्तविंशोऽध्यायः"
+  },
+  {
+   "id": "cce613c1",
+   "key": "3.01.031.b37",
+   "kind": "slip",
+   "old": "सङ्ग न कुर्याच्",
+   "new": "सङ्गं न कुर्याच्",
+   "why": "The anusvāra is missing in the Gita Press print too, as in 2-4-16 and 12-6-39; the verb needs सङ्गम्.",
+   "lists": [
+    "doubled-n"
+   ],
+   "verse": "3-31-34",
+   "in": "एकत्रिंशोऽध्यायः"
+  }
+ ]
 }

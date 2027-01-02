@@ -8,6 +8,16 @@
    "about": "a place where the editor has to choose"
   },
   {
+   "kind": "sandhi",
+   "label": "sandhi",
+   "about": "the house conventions: avagraha, words apart, the end of a pāda"
+  },
+  {
+   "kind": "slip",
+   "label": "slip?",
+   "about": "a likely misprint or typing slip"
+  },
+  {
    "kind": "meter",
    "label": "metre",
    "about": "the line does not scan"
@@ -20,45 +30,50 @@
    "about": "The stotra books and the full text read differently here, and the conventions do not settle it."
   },
   {
+   "id": "doubled-n",
+   "title": "Sure corrections: doubled न् before a vowel, and one anusvāra",
+   "about": "All line breaks and spaces after न् were searched for a doubled न् taken as the start of the next word, and all words in ङ्ग for a lost anusvāra. These are as good as certain."
+  },
+  {
    "id": "metre-sparsha",
    "title": "A syllable short: स्पर्श and कर्शित",
    "about": "Lines one syllable short of their metre in the Gita Press print, where the longer form स्परश or करशित would fill it. Found while making the stotra book, and by searching for the same words; the print is clear, so Keep is a fair answer."
+  },
+  {
+   "id": "n-apart",
+   "title": "न apart after a word in न्",
+   "about": "Places where न, or another word in न, is joined to a word that ends in न् of its own (राजन्न). Words in त् or द् (तन्न, यावन्न) stay joined and are not listed. One is not the word न itself: 11-29-46."
   }
  ],
- "lost": [
-  "notes.tsv: 8-1-10 कस्यस्विद्धनम्",
-  "notes.tsv: 10-51-58 परात्मन्-\nनभयम",
-  "notes.tsv: 10-87-39 भगवन्-\nननपगत",
-  "notes.tsv: 10-90-17 उदन्वन्-\nनलब्ध"
- ],
+ "lost": [],
  "volumes": [
   {
    "vol": 1,
-   "flags": 1
+   "flags": 4
   },
   {
    "vol": 2,
-   "flags": 0
+   "flags": 1
   },
   {
    "vol": 3,
-   "flags": 0
+   "flags": 3
   },
   {
    "vol": 4,
-   "flags": 0
+   "flags": 4
   },
   {
    "vol": 5,
-   "flags": 0
+   "flags": 6
   },
   {
    "vol": 6,
-   "flags": 0
+   "flags": 1
   },
   {
    "vol": 7,
-   "flags": 0
+   "flags": 1
   },
   {
    "vol": 8,
@@ -70,11 +85,11 @@
   },
   {
    "vol": 10,
-   "flags": 4
+   "flags": 6
   },
   {
    "vol": 11,
-   "flags": 0
+   "flags": 4
   },
   {
    "vol": 12,
@@ -82,7 +97,7 @@
   },
   {
    "vol": 13,
-   "flags": 0
+   "flags": 2
   },
   {
    "vol": 14,

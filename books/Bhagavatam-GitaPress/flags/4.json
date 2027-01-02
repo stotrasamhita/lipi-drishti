@@ -1,3 +1,56 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "a8ab120a",
+   "key": "4.01.007.b79",
+   "kind": "sandhi",
+   "old": "पुमान्न स्वाङ्गेषु",
+   "new": "पुमान् न स्वाङ्गेषु",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "4-7-53",
+   "in": "सप्तमोऽध्यायः"
+  },
+  {
+   "id": "7ce9eba8",
+   "key": "4.01.012.b5",
+   "kind": "sandhi",
+   "old": "यक्षान्न यक्षा",
+   "new": "यक्षान् न यक्षा",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "4-12-3",
+   "in": "द्वादशोऽध्यायः"
+  },
+  {
+   "id": "c74425f6",
+   "key": "4.01.028.b64",
+   "kind": "sandhi",
+   "old": "भवान्न चान्यस्त्वं",
+   "new": "भवान् न चान्यस्त्वं",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "4-28-62",
+   "in": "अष्टाविंशोऽध्यायः"
+  },
+  {
+   "id": "d4b5852a",
+   "key": "4.01.029.b42",
+   "kind": "sandhi",
+   "old": "तान्न स्पृशन्त्यशनतृड्भयशोकमोहाः",
+   "new": "तान् न स्पृशन्त्यशनतृड्भयशोकमोहाः",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "4-29-40",
+   "in": "एकोनत्रिंशोऽध्यायः"
+  }
+ ]
 }

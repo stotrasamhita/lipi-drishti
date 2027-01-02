@@ -1,3 +1,17 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "d71623a8",
+   "key": "6.01.019.b21",
+   "kind": "sandhi",
+   "old": "बिभ्रन्न विहन्यात्",
+   "new": "बिभ्रन् न विहन्यात्",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "6-19-19",
+   "in": "एकोनविंशोऽध्यायः"
+  }
+ ]
 }

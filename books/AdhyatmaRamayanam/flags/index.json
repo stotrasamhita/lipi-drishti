@@ -1,13 +1,7 @@
 {
  "schema": "lipi-drishti/flags@1",
- "made": "2027-01-01",
- "kinds": [
-  {
-   "kind": "question",
-   "label": "question",
-   "about": "a place where the editor has to choose"
-  }
- ],
+ "made": "2027-01-02",
+ "kinds": [],
  "lists": [
   {
    "id": "notes",
@@ -39,7 +33,7 @@
   },
   {
    "vol": 6,
-   "flags": 1
+   "flags": 0
   },
   {
    "vol": 7,

@@ -1,3 +1,17 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "f00b9e94",
+   "key": "7.01.015.b19",
+   "kind": "sandhi",
+   "old": "राजन्न वर्तेतापि",
+   "new": "राजन् न वर्तेतापि",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "7-15-18",
+   "in": "पञ्चदशोऽध्यायः"
+  }
+ ]
 }

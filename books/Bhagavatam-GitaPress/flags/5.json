@@ -1,3 +1,82 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "a2975d0d",
+   "key": "5.01.001.b19",
+   "kind": "sandhi",
+   "old": "गुणान्न वृङ्क्ते",
+   "new": "गुणान् न वृङ्क्ते",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "5-1-16",
+   "in": "प्रथमोऽध्यायः"
+  },
+  {
+   "id": "c7b45a55",
+   "key": "5.01.002.b9",
+   "kind": "sandhi",
+   "old": "विचरन्न विद्मः",
+   "new": "विचरन् न विद्मः",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "5-2-8",
+   "in": "द्वितीयोऽध्यायः"
+  },
+  {
+   "id": "2c3d279d",
+   "key": "5.01.013.b16",
+   "kind": "sandhi",
+   "old": "शयीरन्न तु",
+   "new": "शयीरन् न तु",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "5-13-15",
+   "in": "त्रयोदशोऽध्यायः"
+  },
+  {
+   "id": "1cee3da9",
+   "key": "5.01.013.b18",
+   "kind": "sandhi",
+   "old": "समाविशन्-\nनरोचयन्",
+   "new": "समाविशन्न-\nरोचयन्",
+   "why": "The print has one run of letters, समाविशन्नरोचयन्. It is समाविशन् + अरोचयन्, with the न् doubled before the vowel; the second न् was taken for the start of the next word. Written as in 10-90-17.",
+   "lists": [
+    "doubled-n"
+   ],
+   "verse": "5-13-17",
+   "in": "त्रयोदशोऽध्यायः"
+  },
+  {
+   "id": "7cbf70ee",
+   "key": "5.01.014.b5",
+   "kind": "sandhi",
+   "old": "यस्मिन्न हि",
+   "new": "यस्मिन् न हि",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "5-14-4",
+   "in": "चतुर्दशोऽध्यायः"
+  },
+  {
+   "id": "7373d633",
+   "key": "5.01.017.b16",
+   "kind": "sandhi",
+   "old": "पुमान्न ह्यन्यस्तत्रापरो",
+   "new": "पुमान् न ह्यन्यस्तत्रापरो",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "5-17-15",
+   "in": "सप्तदशोऽध्यायः"
+  }
+ ]
 }

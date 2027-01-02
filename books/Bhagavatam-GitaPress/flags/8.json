@@ -1,16 +1,16 @@
 {
  "flags": [
   {
-   "id": "864e1a28",
-   "key": "8.01.003.b5",
-   "kind": "question",
-   "old": "पुरुषायाऽऽदिबीजाय",
-   "new": null,
-   "why": "The first line, ॐ नमो भगवते तस्मै यत एतच्चिदात्मकम्, stands above this as prose. Should the two make one verse, as in the Gajendra stotra? To say yes, flag the verse with a note.",
+   "id": "24b6fad8",
+   "key": "8.01.003.b26",
+   "kind": "sandhi",
+   "old": "सन्न चासन्",
+   "new": "सन् न चासन्",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
    "lists": [
-    "notes"
+    "n-apart"
    ],
-   "verse": "8-3-2",
+   "verse": "8-3-24",
    "in": "तृतीयोऽध्यायः"
   }
  ]

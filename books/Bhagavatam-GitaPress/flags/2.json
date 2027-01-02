@@ -1,3 +1,17 @@
 {
- "flags": []
+ "flags": [
+  {
+   "id": "008d7a89",
+   "key": "2.01.005.b16",
+   "kind": "sandhi",
+   "old": "ब्रह्मन्न चान्योऽर्थोऽस्ति",
+   "new": "ब्रह्मन् न चान्योऽर्थोऽस्ति",
+   "why": "The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).",
+   "lists": [
+    "n-apart"
+   ],
+   "verse": "2-5-14",
+   "in": "पञ्चमोऽध्यायः"
+  }
+ ]
 }
