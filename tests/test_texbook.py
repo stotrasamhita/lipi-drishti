@@ -74,15 +74,21 @@ def test_apply(tmp_path):
     fix = dict(kind="text", status="fix", old=old, new=old.replace("सङ्ग ", "सङ्गं "))
     stale = dict(kind="text", status="fix", old="ॐ नमः", new="ॐ नमो")
     title = dict(kind="text", status="fix", old="प्रथमः सर्गः", new="प्रथमः सर्गः — रामः")
-    decide(book, **{"1_01_001_b4": fix, "1_01_001_b3": stale, "1_01_001_t": title, "1_01_001_b2": dict(fix, status="doubt"),
+    decide(book, **{"1_01_001_b4": fix, "1_01_001_b3": stale, "1_01_001_t": title, "1_01_001_b2": dict(fix, status="doubt", note="join with\nthe next", at="T"),
                     "1_01_001_b4_xabc": dict(kind="flag", status="used")})
-    done, by_hand = apply(book, repo, log=lambda *_: None)
-    assert done == 2 and [k for k, *_ in by_hand] == ["1.01.001.b3"]
+    said = []
+    done, by_hand = apply(book, repo, log=said.append)
+    assert done == 2 and [k for k, *_ in by_hand] == ["1.01.001.b2", "1.01.001.b3"]     # a flag is work for somebody
+    assert "BY HAND 1.01.001.b2: flagged: join with / the next" in said
     assert (repo / "TeX/a.tex").read_text(encoding="utf-8") == TEX                  # nothing without --write
     apply(book, repo, write=True, log=lambda *_: None)
     want = TEX.replace("{सङ्ग व्युदस्य}", "{सङ्गं व्युदस्य}").replace(r"\sect{प्रथमः सर्गः}", r"\sect{प्रथमः सर्गः — रामः}")
     assert (repo / "TeX/a.tex").read_text(encoding="utf-8") == want
     assert apply(book, repo, write=True, log=lambda *_: None)[0] == 0               # a second run finds them done
+    (book / "applied.json").write_text('{"1.01.001.b2": "T"}')
+    assert [k for k, *_ in apply(book, repo, log=lambda *_: None)[1]] == ["1.01.001.b3"]   # the flag was seen to
+    build(book, repo)
+    assert read_json(book / "applied.json")["1.01.001.b2"] == "T"
 
 
 VEDA = ("\\chapt{काण्डम् १}\r\n\\sect{प्रथमः प्रश्नः}\\setcounter{anuvakam}{0}\r\n\r\n%1.1.1.1\r\nइ॒षे त्वो॒र्जे त्वा॑ श्रेष्ठ॑\\-तमाय~(1)\\ip\r\n\r\n"

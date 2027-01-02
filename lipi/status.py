@@ -62,7 +62,7 @@ def text_book(root, dec):
     return {"open": sum(map(is_open, flags)), "total": len(flags), "chapters": chapters,
             "read": len({d["chapter"] for d in dec.values() if d.get("kind") == "read"}),
             "waiting": sum(d["status"] == "fix" and d.get("new") not in (None, blocks.get(k)) for k, d in edits),
-            "doubt": sum(d["status"] == "doubt" for _, d in edits)}
+            "flagged": [(k, d) for k, d in sorted(edits) if d["status"] == "doubt"]}
 
 
 def ocr_book(root, dec):
@@ -96,7 +96,7 @@ def report(days=7, now=None):
         title = man.get("title") or shared.get(bid, {}).get("title") or bid
         page = "text.html" if man.get("kind") == "spelling" else ""
         line = f"- **[{title}]({SITE}{page}?book={bid})**: "
-        part = []
+        part, flagged = [], []
         if root and (root / "flags").exists():
             s = text_book(root, dec)
             part.append(f"{s['open']} of {s['total']} notes open" + (" (parked)" if man.get("parked") else ""))
@@ -104,8 +104,9 @@ def report(days=7, now=None):
                 part.append(f"{s['read']} of {s['chapters']} chapters read")
             if s["waiting"]:
                 part.append(f"**{s['waiting']} edits waiting to go into the text**")
-            if s["doubt"]:
-                part.append(f"{s['doubt']} marked doubtful")
+            if s["flagged"]:
+                part.append(f"**{len(s['flagged'])} flagged, to be done by hand**")
+                flagged = [f"  - {k}, @{d.get('who') or '?'}: {' / '.join((d.get('note') or 'no note').split(chr(10)))}" for k, d in s["flagged"]]
         elif root and (root / "suspects.json").exists():
             s = ocr_book(root, dec)
             part.append(f"{s['open']} flagged words left of {s['total']}")
@@ -115,7 +116,7 @@ def report(days=7, now=None):
         part.append("this week: " + ", ".join(f"@{k} {v}" for k, v in sorted(by.items(), key=lambda x: -x[1])) if by else "nothing new")
         if bid in own and bid not in shared:
             part.append("**cannot be edited yet: it has no row in the shared table**")
-        (texts if bid in own else ocr).append(line + "; ".join(part) + ".")
+        (texts if bid in own else ocr).append("\n".join([line + "; ".join(part) + ".", *flagged]))
     return "\n".join([f"# lipi-dṛṣṭi, {now:%-d %B %Y}", "", f"“This week” is the last {days} days.", "",
                       f"## [StotraSamhita texts]({SITE}stotrasamhita/)", "", *texts, "", "## Other books", "", *ocr, ""])
 

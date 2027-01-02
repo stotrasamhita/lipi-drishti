@@ -466,10 +466,15 @@ def edits(items, chs, applied=None):
         for b in c["blocks"]:
             by_text.setdefault(shown(b), []).append((c, b["lines"]))
     for key, d in sorted(items.items()):
-        if d.get("kind") != "text" or d.get("status") != "fix" or d.get("new") is None:
+        if d.get("kind") != "text":
             continue
         if d.get("at") and (applied or {}).get(key) == d["at"]:
             yield key, d, "done", None, []
+            continue
+        if d.get("status") == "doubt":                      # a flag: somebody has to read the note and do what it says
+            yield key, d, "flagged", by_id.get(key.rsplit(".", 1)[0]), []
+            continue
+        if d.get("status") != "fix" or d.get("new") is None:
             continue
         cid, b = key.rsplit(".", 1)
         c = by_id.get(cid)
@@ -521,7 +526,10 @@ def apply(root, repo, write=False, log=print, items=None, by=None):
             continue
         who = (d.get("who") or "").lower()
         if by and who not in by:
-            wait.append((key, who, d["new"]))
+            wait.append((key, who, d.get("new") if state != "flagged" else f"flagged: {d.get('note') or 'no note'}"))
+            continue
+        if state == "flagged":
+            by_hand.append((key, state, d.get("note") or "no note"))
             continue
         if state == "write" and any(fnmatch.fnmatch(c["file"], g) for g in src.get("by_hand", [])):
             state = f"{c['file']} is made by a script"
@@ -545,10 +553,11 @@ def apply(root, repo, write=False, log=print, items=None, by=None):
     if write:
         for f, lines in texts.items():
             (repo / f).write_bytes("\n".join(lines).encode("utf-8"))
+    flat = lambda s: " / ".join(s.split("\n"))              # one line each: the nightly commit message leaves these lines out
     for key, why, new in by_hand:
-        log(f"BY HAND {key}: {why}: {new}")
+        log(f"BY HAND {key}: {why}: {flat(new)}")
     for key, who, new in wait:
-        log(f"WAITS FOR THE EDITOR {key}, by @{who}: {strip(new)}")
+        log(f"WAITS FOR THE EDITOR {key}, by @{who}: {flat(strip(new))}")
     log(f"{done} edits {'written' if write else 'to write (--write)'}; {len(by_hand)} by hand; {len(wait)} by others, waiting for the editor")
     return done, by_hand
 
