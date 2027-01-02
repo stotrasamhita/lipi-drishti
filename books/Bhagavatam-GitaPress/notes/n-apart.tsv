@@ -1,0 +1,25 @@
+#title: न apart after a word in न्
+#about: Places where न, or another word in न, is joined to a word that ends in न् of its own (राजन्न). Words in त् or द् (तन्न, यावन्न) stay joined and are not listed. One is not the word न itself: 11-29-46.
+verse	kind	old	new	why
+TeX/00-Mahatmya-Padma/mahatmya-padma-adhyaya-02.tex	sandhi	युष्मान्न बाधते	युष्मान् न बाधते	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+TeX/00-Mahatmya-Padma/mahatmya-padma-adhyaya-04.tex	sandhi	कामास्तयोरासन्न सुखाय	कामास्तयोरासन् न सुखाय	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+1-14-43	sandhi	कृतवान्न यदक्षमम्	कृतवान् न यदक्षमम्	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+2-5-14	sandhi	ब्रह्मन्न चान्योऽर्थोऽस्ति	ब्रह्मन् न चान्योऽर्थोऽस्ति	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+3-27-17	sandhi	प्रकृतिर्ब्रह्मन्न विमुञ्चति	प्रकृतिर्ब्रह्मन् न विमुञ्चति	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+4-7-53	sandhi	पुमान्न स्वाङ्गेषु	पुमान् न स्वाङ्गेषु	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+4-12-3	sandhi	यक्षान्न यक्षा	यक्षान् न यक्षा	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+4-28-62	sandhi	भवान्न चान्यस्त्वं	भवान् न चान्यस्त्वं	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+4-29-40	sandhi	तान्न स्पृशन्त्यशनतृड्भयशोकमोहाः	तान् न स्पृशन्त्यशनतृड्भयशोकमोहाः	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+5-1-16	sandhi	गुणान्न वृङ्क्ते	गुणान् न वृङ्क्ते	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+5-2-8	sandhi	विचरन्न विद्मः	विचरन् न विद्मः	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+5-13-15	sandhi	शयीरन्न तु	शयीरन् न तु	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+5-14-4	sandhi	यस्मिन्न हि	यस्मिन् न हि	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+5-17-15	sandhi	पुमान्न ह्यन्यस्तत्रापरो	पुमान् न ह्यन्यस्तत्रापरो	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+6-19-19	sandhi	बिभ्रन्न विहन्यात्	बिभ्रन् न विहन्यात्	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+7-15-18	sandhi	राजन्न वर्तेतापि	राजन् न वर्तेतापि	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+8-3-24	sandhi	सन्न चासन्	सन् न चासन्	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+10-14-60	sandhi	गृणन्नेति	गृणन् नेति	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+10-39-2	sandhi	राजन्न हि	राजन् न हि	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+11-6-42	sandhi	प्रत्यहन्न यदीश्वरः	प्रत्यहन् न यदीश्वरः	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+11-7-37	sandhi	विद्वान्न चलेन्मार्गादन्वशिक्षं	विद्वान् न चलेन्मार्गादन्वशिक्षं	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+11-29-46	sandhi	बिभ्रन्नमस्कृत्य	बिभ्रन् नमस्कृत्य	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).

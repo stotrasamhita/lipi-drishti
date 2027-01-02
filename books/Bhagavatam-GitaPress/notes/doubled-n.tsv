@@ -1,0 +1,9 @@
+#title: Sure corrections: doubled न् before a vowel, and one anusvāra
+#about: All line breaks and spaces after न् were searched for a doubled न् taken as the start of the next word, and all words in ङ्ग for a lost anusvāra. These are as good as certain.
+verse	kind	old	new	why
+1-6-28	sandhi	ब्रह्मन् नसक्तस्यामलात्मनः	ब्रह्मन्नसक्तस्यामलात्मनः	The print has one run of letters, ब्रह्मन्नसक्तस्य. It is ब्रह्मन् + असक्तस्य, with the न् doubled before the vowel; the second न् was taken for the start of the next word.
+1-8-4	sandhi	दर्शयन् नप्रतिक्रियाम्	दर्शयन्नप्रतिक्रियाम्	The print has one run of letters, दर्शयन्नप्रतिक्रियाम्. It is दर्शयन् + अप्रतिक्रियाम्, with the न् doubled before the vowel; the second न् was taken for the start of the next word.
+3-1-6	sandhi	पुष्णन् नधर्मेण	पुष्णन्नधर्मेण	The print has one run of letters, पुष्णन्नधर्मेण. It is पुष्णन् + अधर्मेण, with the न् doubled before the vowel; the second न् was taken for the start of the next word.
+3-31-34	slip	सङ्ग न कुर्याच्	सङ्गं न कुर्याच्	The anusvāra is missing in the Gita Press print too, as in 2-4-16 and 12-6-39; the verb needs सङ्गम्.
+5-13-17	sandhi	समाविशन्-\nनरोचयन्	समाविशन्न-\nरोचयन्	The print has one run of letters, समाविशन्नरोचयन्. It is समाविशन् + अरोचयन्, with the न् doubled before the vowel; the second न् was taken for the start of the next word. Written as in 10-90-17.
+11-29-6	sandhi	विधुन्वन्-\nनाऽऽचार्यचैत्यवपुषा	विधुन्वन्ना-\nचार्यचैत्यवपुषा	The print has one run of letters, विधुन्वन्नाचार्य. It is विधुन्वन् + आचार्य, not न + आचार्य, with the न् doubled before the vowel; the second न् was taken for the start of the next word. Written as in 10-90-17.
