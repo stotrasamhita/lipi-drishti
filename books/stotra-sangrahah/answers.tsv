@@ -1,5 +1,6 @@
 id	chapter	verse	in	old	new	answer	by	date	list	why
 98200a9a	1.04.015		रामद्वादशनामस्तोत्रम्	पठेछ्रद्धयान्वितः	पठेच्छ्रद्धयान्वितः	accepted	karthikraman	2027-01-02	misspellings	पठेत् + श्रद्धया gives च्छ्र; the च् is missing.
+6f617cd1	1.10.007		गायत्रीकवचम्	रक्षेत्तु कारकः		edited	karthikraman	2027-01-02	unclear-places	The letters of the mantra are being named, so तुकारकः (the तु of सवितुः) seems meant. Should it be रक्षेत् तुकारकः?
 f54d7eef	1.10.008		गायत्रीस्तोत्रम्	महासिद्धिविदायकम्	महासिद्धिविधायकम्	kept	karthikraman	2027-01-02	misspellings	विधायक, “bringing about”; विदायक is not a usual word.
 8cf3da32	1.10.020		षष्ठीदेवी-स्तोत्रम्	ब्रह्मण् यः	ब्रह्मन् यः	accepted	karthikraman	2027-01-02	misspellings	The vocative is ब्रह्मन्, with न्.
 6fba3d06	1.11.005		महालक्ष्मीस्तुतिः (अगस्त्यकृता)	विच्छदो	विच्छेदो	accepted	karthikraman	2027-01-02	misspellings	विच्छेदः, “a break” in the line of children; an e-sign is missing.

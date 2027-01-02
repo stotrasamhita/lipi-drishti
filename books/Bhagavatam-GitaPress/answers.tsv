@@ -1,40 +1,68 @@
 id	chapter	verse	in	old	new	answer	by	date	list	why
+3ca087c6	1.01.006	1-6-28	षष्ठोऽध्यायः	ब्रह्मन् नसक्तस्यामलात्मनः	ब्रह्मन्नसक्तस्यामलात्मनः	accepted	karthikraman	2027-01-02	doubled-n	The print has one run of letters, ब्रह्मन्नसक्तस्य. It is ब्रह्मन् + असक्तस्य, with the न् doubled before the vowel; the second न् was taken for the start of the next word.
+d6212e06	1.01.008	1-8-4	अष्टमोऽध्यायः	दर्शयन् नप्रतिक्रियाम्	दर्शयन्नप्रतिक्रियाम्	accepted	karthikraman	2027-01-02	doubled-n	The print has one run of letters, दर्शयन्नप्रतिक्रियाम्. It is दर्शयन् + अप्रतिक्रियाम्, with the न् doubled before the vowel; the second न् was taken for the start of the next word.
 1dcb5f24	1.01.009	1-9-39	नवमोऽध्यायः	सरूपम्	स्वरूपम्	kept	karthikraman	2027-01-02	notes	Gita Press prints सरूपम्, “the same form”; the Bhīṣmastuti is recited with स्वरूपम्, and the stotra books keep that. Which belongs here?
+a359bbe4	1.01.014	1-14-43	चतुर्दशोऽध्यायः	कृतवान्न यदक्षमम्	कृतवान् न यदक्षमम्	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
 176f7f50	10.01.014	10-14-8	चतुर्दशोऽध्यायः	विदधन्नमस्ते	विदधन् नमस्ते	accepted	karthikraman	2027-01-02	notes	the house form writes these words apart
 6f18cb97	10.01.014	10-14-10	चतुर्दशोऽध्यायः	त्वत् पृथगीश	त्वत्पृथगीश	accepted	karthikraman	2027-01-02	notes	the house form does not part a compound
+a127412d	10.01.014	10-14-60	चतुर्दशोऽध्यायः	गृणन्नेति	गृणन् नेति	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
 8d5a875f	10.01.016	10-16-36	षोडशोऽध्यायः	तवाङ्घ्रिरेणुस्पर्शाधिकारः	तवाङ्घ्रिरेणुस्परशाधिकारः	kept	karthikraman	2027-01-02	metre-sparsha	The print is a syllable short; the GRETIL text has स्परशाधिकारः.
 44e0b0d7	10.01.021	10-21-18	एकविंशोऽध्यायः	रामकृष्णचरणस्पर्शप्रमोदः	रामकृष्णचरणस्परशप्रमोदः	kept	karthikraman	2027-01-02	metre-sparsha	The print is a syllable short; the GRETIL text has स्परशप्रमोदः.
 d1d09b1f	10.01.033	10-33-22	त्रयस्त्रिंशोऽध्यायः	तत्कररुहस्पर्शप्रमोदाः	तत्कररुहस्परशप्रमोदाः	kept	karthikraman	2027-01-02	metre-sparsha	The same words and the same missing syllable as 10.21.18; not compared with another text.
+1a59fa7a	10.01.039	10-39-2	एकोनचत्वारिंशोऽध्यायः	राजन्न हि	राजन् न हि	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
 9b5ec431	10.01.051	10-51-58	एकपञ्चाशत्तमोऽध्यायः	परात्मन्- / नभयम	परात्मन् / अभयम	edited	karthikraman	2027-01-02	notes	the doubled न् should go back to one: the word ends the line, and the next begins with its own vowel
 a6a0cce1	10.01.070	10-70-28	सप्ततितमोऽध्यायः	शश्वद् भयेन	शश्वद्भयेन	accepted	karthikraman	2027-01-02	notes	one word, “with constant fear”, or two?
 5df3432c	10.01.087	10-87-39	सप्ताशीतितमोऽध्यायः	भगवन्- / ननपगत	भगवन् / अनपगत	edited	karthikraman	2027-01-02	notes	the doubled न् should go back to one: the word ends the line, and the next begins with its own vowel
 9dc4124b	10.01.087	10-87-24	सप्ताशीतितमोऽध्यायः	सन्न चासद	सन् न चासद	accepted	karthikraman	2027-01-02	notes	the house form writes these words apart
 07a23f0d	10.01.090	10-90-17	नवतितमोऽध्यायः	उदन्वन्- / नलब्ध	उदन्वन् / अलब्ध	edited	karthikraman	2027-01-02	notes	the doubled न् should go back to one: the word ends the line, and the next begins with its own vowel
 6f427ab2	10.01.090	10-90-23	नवतितमोऽध्यायः	शुष्यद्ध्रदाः कर्शिता	शुष्यद्ध्रदाः करशिता	kept	karthikraman	2027-01-02	metre-sparsha	The print is a syllable short; the GRETIL text has करशिता.
+23015e08	11.01.006	11-6-42	षष्ठोऽध्यायः	प्रत्यहन्न यदीश्वरः	प्रत्यहन् न यदीश्वरः	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+72da27b0	11.01.007	11-7-37	सप्तमोऽध्यायः	विद्वान्न चलेन्मार्गादन्वशिक्षं	विद्वान् न चलेन्मार्गादन्वशिक्षं	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+18c87e3c	11.01.029	11-29-6	एकोनत्रिंशोऽध्यायः	विधुन्वन्- / नाऽऽचार्यचैत्यवपुषा	विधुन्वन्ना- / चार्यचैत्यवपुषा	accepted	karthikraman	2027-01-02	doubled-n	The print has one run of letters, विधुन्वन्नाचार्य. It is विधुन्वन् + आचार्य, not न + आचार्य, with the न् doubled before the vowel; the second न् was taken for the start of the next word. Written as in 10-90-17.
+c74459bc	11.01.029	11-29-46	एकोनत्रिंशोऽध्यायः	बिभ्रन्नमस्कृत्य	बिभ्रन् नमस्कृत्य	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
 ce4be623	12.01.006	12-6-39	षष्ठोऽध्यायः	तल्लिङ्ग	तल्लिङ्गं	edited	karthikraman	2027-01-02	notes	यत् तद् लिङ्गं, “that sign”: has an anusvāra dropped out?
 dc9e4dd0	12.01.006	12-6-67	षष्ठोऽध्यायः	इवोपाधिनाव्यवधीयमानो	इवोपाधिनाऽव्यवधीयमानो	accepted	karthikraman	2027-01-02	notes	उपाधिना अव्यवधीयमानः: the avagraha is missing
+805000c2	13.01.002		द्वितीयोऽध्यायः	युष्मान्न बाधते	युष्मान् न बाधते	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+08bd3209	13.01.004		चतुर्थोऽध्यायः	कामास्तयोरासन्न सुखाय	कामास्तयोरासन् न सुखाय	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
 c98f9897	2.01.004	2-4-16	चतुर्थोऽध्यायः	सङ्ग व्युदस्य	सङ्गं व्युदस्य	accepted	karthikraman	2027-01-02	notes	the anusvāra is missing
+008d7a89	2.01.005	2-5-14	पञ्चमोऽध्यायः	ब्रह्मन्न चान्योऽर्थोऽस्ति	ब्रह्मन् न चान्योऽर्थोऽस्ति	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
 6694d5b4	2.01.009	2-9-33	नवमोऽध्यायः	तद्विद्याद	तद् विद्याद	accepted	karthikraman	2027-01-02	notes	the house form writes these words apart
+67fe7607	3.01.001	3-1-6	प्रथमोऽध्यायः	पुष्णन् नधर्मेण	पुष्णन्नधर्मेण	accepted	karthikraman	2027-01-02	doubled-n	The print has one run of letters, पुष्णन्नधर्मेण. It is पुष्णन् + अधर्मेण, with the न् doubled before the vowel; the second न् was taken for the start of the next word.
 36bf312f	3.01.013	3-13-36	त्रयोदशोऽध्यायः	स्रुक्तुण्ड	स्रुक् तुण्ड	accepted	karthikraman	2027-01-02	notes	the house form writes these words apart
 b5822d78	3.01.013	3-13-39	त्रयोदशोऽध्यायः	वैराग्यभक्त्याऽऽत्मजयाऽनुभावित-	वैराग्यभक्त्यात्मजयानुभावित-	accepted	karthikraman	2027-01-02	notes	the house form puts no avagraha inside a compound
 9290ae93	3.01.016	3-16-20	षोडशोऽध्यायः	धन्याऽर्पिताङ्घ्रि	धन्यार्पिताङ्घ्रि	accepted	karthikraman	2027-01-02	notes	the house form puts no avagraha inside a compound
 60cfc551	3.01.021	3-21-19	एकविंशोऽध्यायः	सिसृक्षया- / द्वितीयया	सिसृक्षया / ऽद्वितीयया	accepted	karthikraman	2027-01-02	notes	अद्वितीयया, “without a second” (as the stotra book has it), or द्वितीयया, “as the second”?
 a694150c	3.01.024	3-24-34	चतुर्विंशोऽध्यायः	परिव्रजत् पदवीम	परिव्रजत्पदवीम	accepted	karthikraman	2027-01-02	notes	the house form does not part a compound
+09494ef1	3.01.027	3-27-17	सप्तविंशोऽध्यायः	प्रकृतिर्ब्रह्मन्न विमुञ्चति	प्रकृतिर्ब्रह्मन् न विमुञ्चति	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
 54514291	3.01.028	3-28-33	अष्टाविंशोऽध्यायः	भासाऽरुणायित	भासारुणायित	accepted	karthikraman	2027-01-02	notes	the house form puts no avagraha inside a compound
+cce613c1	3.01.031	3-31-34	एकत्रिंशोऽध्यायः	सङ्ग न कुर्याच्	सङ्गं न कुर्याच्	accepted	karthikraman	2027-01-02	doubled-n	The anusvāra is missing in the Gita Press print too, as in 2-4-16 and 12-6-39; the verb needs सङ्गम्.
 1128abb6	4.01.007	4-7-38	सप्तमोऽध्यायः	पृथग्य आत्मनः	पृथग् य आत्मनः	accepted	karthikraman	2027-01-02	notes	the house form writes these words apart
+a8ab120a	4.01.007	4-7-53	सप्तमोऽध्यायः	पुमान्न स्वाङ्गेषु	पुमान् न स्वाङ्गेषु	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
 f33800eb	4.01.007	4-7-38	सप्तमोऽध्यायः	प्रेयान्न ते	प्रेयान् न ते	accepted	karthikraman	2027-01-02	notes	the house form writes these words apart
 3943d201	4.01.009	4-9-7	नवमोऽध्यायः	तदसद् गुणेषु	तदसद्गुणेषु	accepted	karthikraman	2027-01-02	notes	the house form does not part a compound
 a64eb945	4.01.009	4-9-16	नवमोऽध्यायः	तद्ब्रह्म	तद् ब्रह्म	accepted	karthikraman	2027-01-02	notes	the house form writes these words apart
 bcf9995c	4.01.009	4-9-13	नवमोऽध्यायः	सदसद् विशेषम्	सदसद्विशेषम्	accepted	karthikraman	2027-01-02	notes	the house form does not part a compound
 ea285602	4.01.009	4-9-15	नवमोऽध्यायः	यद्बुद्ध्य	यद् बुद्ध्य	accepted	karthikraman	2027-01-02	notes	the house form writes these words apart
+7ce9eba8	4.01.012	4-12-3	द्वादशोऽध्यायः	यक्षान्न यक्षा	यक्षान् न यक्षा	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
 e3d2fe39	4.01.020	4-20-29	विंशोऽध्यायः	भगवन्न विद्महे	भगवन् न विद्महे	accepted	karthikraman	2027-01-02	notes	the house form writes these words apart
+c74425f6	4.01.028	4-28-62	अष्टाविंशोऽध्यायः	भवान्न चान्यस्त्वं	भवान् न चान्यस्त्वं	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+d4b5852a	4.01.029	4-29-40	एकोनत्रिंशोऽध्यायः	तान्न स्पृशन्त्यशनतृड्भयशोकमोहाः	तान् न स्पृशन्त्यशनतृड्भयशोकमोहाः	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+a2975d0d	5.01.001	5-1-16	प्रथमोऽध्यायः	गुणान्न वृङ्क्ते	गुणान् न वृङ्क्ते	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+c7b45a55	5.01.002	5-2-8	द्वितीयोऽध्यायः	विचरन्न विद्मः	विचरन् न विद्मः	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
 4c9a7878	5.01.003	5-3-8	तृतीयोऽध्यायः	नाथाशिष	नाथाऽऽशिष	accepted	karthikraman	2027-01-01	notes	नाथ आशिषः: the avagraha is missing
 aa35bcc5	5.01.003	5-3-13	तृतीयोऽध्यायः	धनदमिवधनःफलीकरणम्	धनदमिवाधनः फलीकरणम्	accepted	karthikraman	2027-01-02	notes	“as one without wealth goes to the giver of wealth”: इव अधनः
+1cee3da9	5.01.013	5-13-17	त्रयोदशोऽध्यायः	समाविशन्- / नरोचयन्	समाविशन्न- / रोचयन्	accepted	karthikraman	2027-01-02	doubled-n	The print has one run of letters, समाविशन्नरोचयन्. It is समाविशन् + अरोचयन्, with the न् doubled before the vowel; the second न् was taken for the start of the next word. Written as in 10-90-17.
+2c3d279d	5.01.013	5-13-15	त्रयोदशोऽध्यायः	शयीरन्न तु	शयीरन् न तु	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+7cbf70ee	5.01.014	5-14-4	चतुर्दशोऽध्यायः	यस्मिन्न हि	यस्मिन् न हि	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
+7373d633	5.01.017	5-17-15	सप्तदशोऽध्यायः	पुमान्न ह्यन्यस्तत्रापरो	पुमान् न ह्यन्यस्तत्रापरो	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
 9e0e6ac7	5.01.018	5-18-3	अष्टादशोऽध्यायः	ध्यायन्नसद्यर्हि	ध्यायन्नसद् यर्हि	accepted	karthikraman	2027-01-02	notes	the house form writes these words apart
 fe205103	5.01.018	5-18-3	अष्टादशोऽध्यायः	मिषन्न पश्यति	मिषन् न पश्यति	accepted	karthikraman	2027-01-02	notes	the house form writes these words apart
 0b5f220f	6.01.008	6-8-28	अष्टमोऽध्यायः	भगवन् नामरूप	भगवन्नामरूप	accepted	karthikraman	2027-01-02	notes	the house form does not part a compound
+d71623a8	6.01.019	6-19-19	एकोनविंशोऽध्यायः	बिभ्रन्न विहन्यात्	बिभ्रन् न विहन्यात्	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
 fa46fefc	7.01.009	7-9-19	नवमोऽध्यायः	इहाज्जसेष्ट	इहाञ्जसेष्ट	accepted	karthikraman	2027-01-02	notes	अञ्जसा, “at once”; ज्ज for ञ्ज
+f00b9e94	7.01.015	7-15-18	पञ्चदशोऽध्यायः	राजन्न वर्तेतापि	राजन् न वर्तेतापि	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
 cfcaeee7	8.01.001	8-1-10	प्रथमोऽध्यायः	कस्यस्विद्धनम्	कस्य स्विद् धनम्	edited	karthikraman	2027-01-02	notes	the house form writes these words apart
+24b6fad8	8.01.003	8-3-24	तृतीयोऽध्यायः	सन्न चासन्	सन् न चासन्	accepted	karthikraman	2027-01-02	n-apart	The first word ends in न् of its own, so it is written apart, as in भगवन् न (4-20-29) and मिषन् न (5-18-3).
 864e1a28	8.01.003	8-3-2	तृतीयोऽध्यायः	पुरुषायाऽऽदिबीजाय		edited	karthikraman	2027-01-02	notes	The first line, ॐ नमो भगवते तस्मै यत एतच्चिदात्मकम्, stands above this as prose. Should the two make one verse, as in the Gajendra stotra? To say yes, flag the verse with a note.
 d79954df	8.01.003	8-3-24	तृतीयोऽध्यायः	सन्न चाऽऽसन्	सन्न चासन्	accepted	karthikraman	2027-01-02	notes	it is च + असन्, which takes no avagraha
 d0545edb	8.01.007	8-7-34	सप्तमोऽध्यायः	नाञ्जःस्वरूप	नाञ्जः स्वरूप	accepted	karthikraman	2027-01-02	notes	the house form writes these words apart

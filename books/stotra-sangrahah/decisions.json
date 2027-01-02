@@ -22,6 +22,26 @@
    "flagkind": "slip",
    "who": "karthikraman"
   },
+  "1.10.007.b32": {
+   "at": "2027-01-02T05:39:17.228Z",
+   "new": "```verse sa\nचक्षुषी मे विकारस्तु श्रोत्रं रक्षेत् तुकारकः\nनासापुटे र्वकारो मे रेकारस्तु कपोलयोः\n```",
+   "old": "```verse sa\nचक्षुषी मे विकारस्तु श्रोत्रं रक्षेत्तु कारकः\nनासापुटे र्वकारो मे रेकारस्तु कपोलयोः\n```",
+   "kind": "text",
+   "note": "question: The letters of the mantra are being named, so तुकारकः (the तु of सवितुः) seems meant. Should it be रक्षेत् तुकारकः?",
+   "block": 32,
+   "status": "fix",
+   "chapter": "1.10.007",
+   "who": "karthikraman"
+  },
+  "1.10.007.b32.x6f617cd1": {
+   "at": "2027-01-02T05:39:17.228Z",
+   "flag": "6f617cd1",
+   "kind": "flag",
+   "status": "used",
+   "chapter": "1.10.007",
+   "flagkind": "question",
+   "who": "karthikraman"
+  },
   "1.10.008.b28.xf54d7eef": {
    "at": "2027-01-02T04:24:44.315Z",
    "flag": "f54d7eef",
