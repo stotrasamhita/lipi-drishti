@@ -142,6 +142,10 @@ ins { background: var(--ins); color: var(--ins-ink); }
 .navrow label { display: flex; gap: 5px; align-items: center; cursor: pointer; }
 .navrow input { width: auto; }
 
+mark { background: color-mix(in srgb, #f5b800 34%, transparent); color: inherit; border-radius: 3px; padding: 2px 0; cursor: pointer; }
+mark.ctx { background: color-mix(in srgb, #f5b800 13%, transparent); }
+mark.cur { background: color-mix(in srgb, #f5b800 72%, transparent); box-shadow: 0 2px 0 var(--accent); }
+mark.ctx.cur { background: color-mix(in srgb, #f5b800 22%, transparent); box-shadow: none; }
 .flags { margin: 4px 0 2px; display: flex; flex-direction: column; gap: 4px; }
 .flag { border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; background: var(--surface);
   padding: 6px 10px; font-size: 13.5px; }
@@ -369,6 +373,84 @@ function diffHTML(a, b) {
   return out;
 }
 
+// ---------------------------------------------------------------- the words a question is about, marked in the text
+// <mark> is the word, <mark class="ctx"> the rest of the passage the question quotes.
+const verseOnly = s => { const v = textbookVerse(s); return v == null ? s : v; };
+const letters = s => {                   // the letters without svaras, spaces and stops, and where each stood
+  const at = []; let t = '';
+  for (let i = 0; i < s.length; i++) if (!/[\s\u0951-\u0954\u1cd0-\u1cff\u200c\u200d।॥.,|()-]/.test(s[i])) { t += s[i]; at.push(i); }
+  return { t, at };
+};
+function wordsAt(s, from, to) {          // grown to whole words: a mark inside a conjunct would break its shape
+  while (from > 0 && !/\s/.test(s[from - 1])) from--;
+  while (to < s.length && !/\s/.test(s[to])) to++;
+  return [from, to];
+}
+function pinpoint(f, old) {              // [[from, to], …] in `old`: the words in question; empty: cannot be told
+  if (f.new != null) {                   // the words that the proposal changes
+    const A = old.split(/(\s+)/), B = verseOnly(tidy(f.new)).split(/(\s+)/); let i = 0, j = 0;
+    while (i < A.length && i < B.length && A[i] === B[i]) i++;
+    while (j < A.length - i && j < B.length - i && A[A.length - 1 - j] === B[B.length - 1 - j]) j++;
+    const from = A.slice(0, i).join('').length, to = old.length - A.slice(A.length - j).join('').length;
+    return old.slice(from, to).trim() ? [[from, to]] : [];
+  }
+  if (!/\s/.test(old.trim())) return [[0, old.length]];
+  const O = letters(old), found = [];
+  for (const why of f.why.split(' · ')) {
+    let m = why.match(/against …([^…]+)…/);              // the saṃhitā around the place, which comes after ten sounds
+    if (m) {
+      const w = letters(m[1]).t; let n = 0, k = 0;
+      for (; k < w.length && n <= 10; k++) n += /[\u0915-\u0939]/.test(w[k]) ? (/[\u093e-\u094d\u0962\u0963]/.test(w[k + 1] || '') ? 1 : 2) : w[k] === '\u094d' ? 0 : 1;
+      for (let r = 7, hit = false; k < w.length && r > 1 && !hit; r--) {
+        const a = Math.max(0, k - 1 - r), x = w.slice(a, k + r), at = O.t.indexOf(x);
+        if (at >= 0 && O.t.indexOf(x, at + 1) < 0) { const o = O.at[at + k - 1 - a]; found.push(wordsAt(old, o, o + 1)); hit = true; }
+      }
+      continue;
+    }
+    m = why.match(/^The pada (?:pāṭha )?has ([^\s(:]+)/);   // the word with the longest stretch in common with the pada's
+    if (!m) continue;
+    const P = letters(m[1]).t; let n = 0, hits = [];
+    for (let i = 0; i < P.length; i++) for (let k = 0; k < O.t.length; k++) {
+      let l = 0; while (i + l < P.length && k + l < O.t.length && P[i + l] === O.t[k + l]) l++;
+      if (l > n) { n = l; hits = [k]; } else if (l === n && l) hits.push(k);
+    }
+    if (n < 2) continue;
+    const first = hits.filter(k => !O.at[k] || /[\sऽ]/.test(old[O.at[k] - 1]));       // of two, the one that begins a word
+    const at = [...new Set((first.length ? first : hits).map(k => wordsAt(old, O.at[k], O.at[k + n - 1] + 1).join()))];
+    if (at.length === 1) found.push(at[0].split(',').map(Number));
+  }
+  return found;
+}
+function markQuestions(c) {
+  const fl = chapFlags(vol, c.id).filter(f => flagState(f, c) === 'open');
+  for (const key of new Set(fl.map(f => f.key))) {
+    const blk = document.getElementById('k-' + key), box = blk && blk.querySelector('.txt, pre.verse, .fn'); if (!box) continue;
+    const nodes = [], walk = document.createTreeWalker(box, NodeFilter.SHOW_TEXT); let text = '';
+    while (walk.nextNode()) if (!walk.currentNode.parentElement.closest('ins')) { nodes.push([walk.currentNode, text.length]); text += walk.currentNode.data; }
+    const word = [], ctx = [];           // for each character, the questions it belongs to
+    for (const f of fl.filter(f => f.key === key)) {
+      const old = verseOnly(tidy(f.old)).replace(/\*\*/g, '').replace(/\[\^(\d+)\]/g, '$1').trim(); if (!old) continue;
+      const p = pinpoint(f, old);
+      for (let i = text.indexOf(old); i >= 0; i = text.indexOf(old, i + old.length)) {
+        const put = (to, [a, b]) => { for (let k = a; k < b; k++) (to[k] = to[k] || []).push(f.id); };
+        p.forEach(([a, b]) => put(word, wordsAt(text, i + a, i + b)));
+        if (old.length < text.trim().length || !p.length) put(ctx, wordsAt(text, i, i + old.length));
+      }
+    }
+    const tag = k => word[k] ? 'w' + word[k].join(' ') : ctx[k] ? 'c' + ctx[k].join(' ') : '';
+    for (const [node, at] of nodes) {
+      const out = document.createDocumentFragment(); let k = 0, any = false;
+      while (k < node.data.length) {
+        const t = tag(at + k); let e = k + 1; while (e < node.data.length && tag(at + e) === t) e++;
+        let piece = document.createTextNode(node.data.slice(k, e));
+        if (t) { const m = document.createElement('mark'); m.dataset.q = t.slice(1); if (t[0] === 'c') m.className = 'ctx'; m.append(piece); piece = m; any = true; }
+        out.append(piece); k = e;
+      }
+      if (any) node.replaceWith(out);
+    }
+  }
+}
+
 // ---------------------------------------------------------------- rendering
 function inline(s) {
   return esc(s).replace(/\[\^(\d+)\]/g, '<sup>$1</sup>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
@@ -412,6 +494,7 @@ function renderChapter() {
   $('#chapter').innerHTML = `<div class="chead"><span class="num">${esc(c.id)}</span><span class="sec">${esc(si ? si.title : '')}</span>
       <span class="pager"><button class="btn" data-go="${i - 1}" ${i > 0 ? '' : 'disabled'}>‹ Previous</button><button class="btn" data-go="${i + 1}" ${i < all.length - 1 ? '' : 'disabled'}>Next ›</button></span></div>
     <article lang="${SA ? 'sa' : 'ta'}">${blockView(c, 't')}${c.blocks.map((_, b) => blockView(c, b)).join('')}</article>${readBox(c)}`;
+  markQuestions(c);
   if (SA) countQuestions();                // the button steps aside while a verse is being edited
   const ta = $('#ta');
   if (ta) { ta.style.height = Math.min(600, ta.scrollHeight + 4) + 'px'; ta.focus(); }
@@ -640,7 +723,11 @@ async function nextFlag() {                // the next open note after the curre
 function focusFlag(f) {
   document.querySelectorAll('.flag.cur').forEach(e => e.classList.remove('cur'));
   const el = document.getElementById('f-' + f.id); if (!el) return;
-  el.classList.add('cur'); el.scrollIntoView({ block: 'center' });
+  el.classList.add('cur');
+  document.querySelectorAll('mark').forEach(m => m.classList.toggle('cur', m.dataset.q.split(' ').includes(f.id)));
+  const m = document.querySelector('mark.cur:not(.ctx)') || document.querySelector('mark.cur'), a = m && m.getBoundingClientRect().top, z = el.getBoundingClientRect().bottom;
+  if (m && z - a < innerHeight - 120) scrollBy(0, (a + z - innerHeight) / 2);       // the word and its question, both on the screen
+  else el.scrollIntoView({ block: 'center' });
 }
 
 // ---------------------------------------------------------------- decisions
@@ -701,6 +788,8 @@ function save(status) {
 
 document.addEventListener('click', e => {
   const t = e.target;
+  const mk = t.closest('mark[data-q]');
+  if (mk) { const ids = mk.dataset.q.split(' '), f = chap && chapFlags(vol, chap.id).find(x => x.id === ids[0]); if (f) focusFlag(f); return; }
   const ls_ = t.closest('a[data-list]'); if (ls_) { e.preventDefault(); chooseList(ls_.dataset.list); return; }
   const q = t.closest('a[data-q]'); if (q) { e.preventDefault(); const f = allFlags().find(f => f.id === q.dataset.q); if (f) goFlag(f); return; }
   const a = t.closest('a[data-ch]'); if (a) { e.preventDefault(); openChapter(a.dataset.ch, true); return; }
