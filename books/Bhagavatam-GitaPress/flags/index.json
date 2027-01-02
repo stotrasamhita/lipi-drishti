@@ -1,21 +1,11 @@
 {
  "schema": "lipi-drishti/flags@1",
- "made": "2027-01-01",
+ "made": "2027-01-02",
  "kinds": [
   {
    "kind": "question",
    "label": "question",
    "about": "a place where the editor has to choose"
-  },
-  {
-   "kind": "sandhi",
-   "label": "sandhi",
-   "about": "the house conventions: avagraha, words apart, the end of a pāda"
-  },
-  {
-   "kind": "slip",
-   "label": "slip?",
-   "about": "a likely misprint or typing slip"
   },
   {
    "kind": "meter",
@@ -35,7 +25,12 @@
    "about": "Lines one syllable short of their metre in the Gita Press print, where the longer form स्परश or करशित would fill it. Found while making the stotra book, and by searching for the same words; the print is clear, so Keep is a fair answer."
   }
  ],
- "lost": [],
+ "lost": [
+  "notes.tsv: 8-1-10 कस्यस्विद्धनम्",
+  "notes.tsv: 10-51-58 परात्मन्-\nनभयम",
+  "notes.tsv: 10-87-39 भगवन्-\nननपगत",
+  "notes.tsv: 10-90-17 उदन्वन्-\nनलब्ध"
+ ],
  "volumes": [
   {
    "vol": 1,
@@ -43,31 +38,31 @@
   },
   {
    "vol": 2,
-   "flags": 2
+   "flags": 0
   },
   {
    "vol": 3,
-   "flags": 6
+   "flags": 0
   },
   {
    "vol": 4,
-   "flags": 7
+   "flags": 0
   },
   {
    "vol": 5,
-   "flags": 3
+   "flags": 0
   },
   {
    "vol": 6,
-   "flags": 1
+   "flags": 0
   },
   {
    "vol": 7,
-   "flags": 1
+   "flags": 0
   },
   {
    "vol": 8,
-   "flags": 4
+   "flags": 1
   },
   {
    "vol": 9,
@@ -75,7 +70,7 @@
   },
   {
    "vol": 10,
-   "flags": 11
+   "flags": 4
   },
   {
    "vol": 11,
@@ -83,7 +78,7 @@
   },
   {
    "vol": 12,
-   "flags": 2
+   "flags": 1
   },
   {
    "vol": 13,

@@ -1,19 +1,6 @@
 {
  "flags": [
   {
-   "id": "cfcaeee7",
-   "key": "8.01.001.b13",
-   "kind": "sandhi",
-   "old": "कस्यस्विद्धनम्",
-   "new": "कस्य स्विद् धनम्",
-   "why": "the house form writes these words apart",
-   "lists": [
-    "notes"
-   ],
-   "verse": "8-1-10",
-   "in": "प्रथमोऽध्यायः"
-  },
-  {
    "id": "864e1a28",
    "key": "8.01.003.b5",
    "kind": "question",
@@ -25,32 +12,6 @@
    ],
    "verse": "8-3-2",
    "in": "तृतीयोऽध्यायः"
-  },
-  {
-   "id": "d79954df",
-   "key": "8.01.003.b27",
-   "kind": "sandhi",
-   "old": "सन्न चाऽऽसन्",
-   "new": "सन्न चासन्",
-   "why": "it is च + असन्, which takes no avagraha",
-   "lists": [
-    "notes"
-   ],
-   "verse": "8-3-24",
-   "in": "तृतीयोऽध्यायः"
-  },
-  {
-   "id": "d0545edb",
-   "key": "8.01.007.b36",
-   "kind": "sandhi",
-   "old": "नाञ्जःस्वरूप",
-   "new": "नाञ्जः स्वरूप",
-   "why": "the house form writes these words apart",
-   "lists": [
-    "notes"
-   ],
-   "verse": "8-7-34",
-   "in": "सप्तमोऽध्यायः"
   }
  ]
 }

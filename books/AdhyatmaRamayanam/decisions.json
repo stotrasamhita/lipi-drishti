@@ -1,0 +1,29 @@
+{
+ "schema": "lipi-drishti/decisions@1",
+ "book": "AdhyatmaRamayanam",
+ "items": {
+  "6.01.012.b80": {
+   "at": "2027-01-02T04:45:24.268Z",
+   "new": "रामपार्श्वमुपागम्य तस्थौ तूष्णीमरिन्दमः\nNote: combine this with the next verse. 83 becomes a onelineshloka",
+   "old": "रामपार्श्वमुपागम्य तस्थौ तूष्णीमरिन्दमः",
+   "kind": "text",
+   "note": "",
+   "block": 80,
+   "status": "fix",
+   "chapter": "6.01.012",
+   "who": "karthikraman"
+  },
+  "6.01.012.b84": {
+   "at": "2027-01-02T04:45:44.537Z",
+   "new": "```verse sa\nएवमुक्त्वा तदा सीता परिक्रम्य हुताशनम्\nविवेश ज्वलनं दीप्तं निर्भयेन हृदा सती\n```\nविवेश ज्वलनं दीप्तं निर्भयेन हृदा सती becomes a onelineshloka",
+   "old": "```verse sa\nएवमुक्त्वा तदा सीता परिक्रम्य हुताशनम्\nविवेश ज्वलनं दीप्तं निर्भयेन हृदा सती\n```",
+   "kind": "text",
+   "note": "",
+   "block": 84,
+   "status": "fix",
+   "chapter": "6.01.012",
+   "who": "karthikraman"
+  }
+ },
+ "auto_declined": []
+}

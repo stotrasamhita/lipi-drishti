@@ -1,0 +1,8 @@
+id	chapter	verse	in	old	new	answer	by	date	list	why
+98200a9a	1.04.015		रामद्वादशनामस्तोत्रम्	पठेछ्रद्धयान्वितः	पठेच्छ्रद्धयान्वितः	accepted	karthikraman	2027-01-02	misspellings	पठेत् + श्रद्धया gives च्छ्र; the च् is missing.
+f54d7eef	1.10.008		गायत्रीस्तोत्रम्	महासिद्धिविदायकम्	महासिद्धिविधायकम्	kept	karthikraman	2027-01-02	misspellings	विधायक, “bringing about”; विदायक is not a usual word.
+8cf3da32	1.10.020		षष्ठीदेवी-स्तोत्रम्	ब्रह्मण् यः	ब्रह्मन् यः	accepted	karthikraman	2027-01-02	misspellings	The vocative is ब्रह्मन्, with न्.
+6fba3d06	1.11.005		महालक्ष्मीस्तुतिः (अगस्त्यकृता)	विच्छदो	विच्छेदो	accepted	karthikraman	2027-01-02	misspellings	विच्छेदः, “a break” in the line of children; an e-sign is missing.
+1114e29d	1.13.008		सुब्रह्मण्यषोडशनामस्तोत्रम्	एतट्षोडशनामानि	एतत् षोडशनामानि	accepted	karthikraman	2027-01-02	misspellings	एतत् keeps its त् before ष, and the house form writes the words apart.
+f356e671	1.17.003		कार्तवीर्यार्जुन-द्वादशनामस्तोत्रम्	वाञ्चितार्थप्रदं	वाञ्छितार्थप्रदं	accepted	karthikraman	2027-01-02	misspellings	वाञ्छित, “wished for”, has छ.
+1da0c190	2.01.017		कृष्णाष्टोत्तरशतनामस्तोत्रम्	कृष्णसायुज्यमाप्युनात्	कृष्णसायुज्यमाप्नुयात्	accepted	karthikraman	2027-01-02	misspellings	आप्नुयात्, “would attain”, with two letters exchanged.
