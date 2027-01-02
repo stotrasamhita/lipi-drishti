@@ -427,6 +427,32 @@ line. Needs pdfminer.six and fontTools.
 words, 49 s. **0 unknown glyphs.** Its use: a second copy of the Deivattin Kural text for
 `proofreader/corpus-checks/witness.py` (METHODS.md, 31). The PDF and its text are not in the repo.
 
+## brh2unicode.py — Baraha's BRH Devanagari, a third legacy font
+
+```
+python3 helper-scripts/brh2unicode.py BOOK.pdf > book.txt
+python3 helper-scripts/brh2unicode.py BOOK.pdf --pages 35-40
+python3 helper-scripts/brh2unicode.py BOOK.pdf --headings      # contents, from the type size
+python3 helper-scripts/brh2unicode.py BOOK.pdf --report        # codes not in the table, misfit pieces
+```
+
+Books typed in Baraha's "ANSI" mode and printed from Word. Copying out gives `´ÉÏÌuÉwhÉÑ` for श्रीविष्णु. The fonts are
+named in the PDF (`BRH Devanagari`, and `BRH Devanagari Extra` with the Vedic accents), so there is no guessing at
+which face is which. It is a **stroke encoding**, like Chanakya and unlike the VLC font:
+
+* **Half form + bar.** `i` is त्, `iÉ` is त, and a second bar is ा (`iÉÉ` ता). Round letters are whole without a bar (`S` द, `U` र).
+* **Tails mean nothing.** `ü û ¡` finish the drawing of क फ ह ट ठ ड ङ्ग …, and come after a vowel sign set below: `MÑü` is कु.
+* **ि is written first** (`Ì Í Î`, and `Ë` joined to र), **repha last** (`kÉqÉÉï` धर्मा), ो ौ are ा + े, ा + ै.
+* **Accents** are `ý` (॒), `þ` (॑), `ÿ` (᳚). They may be typed before the bar, or after the space that follows the word; they are
+  put at the end of their own syllable.
+* **A mark struck twice in one place is one mark** (भूमि॑ on p. 1 has two codes). PyMuPDF drops the same ones.
+* **Byte 0x8F is ट्ट.** WinAnsi has no such code, so readers call it a bullet, and poppler leaves a hole on the page (p. 793).
+
+Each syllable is collected into slots (letters, repha, vowel sign, dot, accent) and written in Unicode order. A piece that fits no
+slot is listed by `--report` with its page: these are typing slips, and as good as a proof-reader's first list.
+
+**Book tested:** श्रीविष्णुस्तुतिमञ्जरी part 1, 902 pages, 4 seconds; see [`brh/README.md`](../brh/README.md).
+
 ## Files
 
 Everything lives in this directory; the scripts are self-contained (pypdf only, except
@@ -440,6 +466,7 @@ nothing else in `lipi-drishti`.
 * `vlc2unicode.py` — the Vedic Literature Collection decoder:
   `python3 vlc2unicode.py BOOK.pdf > BOOK.txt`, `--pages 35` or `--pages 35-40` for part of
   it, `--report` for the fonts and every code the table does not cover.
+* `brh2unicode.py` — the BRH Devanagari (Baraha) decoder; flags above. Tests in `tests/test_brh.py`.
 * `glyphnames2unicode.py` — Unicode fonts whose ToUnicode map is lossy (calibre, Lohit Tamil); needs
   pdfminer.six and fontTools: `python3 glyphnames2unicode.py BOOK.pdf > BOOK.txt`.
 * `README.md` — this file.
