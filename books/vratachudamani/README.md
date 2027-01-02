@@ -1,6 +1,35 @@
-# व्रतचूडामणिः (Grantha print): three kathās
+# व्रतचूडामणिः (Grantha print)
 
-Ten pages of a 458-page book of vratas, read by Claude to see how it copes with a poorer scan and different type from
+A 458-page book of vratas in Grantha type: rules, pūjās, kathās and udyāpanas, by tithi and then by weekday. Read on 2027-01-02 with
+`lipi read` (Kraken, then every line again with Bodhan; both trained further on this book), all pages but the blank page 2. Printed
+page = PDF page − 11.
+
+```bash
+lipi pages books/vratachudamani --pdf "Vrata Chudamani [Grantham].pdf"
+```
+
+```bash
+lipi publish books/vratachudamani
+```
+
+How far to trust it: the scan is poor, and about a third of the words still have a wrong letter. On the two vratas checked last, at
+least one of the two readers had 55% to 69% of the printed lines exactly right. The print runs words together, so spaces are mostly missing.
+
+Suggestions, all by Claude and none decided yet, on three vratas that were read line by line against the scan (Saṅkaṣṭaharacaturthī, PDF 65
+to 71; Ṛṣipañcamī, 90 to 112; Somavatyamāvāsyā, 283 to 294):
+
+| file | what |
+|---|---|
+| `suggestions/claude.json` | letters read differently, and doubts: worn places, and misprints with what the sense asks for |
+| `suggestions/claude-spacing.json` | the same letters, with word spaces, class nasals and avagraha put in |
+| `suggestions/proofreader.json` | the word and metre checks, on the whole book |
+
+`lipi accept books/vratachudamani --name claude-spacing` would take all the second kind at once; `sections.json` gives the 58 parts of the book,
+from its printed headings.
+
+## The first pilot: three kathās
+
+Ten pages, read by Claude before there was a trained reader, to see how it copes with a poorer scan and different type from
 the गङ्गावतरणम् pilot. The scan is not in the repo. Page numbers are PDF pages; printed page = PDF page − 11.
 
 | PDF | what |
