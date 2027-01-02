@@ -1,19 +1,6 @@
 {
  "flags": [
   {
-   "id": "297c3575",
-   "key": "5.01.007.b12",
-   "kind": "sandhi",
-   "old": "जात्यानुरूपास",
-   "new": "जात्याऽनुरूपास",
-   "why": "The avagraha was left unmarked because the split is open. जात्या + अनुरूपाः?",
-   "lists": [
-    "notes"
-   ],
-   "verse": "5-7-12",
-   "in": "सप्तमः सर्गः — पुष्पकदर्शनम्"
-  },
-  {
    "id": "95b1c679",
    "key": "5.01.027.b1",
    "kind": "sandhi",
@@ -25,19 +12,6 @@
    ],
    "verse": "5-27-1",
    "in": "सप्तविंशः सर्गः — त्रिजटास्वप्नः"
-  },
-  {
-   "id": "6e30108e",
-   "key": "5.01.038.b19",
-   "kind": "sandhi",
-   "old": "तवाविशम्",
-   "new": "तवाऽऽविशम्",
-   "why": "The avagraha was left unmarked because the split is open. तव + आविशम्?",
-   "lists": [
-    "notes"
-   ],
-   "verse": "5-38-19",
-   "in": "अष्टात्रिंशः सर्गः — वायसवृत्तान्तकथनम्"
   },
   {
    "id": "b362a068",

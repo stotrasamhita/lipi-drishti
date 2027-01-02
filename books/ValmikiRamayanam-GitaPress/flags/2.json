@@ -27,19 +27,6 @@
    "in": "पञ्चमः सर्गः — व्रतचर्याविधानम्"
   },
   {
-   "id": "4b4b07f0",
-   "key": "2.01.014.b18",
-   "kind": "sandhi",
-   "old": "तथानन्दं",
-   "new": "तथाऽनन्दं",
-   "why": "The avagraha was left unmarked because the split is open. तथा + अनन्दम्, “and without joy”?",
-   "lists": [
-    "notes"
-   ],
-   "verse": "2-14-18",
-   "in": "चतुर्दशः सर्गः — कैकेय्युपालम्भः"
-  },
-  {
    "id": "1e5e2b0a",
    "key": "2.01.032.b43",
    "kind": "sandhi",
@@ -51,19 +38,6 @@
    ],
    "verse": "2-32-43",
    "in": "द्वात्रिंशः सर्गः — वित्तविश्राणनम्"
-  },
-  {
-   "id": "7acc5834",
-   "key": "2.01.036.b14",
-   "kind": "sandhi",
-   "old": "माहिते",
-   "new": "माऽऽहिते",
-   "why": "The avagraha was left unmarked because the split is open. मा + आहिते, “me, harnessed to the yoke”?",
-   "lists": [
-    "notes"
-   ],
-   "verse": "2-36-14",
-   "in": "षट्त्रिंशः सर्गः — सिद्धार्थप्रतिबोधनम्"
   },
   {
    "id": "ba5862c0",

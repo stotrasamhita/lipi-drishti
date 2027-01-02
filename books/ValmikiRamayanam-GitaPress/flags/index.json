@@ -1,6 +1,6 @@
 {
  "schema": "lipi-drishti/flags@1",
- "made": "2027-01-01",
+ "made": "2027-01-02",
  "kinds": [
   {
    "kind": "sandhi",
@@ -23,7 +23,7 @@
   },
   {
    "vol": 2,
-   "flags": 9
+   "flags": 7
   },
   {
    "vol": 3,
@@ -35,7 +35,7 @@
   },
   {
    "vol": 5,
-   "flags": 4
+   "flags": 2
   },
   {
    "vol": 6,
